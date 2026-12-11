@@ -1,3 +1,12 @@
+# Willamette Carpentry
+
+The public site is the static HTML in this repo, deployed to Cloudflare. Payload on Vercel is the CMS, with a GrapesJS editor per page. A save shows up on the live page after a refresh.
+
+- Site: https://willamette-carpentry.luken-digital.workers.dev
+- CMS: https://willamette-cms.vercel.app/admin
+
+`apps/web` copies the HTML onto the live URL paths (`about.html` → `/about/`, and so on). `apps/cms` stores each page. Until a page is saved from the visual editor, the site keeps the original HTML.
+
 # Willamette Carpentry: static HTML, ready for Astro
 
 Static conversion of willamettecarpentry.com (the Elementor site). The markup, CSS, JS and data are already split along the lines an Astro project uses, so converting is mostly moving files.
