@@ -140,6 +140,7 @@ export function emit() {
     '  Cache-Control: public, max-age=0, must-revalidate',
     '',
   ].join('\n'))
+  fs.writeFileSync(path.join(DIST, '.assetsignore'), '_worker.js\n')
   for (const svg of fs.readdirSync(ROOT).filter((f) => f.endsWith('.svg'))) {
     fs.copyFileSync(path.join(ROOT, svg), path.join(DIST, svg))
   }

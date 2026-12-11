@@ -2,7 +2,8 @@
 
 The public site is the static HTML in this repo, deployed to Cloudflare. Payload on Vercel is the CMS, with a GrapesJS editor per page. A save shows up on the live page after a refresh.
 
-- Site: https://willamette-carpentry.luken-digital.workers.dev
+- Site: https://sbd5263a2729e8e43.pages.dev
+- The previous workers.dev address redirects here.
 - CMS: https://willamette-cms.vercel.app/admin
 
 `apps/web` copies the HTML onto the live URL paths (`about.html` → `/about/`, and so on). `apps/cms` stores each page. Until a page is saved from the visual editor, the site keeps the original HTML.

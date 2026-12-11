@@ -12,7 +12,7 @@ import { Pages } from './collections/Pages'
 const filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(filename)
 const serverURL = process.env.PAYLOAD_PUBLIC_SERVER_URL || process.env.NEXT_PUBLIC_SERVER_URL || 'http://localhost:3000'
-const siteURL = process.env.NEXT_PUBLIC_SITE_URL || 'https://willamette-carpentry.luken-digital.workers.dev'
+const siteURL = process.env.NEXT_PUBLIC_SITE_URL || 'https://sbd5263a2729e8e43.pages.dev'
 
 export default buildConfig({
   admin: {
@@ -36,7 +36,7 @@ export default buildConfig({
     },
     push: true,
   }),
-  cors: [serverURL, 'http://localhost:3000', 'http://localhost:4321', siteURL, 'https://willamettecarpentry.com'].filter(Boolean),
+  cors: [serverURL, 'http://localhost:3000', 'http://localhost:4321', siteURL, 'https://sbd5263a2729e8e43.pages.dev', 'https://willamette-carpentry.luken-digital.workers.dev', 'https://willamettecarpentry.com'].filter(Boolean),
   csrf: [serverURL, 'http://localhost:3000'].filter(Boolean),
   sharp,
   plugins: [],

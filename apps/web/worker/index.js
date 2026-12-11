@@ -64,6 +64,10 @@ async function saveDesign(request, env) {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url)
+    const publicSite = String(env.PUBLIC_SITE || '').replace(/\/$/, '')
+    if (publicSite && url.hostname.endsWith('.workers.dev') && url.pathname !== '/__design') {
+      return Response.redirect(`${publicSite}${url.pathname}${url.search}`, 301)
+    }
     if (url.pathname === '/__design') return saveDesign(request, env)
     if (!wantsHtml(request, url) || !env.EDITS) return env.ASSETS.fetch(request)
 

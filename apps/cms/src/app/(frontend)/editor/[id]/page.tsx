@@ -6,7 +6,7 @@ import React from 'react'
 
 import { EditorClient } from './EditorClient'
 
-const SITE = (process.env.NEXT_PUBLIC_SITE_URL || 'https://willamette-carpentry.luken-digital.workers.dev').replace(/\/$/, '')
+const SITE = (process.env.NEXT_PUBLIC_SITE_URL || 'https://sbd5263a2729e8e43.pages.dev').replace(/\/$/, '')
 
 type Args = { params: Promise<{ id: string }> }
 

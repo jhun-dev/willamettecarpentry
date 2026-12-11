@@ -14,6 +14,7 @@
 		{ "binding": "EDITS", "id": "ec654349fc66496e90c15b385fe4f834" }
 	],
 	"vars": {
-		"PAYLOAD_URL": "https://willamette-cms.vercel.app"
+		"PAYLOAD_URL": "https://willamette-cms.vercel.app",
+		"PUBLIC_SITE": "https://sbd5263a2729e8e43.pages.dev"
 	}
 }

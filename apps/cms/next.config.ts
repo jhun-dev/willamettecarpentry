@@ -11,6 +11,7 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       { protocol: 'https', hostname: 'willamettecarpentry.com' },
       { protocol: 'https', hostname: 'willamette-carpentry.luken-digital.workers.dev' },
+      { protocol: 'https', hostname: 'sbd5263a2729e8e43.pages.dev' },
       { protocol: 'http', hostname: 'localhost' },
     ],
   },
