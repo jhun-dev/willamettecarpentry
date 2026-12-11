@@ -1,0 +1,19 @@
+/* PostBody — becomes src/components/PostBody.astro (wraps the post's body sections; slot)
+   Live single-post template 2253, section 2287782: no padding on desktop; at ≤1024px the post content
+   sits 140px below the hero and 80px above "Other Blog" (120 / 60px on phones). */
+
+.post-body {
+  background: var(--color-white);
+}
+
+@media (max-width: 1024px) {
+  .post-body {
+    padding-block: 8.75rem 5rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .post-body {
+    padding-block: 7.5rem 3.75rem;
+  }
+}

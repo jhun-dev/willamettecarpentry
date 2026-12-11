@@ -1,0 +1,65 @@
+/* ContactIntro — becomes the <style> of src/components/ContactIntro.astro
+   Contact › Let's Chat. Live 9030ae1: 1440px row, 60px padding, icon lists (20px icons, label type). */
+
+.contact-intro {
+  padding-block: 3.75rem;
+}
+
+.contact-intro__inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-block);
+  width: min(90rem, calc(100% - var(--container-gutter)));
+  margin-inline: auto;
+}
+
+.contact-intro__main {
+  display: flex;
+  flex: 0 1 54.3125rem;  /* 869px */
+  flex-direction: column;
+  gap: var(--space-m);
+}
+
+.contact-intro__lists {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-block);
+}
+
+.icon-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.icon-list li:not(:last-child) {
+  padding-block-end: 0.375rem;
+}
+
+.icon-list li:not(:first-child) {
+  margin-block-start: 0.375rem;
+}
+
+.icon-list .icon {
+  font-size: 1.25rem;    /* 20px */
+}
+
+.contact-intro__text {
+  flex: 1 1 0;
+  max-width: none;
+}
+
+.contact-intro__text a {
+  color: var(--color-fg);
+}
+
+@media (max-width: 1024px) {
+  .contact-intro__inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .contact-intro__main {
+    flex-basis: auto;
+  }
+}

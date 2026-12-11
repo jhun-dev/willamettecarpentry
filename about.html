@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About | Willamette Carpentry</title>
+  <meta name="description" content="At Willamette Carpentry, we’re passionate about creating spaces that reflect your vision and style. Our team works closely with clients to ensure every detail.">
+  <link rel="icon" type="image/png" sizes="32x32" href="Web%20assets/Favicon/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="Web%20assets/Favicon/favicon-192.png">
+  <link rel="apple-touch-icon" href="Web%20assets/Favicon/apple-touch-icon.png">
+  <!-- Lato + Roboto are the site's Google fonts. Times Now is self-hosted (css/global.css @font-face). -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400&family=Roboto:wght@400&display=swap">
+  <!-- Layout: src/layouts/BaseLayout.astro imports global.css; each component imports its own CSS -->
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/components/SiteHeader.css">
+  <link rel="stylesheet" href="css/components/PageHero.css">
+  <link rel="stylesheet" href="css/components/WordStrip.css">
+  <link rel="stylesheet" href="css/components/AboutMission.css">
+  <link rel="stylesheet" href="css/components/MediaText.css">
+  <link rel="stylesheet" href="css/components/Accordion.css">
+  <link rel="stylesheet" href="css/components/OwnerSignature.css">
+  <link rel="stylesheet" href="css/components/CounterStrip.css">
+  <link rel="stylesheet" href="css/components/LeadershipBanner.css">
+  <link rel="stylesheet" href="css/components/TeamGrid.css">
+  <link rel="stylesheet" href="css/components/ProcessSection.css">
+  <link rel="stylesheet" href="css/components/TestimonialsSection.css">
+  <link rel="stylesheet" href="css/components/TestimonialSlider.css">
+  <link rel="stylesheet" href="css/components/SiteFooter.css">
+  <link rel="stylesheet" href="css/components/MobileMenu.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <!-- ===== Component: SiteHeader (src/components/SiteHeader.astro) ===== -->
+  <!-- Header A: transparent over the hero -->
+  <header class="site-header site-header--a">
+    <div class="container site-header__inner">
+      <div class="site-header__top">
+        <a class="site-header__phone t-label" href="tel:971-500-0996">971-500-0996</a>
+        <a class="site-header__logo" href="index.html" aria-label="Willamette Carpentry home">
+          <img src="Web%20assets/Logos/willamette-logo-white.png" width="1024" height="326" alt="">
+        </a>
+        <a class="site-header__email t-label" href="mailto:office@willamettecarpentry.com">office@willamettecarpentry.com</a>
+      </div>
+      <div class="site-header__bar">
+        <button class="site-header__toggle" type="button" aria-controls="site-menu" aria-expanded="false" aria-label="Open menu" data-menu-open>
+          <img class="icon" src="Web%20assets/Icons/icon-menu.svg" width="448" height="512" alt="">
+        </button>
+        <nav class="nav" aria-label="Primary">
+          <ul class="nav__list">
+            <li class="nav__item"><a class="nav__link" href="index.html">Home</a></li>
+            <li class="nav__item"><a class="nav__link" href="about.html" aria-current="page">About</a></li>
+            <li class="nav__item"><a class="nav__link" href="portfolio.html">Portfolio</a></li>
+            <li class="nav__item nav__item--has-sub">
+              <a class="nav__link" href="#" aria-haspopup="true">Services <img class="icon" src="Web%20assets/Icons/icon-caret-down.svg" width="320" height="512" alt=""></a>
+              <ul class="nav__sub">
+                  <li><a href="services-staircase.html">Staircase</a></li>
+                  <li><a href="services-crown.html">Crown</a></li>
+                  <li><a href="services-barn-doors.html">Barn Doors</a></li>
+                  <li><a href="services-door-install.html">Door Install</a></li>
+                  <li><a href="services-benches-built-ins.html">Benches &amp; Built-ins</a></li>
+                  <li><a href="services-closet-shelving.html">Closet Shelving</a></li>
+                  <li><a href="services-custom-woodwork.html">Custom Woodwork</a></li>
+                  <li><a href="services-wall-paneling.html">Wall Paneling</a></li>
+                  <li><a href="services-pivot-doors.html">Pivot Doors</a></li>
+                  <li><a href="services-mantels-fireplace.html">Mantels &amp; Fireplace</a></li>
+                  <li><a href="services-secret-doors.html">Secret Doors</a></li>
+                  <li><a href="services-beams-ceilings.html">Beams &amp; Ceilings</a></li>
+                  <li><a href="services-custom-sauna.html">Custom Sauna</a></li>
+              </ul>
+            </li>
+            <li class="nav__item"><a class="nav__link" href="testimonials.html">Testimonials</a></li>
+            <li class="nav__item"><a class="nav__link" href="careers.html">Careers</a></li>
+            <li class="nav__item"><a class="nav__link" href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <a class="site-header__bar-logo" href="index.html" aria-label="Willamette Carpentry home">
+          <img src="Web%20assets/Logos/willamette-logo-white.png" width="1024" height="326" alt="">
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Header B: scrolled-state copy, fixed behind the hero (visual duplicate; follows the section theme) -->
+  <header class="site-header site-header--b" aria-hidden="true">
+    <div class="container site-header__inner">
+      <div class="site-header__bar">
+        <button class="site-header__toggle" type="button" tabindex="-1" aria-controls="site-menu" aria-expanded="false" aria-label="Open menu" data-menu-open>
+          <img class="icon" src="Web%20assets/Icons/icon-menu.svg" width="448" height="512" alt="">
+        </button>
+        <nav class="nav">
+          <ul class="nav__list">
+            <li class="nav__item"><a class="nav__link" href="index.html" tabindex="-1">Home</a></li>
+            <li class="nav__item"><a class="nav__link" href="about.html" tabindex="-1" aria-current="page">About</a></li>
+            <li class="nav__item"><a class="nav__link" href="portfolio.html" tabindex="-1">Portfolio</a></li>
+            <li class="nav__item nav__item--has-sub">
+              <a class="nav__link" href="#" tabindex="-1">Services <img class="icon" src="Web%20assets/Icons/icon-caret-down.svg" width="320" height="512" alt=""></a>
+              <ul class="nav__sub">
+                  <li><a href="services-staircase.html" tabindex="-1">Staircase</a></li>
+                  <li><a href="services-crown.html" tabindex="-1">Crown</a></li>
+                  <li><a href="services-barn-doors.html" tabindex="-1">Barn Doors</a></li>
+                  <li><a href="services-door-install.html" tabindex="-1">Door Install</a></li>
+                  <li><a href="services-benches-built-ins.html" tabindex="-1">Benches &amp; Built-ins</a></li>
+                  <li><a href="services-closet-shelving.html" tabindex="-1">Closet Shelving</a></li>
+                  <li><a href="services-custom-woodwork.html" tabindex="-1">Custom Woodwork</a></li>
+                  <li><a href="services-wall-paneling.html" tabindex="-1">Wall Paneling</a></li>
+                  <li><a href="services-pivot-doors.html" tabindex="-1">Pivot Doors</a></li>
+                  <li><a href="services-mantels-fireplace.html" tabindex="-1">Mantels &amp; Fireplace</a></li>
+                  <li><a href="services-secret-doors.html" tabindex="-1">Secret Doors</a></li>
+                  <li><a href="services-beams-ceilings.html" tabindex="-1">Beams &amp; Ceilings</a></li>
+                  <li><a href="services-custom-sauna.html" tabindex="-1">Custom Sauna</a></li>
+              </ul>
+            </li>
+            <li class="nav__item"><a class="nav__link" href="testimonials.html" tabindex="-1">Testimonials</a></li>
+            <li class="nav__item"><a class="nav__link" href="careers.html" tabindex="-1">Careers</a></li>
+            <li class="nav__item"><a class="nav__link" href="contact.html" tabindex="-1">Contact</a></li>
+          </ul>
+        </nav>
+        <a class="site-header__bar-logo" href="index.html" tabindex="-1">
+          <img src="Web%20assets/Logos/willamette-logo-white.png" width="1024" height="326" alt="">
+        </a>
+      </div>
+    </div>
+  </header>
+  <!-- ===== /Component: SiteHeader ===== -->
+
+  <main id="content">
+    <!-- ===== Component: PageHero (src/components/PageHero.astro) ===== -->
+    <section class="page-hero page-hero--about" style="--hero-pos: 0 -87px" aria-labelledby="page-title" data-theme="dark">
+      <picture>
+        <source media="(max-width: 1024px)" srcset="Web%20assets/Images/About/leadership-team.png" width="840" height="561">
+        <img class="page-hero__bg" src="Web%20assets/Images/About/team-hero.jpeg" width="2048" height="1519" alt="">
+      </picture>
+      <div class="page-hero__inner">
+        <div class="page-hero__content page-hero__content--md">
+          <h1 class="t-display" id="page-title">Who We Are</h1>
+          <p class="t-body page-hero__text">At Willamette Carpentry, craftsmanship is more than a profession—it’s a lifelong passion. Founded by Serge Durshepk, a dedicated artisan whose journey with wood began in elementary school with an Oregon Trail wagon project and blossomed into award-winning sailboat creation in middle school. While attending Portland State University, he started working as an apprentice under a master carpenter. This passion for details and craftsmanship led Serge to launch Willamette Carpentry in 2003 and build a company that embodies the love for transforming spaces with custom woodwork. Now, 21 years later, we are proud to bring exceptional craftsmanship and innovative designs to homes and spaces across the Portland Metro area. Experience the artistry and dedication that set us apart in every project we undertake.</p>
+          <a class="text-btn text-btn--light" href="careers.html">Join Our Team</a>
+        </div>
+      </div>
+    </section>
+    <!-- ===== /Component: PageHero ===== -->
+
+    <!-- ===== Component: AboutMission (src/components/AboutMission.astro) ===== -->
+    <section class="mission" aria-labelledby="mission-title" data-theme="dark" data-anim="fade-in">
+      <!-- ===== Component: WordStrip (src/components/WordStrip.astro) ===== -->
+      <div class="word-strip" aria-hidden="true">
+        <span class="word-strip__word">WILLAMETTE</span>
+        <span class="word-strip__word">WILLAMETTE</span>
+        <span class="word-strip__word">WILLAMETTE</span>
+        <span class="word-strip__word">WILLAMETTE</span>
+      </div>
+      <!-- ===== /Component: WordStrip ===== -->
+      <div class="mission__content">
+        <h2 class="t-h2" id="mission-title">Our Mission</h2>
+        <p class="t-body">At Willamette Carpentry, our mission is to transform spaces through exceptional craftsmanship and innovative design. We bring unparalleled craftsmanship to life in every detail, from grand designs to intricate features. By fostering a culture of collaboration, skill development, and relentless attention to quality, we turn ordinary spaces into extraordinary showcases of artistry. Our unwavering pursuit of perfection and client satisfaction drives us to set new standards of excellence, inspiring our team and creating lasting impressions through our custom carpentry solutions.</p>
+      </div>
+    </section>
+    <!-- ===== /Component: AboutMission ===== -->
+
+    <!-- ===== Component: MediaText (src/components/MediaText.astro) ===== -->
+    <section class="media-text" aria-labelledby="what-title" data-theme="light" data-anim="fade-in">
+      <div class="container media-text__grid">
+        <div class="media-text__body media-text__body--inset-start">
+          <h2 class="t-h2" id="what-title" data-anim="fade-in-right">What Does Willamette Carpentry DO?</h2>
+          <div class="media-text__text t-body">
+            <p>Willamette Carpentry specializes in finish carpentry, offering a wide range of services including interior trim, custom woodwork, beams, stairs, wall paneling, and more. From general carpentry tasks like doors and trim to complete home remodels and updates, we bring your vision to life. We collaborate closely with homeowners and designers to create dream spaces that reflect your unique style and needs.</p>
+          </div>
+          <!-- ===== Component: Accordion (src/components/Accordion.astro) ===== -->
+          <div class="accordion">
+            <details class="accordion__item" name="faq">
+              <summary class="accordion__title">
+                <span>What materials do you commonly use in your carpentry?</span>
+                <img class="icon accordion__icon accordion__icon--plus" src="Web%20assets/Icons/icon-plus.svg" width="448" height="512" alt="">
+                <img class="icon accordion__icon accordion__icon--minus" src="Web%20assets/Icons/icon-minus.svg" width="448" height="512" alt="">
+              </summary>
+              <div class="accordion__content t-body">
+                <p>In finish carpentry, we will work with any wood species that a customer wants… Very commonly used wood species are: Alder, Oak, Red Fir, Hemlock, Poplar, Maple, and Walnut.</p>
+              </div>
+            </details>
+            <details class="accordion__item" name="faq">
+              <summary class="accordion__title">
+                <span>Do you offer any additional services (e.g., installation, design consultation)?</span>
+                <img class="icon accordion__icon accordion__icon--plus" src="Web%20assets/Icons/icon-plus.svg" width="448" height="512" alt="">
+                <img class="icon accordion__icon accordion__icon--minus" src="Web%20assets/Icons/icon-minus.svg" width="448" height="512" alt="">
+              </summary>
+              <div class="accordion__content t-body">
+                <p>YES. Absolutely. We do everything from design to complete fabrication and installation. We can take any concept and turn it into life! We can also take on any size remodel as Willamette Carpentry is a licensed and bonded general contractor.</p>
+              </div>
+            </details>
+          </div>
+          <!-- ===== /Component: Accordion ===== -->
+        </div>
+        <div class="media-text__media media-text__media--pair">
+          <img class="media-text__img" src="Web%20assets/Images/Shared/staircase-chandelier.jpg" width="1024" height="684" alt="Curved staircase with wrought-iron balusters and chandelier" loading="lazy">
+          <img class="media-text__img" src="Web%20assets/Images/Shared/staircase-railing.jpg" width="1024" height="683" alt="Staircase with sculpted metal railing and pendant lights" loading="lazy">
+        </div>
+      </div>
+    </section>
+    <!-- ===== /Component: MediaText ===== -->
+
+    <!-- ===== Component: MediaText (src/components/MediaText.astro) ===== -->
+    <section class="media-text" aria-labelledby="quality-title" data-theme="light" data-anim="fade-in">
+      <div class="container media-text__grid">
+        <div class="media-text__media media-text__media--pair">
+          <img class="media-text__img" src="Web%20assets/Images/About/craft-exterior.jpg" width="1024" height="1024" alt="White exterior with paneled bay windows" loading="lazy">
+          <img class="media-text__img" src="Web%20assets/Images/About/craft-shelving.jpg" width="1024" height="1024" alt="Built-in floating shelves" loading="lazy">
+        </div>
+        <div class="media-text__body media-text__body--inset-start">
+          <h2 class="t-h2" id="quality-title" data-anim="fade-in-right">Craftsmanship and Quality</h2>
+          <div class="media-text__text t-body">
+            <p>At Willamette Carpentry, our attention to detail sets us apart. Our passion for our craft drives us to exceed your expectations with every project. We take pride in our meticulous approach, ensuring that every aspect of our work reflects our commitment to excellence and your satisfaction.</p>
+          </div>
+          <div class="media-text__text t-body">
+            <p><strong>At Willamette Carpentry, we ensure the quality of our products through a meticulous process that emphasizes precision and excellence. Our approach includes:</strong></p>
+          </div>
+          <!-- ===== Component: Accordion (src/components/Accordion.astro) ===== -->
+          <div class="accordion">
+            <details class="accordion__item" name="quality">
+              <summary class="accordion__title">
+                <span>Skilled Craftsmanship</span>
+                <img class="icon accordion__icon accordion__icon--plus" src="Web%20assets/Icons/icon-plus.svg" width="448" height="512" alt="">
+                <img class="icon accordion__icon accordion__icon--minus" src="Web%20assets/Icons/icon-minus.svg" width="448" height="512" alt="">
+              </summary>
+              <div class="accordion__content t-body">
+                <p>Our team consists of highly skilled artisans who are dedicated to their craft and continuously hone their skills</p>
+              </div>
+            </details>
+            <details class="accordion__item" name="quality">
+              <summary class="accordion__title">
+                <span>Premium Materials</span>
+                <img class="icon accordion__icon accordion__icon--plus" src="Web%20assets/Icons/icon-plus.svg" width="448" height="512" alt="">
+                <img class="icon accordion__icon accordion__icon--minus" src="Web%20assets/Icons/icon-minus.svg" width="448" height="512" alt="">
+              </summary>
+              <div class="accordion__content t-body">
+                <p>We use only the finest materials to guarantee durability and aesthetic appeal.</p>
+              </div>
+            </details>
+            <details class="accordion__item" name="quality">
+              <summary class="accordion__title">
+                <span>Attention to Detail</span>
+                <img class="icon accordion__icon accordion__icon--plus" src="Web%20assets/Icons/icon-plus.svg" width="448" height="512" alt="">
+                <img class="icon accordion__icon accordion__icon--minus" src="Web%20assets/Icons/icon-minus.svg" width="448" height="512" alt="">
+              </summary>
+              <div class="accordion__content t-body">
+                <p>We pay close attention to every detail, from initial design to final installation, ensuring flawless execution.</p>
+              </div>
+            </details>
+            <details class="accordion__item" name="quality">
+              <summary class="accordion__title">
+                <span>Collaboration and Communication</span>
+                <img class="icon accordion__icon accordion__icon--plus" src="Web%20assets/Icons/icon-plus.svg" width="448" height="512" alt="">
+                <img class="icon accordion__icon accordion__icon--minus" src="Web%20assets/Icons/icon-minus.svg" width="448" height="512" alt="">
+              </summary>
+              <div class="accordion__content t-body">
+                <p>We work closely with homeowners and designers, maintaining open communication to ensure the final product meets your vision and standards.</p>
+              </div>
+            </details>
+            <details class="accordion__item" name="quality">
+              <summary class="accordion__title">
+                <span>Quality Control</span>
+                <img class="icon accordion__icon accordion__icon--plus" src="Web%20assets/Icons/icon-plus.svg" width="448" height="512" alt="">
+                <img class="icon accordion__icon accordion__icon--minus" src="Web%20assets/Icons/icon-minus.svg" width="448" height="512" alt="">
+              </summary>
+              <div class="accordion__content t-body">
+                <p>Rigorous quality checks are conducted at every stage of the project to maintain our high standards and ensure that every piece is perfect.</p>
+              </div>
+            </details>
+          </div>
+          <!-- ===== /Component: Accordion ===== -->
+        </div>
+      </div>
+    </section>
+    <!-- ===== /Component: MediaText ===== -->
+
+    <!-- ===== Component: MediaText (src/components/MediaText.astro) ===== -->
+    <section class="media-text" aria-labelledby="owner-title" data-theme="light" data-anim="fade-in">
+      <div class="container media-text__grid">
+        <div class="media-text__body media-text__body--inset-end">
+          <h2 class="t-h2" id="owner-title" data-anim="fade-in-right">Meet the Owner</h2>
+          <div class="media-text__text media-text__text--owner t-body">
+            <p>As a student attending Portland State University 20 years ago, owner Serge Durshpek discovered his love for carpentry and he hasn’t looked back since. Working with his hands and expressing his creativity through carpentry captivated Serge, from conceptualizing an idea to designing it to stepping back and seeing the finished product.</p>
+            <p>Upon graduating from PSU, Serge started Willamette Carpentry with a simple business philosophy: never cut corners, do it right the first time, and always follow through. His commitment to excellence has seen the company grow from one man to a team of dedicated, high-end finish carpenters. Serge’s ethics of integrity, character, communication, transparency, and teamwork are the same non-negotiable standards the company follows today.<br><br>Outside of his role overseeing teams and projects at Willamette Carpentry, Serge invests his time working with local nonprofits in Vancouver, as well as volunteering internationally. Serge and his wife Alina live in Washington with their four kids and enjoy spending every minute they can together.</p>
+          </div>
+          <!-- ===== Component: OwnerSignature (src/components/OwnerSignature.astro) ===== -->
+          <div class="signature">
+            <img class="signature__img" src="Web%20assets/Images/About/serge-signature.png" width="753" height="250" alt="Serge Durshpek signature" loading="lazy">
+            <h3 class="t-label signature__name">Serge Durshpek,</h3>
+            <p class="signature__role">Owner</p>
+          </div>
+          <!-- ===== /Component: OwnerSignature ===== -->
+        </div>
+        <div class="media-text__media">
+          <img class="media-text__img media-text__img--tall" src="Web%20assets/Images/About/serge-owner.jpg" width="683" height="955" alt="Serge Durshpek, owner of Willamette Carpentry" loading="lazy">
+        </div>
+      </div>
+    </section>
+    <!-- ===== /Component: MediaText ===== -->
+
+    <!-- ===== Component: CounterStrip (src/components/CounterStrip.astro) ===== -->
+    <section class="counter-strip" aria-label="Company highlights" data-theme="light" data-anim="fade-in">
+      <div class="counter-strip__row">
+        <div class="counter">
+          <p class="t-h2 counter__value"><span class="counter__prefix"></span><span>30</span><span class="counter__suffix">+</span></p>
+          <p class="t-label">Team Members</p>
+        </div>
+        <div class="counter">
+          <p class="t-h2 counter__value"><span class="counter__prefix">#</span><span>5</span><span class="counter__suffix"></span></p>
+          <p class="t-label">Top Carpentry Contractor in the PNW</p>
+        </div>
+        <div class="counter">
+          <p class="t-h2 counter__value"><span class="counter__prefix"></span><span>25</span><span class="counter__suffix">+</span></p>
+          <p class="t-label">Years in Business</p>
+        </div>
+        <div class="counter">
+          <p class="t-h2 counter__value"><span class="counter__prefix"></span><span>10</span><span class="counter__suffix">+</span></p>
+          <p class="t-label">Cities Covered</p>
+        </div>
+        <div class="counter">
+          <p class="t-h2 counter__value"><span class="counter__prefix"></span><span>83</span><span class="counter__suffix">%</span></p>
+          <p class="t-label">Repeat Customers</p>
+        </div>
+      </div>
+    </section>
+    <!-- ===== /Component: CounterStrip ===== -->
+
+    <!-- ===== Component: LeadershipBanner (src/components/LeadershipBanner.astro) ===== -->
+    <section class="leadership" aria-label="Willamette Leadership Team" data-theme="dark">
+      <!-- ===== Component: WordStrip (src/components/WordStrip.astro) ===== -->
+      <div class="word-strip" aria-hidden="true">
+        <span class="word-strip__word">Willamette Leadership Team</span>
+        <span class="word-strip__word">Willamette Leadership Team</span>
+      </div>
+      <!-- ===== /Component: WordStrip ===== -->
+      <img class="leadership__img" src="Web%20assets/Images/About/leadership-team.png" width="840" height="561" alt="The Willamette Carpentry leadership team" loading="lazy">
+    </section>
+    <!-- ===== /Component: LeadershipBanner ===== -->
+
+    <!-- ===== Component: TeamGrid (src/components/TeamGrid.astro) ===== -->
+    <section class="team" aria-labelledby="team-title" data-theme="dark" data-anim="fade-in">
+      <div class="team__inner">
+        <h2 class="t-h2" id="team-title">Meet The Team</h2>
+        <div class="team__grid">
+          <article class="member">
+            <div class="member__photo">
+              <img class="member__img" src="Web%20assets/Images/Team/serge-bw.jpg" width="684" height="1024" alt="Serge Durshpek" loading="lazy" style="--pos: 50% 0%">
+              <img class="member__img member__img--color" src="Web%20assets/Images/Team/serge-color.jpg" width="684" height="1024" alt="" loading="lazy" style="--pos: 50% -52px">
+            </div>
+            <div class="member__caption">
+              <h3 class="t-h4">Serge Durshpek</h3>
+              <p class="t-body member__role">President &amp; Founder</p>
+            </div>
+          </article>
+          <article class="member">
+            <div class="member__photo">
+              <img class="member__img" src="Web%20assets/Images/Team/ali-bw.jpg" width="684" height="1024" alt="Ali Durshpek" loading="lazy" style="--pos: 50% -55px">
+              <img class="member__img member__img--color" src="Web%20assets/Images/Team/ali-color.jpg" width="684" height="1024" alt="" loading="lazy" style="--pos: 50% -38px">
+            </div>
+            <div class="member__caption">
+              <h3 class="t-h4">Ali Durshpek</h3>
+              <p class="t-body member__role">Vice President &amp; Finance Director</p>
+            </div>
+          </article>
+          <article class="member">
+            <div class="member__photo">
+              <img class="member__img" src="Web%20assets/Images/Team/alex-bw.jpg" width="684" height="1024" alt="Alex Maksimov" loading="lazy" style="--pos: 50% 50%">
+              <img class="member__img member__img--color" src="Web%20assets/Images/Team/alex-color.jpg" width="684" height="1024" alt="" loading="lazy" style="--pos: 50% 50%">
+            </div>
+            <div class="member__caption">
+              <h3 class="t-h4">Alex Maksimov</h3>
+              <p class="t-body member__role">Business Development</p>
+            </div>
+          </article>
+          <article class="member">
+            <div class="member__photo">
+              <img class="member__img" src="Web%20assets/Images/Team/eugene-bw.jpg" width="684" height="1024" alt="Eugene Chuklanov" loading="lazy" style="--pos: 50% 50%">
+              <img class="member__img member__img--color" src="Web%20assets/Images/Team/eugene-color.jpg" width="684" height="1024" alt="" loading="lazy" style="--pos: 50% 50%">
+            </div>
+            <div class="member__caption">
+              <h3 class="t-h4">Eugene Chuklanov</h3>
+              <p class="t-body member__role">Operations Manager</p>
+            </div>
+          </article>
+        </div>
+        <div class="team__grid team__grid--three">
+          <article class="member">
+            <div class="member__photo">
+              <img class="member__img" src="Web%20assets/Images/Team/sarah-bw.jpg" width="576" height="1024" alt="Sarah Zilinskiy" loading="lazy" style="--pos: 50% -60px">
+              <img class="member__img member__img--color" src="Web%20assets/Images/Team/sarah-color.jpg" width="576" height="1024" alt="" loading="lazy" style="--pos: 50% 50%">
+            </div>
+            <div class="member__caption">
+              <h3 class="t-h4">Sarah Zilinskiy</h3>
+              <p class="t-body member__role">Office Manager</p>
+            </div>
+          </article>
+          <article class="member">
+            <div class="member__photo">
+              <img class="member__img" src="Web%20assets/Images/Team/mel-bw.jpg" width="684" height="1024" alt="Mel Durshpek" loading="lazy" style="--pos: 50% 50%">
+              <img class="member__img member__img--color" src="Web%20assets/Images/Team/mel-color.jpg" width="684" height="1024" alt="" loading="lazy" style="--pos: 50% 50%">
+            </div>
+            <div class="member__caption">
+              <h3 class="t-h4">Mel Durshpek</h3>
+              <p class="t-body member__role">Admin Support</p>
+            </div>
+          </article>
+          <article class="member">
+            <div class="member__photo">
+              <img class="member__img" src="Web%20assets/Images/Team/mark-bw.jpg" width="576" height="1024" alt="Mark Slobadenuk" loading="lazy" style="--pos: 50% -50px">
+              <img class="member__img member__img--color" src="Web%20assets/Images/Team/mark-color.jpg" width="576" height="1024" alt="" loading="lazy" style="--pos: 50% -50px">
+            </div>
+            <div class="member__caption">
+              <h3 class="t-h4">Mark Slobadenuk</h3>
+              <p class="t-body member__role">HR &amp; Warranty Services</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- ===== /Component: TeamGrid ===== -->
+
+    <!-- ===== Component: ProcessSection (src/components/ProcessSection.astro) ===== -->
+    <section class="process" aria-labelledby="process-title" data-theme="light">
+      <div class="process__inner">
+        <h2 class="t-h2" id="process-title">Customer Experience</h2>
+        <p class="t-body">At Willamette Carpentry, we prioritize a collaborative and transparent process to ensure a seamless experience for our clients from start to finish. Here’s how we work with you:</p>
+        <!-- ===== Component: Accordion (src/components/Accordion.astro) ===== -->
+        <div class="accordion">
+          <details class="accordion__item" name="process">
+            <summary class="accordion__title">
+              <span>Initial Consultation</span>
+              <img class="icon accordion__icon accordion__icon--plus" src="Web%20assets/Icons/icon-plus.svg" width="448" height="512" alt="">
+              <img class="icon accordion__icon accordion__icon--minus" src="Web%20assets/Icons/icon-minus.svg" width="448" height="512" alt="">
+            </summary>
+            <div class="accordion__content t-body">
+              <ul>
+                <li>We begin with an in-depth consultation to understand your vision, needs, and preferences.</li>
+                <li>We discuss your ideas, budget, and timeline to ensure we’re aligned from the outset.</li>
+              </ul>
+            </div>
+          </details>
+          <details class="accordion__item" name="process">
+            <summary class="accordion__title">
+              <span>Design and Planning</span>
+              <img class="icon accordion__icon accordion__icon--plus" src="Web%20assets/Icons/icon-plus.svg" width="448" height="512" alt="">
+              <img class="icon accordion__icon accordion__icon--minus" src="Web%20assets/Icons/icon-minus.svg" width="448" height="512" alt="">
+            </summary>
+            <div class="accordion__content t-body">
+              <ul>
+                <li>Our team collaborates with you and, if applicable, your designer to create detailed plans and designs.</li>
+                <li>We provide expert recommendations and options to help refine your vision.</li>
+              </ul>
+            </div>
+          </details>
+          <details class="accordion__item" name="process">
+            <summary class="accordion__title">
+              <span>Material Selection</span>
+              <img class="icon accordion__icon accordion__icon--plus" src="Web%20assets/Icons/icon-plus.svg" width="448" height="512" alt="">
+              <img class="icon accordion__icon accordion__icon--minus" src="Web%20assets/Icons/icon-minus.svg" width="448" height="512" alt="">
+            </summary>
+            <div class="accordion__content t-body">
+              <ul>
+                <li>We guide you in choosing the highest quality materials that fit your design and budget.</li>
+                <li>Samples and mock-ups are provided to help visualize the final product.</li>
+              </ul>
+            </div>
+          </details>
+          <details class="accordion__item" name="process">
+            <summary class="accordion__title">
+              <span>Proposal and Agreement</span>
+              <img class="icon accordion__icon accordion__icon--plus" src="Web%20assets/Icons/icon-plus.svg" width="448" height="512" alt="">
+              <img class="icon accordion__icon accordion__icon--minus" src="Web%20assets/Icons/icon-minus.svg" width="448" height="512" alt="">
+            </summary>
+            <div class="accordion__content t-body">
+              <ul>
+                <li>A comprehensive proposal is presented, outlining the scope of work, materials, costs, and timeline.</li>
+                <li>Once approved, a formal agreement is signed to kick off the project.</li>
+              </ul>
+            </div>
+          </details>
+          <details class="accordion__item" name="process">
+            <summary class="accordion__title">
+              <span>Construction and Craftsmanship</span>
+              <img class="icon accordion__icon accordion__icon--plus" src="Web%20assets/Icons/icon-plus.svg" width="448" height="512" alt="">
+              <img class="icon accordion__icon accordion__icon--minus" src="Web%20assets/Icons/icon-minus.svg" width="448" height="512" alt="">
+            </summary>
+            <div class="accordion__content t-body">
+              <ul>
+                <li>Our skilled craftsmen begin the construction process, maintaining open communication throughout.</li>
+                <li>Regular updates and site visits ensure you’re informed and involved at every stage.</li>
+              </ul>
+            </div>
+          </details>
+          <details class="accordion__item" name="process">
+            <summary class="accordion__title">
+              <span>Quality Control</span>
+              <img class="icon accordion__icon accordion__icon--plus" src="Web%20assets/Icons/icon-plus.svg" width="448" height="512" alt="">
+              <img class="icon accordion__icon accordion__icon--minus" src="Web%20assets/Icons/icon-minus.svg" width="448" height="512" alt="">
+            </summary>
+            <div class="accordion__content t-body">
+              <ul>
+                <li>We perform rigorous quality checks throughout the project to ensure adherence to our high standards.</li>
+                <li>Any issues are promptly addressed to maintain the integrity of the work</li>
+              </ul>
+            </div>
+          </details>
+          <details class="accordion__item" name="process">
+            <summary class="accordion__title">
+              <span>Final Walkthrough and Completion</span>
+              <img class="icon accordion__icon accordion__icon--plus" src="Web%20assets/Icons/icon-plus.svg" width="448" height="512" alt="">
+              <img class="icon accordion__icon accordion__icon--minus" src="Web%20assets/Icons/icon-minus.svg" width="448" height="512" alt="">
+            </summary>
+            <div class="accordion__content t-body">
+              <ul>
+                <li>Upon completion, we conduct a detailed walkthrough with you to ensure every aspect meets your expectations.</li>
+                <li>Any final adjustments are made to guarantee your complete satisfaction.</li>
+              </ul>
+            </div>
+          </details>
+          <details class="accordion__item" name="process">
+            <summary class="accordion__title">
+              <span>Post-Project Support</span>
+              <img class="icon accordion__icon accordion__icon--plus" src="Web%20assets/Icons/icon-plus.svg" width="448" height="512" alt="">
+              <img class="icon accordion__icon accordion__icon--minus" src="Web%20assets/Icons/icon-minus.svg" width="448" height="512" alt="">
+            </summary>
+            <div class="accordion__content t-body">
+              <ul>
+                <li>We offer continued support and are available for any future needs or additional projects.</li>
+                <li>Our relationship with clients extends beyond project completion, ensuring long-term satisfaction and trust.</li>
+              </ul>
+            </div>
+          </details>
+        </div>
+        <!-- ===== /Component: Accordion ===== -->
+        <p class="t-body">This structured and client-focused approach ensures a smooth, enjoyable experience and a final product that surpasses your expectations.</p>
+      </div>
+    </section>
+    <!-- ===== /Component: ProcessSection ===== -->
+
+    <!-- ===== Component: MediaText (src/components/MediaText.astro) ===== -->
+    <section class="media-text" aria-labelledby="core-title" data-theme="light" data-anim="fade-in">
+      <div class="container media-text__grid">
+        <div class="media-text__media media-text__media--pair">
+          <img class="media-text__img" src="Web%20assets/Images/About/values-ceiling.jpg" width="1024" height="1024" alt="Coffered ceiling detail" loading="lazy">
+          <img class="media-text__img" src="Web%20assets/Images/About/values-molding.jpg" width="1024" height="1024" alt="Exterior trim and molding detail" loading="lazy">
+        </div>
+        <div class="media-text__body media-text__body--inset-start">
+          <h2 class="t-h2" id="core-title" data-anim="fade-in-right">Company Core Values</h2>
+          <!-- ===== Component: Accordion (src/components/Accordion.astro) ===== -->
+          <div class="accordion">
+            <details class="accordion__item" name="core-values" open>
+              <summary class="accordion__title">
+                <span>Humility</span>
+                <img class="icon accordion__icon accordion__icon--plus" src="Web%20assets/Icons/icon-plus.svg" width="448" height="512" alt="">
+                <img class="icon accordion__icon accordion__icon--minus" src="Web%20assets/Icons/icon-minus.svg" width="448" height="512" alt="">
+              </summary>
+              <div class="accordion__content t-body">
+                <p><b>Open Communication:</b> Encourage open dialogue where team members feel comfortable sharing ideas and feedback.</p>
+                <p><b>Recognition of Others:</b> Regularly acknowledge and celebrate the contributions and achievements of all team members.</p>
+                <p><b>Continuous Learning:</b> Promote a culture of learning where team members seek knowledge and improvement without arrogance</p>
+              </div>
+            </details>
+            <details class="accordion__item" name="core-values">
+              <summary class="accordion__title">
+                <span>Dependable</span>
+                <img class="icon accordion__icon accordion__icon--plus" src="Web%20assets/Icons/icon-plus.svg" width="448" height="512" alt="">
+                <img class="icon accordion__icon accordion__icon--minus" src="Web%20assets/Icons/icon-minus.svg" width="448" height="512" alt="">
+              </summary>
+              <div class="accordion__content t-body">
+                <p><b>Reliable Processes:</b> Establish and follow consistent processes for project management and client communication.</p>
+                <p><b>Accountability:</b> Hold team members accountable for their responsibilities and deliverables.</p>
+                <p><b>Client Trust:</b> Build trust with clients through timely updates, meeting deadlines, and delivering quality work.</p>
+              </div>
+            </details>
+            <details class="accordion__item" name="core-values">
+              <summary class="accordion__title">
+                <span>Positive Mindset</span>
+                <img class="icon accordion__icon accordion__icon--plus" src="Web%20assets/Icons/icon-plus.svg" width="448" height="512" alt="">
+                <img class="icon accordion__icon accordion__icon--minus" src="Web%20assets/Icons/icon-minus.svg" width="448" height="512" alt="">
+              </summary>
+              <div class="accordion__content t-body">
+                <p><b>Encouragement:</b> Foster an environment where positivity is encouraged, and setbacks are seen as opportunities for growth.</p>
+                <p><b>Supportive Culture:</b> Provide support and resources for team members to maintain a positive attitude, such as mental health days or team-building activities.</p>
+                <p><b>Problem-Solving:</b> Approach challenges with a solution-oriented mindset, focusing on how to overcome obstacles constructively.</p>
+              </div>
+            </details>
+          </div>
+          <!-- ===== /Component: Accordion ===== -->
+        </div>
+      </div>
+    </section>
+    <!-- ===== /Component: MediaText ===== -->
+
+    <!-- ===== Component: MediaText (src/components/MediaText.astro) ===== -->
+    <section class="media-text" aria-labelledby="member-title" data-theme="light" data-anim="fade-in">
+      <div class="container media-text__grid">
+        <div class="media-text__body media-text__body--inset-start">
+          <h2 class="t-h2" id="member-title" data-anim="fade-in-right">Team Member Values</h2>
+          <div class="media-text__text t-body">
+            <p>By embedding these core and team member values into everyday operations, Willamette Carpentry can create a positive, efficient, and cohesive work environment that drives excellence and client satisfaction.</p>
+          </div>
+          <!-- ===== Component: Accordion (src/components/Accordion.astro) ===== -->
+          <div class="accordion">
+            <details class="accordion__item" name="member-values">
+              <summary class="accordion__title">
+                <span>Efficient</span>
+                <img class="icon accordion__icon accordion__icon--plus" src="Web%20assets/Icons/icon-plus.svg" width="448" height="512" alt="">
+                <img class="icon accordion__icon accordion__icon--minus" src="Web%20assets/Icons/icon-minus.svg" width="448" height="512" alt="">
+              </summary>
+              <div class="accordion__content t-body">
+                <p><b>Training:</b> Provide training and tools to improve productivity and efficiency.</p>
+                <p><b>Streamlined Processes:</b> Implement and continuously refine processes to reduce waste and enhance efficiency.</p>
+                <p><b>Time Management:</b> Encourage effective time management practices and set clear priorities.</p>
+              </div>
+            </details>
+            <details class="accordion__item" name="member-values">
+              <summary class="accordion__title">
+                <span>Teamwork</span>
+                <img class="icon accordion__icon accordion__icon--plus" src="Web%20assets/Icons/icon-plus.svg" width="448" height="512" alt="">
+                <img class="icon accordion__icon accordion__icon--minus" src="Web%20assets/Icons/icon-minus.svg" width="448" height="512" alt="">
+              </summary>
+              <div class="accordion__content t-body">
+                <p><b>Collaborative Projects:</b> Promote collaborative projects that require team members to work together towards common goals.</p>
+                <p><b>Team Meetings:</b> Hold regular team meetings to discuss progress, challenges, and collective solutions.</p>
+                <p><b>Inclusive Environment:</b> Create an inclusive environment where every team member feels valued and heard.</p>
+              </div>
+            </details>
+            <details class="accordion__item" name="member-values">
+              <summary class="accordion__title">
+                <span>Coachability</span>
+                <img class="icon accordion__icon accordion__icon--plus" src="Web%20assets/Icons/icon-plus.svg" width="448" height="512" alt="">
+                <img class="icon accordion__icon accordion__icon--minus" src="Web%20assets/Icons/icon-minus.svg" width="448" height="512" alt="">
+              </summary>
+              <div class="accordion__content t-body">
+                <p><b>Feedback Culture:</b> Establish a feedback culture where constructive feedback is given and received positively.</p>
+                <p><b>Mentorship Programs:</b> Implement mentorship programs where experienced team members coach and guide newer employees.</p>
+                <p><b>Professional Development:</b> Offer opportunities for professional development and continuous learning.</p>
+              </div>
+            </details>
+            <details class="accordion__item" name="member-values">
+              <summary class="accordion__title">
+                <span>Punctuality</span>
+                <img class="icon accordion__icon accordion__icon--plus" src="Web%20assets/Icons/icon-plus.svg" width="448" height="512" alt="">
+                <img class="icon accordion__icon accordion__icon--minus" src="Web%20assets/Icons/icon-minus.svg" width="448" height="512" alt="">
+              </summary>
+              <div class="accordion__content t-body">
+                <p><b>Set Expectations:</b> Clearly communicate the importance of punctuality and set expectations for meeting deadlines and attendance.</p>
+                <p><b>Lead by Example:</b> Encourage leaders and managers to model punctual behavior.</p>
+                <p><b>Reward Systems:</b> Implement reward systems for punctuality and reliability.</p>
+              </div>
+            </details>
+            <details class="accordion__item" name="member-values">
+              <summary class="accordion__title">
+                <span>Consistency</span>
+                <img class="icon accordion__icon accordion__icon--plus" src="Web%20assets/Icons/icon-plus.svg" width="448" height="512" alt="">
+                <img class="icon accordion__icon accordion__icon--minus" src="Web%20assets/Icons/icon-minus.svg" width="448" height="512" alt="">
+              </summary>
+              <div class="accordion__content t-body">
+                <p><b>Standard Operating Procedures:</b> Develop and maintain standard operating procedures to ensure consistency in work quality and processes.</p>
+                <p><b>Regular Reviews:</b> Conduct regular reviews of work and processes to ensure consistency is maintained.</p>
+                <p><b>Performance Metrics:</b> Use performance metrics to track and promote consistency.</p>
+              </div>
+            </details>
+            <details class="accordion__item" name="member-values">
+              <summary class="accordion__title">
+                <span>Willingness to Serve Anywhere</span>
+                <img class="icon accordion__icon accordion__icon--plus" src="Web%20assets/Icons/icon-plus.svg" width="448" height="512" alt="">
+                <img class="icon accordion__icon accordion__icon--minus" src="Web%20assets/Icons/icon-minus.svg" width="448" height="512" alt="">
+              </summary>
+              <div class="accordion__content t-body">
+                <p><b>Flexibility:</b> Foster a flexible work environment where team members are open to taking on different roles and responsibilities.</p>
+                <p><b>Cross-Training:</b> Provide cross-training opportunities to equip team members with diverse skills.</p>
+                <p><b>Supportive Leadership:</b> Ensure leaders support and encourage team members to step out of their comfort zones and serve where needed.</p>
+              </div>
+            </details>
+          </div>
+          <!-- ===== /Component: Accordion ===== -->
+        </div>
+        <div class="media-text__media">
+          <img class="media-text__img media-text__img--short-mobile" src="Web%20assets/Images/About/team-fun.jpg" width="1024" height="684" alt="The Willamette Carpentry team having fun" loading="lazy">
+        </div>
+      </div>
+    </section>
+    <!-- ===== /Component: MediaText ===== -->
+
+    <!-- ===== Component: TestimonialsSection (src/components/TestimonialsSection.astro) ===== -->
+    <section class="testimonials-section" aria-label="Client testimonials" data-theme="light" data-anim="fade-in">
+      <div class="container container--narrow testimonials-section__inner">
+        <!-- ===== Component: TestimonialSlider (src/components/TestimonialSlider.astro) ===== -->
+        <div class="quotes quotes--simple" data-quotes data-autoplay="5000" aria-roledescription="carousel" aria-label="Testimonials">
+          <div class="quotes__viewport">
+            <div class="quotes__track">
+              <figure class="quote" aria-roledescription="slide" aria-label="1 of 7">
+                <span class="quote__avatar" aria-hidden="true"></span>
+                <blockquote class="quote__text"><p>"We recently started working with Willamette Carpentry on a couple large, complex remodel projects. I have been very impressed with their organization, quality, and communication. They strive to get every detail right! Their craftsman are hardworking, friendly, and they clean up after themselves (much appreciated!). I look forward to a long and successful relationship with Serge, Alex, Eugene and the whole Willamette team."</p></blockquote>
+                <figcaption class="quote__author"><span class="t-h4 quote__name">Brian Kashas</span></figcaption>
+              </figure>
+              <figure class="quote" aria-roledescription="slide" aria-label="2 of 7">
+                <span class="quote__avatar" aria-hidden="true"></span>
+                <blockquote class="quote__text"><p>"I am so grateful for the Willamette team and their commitment and excitement for seeing our vision become a reality! The team was willing to think outside of the box and their work was impeccable. Our project was not an easy one but the end result is everything we hoped for. It would not be what it is without the expertise, creativity, and attention to detail from Willamette. Willamette Carpentry will be my first call for any future projects and l wholeheartedly recommend them to anyone."</p></blockquote>
+                <figcaption class="quote__author"><span class="t-h4 quote__name">Nicole Wollam</span></figcaption>
+              </figure>
+              <figure class="quote" aria-roledescription="slide" aria-label="3 of 7">
+                <span class="quote__avatar" aria-hidden="true"></span>
+                <blockquote class="quote__text"><p>“They’re good guys and they know their stuff. They show up on time and do what they say they’re going to do and that’s as unique in this industry as you can find. They are a can-do type of company who don’t walk away and instead stay to finish the right way.”</p></blockquote>
+                <figcaption class="quote__author"><span class="t-h4 quote__name">Loren, Brian Schmidt</span><span class="t-label quote__company">Builder</span></figcaption>
+              </figure>
+              <figure class="quote" aria-roledescription="slide" aria-label="4 of 7">
+                <span class="quote__avatar" aria-hidden="true"></span>
+                <blockquote class="quote__text"><p>“Serge, Alex and the great craftsmen at Willamette Carpentry are a rare find. These folks are responsive, they do what they say they will do and perform at the high level we expect for our projects. Our expectations have been met and exceeded.”</p></blockquote>
+                <figcaption class="quote__author"><span class="t-h4 quote__name">Tracy O. Doriot</span><span class="t-label quote__company">Doriot Construction</span></figcaption>
+              </figure>
+              <figure class="quote" aria-roledescription="slide" aria-label="5 of 7">
+                <span class="quote__avatar" aria-hidden="true"></span>
+                <blockquote class="quote__text"><p>Willamette is a top-notch outfit that does quality work. They went above and beyond on my project and its shows. I get a ton of compliments on their work. I would highly recommend.</p></blockquote>
+                <figcaption class="quote__author"><span class="t-h4 quote__name">Jesse</span></figcaption>
+              </figure>
+              <figure class="quote" aria-roledescription="slide" aria-label="6 of 7">
+                <span class="quote__avatar" aria-hidden="true"></span>
+                <blockquote class="quote__text"><p>Have never worked with a team that is as concerned about doing it right, as Willamette Carpentry.</p></blockquote>
+                <figcaption class="quote__author"><span class="t-h4 quote__name">Alex</span></figcaption>
+              </figure>
+              <figure class="quote" aria-roledescription="slide" aria-label="7 of 7">
+                <span class="quote__avatar" aria-hidden="true"></span>
+                <blockquote class="quote__text"><p>Professional, timely, and extremely high quality of work. Highly recommended.</p></blockquote>
+                <figcaption class="quote__author"><span class="t-h4 quote__name">Green Hammer Construction</span></figcaption>
+              </figure>
+            </div>
+          </div>
+          <button class="quotes__arrow quotes__arrow--prev" type="button" aria-label="Previous quote" data-quotes-prev><img class="icon" src="Web%20assets/Icons/icon-chevron-left.svg" width="1000" height="1000" alt=""></button>
+          <button class="quotes__arrow quotes__arrow--next" type="button" aria-label="Next quote" data-quotes-next><img class="icon" src="Web%20assets/Icons/icon-chevron-right.svg" width="1000" height="1000" alt=""></button>
+          <div class="quotes__dots">
+            <button class="quotes__dot" type="button" aria-label="Go to quote 1" aria-current="true"></button>
+            <button class="quotes__dot" type="button" aria-label="Go to quote 2"></button>
+            <button class="quotes__dot" type="button" aria-label="Go to quote 3"></button>
+            <button class="quotes__dot" type="button" aria-label="Go to quote 4"></button>
+            <button class="quotes__dot" type="button" aria-label="Go to quote 5"></button>
+            <button class="quotes__dot" type="button" aria-label="Go to quote 6"></button>
+            <button class="quotes__dot" type="button" aria-label="Go to quote 7"></button>
+          </div>
+        </div>
+        <!-- ===== /Component: TestimonialSlider ===== -->
+      </div>
+    </section>
+    <!-- ===== /Component: TestimonialsSection ===== -->
+  </main>
+
+  <!-- ===== Component: SiteFooter (src/components/SiteFooter.astro) ===== -->
+  <footer class="site-footer" data-theme="light">
+    <div class="container site-footer__main">
+      <div class="site-footer__cta">
+        <h2 class="t-h2 site-footer__heading">INSPIRATION, DELIVERED.</h2>
+        <p class="t-label">Discover our products, places, services and spaces.</p>
+        <a class="site-footer__button t-label" href="contact.html">Schedule a free Estimate</a>
+      </div>
+
+      <div class="site-footer__grid">
+        <nav class="footer-col" aria-labelledby="footer-resources">
+          <h2 class="t-label" id="footer-resources">RESOURCES</h2>
+          <ul class="footer-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="blog.html">Community</a></li>
+            <li><a href="careers.html">Careers</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-labelledby="footer-legal">
+          <h2 class="t-label" id="footer-legal">Legal</h2>
+          <ul class="footer-list">
+            <li><a href="https://willamettecarpentry.com/">Terms</a></li>
+            <li><a href="https://willamettecarpentry.com/">Privacy Policy</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="careers.html">Careers</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-labelledby="footer-services">
+          <h2 class="t-label" id="footer-services">Services</h2>
+          <div class="footer-col__lists">
+            <ul class="footer-list">
+              <li><a href="services-window-baseboard-trim.html">Window &amp; Baseboard Trim</a></li>
+              <li><a href="services-crown.html">Crown molding</a></li>
+              <li><a href="services-door-install.html">Door Install</a></li>
+              <li><a href="services-closet-shelving.html">Closet Shelving</a></li>
+              <li><a href="services-wall-paneling.html">Wall Paneling</a></li>
+              <li><a href="services-mantels-fireplace.html">Mantels &amp; Fireplace</a></li>
+              <li><a href="services-beams-ceilings.html">Beams &amp; Ceilings</a></li>
+            </ul>
+            <ul class="footer-list">
+              <li><a href="services-staircase.html">Staircase</a></li>
+              <li><a href="services-barn-doors.html">Barn Doors</a></li>
+              <li><a href="services-benches-built-ins.html">Benches &amp; Built-Ins</a></li>
+              <li><a href="services-custom-woodwork.html">Custom Woodwork</a></li>
+              <li><a href="services-pivot-doors.html">Pivot Doors</a></li>
+              <li><a href="services-secret-doors.html">Secret Doors</a></li>
+              <li><a href="services-custom-sauna.html">Custom Sauna</a></li>
+            </ul>
+          </div>
+        </nav>
+        <nav class="footer-col" aria-labelledby="footer-areas">
+          <h2 class="t-label" id="footer-areas">Service Areas</h2>
+          <div class="footer-col__lists">
+            <ul class="footer-list">
+              <li><a href="area-felida-wa.html">Felida, WA</a></li>
+              <li><a href="area-salmon-creek-wa.html">Salmon Creek, WA</a></li>
+              <li><a href="area-ridgefield-wa.html">Ridgefield, WA</a></li>
+              <li><a href="area-la-center-wa.html">La Center, WA</a></li>
+              <li><a href="area-battleground-wa.html">Battleground, WA</a></li>
+              <li><a href="area-camas-wa.html">Camas, WA</a></li>
+              <li><a href="area-washougal-wa.html">Washougal, WA</a></li>
+            </ul>
+            <ul class="footer-list">
+              <li><a href="area-tigard-or.html">Tigard, OR</a></li>
+              <li><a href="area-beaverton-or.html">Beaverton, OR</a></li>
+              <li><a href="area-lake-oswego-or.html">Lake Oswego, OR</a></li>
+              <li><a href="area-west-linn-or.html">West Linn, OR</a></li>
+              <li><a href="area-happy-valley-or.html">Happy Valley, OR</a></li>
+              <li><a href="area-hillsboro-or.html">Hillsboro, OR</a></li>
+              <li><a href="area-clackamas-or.html">Clackamas, OR</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+
+      <div class="site-footer__social">
+        <a href="https://www.instagram.com/willamette_carpentry/?hl=en" aria-label="Instagram"><img class="icon" src="Web%20assets/Icons/icon-instagram.svg" width="448" height="512" alt=""></a>
+        <a href="https://www.linkedin.com/company/willamette-carpentry-inc/" aria-label="LinkedIn"><img class="icon" src="Web%20assets/Icons/icon-linkedin.svg" width="448" height="512" alt=""></a>
+      </div>
+    </div>
+
+    <div class="container site-footer__legal">
+      <p class="site-footer__copy">© 2024 WILLAMETTE CARPENTRY INC.</p>
+      <ul class="site-footer__licenses t-label">
+        <li>OR CCB License Number: 206958</li>
+        <li>WA License No: WILLACI855CP</li>
+      </ul>
+    </div>
+  </footer>
+  <!-- ===== /Component: SiteFooter ===== -->
+
+  <!-- ===== Component: MobileMenu (src/components/MobileMenu.astro) ===== -->
+  <!-- Menu overlay (tablet/mobile hamburger) -->
+  <div class="menu" id="site-menu" hidden>
+    <div class="menu__panel" role="dialog" aria-modal="true" aria-label="Menu">
+      <img class="menu__logo" src="Web%20assets/Logos/willamette-logo-white.png" width="1024" height="326" alt="Willamette Carpentry">
+      <button class="menu__close" type="button" aria-label="Close menu" data-menu-close></button>
+      <nav class="menu__nav" aria-label="Main">
+        <ul>
+          <li><a class="menu__link" href="index.html">Home</a></li>
+          <li><a class="menu__link" href="about.html" aria-current="page">About</a></li>
+          <li><a class="menu__link" href="portfolio.html">Portfolio</a></li>
+          <li>
+            <button class="menu__sub-toggle" type="button" aria-expanded="false" aria-controls="menu-services" data-menu-sub>Services <img class="icon" src="Web%20assets/Icons/icon-caret-down.svg" width="320" height="512" alt=""></button>
+            <!-- Placeholder styling: the live expanded submenu could not be read -->
+            <ul class="menu__sub" id="menu-services" hidden>
+              <li><a href="services-staircase.html">Staircase</a></li>
+              <li><a href="services-crown.html">Crown</a></li>
+              <li><a href="services-barn-doors.html">Barn Doors</a></li>
+              <li><a href="services-door-install.html">Door Install</a></li>
+              <li><a href="services-benches-built-ins.html">Benches &amp; Built-ins</a></li>
+              <li><a href="services-closet-shelving.html">Closet Shelving</a></li>
+              <li><a href="services-custom-woodwork.html">Custom Woodwork</a></li>
+              <li><a href="services-wall-paneling.html">Wall Paneling</a></li>
+              <li><a href="services-pivot-doors.html">Pivot Doors</a></li>
+              <li><a href="services-mantels-fireplace.html">Mantels &amp; Fireplace</a></li>
+              <li><a href="services-secret-doors.html">Secret Doors</a></li>
+              <li><a href="services-beams-ceilings.html">Beams &amp; Ceilings</a></li>
+              <li><a href="services-custom-sauna.html">Custom Sauna</a></li>
+            </ul>
+          </li>
+          <li><a class="menu__link" href="testimonials.html">Testimonials</a></li>
+          <li><a class="menu__link" href="careers.html">Careers</a></li>
+          <li><a class="menu__link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <hr class="menu__rule">
+      <div class="menu__social">
+        <a href="https://www.instagram.com/willamette_carpentry/?hl=en" aria-label="Instagram"><img class="icon" src="Web%20assets/Icons/icon-instagram.svg" width="448" height="512" alt=""></a>
+        <a href="https://www.linkedin.com/company/willamette-carpentry-inc/" aria-label="LinkedIn"><img class="icon" src="Web%20assets/Icons/icon-linkedin.svg" width="448" height="512" alt=""></a>
+      </div>
+    </div>
+  </div>
+  <!-- ===== /Component: MobileMenu ===== -->
+
+  <!-- Scripts: component <script> blocks in Astro (menu.js → MobileMenu, theme.js + reveal.js → BaseLayout) -->
+  <script src="js/quotes.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/reveal.js"></script>
+</body>
+</html>

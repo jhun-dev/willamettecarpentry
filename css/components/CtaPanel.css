@@ -1,0 +1,73 @@
+/* CtaPanel — becomes the <style> of src/components/CtaPanel.astro
+   Services › "Let's Build Something Beautiful Together". Live 7f7c029: rounded (50px) image panel,
+   64vh min-height, 50% black overlay, 100px 50px 150px padding, 60px gap, outlined 360px button. */
+
+.cta-panel {
+  padding-block: var(--space-section);
+}
+
+.cta-panel__box {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3.75rem;
+  min-height: 64vh;
+  padding: 6.25rem 3.125rem 9.375rem;
+  overflow: hidden;
+  border-radius: 3.125rem;
+  color: var(--color-white);
+  text-align: center;
+}
+
+.cta-panel__img {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: bottom center;
+}
+
+.cta-panel__box::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--color-black);
+  opacity: 0.5;
+}
+
+.cta-panel__text {
+  max-width: 57.5rem;    /* 920px */
+}
+
+.cta-panel__button {
+  display: block;
+  width: min(22.5rem, 100%);
+  padding: 0.9375rem;
+  border: 1px solid var(--color-white);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.cta-panel__button:hover,
+.cta-panel__button:focus-visible {
+  background-color: var(--color-white);
+  color: var(--color-black);
+}
+
+@media (max-width: 1024px) {
+  .cta-panel__box {
+    min-height: 50vh;
+  }
+}
+
+@media (max-width: 767px) {
+  .cta-panel__box {
+    gap: var(--space-m);
+    padding: 3.75rem 1.25rem;
+  }
+}

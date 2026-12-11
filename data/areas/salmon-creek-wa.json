@@ -1,0 +1,243 @@
+{
+  "slug": "salmon-creek-wa",
+  "liveSlug": "salmon-creek-wa",
+  "file": "area-salmon-creek-wa.html",
+  "astroHref": "/salmon-creek-wa/",
+  "title": "Finish Carpentry Services in Salmon Creek, WA",
+  "description": "Professional finish carpentry services in Salmon Creek, WA. Custom woodwork, trim installation, and quality craftsmanship tailored yo your needs.",
+  "sections": [
+    {
+      "type": "hero",
+      "tag": "h2",
+      "title": "Finish Carpentry Services <br>in Salmon Creek, WA",
+      "text": "Finish Carpentry Services in Salmon Creek, WA, offered by Willamette Carpentry, bring precision and style to your home. From custom trim work to elegant built-ins, we transform your space with expert craftsmanship.",
+      "image": "Web assets/Images/Areas/dsc00569-scaled.webp",
+      "pos": "50% 0%",
+      "width": "lg"
+    },
+    {
+      "type": "mediaText",
+      "tag": "h1",
+      "title": "Experience the Best in Finish Carpentry",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in",
+      "mediaFirst": true,
+      "layout": "pair",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/willamette-carpentry-11.webp",
+          "alt": "Finish Carpentry Services in Salmon Creek",
+          "pos": "50% 50%",
+          "h": 600
+        },
+        {
+          "src": "Web assets/Images/Areas/willamette-carpentry-9.webp",
+          "alt": "Finish Carpentry Services in Salmon Creek",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Welcome to the premier provider of finish carpentry services in Salmon Creek, Washington! At <a href=\"index.html\">Willamette Carpentry</a>, we pride ourselves on delivering high-quality, precision finish carpentry that is tailored to enhance both the beauty and functionality of your home. Our expertise ranges from intricate trim work to elegant custom installations, ensuring that every detail is meticulously crafted to perfection. With our skilled craftsmen dedicated to transforming your living spaces, you can trust us to turn your vision into a stunning reality.</p>"
+        }
+      ]
+    },
+    {
+      "type": "workCarousel",
+      "order": [
+        "modern-mediterranean-project",
+        "the-loftline-project",
+        "contemporary-craftsman-project",
+        "glenn-project",
+        "echo-project",
+        "hudson-project",
+        "luv-wood-cabin-project",
+        "hillside-remodel-project",
+        "the-summit-project",
+        "sunset-ridge-project"
+      ]
+    },
+    {
+      "type": "otherServices",
+      "title": "Services We Offered"
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Our Process",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in-right",
+      "mediaFirst": false,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/willamette-carpentry-103-scaled.webp",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>At Willamette Carpentry, we believe that a well-structured process is key to delivering exceptional results. Here’s what you can expect when you work with us:</p>"
+        },
+        {
+          "type": "accordion",
+          "openFirst": true,
+          "items": [
+            {
+              "title": "Initial Consultation",
+              "html": "<p>We start by understanding your needs and vision. During the initial consultation, we’ll discuss your ideas, preferences, and budget to ensure we’re aligned with your expectations.</p>"
+            },
+            {
+              "title": "Design and Planning",
+              "html": "<p>Our design team will create detailed plans and drawings to illustrate how your project will come to life. We’ll review these plans with you to ensure every detail is perfect.</p>"
+            },
+            {
+              "title": "Material Selection",
+              "html": "<p>We’ll guide you through selecting the best materials for your project, ensuring they meet both your <a href=\"https://en.wikipedia.org/wiki/Aesthetics\">aesthetic</a> and functional requirements.</p>"
+            },
+            {
+              "title": "Construction and Installation",
+              "html": "<p>Our skilled craftsmen will meticulously execute the construction and installation phase, ensuring every piece is perfectly placed and finished to the highest standard.</p>"
+            },
+            {
+              "title": "Final Inspection and Walkthrough",
+              "html": "<p>Once the project is complete, we’ll conduct a thorough inspection and walkthrough with you to ensure you’re delighted with the results.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "features",
+      "title": "Why Choose Us?",
+      "cols": 4,
+      "items": [
+        {
+          "icon": "icon-carpenter.svg",
+          "title": "Local Expertise",
+          "html": "We take pride in providing top-notch craftsmanship and service as a trusted local business in Salmon Creek. Our mission is to enrich the community with quality projects and lasting customer relationships."
+        },
+        {
+          "icon": "icon-tools.svg",
+          "title": "Customization",
+          "html": "Your home should reflect your unique style, and we work with you every step of the way. Our focus is on ensuring every detail matches your vision perfectly."
+        },
+        {
+          "icon": "icon-hand-care.svg",
+          "title": "Quality Materials",
+          "html": "We carefully choose premium materials to ensure lasting durability and a polished look. Our dedication to quality ensures every product surpasses industry standards."
+        },
+        {
+          "icon": "icon-house-user.svg",
+          "title": "Attention to Detail",
+          "html": "Our carpenters are skilled professionals dedicated to exceptional craftsmanship. They meticulously handle every detail to deliver outstanding results."
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Our Commitment to Excellence and Responsibility",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in-right",
+      "mediaFirst": true,
+      "layout": "pair",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/dsc00774.webp",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 600
+        },
+        {
+          "src": "Web assets/Images/Areas/interior-home-2-17.webp",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>At Willamette Carpentry, our dedication goes beyond exceptional craftsmanship—we embrace practices that ensure quality, efficiency, and thoughtful resource use.</p>"
+        },
+        {
+          "type": "accordion",
+          "openFirst": false,
+          "items": [
+            {
+              "title": "Careful Material Selection",
+              "html": "<p>We thoughtfully choose materials that uphold the highest standards of quality and durability. Whenever possible, we prioritize options that align with responsible practices, ensuring long-lasting beauty and function in every project.</p>"
+            },
+            {
+              "title": "Waste-Conscious Practices",
+              "html": "<p>Our team approaches every project with precision, reducing excess and repurposing materials when feasible. By streamlining processes and using resources wisely, we maintain efficiency while minimizing unnecessary waste.</p>"
+            },
+            {
+              "title": "Smart and Functional Designs",
+              "html": "<p>Our designs blend timeless aesthetics with functionality. From enhancing energy efficiency to optimizing space, we deliver solutions that elevate your home’s appeal and practicality, ensuring both comfort and value.</p>"
+            }
+          ]
+        },
+        {
+          "type": "html",
+          "html": "<p>At Willamette Carpentry, we combine artistry with responsibility, crafting spaces that you’ll cherish for years to come.</p>"
+        }
+      ],
+      "wordStrip": {
+        "word": "OUR COMMITMENT",
+        "count": 5,
+        "top": 100
+      }
+    },
+    {
+      "type": "textBlock",
+      "title": "Get Started Today",
+      "dark": true,
+      "center": false,
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Ready to elevate the carpentry in your home? Contact us today to schedule a consultation and discover how Willamette Carpentry can bring your vision to life in Salmon Creek. Whether you’re looking to revamp a single room or undertake a full home renovation, our team is here to assist you every step of the way.</p><p>Transform your home with the unmatched elegance of professional finish carpentry. At Willamette Carpentry, your satisfaction is our masterpiece. Let us help you create the home of your dreams in Salmon Creek, WA!</p>"
+        }
+      ]
+    },
+    {
+      "type": "textBlock",
+      "title": "Frequently Asked Questions",
+      "dark": false,
+      "center": true,
+      "blocks": [
+        {
+          "type": "accordion",
+          "openFirst": false,
+          "items": [
+            {
+              "title": "What is finished carpentry?",
+              "html": "<p>Finish carpentry involves the final touches that complete a building’s aesthetic, including trim, moldings, baseboards, and other detailed woodwork</p>"
+            },
+            {
+              "title": "How long does a typical finish carpentry project take?",
+              "html": "<p>The timeline for a finished carpentry project varies based on the scope and complexity of the work. During the initial consultation, we’ll provide a detailed timeline specific to your project.</p>"
+            },
+            {
+              "title": "Can you work with my existing home design?",
+              "html": "<p>Absolutely! Our team is experienced in working with a variety of home styles and designs. We can customize our services to complement your existing decor and architectural features</p>"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

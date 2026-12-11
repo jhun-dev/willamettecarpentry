@@ -1,0 +1,31 @@
+/* AboutMission — becomes the <style> of src/components/AboutMission.astro
+   Live 4e1cb21: padding 140px 0 100px 10%, WordStrip behind, content max 906.8px. */
+
+.mission {
+  position: relative;
+  overflow: hidden;
+  padding: 8.75rem 0 6.25rem 10%;
+  --strip-top: 8.75rem;
+}
+
+.mission__content {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-s);
+  max-width: 56.675rem;
+}
+
+@media (max-width: 1024px) {
+  .mission {
+    padding: 6.25rem 1.875rem;
+    --strip-top: 6.25rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .mission {
+    padding: 3.125rem 1.25rem;
+    --strip-top: 3.125rem;
+  }
+}

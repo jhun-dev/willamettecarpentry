@@ -1,0 +1,248 @@
+{
+  "slug": "wall-paneling",
+  "liveSlug": "wall-paneling",
+  "file": "services-wall-paneling.html",
+  "astroHref": "/services/wall-paneling/",
+  "title": "Wall Paneling Vancouver, WA | Willamette Carpentry",
+  "description": "Expert wall paneling Vancouver, WA. Willamette Carpentry offers high-quality installation for stunning, durable home interiors. Contact us today!",
+  "sections": [
+    {
+      "type": "hero",
+      "tag": "h1",
+      "title": "Wall Paneling Services in Vancouver, WA",
+      "text": "<strong>Wall Paneling Vancouver, WA</strong> – At Willamette Carpentry, we specialize in creating custom wall paneling solutions that enhance both the aesthetics and functionality of your interiors. Whether you prefer sleek, modern styles or classic, textured finishes, our wall paneling is tailored to complement your unique design vision and elevate your space. Each panel is carefully crafted and expertly installed to ensure a perfect fit and lasting durability. From living rooms and bedrooms to offices, our skilled team uses premium materials and precise techniques to deliver stunning, customized wall paneling that transforms your environment. Trust Willamette Carpentry for superior craftsmanship and exceptional interior design solutions in Vancouver, WA.",
+      "image": "Web assets/Images/Services/wall-paneling/hero.jpg",
+      "pos": "50% 50%",
+      "width": "md"
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Custom Wall Paneling Vancouver, WA",
+      "narrow": false,
+      "narrowTitle": true,
+      "anim": "fade-in-left",
+      "mediaFirst": false,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Services/wall-paneling/wall-paneling-01.jpg",
+          "alt": "Wall Paneling Vancouver, WA",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Willamette Carpentry provides a wide selection of <strong>custom wall paneling solutions in Vancouver, WA</strong>, designed to match your unique style and functional needs. Whether you’re looking for sleek modern finishes or classic wood textures, we craft and install high-quality wall panels that enhance the elegance of any space. Our offerings include:</p><ul><li><strong>Wood Veneer Panels</strong> for a natural and cost-effective wood appearance.</li><li><strong>Solid Wood Panels</strong> for timeless beauty and unmatched durability.</li><li><strong>MDF and Laminate Panels</strong> for versatile designs in high-traffic areas.</li><li><strong>Upholstered Panels</strong> to add warmth and soundproofing for a cozy, acoustic-friendly atmosphere.</li></ul><p>Elevate your interiors with wall paneling tailored to your preferences, delivering both aesthetic appeal and long-lasting value.</p>"
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Comprehensive Design and Consultation for Custom Wall Paneling",
+      "narrow": false,
+      "narrowTitle": true,
+      "anim": "fade-in-right",
+      "mediaFirst": true,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Services/wall-paneling/wall-paneling-02.jpg",
+          "alt": "Wall Paneling Vancouver, WA",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>At Willamette Carpentry, our <strong>design and consultation process</strong> is the cornerstone of delivering exceptional wall paneling solutions tailored to your unique preferences. We begin with an in-depth consultation to thoroughly understand your vision, style preferences, and the specific dimensions and features of your space.</p><p>Our skilled design team collaborates with you to explore material options, finishes, and design elements that best suit your needs. From selecting modern sleek veneers to intricately detailed wood panels, we provide professional guidance to ensure every decision enhances your space’s aesthetic and functional value.</p>"
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Precision Wall Panel Installation in Vancouver, WA",
+      "narrow": false,
+      "narrowTitle": true,
+      "anim": "fade-in-left",
+      "mediaFirst": false,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Services/wall-paneling/wall-paneling-03.jpg",
+          "alt": "Transform Your Living Space with These Finish Carpentry Ideas",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>At <a href=\"index.html\">Willamette Carpentry</a>, we excel in delivering quality wall panel installations that enhance the aesthetic and structural appeal of your spaces. Our approach ensures that each panel is expertly aligned and securely fastened, providing a seamless and durable finish.</p><p>We guarantee exceptional results while minimizing disruptions to your daily routine. Whether it’s a modern accent wall or a detailed classic design, our focus is on quality craftsmanship that transforms your home or business into a stunning environment.</p>"
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Choose Willamette Carpentry for Custom Wall Paneling?",
+      "narrow": false,
+      "narrowTitle": true,
+      "anim": "fade-in-left",
+      "mediaFirst": true,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Services/wall-paneling/wall-paneling-04.jpg",
+          "alt": "How Much Money Does a Finish Carpenter Make",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>At Willamette Carpentry, we focus on quality and customer satisfaction. Here’s why we’re the best choice for custom wall paneling:</p><ul><li><strong>Skilled Craftsmanship:</strong> Our team has years of experience creating beautiful, lasting designs.</li><li><strong>Custom Designs:</strong> We make wall paneling that fits your style and space perfectly.</li><li><strong>High-Quality Materials:</strong> We use the best materials to ensure durability and a polished finish.</li><li><strong>Attention to Detail:</strong> Every step, from design to installation, is handled with care.</li></ul><p>Let us help you enhance your space with our custom wall paneling. Contact us today to get started!</p>"
+        },
+        {
+          "type": "html",
+          "html": "<p>Transform your home or office with the elegance and sophistication of custom wall paneling from Willamette Carpentry. Contact us today to schedule a consultation and discover how we can enhance your space with our bespoke carpentry solutions.</p>"
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "title": "Wall Paneling Portfolio",
+      "groups": [
+        34
+      ],
+      "images": [
+        {
+          "src": "Web assets/Images/Services/wall-paneling/Gallery/wall-paneling-01.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/wall-paneling/Gallery/wall-paneling-02.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/wall-paneling/Gallery/wall-paneling-03.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/wall-paneling/Gallery/wall-paneling-04.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/wall-paneling/Gallery/wall-paneling-05.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/wall-paneling/Gallery/wall-paneling-06.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/wall-paneling/Gallery/wall-paneling-07.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/wall-paneling/Gallery/wall-paneling-08.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/wall-paneling/Gallery/wall-paneling-09.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/wall-paneling/Gallery/wall-paneling-10.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/wall-paneling/Gallery/wall-paneling-11.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/wall-paneling/Gallery/wall-paneling-12.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/wall-paneling/Gallery/wall-paneling-13.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/wall-paneling/Gallery/wall-paneling-14.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/wall-paneling/Gallery/wall-paneling-15.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/wall-paneling/Gallery/wall-paneling-16.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/wall-paneling/Gallery/wall-paneling-17.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/wall-paneling/Gallery/wall-paneling-18.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/wall-paneling/Gallery/wall-paneling-19.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/wall-paneling/Gallery/wall-paneling-20.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/wall-paneling/Gallery/wall-paneling-21.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/wall-paneling/Gallery/wall-paneling-22.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/wall-paneling/Gallery/wall-paneling-23.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/wall-paneling/Gallery/wall-paneling-24.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/wall-paneling/Gallery/wall-paneling-25.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/wall-paneling/Gallery/wall-paneling-26.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/wall-paneling/Gallery/wall-paneling-27.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/wall-paneling/Gallery/wall-paneling-28.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/wall-paneling/Gallery/wall-paneling-29.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/wall-paneling/Gallery/wall-paneling-30.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/wall-paneling/Gallery/wall-paneling-31.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/wall-paneling/Gallery/wall-paneling-32.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/wall-paneling/Gallery/wall-paneling-33.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/wall-paneling/Gallery/wall-paneling-34.jpg"
+        }
+      ]
+    },
+    {
+      "type": "otherServices"
+    },
+    {
+      "type": "cta",
+      "title": "<strong> Schedule Your Free Consultation </strong>",
+      "html": "<p>Ready to enhance your space with custom wall paneling? Contact Willamette Carpentry today to schedule your free consultation. Our team is eager to meet with you, discuss your ideas, and help you make an informed decision about adding a touch of elegance and style to your home or office.</p><p>Bring your vision to life with the artistry and precision of Willamette Carpentry’s wall paneling services. We look forward to creating a space that you’ll love and enjoy for years to come.</p>",
+      "button": {
+        "text": "CONTACT US TODAY",
+        "href": "contact.html"
+      },
+      "image": "Web assets/Images/Services/wall-paneling/cta.jpg",
+      "pos": "bottom center"
+    }
+  ]
+}

@@ -1,0 +1,1785 @@
+{
+ "title": "Custom Sauna Installers in Washington and Oregon | Willamette Carpentry",
+ "desc": "Custom sauna installers in Washington and Oregon specializing in warm, clean interiors built to last in PNW weather. Contact Willamette Carpentry today to plan your custom sauna.",
+ "h": 10169,
+ "secs": [
+  {
+   "id": "72ef36a",
+   "box": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "bg": {
+    "src": "https://willamettecarpentry.com/wp-content/uploads/2025/12/DSC05093.jpg",
+    "pos": "50% 50%",
+    "size": "cover"
+   },
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "a6647d3",
+     "parent": "72ef36a",
+     "box": [
+      80,
+      564,
+      901,
+      416
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "900.8px"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "a6647d3",
+     "box": [
+      80,
+      564,
+      901,
+      156
+     ],
+     "anim": "",
+     "tag": "h1",
+     "html": "Custom Sauna Installers in Washington and Oregon",
+     "align": "start",
+     "fs": "77.952px"
+    },
+    {
+     "type": "text-editor",
+     "con": "a6647d3",
+     "box": [
+      80,
+      740,
+      901,
+      240
+     ],
+     "anim": "",
+     "html": "<p>If you’re looking for reliable custom sauna installers in Washington and Oregon, Willamette Carpentry builds sauna interiors that feel solid, heat evenly, and stand up to Pacific Northwest weather. From compact indoor retreats to full outdoor sauna rooms, our team focuses on clean carpentry, smart layouts, and clear communication from the first walkthrough to the final walkthrough.</p><p>Whether you already have a framed structure or you’re adding a sauna to an existing room, Willamette Carpentry can design and install a custom sauna interior that fits your space and the way you relax. Call today to talk through your ideas and schedule a site visit in Washington or Oregon.</p>",
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "id": "95d4b9d",
+   "box": [
+    0,
+    1080,
+    1920,
+    800
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "56c4115",
+     "parent": "95d4b9d",
+     "box": [
+      0,
+      1080,
+      1920,
+      800
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "aec0ed3",
+     "parent": "56c4115",
+     "box": [
+      0,
+      1080,
+      1920,
+      800
+     ],
+     "grid": "832px 832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "100px 80px",
+     "ipad": "100px 80px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "1fa5248",
+     "parent": "aec0ed3",
+     "box": [
+      80,
+      1246,
+      832,
+      469
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "2e6d5a3",
+     "parent": "aec0ed3",
+     "box": [
+      1008,
+      1180,
+      832,
+      600
+     ],
+     "grid": "832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "1fa5248",
+     "box": [
+      80,
+      1246,
+      500,
+      201
+     ],
+     "anim": "fadeInLeft",
+     "tag": "h2",
+     "html": "Custom Sauna Interiors Built for the PNW",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "1fa5248",
+     "box": [
+      80,
+      1463,
+      680,
+      252
+     ],
+     "anim": "",
+     "html": "<p>Saunas in Washington and Oregon have to handle damp seasons, temperature swings, and regular use without warping, cupping, or feeling flimsy over time. That’s why Willamette Carpentry plans each sauna interior around your climate, venting needs, and room layout so it feels consistent and comfortable year‑round.</p><p>From coastal moisture in western Washington to cooler inland winters in eastern Oregon, we build sauna interiors that manage humidity, allow proper airflow, and keep surfaces smooth and comfortable to the touch. You get a space that’s warm, quiet, and relaxing instead of one that feels like an afterthought.</p>",
+     "align": "start"
+    },
+    {
+     "type": "image",
+     "con": "2e6d5a3",
+     "box": [
+      1008,
+      1180,
+      832,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2025/12/DSC05100.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2025/12/DSC05100.jpg",
+     "alt": "",
+     "nat": [
+      461,
+      307
+     ],
+     "pos": "50% 100%",
+     "ibox": [
+      1008,
+      1180,
+      832,
+      600
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dd2550f",
+   "box": [
+    0,
+    1880,
+    1920,
+    807
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "bb5ed50",
+     "parent": "dd2550f",
+     "box": [
+      80,
+      1984,
+      832,
+      600
+     ],
+     "grid": "832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "59c45b3",
+     "parent": "dd2550f",
+     "box": [
+      1008,
+      1980,
+      832,
+      607
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "image",
+     "con": "bb5ed50",
+     "box": [
+      80,
+      1984,
+      832,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05083.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05083.jpg",
+     "alt": "",
+     "nat": [
+      1080,
+      1619
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      80,
+      1984,
+      832,
+      600
+     ]
+    },
+    {
+     "type": "heading",
+     "con": "59c45b3",
+     "box": [
+      1008,
+      1980,
+      500,
+      201
+     ],
+     "anim": "fadeInLeft",
+     "tag": "h2",
+     "html": "What We Offer: Custom Sauna Installation Services",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "59c45b3",
+     "box": [
+      1008,
+      2197,
+      700,
+      390
+     ],
+     "anim": "",
+     "html": "<p>Willamette Carpentry focuses on carefully built sauna interiors that match the rest of your home or cabin. Services typically include:</p><ul><li>Custom indoor sauna interiors for spare rooms, basements, and remodels.</li><li>Outdoor sauna interiors inside pre‑built structures, sheds, and dedicated sauna buildings.</li><li>Bench design and installation, including tiered benches, backrests, and footrests.</li><li>Wall and ceiling paneling with quality wood species suited for sauna use.</li><li>Trim, doors, and finish details that tie into your home’s existing style.</li><li>Upgrades and remodels of existing or prefab sauna interiors to improve comfort and durability.</li></ul><p><br>Our work is detail‑driven, so every joint, corner, and transition is planned to look intentional and feel sturdy in daily use.</p>",
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "id": "731a443",
+   "box": [
+    0,
+    2687,
+    1920,
+    1398
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "a515ca7",
+     "parent": "731a443",
+     "box": [
+      80,
+      3091,
+      832,
+      591
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px 0px 0px 50px",
+     "ipad": "0px 0px 0px 50px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "af304e5",
+     "parent": "a515ca7",
+     "box": [
+      130,
+      3363,
+      782,
+      115
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "16px 0px",
+     "ipad": "16px 0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "e39fc41",
+     "parent": "731a443",
+     "box": [
+      1008,
+      2787,
+      832,
+      1198
+     ],
+     "grid": "400px 400px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "a515ca7",
+     "box": [
+      130,
+      3091,
+      782,
+      134
+     ],
+     "anim": "fadeInRight",
+     "tag": "h2",
+     "html": "Our Simple Sauna Installation Process",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "a515ca7",
+     "box": [
+      130,
+      3241,
+      782,
+      55
+     ],
+     "anim": "",
+     "html": "<p>To keep your project on track, Willamette Carpentry follows a straightforward process from first conversation to final clean‑up:</p>",
+     "align": "start"
+    },
+    {
+     "type": "nested-accordion",
+     "con": "a515ca7",
+     "box": [
+      130,
+      3312,
+      782,
+      369
+     ],
+     "anim": "",
+     "items": [
+      {
+       "title": "Initial consultation and site walkthrough",
+       "html": "<p>We listen to how you want to use your sauna, review your space in person or through photos, and discuss heater options, seating, and access. This is where we talk through basic dimensions, budget range, and schedule.</p>",
+       "open": true
+      },
+      {
+       "title": "Design, layout, and materials planning",
+       "html": "<p>We sketch a layout for benches, steps, and paneling, then confirm materials and details like backrests, lighting openings, and vent locations. You’ll know how the sauna will feel and function before any wood is cut.</p>",
+       "open": false
+      },
+      {
+       "title": "Coordination with other trades",
+       "html": "<p>If you’re working with a general contractor, electrician, or plumber, we coordinate timing and clearances so wiring, heater placement, and any plumbing line up with the sauna interior plan.</p>",
+       "open": false
+      },
+      {
+       "title": "On‑site installation and finish work",
+       "html": "<p>Our carpenters install insulation (when in scope), paneling, benches, trim, and other details with tight joints and smooth transitions. We keep the work area organized and respect your home while we build.</p>",
+       "open": false
+      },
+      {
+       "title": "Final walkthrough and sauna care overview",
+       "html": "<p>Once the interior is complete, we walk the space with you, review how everything works, and share basic care tips so your sauna stays in good condition over time.</p>",
+       "open": false
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "con": "e39fc41",
+     "box": [
+      1008,
+      2787,
+      400,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2025/12/DSC05607-HDR-684x1024.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2025/12/DSC05607-HDR-684x1024.jpg",
+     "alt": "",
+     "nat": [
+      684,
+      1024
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      1008,
+      2787,
+      400,
+      600
+     ]
+    },
+    {
+     "type": "image",
+     "con": "e39fc41",
+     "box": [
+      1440,
+      2787,
+      400,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2025/12/DSC05602-HDR-684x1024.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2025/12/DSC05602-HDR-684x1024.jpg",
+     "alt": "",
+     "nat": [
+      684,
+      1024
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      1440,
+      2787,
+      400,
+      600
+     ]
+    },
+    {
+     "type": "image",
+     "con": "e39fc41",
+     "box": [
+      1008,
+      3419,
+      400,
+      267
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2026/06/2F4A5847-1024x683.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2026/06/2F4A5847-1024x683.jpg",
+     "alt": "",
+     "nat": [
+      800,
+      533
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      1008,
+      3419,
+      400,
+      267
+     ]
+    },
+    {
+     "type": "image",
+     "con": "e39fc41",
+     "box": [
+      1440,
+      3419,
+      400,
+      267
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2026/06/2F4A5850-1024x683.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2026/06/2F4A5850-1024x683.jpg",
+     "alt": "",
+     "nat": [
+      800,
+      533
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      1440,
+      3419,
+      400,
+      267
+     ]
+    },
+    {
+     "type": "image",
+     "con": "e39fc41",
+     "box": [
+      1008,
+      3718,
+      400,
+      267
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2026/06/2F4A5857-1024x683.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2026/06/2F4A5857-1024x683.jpg",
+     "alt": "",
+     "nat": [
+      800,
+      533
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      1008,
+      3718,
+      400,
+      267
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2c7a05f",
+   "box": [
+    0,
+    4085,
+    1920,
+    800
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "36c95db",
+     "parent": "2c7a05f",
+     "box": [
+      80,
+      4185,
+      832,
+      600
+     ],
+     "grid": "832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "8fd3db2",
+     "parent": "2c7a05f",
+     "box": [
+      1008,
+      4217,
+      832,
+      536
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "image",
+     "con": "36c95db",
+     "box": [
+      80,
+      4185,
+      832,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05093.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05093.jpg",
+     "alt": "",
+     "nat": [
+      1440,
+      960
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      80,
+      4185,
+      832,
+      600
+     ]
+    },
+    {
+     "type": "heading",
+     "con": "8fd3db2",
+     "box": [
+      1008,
+      4217,
+      500,
+      268
+     ],
+     "anim": "fadeInLeft",
+     "tag": "h2",
+     "html": "Local Expertise Across Washington and Oregon Communities",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "8fd3db2",
+     "box": [
+      1008,
+      4501,
+      700,
+      252
+     ],
+     "anim": "",
+     "html": "<p>Willamette Carpentry serves homeowners and property owners across Washington and Oregon, from metro areas to smaller communities. Whether you’re near Vancouver and Portland, along the I‑5 corridor, or in a nearby town, our team understands how local climate and building styles affect sauna projects.</p><p>In older homes, we pay attention to existing framing, ceiling heights, and utilities so the sauna fits without creating awkward transitions. In newer builds, we often work alongside your builder to integrate the sauna into the broader finish carpentry package. Either way, you get a sauna interior that fits your specific property, not a one‑size‑fits‑all layout.</p>",
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "id": "0885411",
+   "box": [
+    0,
+    4985,
+    1920,
+    699
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgb(0, 0, 0)",
+   "cons": [
+    {
+     "id": "409347f",
+     "parent": "0885411",
+     "box": [
+      80,
+      5085,
+      832,
+      499
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "409347f",
+     "box": [
+      80,
+      5085,
+      832,
+      134
+     ],
+     "anim": "fadeInLeft",
+     "tag": "h2",
+     "html": "Why Homeowners Choose Us <br>for Their Sauna Interiors",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "409347f",
+     "box": [
+      80,
+      5235,
+      680,
+      349
+     ],
+     "anim": "",
+     "html": "<p>Homeowners and property owners choose Willamette Carpentry when they want sauna interiors that look as good as the rest of their home’s finish carpentry. Our team brings years of detail‑oriented carpentry experience to every project, from high‑end trim packages to custom interiors.</p><p>You get:</p><ul><li>Clear communication before, during, and after the project.</li><li>Careful planning that respects your budget, schedule, and existing home.</li><li>Clean, consistent workmanship that holds up over years of use.</li></ul><p><br>If you’re investing in a sauna, you deserve an interior that’s built with the same attention you’d expect in a custom kitchen or built‑in.</p>",
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "id": "dba7086",
+   "box": [
+    0,
+    5684,
+    1920,
+    781
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "1a6d855",
+     "parent": "dba7086",
+     "box": [
+      510,
+      5968,
+      900,
+      397
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "50fb8f0",
+     "parent": "1a6d855",
+     "box": [
+      510,
+      6019,
+      900,
+      143
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "16px 0px",
+     "ipad": "16px 0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "dba7086",
+     "box": [
+      460,
+      5784,
+      1000,
+      134
+     ],
+     "anim": "fadeInUp",
+     "tag": "h2",
+     "html": "FAQs About Custom Sauna Installers in Washington and Oregon",
+     "align": "center",
+     "fs": "55.872px"
+    },
+    {
+     "type": "nested-accordion",
+     "con": "1a6d855",
+     "box": [
+      510,
+      5968,
+      900,
+      397
+     ],
+     "anim": "",
+     "items": [
+      {
+       "title": "How much space do I need for a custom sauna?",
+       "html": "<p>Many small custom saunas start around the size of a large closet, but the right dimensions depend on how many people you want to seat and whether you prefer single‑level or tiered benches. During planning, Willamette Carpentry helps you understand what will feel comfortable in your specific room. We’ll talk about door swing, heater placement, and headroom so the space feels open enough to relax.</p>",
+       "open": true
+      },
+      {
+       "title": "Do you build the entire structure or just the sauna interior?",
+       "html": "<p>Most projects focus on the sauna interior—insulation (when in scope), paneling, benches, trim, and finish details inside the room. The shell of the building, including framing, roofing, and exterior finishes, is typically handled by a general contractor or builder. We’re happy to coordinate with your team so our interior work aligns with the structure you already have.</p>",
+       "open": false
+      },
+      {
+       "title": "Can you work with a prefab or kit sauna?",
+       "html": "<p>If you’ve purchased a prefab or kit sauna and want to improve the interior, Willamette Carpentry can often upgrade benches, wall boards, and trim for a sturdier, more custom look. In some cases, we can also help with minor layout adjustments inside the kit’s footprint. We’ll review the specifications to confirm what’s possible before any work begins.</p>",
+       "open": false
+      },
+      {
+       "title": "Do you handle electrical and plumbing for saunas?",
+       "html": "<p>Electrical and plumbing are usually handled by licensed specialists to meet local codes and safety requirements in Washington and Oregon. Willamette Carpentry plans and builds the interior around your heater, lights, and any water features, leaving the actual connections to your electrician and plumber. This approach keeps your project code‑compliant and safe while still giving you a cohesive, well‑planned interior.</p>",
+       "open": false
+      },
+      {
+       "title": "How long does a typical sauna interior project take?",
+       "html": "<p>Once design decisions, materials, and scheduling are in place, many sauna interiors are wrapped up within a few weeks. Larger rooms, more complex layouts, or projects with heavy coordination may take longer. We discuss expected timelines early in the process so you know when work will start, how long we’ll be on site, and when you can expect to start using your new sauna.</p>",
+       "open": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2dea602",
+   "box": [
+    0,
+    6465,
+    1920,
+    1863
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "8eeb03b",
+     "parent": "2dea602",
+     "box": [
+      80,
+      6692,
+      1760,
+      1536
+     ],
+     "grid": "565.328px 565.328px 565.328px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "dbf3746",
+     "parent": "8eeb03b",
+     "box": [
+      80,
+      6692,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "4e28ec0",
+     "parent": "dbf3746",
+     "box": [
+      112,
+      6862,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "fd0621f",
+     "parent": "8eeb03b",
+     "box": [
+      677,
+      6692,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "198f38d",
+     "parent": "fd0621f",
+     "box": [
+      709,
+      6862,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "bcdd901",
+     "parent": "8eeb03b",
+     "box": [
+      1275,
+      6692,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "02524d2",
+     "parent": "bcdd901",
+     "box": [
+      1307,
+      6862,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "779e59b",
+     "parent": "8eeb03b",
+     "box": [
+      80,
+      7084,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "388691d",
+     "parent": "779e59b",
+     "box": [
+      112,
+      7226,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "ceb0a0c",
+     "parent": "8eeb03b",
+     "box": [
+      677,
+      7084,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "6eb5721",
+     "parent": "ceb0a0c",
+     "box": [
+      709,
+      7226,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "98febd6",
+     "parent": "8eeb03b",
+     "box": [
+      1275,
+      7084,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "123a1e4",
+     "parent": "98febd6",
+     "box": [
+      1307,
+      7226,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "c9b28a4",
+     "parent": "8eeb03b",
+     "box": [
+      80,
+      7476,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "da8df49",
+     "parent": "c9b28a4",
+     "box": [
+      112,
+      7646,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "f363c64",
+     "parent": "8eeb03b",
+     "box": [
+      677,
+      7476,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "7cd77e3",
+     "parent": "f363c64",
+     "box": [
+      709,
+      7618,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "1d18a63",
+     "parent": "8eeb03b",
+     "box": [
+      1275,
+      7476,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "24a4664",
+     "parent": "1d18a63",
+     "box": [
+      1307,
+      7646,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "f00cdf2",
+     "parent": "8eeb03b",
+     "box": [
+      80,
+      7868,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "a27c043",
+     "parent": "f00cdf2",
+     "box": [
+      112,
+      8010,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "3abf0a9",
+     "parent": "8eeb03b",
+     "box": [
+      677,
+      7868,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "9a83a8d",
+     "parent": "3abf0a9",
+     "box": [
+      709,
+      8038,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "8a204ca",
+     "parent": "8eeb03b",
+     "box": [
+      1275,
+      7868,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "56b56c3",
+     "parent": "8a204ca",
+     "box": [
+      1307,
+      8038,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "2dea602",
+     "box": [
+      80,
+      6565,
+      1760,
+      67
+     ],
+     "anim": "",
+     "tag": "h2",
+     "html": "Other Services We Offered",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "heading",
+     "con": "4e28ec0",
+     "box": [
+      112,
+      6862,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Door Installation",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "4e28ec0",
+     "box": [
+      112,
+      6910,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Our expert team guarantees precise door installation, tailoring each project to enhance both function and style. We focus on delivering seamless results that integrate seamlessly with your home’s design and architecture.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "198f38d",
+     "box": [
+      709,
+      6862,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Benches / Built-Ins",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "198f38d",
+     "box": [
+      709,
+      6910,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Transform your home with our custom-built benches and built-ins, designed to combine charm with functionality. These unique pieces not only optimize your space but also elevate your comfort, creating a stylish and practical living environment.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "02524d2",
+     "box": [
+      1307,
+      6862,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Barn Doors",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "02524d2",
+     "box": [
+      1307,
+      6910,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Our custom-designed barn doors combine functionality with charm, adding a rustic touch to your interiors. They are ideal for saving space while providing a stylish, timeless look that enhances any room.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "388691d",
+     "box": [
+      112,
+      7226,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Secret Doors",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "388691d",
+     "box": [
+      112,
+      7274,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>Transform your home into a realm of hidden wonders with our expertly crafted secret doors. Designed to integrate flawlessly with your wall paneling or bookcases, these doors add an element of mystery and elegance while maintaining a sophisticated, unobtrusive appearance.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "6eb5721",
+     "box": [
+      709,
+      7226,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Pivot Doors",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "6eb5721",
+     "box": [
+      709,
+      7274,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>Our pivot doors combine a contemporary, streamlined design with an advanced swinging mechanism, ensuring effortless operation and striking visual appeal. Their minimalist aesthetic enhances the overall look of your space and provides a distinctive focal point at any entrance.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "123a1e4",
+     "box": [
+      1307,
+      7226,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Mantels / Fireplaces",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "123a1e4",
+     "box": [
+      1307,
+      7274,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>We design and craft exquisite, custom mantels and fireplace surrounds that enhance the aesthetic appeal of your home and serve as a captivating centerpiece for any room. Our creations are tailored to reflect your personal style while elevating the overall ambiance of your living space.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "da8df49",
+     "box": [
+      112,
+      7646,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Beams",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "da8df49",
+     "box": [
+      112,
+      7694,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>From enhancing structural integrity to serving as stylish focal points, our custom beams offer essential support and aesthetic appeal. Tailored to complement your home’s unique design, they bring a distinctive charm to any space.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "7cd77e3",
+     "box": [
+      709,
+      7618,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Wall Paneling",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "7cd77e3",
+     "box": [
+      709,
+      7666,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>Elevate your interior design with our versatile wall paneling options, which offer a range of styles to complement any aesthetic. These panels not only add texture and dimension but also enhance the overall ambiance of your rooms, creating a sophisticated and polished look.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "24a4664",
+     "box": [
+      1307,
+      7646,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Crown Molding",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "24a4664",
+     "box": [
+      1307,
+      7694,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Our crown molding services offer a refined and elegant touch to any space, seamlessly blending traditional craftsmanship with modern design. This enhancement elevates a room’s visual appeal and adds a touch of sophistication and character.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "a27c043",
+     "box": [
+      112,
+      8010,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Staircases",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "a27c043",
+     "box": [
+      112,
+      8058,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>We specialize in designing and installing bespoke staircases, meticulously crafting each one to perfectly complement the unique space and aesthetic of your home. Our attention to detail ensures a seamless integration with your interior, enhancing both functionality and style.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "9a83a8d",
+     "box": [
+      709,
+      8038,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Closet Shelving",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "9a83a8d",
+     "box": [
+      709,
+      8086,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Transform your space with our tailor-made closet shelving solutions that optimize every inch to meet your unique storage needs. Designed with precision to fit your specific dimensions, our shelves ensure efficient organization and maximum usability.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "56b56c3",
+     "box": [
+      1307,
+      8038,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Custom Woodwork",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "56b56c3",
+     "box": [
+      1307,
+      8086,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Our skilled craftsmen specialize in creating one-of-a-kind, custom woodwork pieces tailored to your specific needs and design preferences. Each piece is meticulously crafted to ensure a perfect fit and enhance the overall aesthetic of your space.</p>",
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "id": "be8bf9d",
+   "box": [
+    0,
+    8328,
+    1920,
+    891
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "a45b0fb",
+     "parent": "be8bf9d",
+     "box": [
+      80,
+      8428,
+      1760,
+      691
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "50px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "100px 50px 150px",
+     "ipad": "100px 50px 150px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "a45b0fb",
+     "box": [
+      555,
+      8554,
+      811,
+      67
+     ],
+     "anim": "fadeInUp",
+     "tag": "h2",
+     "html": "<strong> Ready to Build Your Custom Sauna?</strong>",
+     "align": "center",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "a45b0fb",
+     "box": [
+      500,
+      8681,
+      920,
+      153
+     ],
+     "anim": "",
+     "html": "<p>If you’re ready to turn an unused corner, spare room, or backyard structure into a calm, warm retreat, Willamette Carpentry is here to help. Our team designs and installs custom sauna interiors for homeowners across Washington and Oregon with the same care we bring to high‑end finish carpentry.</p><p>Call Willamette Carpentry now to discuss your custom sauna ideas, or send a quick message to schedule a consultation. Let’s plan a sauna that fits your space, your style, and the way you actually relax at home.</p>",
+     "align": "center"
+    },
+    {
+     "type": "button",
+     "con": "a45b0fb",
+     "box": [
+      780,
+      8894,
+      360,
+      50
+     ],
+     "anim": "",
+     "text": "CONTACT US TODAY",
+     "href": "https://willamettecarpentry.com/contact/"
+    }
+   ]
+  }
+ ]
+}

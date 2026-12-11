@@ -1,0 +1,39 @@
+/* TestimonialsSection — becomes the <style> of src/components/TestimonialsSection.astro */
+
+.testimonials-section__head .t-body {
+  max-width: none;
+}
+
+.testimonials-section {
+  padding-block: var(--space-section);
+}
+
+.testimonials-section__inner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-block);
+}
+
+.testimonials-section__head {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-xs);
+  align-items: start;
+}
+
+.testimonials-section__review {
+  margin-block-start: 1.375rem;
+}
+
+.testimonials-section__more {
+  margin-block-start: 1.3125rem;
+}
+
+@media (max-width: 767px) {
+  .testimonials-section__head {
+    grid-template-columns: 1fr;
+  }
+  .testimonials-section__inner {
+    gap: var(--space-m);
+  }
+}

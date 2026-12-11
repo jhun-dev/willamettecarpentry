@@ -1,0 +1,2008 @@
+{
+ "title": "Barn Doors Vancouver, WA | Willamette Carpentry",
+ "desc": "Discover premium barn doors Vancouver, WA. Add rustic charm and functionality to your space with custom designs and expert installation services.",
+ "h": 10589,
+ "secs": [
+  {
+   "id": "8af1824",
+   "box": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "bg": {
+    "src": "https://willamettecarpentry.com/wp-content/uploads/2024/05/425718062_913143723616568_4044706696492232056_n.jpg",
+    "pos": "50% 50%",
+    "size": "cover"
+   },
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "a5a36b8",
+     "parent": "8af1824",
+     "box": [
+      80,
+      551,
+      707,
+      429
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "706.8px"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "a5a36b8",
+     "box": [
+      80,
+      551,
+      707,
+      156
+     ],
+     "anim": "",
+     "tag": "h1",
+     "html": "Custom Barn Doors in Vancouver, WA",
+     "align": "start",
+     "fs": "77.952px"
+    },
+    {
+     "type": "text-editor",
+     "con": "a5a36b8",
+     "box": [
+      80,
+      727,
+      707,
+      253
+     ],
+     "anim": "",
+     "html": "<p>Barn Doors Vancouver, WA – Willamette Carpentry specializes in creating custom barn doors that perfectly combine rustic charm with modern style, making them an ideal enhancement for any room. Whether you want to add character, maximize space, or elevate your home’s look, our doors are skillfully designed to be both stylish and durable. Based in Vancouver, WA, we are dedicated to exceptional craftsmanship and personalized service, turning your vision into reality. For top-quality custom barn door installation in Vancouver, WA, trust Willamette Carpentry for unmatched craftsmanship and meticulous attention to detail.</p>",
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "id": "f1abf75",
+   "box": [
+    0,
+    1080,
+    1920,
+    800
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "ed55929",
+     "parent": "f1abf75",
+     "box": [
+      80,
+      1180,
+      832,
+      600
+     ],
+     "grid": "832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "789e906",
+     "parent": "f1abf75",
+     "box": [
+      1008,
+      1211,
+      832,
+      538
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "image",
+     "con": "ed55929",
+     "box": [
+      80,
+      1180,
+      832,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00686-2048x1368.webp",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00686-scaled.webp",
+     "alt": "barn doors Vancouver",
+     "nat": [
+      1919,
+      1282
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      80,
+      1180,
+      832,
+      600
+     ]
+    },
+    {
+     "type": "heading",
+     "con": "789e906",
+     "box": [
+      1008,
+      1211,
+      500,
+      201
+     ],
+     "anim": "fadeInLeft",
+     "tag": "h2",
+     "html": "Why Choose Willamette Carpentry For Barn Doors?",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "789e906",
+     "box": [
+      1008,
+      1428,
+      700,
+      320
+     ],
+     "anim": "",
+     "html": "<p>Willamette Carpentry is proud to offer exceptional craftsmanship in custom barn doors in Vancouver, WA. Combining traditional woodworking with modern techniques, our skilled carpenters design barn doors that are not only stunning but also built to last. We take the time to understand your unique style and functional needs to create a door that seamlessly fits your space. Using only the highest quality materials, from solid hardwoods to premium finishes, our barn doors are durable, beautiful, and made to withstand daily use. At Willamette Carpentry, customer satisfaction is our top priority, ensuring a smooth and professional process from start to finish. With a reputation for excellence and meticulous attention to detail, we are dedicated to making your vision a reality. If you’re searching for custom barn doors Vancouver, WA, we’re here to bring your project to life with unmatched quality.</p>",
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "id": "59e291f",
+   "box": [
+    0,
+    1880,
+    1920,
+    800
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "38060a4",
+     "parent": "59e291f",
+     "box": [
+      80,
+      1981,
+      832,
+      598
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px 0px 0px 50px",
+     "ipad": "0px 0px 0px 50px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "b64fd35",
+     "parent": "38060a4",
+     "box": [
+      130,
+      2182,
+      782,
+      143
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "16px 0px",
+     "ipad": "16px 0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "521666f",
+     "parent": "59e291f",
+     "box": [
+      1008,
+      1980,
+      832,
+      600
+     ],
+     "grid": "832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "38060a4",
+     "box": [
+      130,
+      1981,
+      782,
+      134
+     ],
+     "anim": "fadeInRight",
+     "tag": "h2",
+     "html": "Our Barn Door Services In Vancouver, WA",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "nested-accordion",
+     "con": "38060a4",
+     "box": [
+      130,
+      2131,
+      782,
+      448
+     ],
+     "anim": "",
+     "items": [
+      {
+       "title": "Design Consultation",
+       "html": "<p>Our process begins with a comprehensive design consultation. We work closely with you to understand your vision, style preferences, and functional requirements. Whether you’re looking for a classic barn door or a more contemporary design, our experts will guide you through the options to find the perfect match for your space.</p>",
+       "open": true
+      },
+      {
+       "title": "Custom Fabrication",
+       "html": "<p>Each barn door we create is a unique piece of art, crafted from the finest materials. We offer a wide range of wood types, finishes, and hardware options to ensure your barn door complements your home’s décor. Our attention to detail and commitment to quality ensures that your barn door will be both beautiful and durable.</p>",
+       "open": false
+      },
+      {
+       "title": "Professional Installation",
+       "html": "<p>Our team provides professional installation services to ensure your barn door is fitted perfectly and operates smoothly. We take care of every detail, from measuring and prepping the installation site to securing the door and adjusting the hardware for optimal performance.</p>",
+       "open": false
+      },
+      {
+       "title": "Sliding Barn Doors",
+       "html": "<p>Sliding barn doors are a popular choice for their space-saving benefits and stylish appeal. Ideal for areas where traditional swing doors are impractical, our sliding barn doors add a touch of elegance to any room. We offer various track systems and handle designs to complete the look.</p>",
+       "open": false
+      },
+      {
+       "title": "Interior and Exterior Barn Doors",
+       "html": "<p>Whether you need a barn door for an interior room or an exterior entrance, we have you covered. Our interior barn doors are perfect for bedrooms, bathrooms, closets, and more, while our exterior barn doors provide a charming and functional solution for sheds, barns, and outdoor structures.</p>",
+       "open": false
+      },
+      {
+       "title": "Repairs and Maintenance",
+       "html": "<p>In addition to new installations, we also offer repair and maintenance services for existing barn doors. From adjusting tracks to fixing hardware, our team ensures your barn door remains in top condition for years to come.</p>",
+       "open": false
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "con": "521666f",
+     "box": [
+      1008,
+      1980,
+      832,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-20-681x1024.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-20-681x1024.jpg",
+     "alt": "",
+     "nat": [
+      681,
+      1024
+     ],
+     "pos": "0% 0%",
+     "ibox": [
+      1008,
+      1980,
+      832,
+      600
+     ]
+    }
+   ]
+  },
+  {
+   "id": "7ad972f",
+   "box": [
+    0,
+    2680,
+    1920,
+    769
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "ffa67fb",
+     "parent": "7ad972f",
+     "box": [
+      80,
+      2907,
+      1760,
+      442
+     ],
+     "grid": "553.328px 553.328px 553.328px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "79b435f",
+     "parent": "ffa67fb",
+     "box": [
+      80,
+      2907,
+      553,
+      210
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "cb010b5",
+     "parent": "ffa67fb",
+     "box": [
+      683,
+      2907,
+      553,
+      210
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "66511dc",
+     "parent": "ffa67fb",
+     "box": [
+      1287,
+      2907,
+      553,
+      210
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "1754532",
+     "parent": "ffa67fb",
+     "box": [
+      80,
+      3167,
+      553,
+      182
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "0244fea",
+     "parent": "ffa67fb",
+     "box": [
+      683,
+      3167,
+      553,
+      182
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "8d66932",
+     "parent": "ffa67fb",
+     "box": [
+      1287,
+      3167,
+      553,
+      182
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "7ad972f",
+     "box": [
+      80,
+      2780,
+      1760,
+      67
+     ],
+     "anim": "",
+     "tag": "h2",
+     "html": "Additional Features and Custom Options",
+     "align": "center",
+     "fs": "55.872px"
+    },
+    {
+     "type": "heading",
+     "con": "79b435f",
+     "box": [
+      80,
+      2907,
+      553,
+      28
+     ],
+     "anim": "",
+     "tag": "h4",
+     "html": "Rustic and Modern Designs",
+     "align": "center",
+     "fs": "27.84px"
+    },
+    {
+     "type": "text-editor",
+     "con": "79b435f",
+     "box": [
+      80,
+      2951,
+      553,
+      166
+     ],
+     "anim": "",
+     "html": "<p>At Willamette Carpentry, we understand that every home has its unique style. That’s why we offer a wide range of barn door designs, from rustic, reclaimed wood finishes to sleek, modern styles. Whether you want a door that blends seamlessly with your farmhouse décor or one that stands out as a contemporary focal point, we can make it happen.</p>",
+     "align": "center"
+    },
+    {
+     "type": "heading",
+     "con": "cb010b5",
+     "box": [
+      683,
+      2907,
+      553,
+      28
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Hardware Selection",
+     "align": "center",
+     "fs": "27.84px"
+    },
+    {
+     "type": "text-editor",
+     "con": "cb010b5",
+     "box": [
+      683,
+      2951,
+      553,
+      138
+     ],
+     "anim": "",
+     "html": "<p>The right hardware can make all the difference in the look and functionality of your barn door. We offer a variety of hardware options, including classic black steel, brushed nickel, and antique bronze finishes. Choose from different handle styles, track systems, and rollers to customize your door to your exact specifications.</p>",
+     "align": "center"
+    },
+    {
+     "type": "heading",
+     "con": "66511dc",
+     "box": [
+      1287,
+      2907,
+      553,
+      28
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Glass Inserts",
+     "align": "center",
+     "fs": "27.84px"
+    },
+    {
+     "type": "text-editor",
+     "con": "66511dc",
+     "box": [
+      1287,
+      2951,
+      553,
+      138
+     ],
+     "anim": "",
+     "html": "<p>For those who want to combine the rustic charm of a barn door with the elegance of glass, we offer custom glass inserts. From clear and frosted glass to decorative patterns, our glass options add a touch of sophistication and allow light to flow between rooms while maintaining privacy.</p>",
+     "align": "center"
+    },
+    {
+     "type": "heading",
+     "con": "1754532",
+     "box": [
+      80,
+      3167,
+      553,
+      28
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Double Barn Doors",
+     "align": "center",
+     "fs": "27.84px"
+    },
+    {
+     "type": "text-editor",
+     "con": "1754532",
+     "box": [
+      80,
+      3211,
+      553,
+      111
+     ],
+     "anim": "",
+     "html": "<p>If you have a larger opening or want to make a bold statement, consider double barn doors. Perfect for wide entrances, dining rooms, or as a dramatic feature in your living space, they offer a grand and functional solution.</p>",
+     "align": "center"
+    },
+    {
+     "type": "heading",
+     "con": "0244fea",
+     "box": [
+      683,
+      3167,
+      553,
+      28
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Soft-Close Mechanism",
+     "align": "center",
+     "fs": "27.84px"
+    },
+    {
+     "type": "text-editor",
+     "con": "0244fea",
+     "box": [
+      683,
+      3211,
+      553,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Enhance the functionality of your barn door with our soft-close mechanism. This feature ensures that your barn door closes gently and quietly, preventing slamming and adding a touch of luxury to your door’s operation.</p>",
+     "align": "center"
+    },
+    {
+     "type": "heading",
+     "con": "8d66932",
+     "box": [
+      1287,
+      3167,
+      553,
+      28
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Custom Finishes",
+     "align": "center",
+     "fs": "27.84px"
+    },
+    {
+     "type": "text-editor",
+     "con": "8d66932",
+     "box": [
+      1287,
+      3211,
+      553,
+      138
+     ],
+     "anim": "",
+     "html": "<p>Personalize your barn door with our range of custom finishes. From natural stains that highlight the wood’s grain to painted finishes in any color, we can create a look that perfectly matches your home’s aesthetic. Our finishing process ensures a durable and beautiful result that stands the test of time.</p>",
+     "align": "center"
+    }
+   ]
+  },
+  {
+   "id": "df52a2e",
+   "box": [
+    0,
+    3449,
+    1920,
+    1158
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "a4a7245",
+     "parent": "df52a2e",
+     "box": [
+      240,
+      3549,
+      825,
+      958
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px 50px 0px 0px",
+     "ipad": "0px 50px 0px 0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "a4f4efb",
+     "parent": "a4a7245",
+     "box": [
+      240,
+      3549,
+      775,
+      179
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "2px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "24px",
+     "ipad": "24px",
+     "shadow": "rgba(0, 0, 0, 0.5) 0px 0px 2px 0px",
+     "maxw": "none"
+    },
+    {
+     "id": "800aeb5",
+     "parent": "a4a7245",
+     "box": [
+      240,
+      3744,
+      775,
+      179
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "2px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "24px",
+     "ipad": "24px",
+     "shadow": "rgba(0, 0, 0, 0.5) 0px 0px 2px 0px",
+     "maxw": "none"
+    },
+    {
+     "id": "7ccd15a",
+     "parent": "a4a7245",
+     "box": [
+      240,
+      3939,
+      775,
+      179
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "2px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "24px",
+     "ipad": "24px",
+     "shadow": "rgba(0, 0, 0, 0.5) 0px 0px 2px 0px",
+     "maxw": "none"
+    },
+    {
+     "id": "36d9a0a",
+     "parent": "a4a7245",
+     "box": [
+      240,
+      4134,
+      775,
+      179
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "2px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "24px",
+     "ipad": "24px",
+     "shadow": "rgba(0, 0, 0, 0.5) 0px 0px 2px 0px",
+     "maxw": "none"
+    },
+    {
+     "id": "493c808",
+     "parent": "a4a7245",
+     "box": [
+      240,
+      4329,
+      775,
+      179
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "2px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "24px",
+     "ipad": "24px",
+     "shadow": "rgba(0, 0, 0, 0.5) 0px 0px 2px 0px",
+     "maxw": "none"
+    },
+    {
+     "id": "59eeb43",
+     "parent": "df52a2e",
+     "box": [
+      1129,
+      3549,
+      551,
+      958
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px 0px 0px 50px",
+     "ipad": "0px 0px 0px 50px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "a4f4efb",
+     "box": [
+      264,
+      3573,
+      727,
+      32
+     ],
+     "anim": "",
+     "tag": "h2",
+     "html": "1. Initial Consultation",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "a4f4efb",
+     "box": [
+      264,
+      3621,
+      727,
+      83
+     ],
+     "anim": "",
+     "html": "<ul><li>Discuss your vision, needs, and preferences</li><li>Explore design options and materials</li><li>Measure the space for accurate fit</li></ul>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "800aeb5",
+     "box": [
+      264,
+      3768,
+      727,
+      32
+     ],
+     "anim": "",
+     "tag": "h2",
+     "html": "2. Design and Approval",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "800aeb5",
+     "box": [
+      264,
+      3816,
+      727,
+      83
+     ],
+     "anim": "",
+     "html": "<ul><li>Create a custom design tailored to your specifications</li><li>Review and approve the design and material selections</li><li>Provide a detailed quote and timeline</li></ul>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "7ccd15a",
+     "box": [
+      264,
+      3963,
+      727,
+      32
+     ],
+     "anim": "",
+     "tag": "h2",
+     "html": "3. Fabrication",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "7ccd15a",
+     "box": [
+      264,
+      4011,
+      727,
+      83
+     ],
+     "anim": "",
+     "html": "<ul><li>Handcraft your barn door using the highest quality materials</li><li>Incorporate custom features and finishes</li><li>Conduct quality checks to ensure perfection</li></ul>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "36d9a0a",
+     "box": [
+      264,
+      4158,
+      727,
+      32
+     ],
+     "anim": "",
+     "tag": "h2",
+     "html": "4. Installation",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "36d9a0a",
+     "box": [
+      264,
+      4206,
+      727,
+      83
+     ],
+     "anim": "",
+     "html": "<ul><li>Schedule a convenient installation date</li><li>Professionally install your barn door with precision</li><li>Adjust and test for smooth operation</li></ul>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "493c808",
+     "box": [
+      264,
+      4353,
+      727,
+      32
+     ],
+     "anim": "",
+     "tag": "h2",
+     "html": "5.Final Inspection",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "493c808",
+     "box": [
+      264,
+      4401,
+      727,
+      83
+     ],
+     "anim": "",
+     "html": "<ul><li>Conduct a thorough inspection to ensure your satisfaction</li><li>Provide maintenance tips and care instructions</li><li>Address any final adjustments if needed</li></ul>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "59eeb43",
+     "box": [
+      1179,
+      3549,
+      501,
+      67
+     ],
+     "anim": "",
+     "tag": "h2",
+     "html": "Our Process",
+     "align": "start",
+     "fs": "55.872px"
+    }
+   ]
+  },
+  {
+   "id": "ef5797a",
+   "box": [
+    0,
+    4608,
+    1920,
+    2278
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgb(255, 255, 255)",
+   "cons": [
+    {
+     "id": "f113a6f",
+     "parent": "ef5797a",
+     "box": [
+      80,
+      4708,
+      1760,
+      67
+     ],
+     "grid": "872px 872px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "min(100%, 1920px)"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "f113a6f",
+     "box": [
+      80,
+      4708,
+      872,
+      67
+     ],
+     "anim": "fadeInLeft",
+     "tag": "h2",
+     "html": "Barn Doors Portfolio",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "loop-grid",
+     "con": "ef5797a",
+     "box": [
+      80,
+      4825,
+      1760,
+      1961
+     ],
+     "anim": "",
+     "title": "Barn Doors Portfolio",
+     "gallery": [
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC01418.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC01418.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/2B5A9963.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/2B5A9963.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC01416-scaled.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC01416-scaled.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/CHU_9124-scaled.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/CHU_9124-scaled.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-97-scaled.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-97-scaled.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC01709.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC01709.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00610.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00610.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC01809.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC01809.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_0380.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_0380.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00730.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00730.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00677.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00677.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00728.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00728.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-20-scaled.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-20-scaled.jpg"
+      }
+     ],
+     "cards": []
+    }
+   ]
+  },
+  {
+   "id": "13dd77e",
+   "box": [
+    0,
+    6886,
+    1920,
+    1863
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "198237e",
+     "parent": "13dd77e",
+     "box": [
+      80,
+      7113,
+      1760,
+      1536
+     ],
+     "grid": "565.328px 565.328px 565.328px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "9ba2c0f",
+     "parent": "198237e",
+     "box": [
+      80,
+      7113,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "529b15a",
+     "parent": "9ba2c0f",
+     "box": [
+      112,
+      7282,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "7356337",
+     "parent": "198237e",
+     "box": [
+      677,
+      7113,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "bfa2e68",
+     "parent": "7356337",
+     "box": [
+      709,
+      7282,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "a7c9fbc",
+     "parent": "198237e",
+     "box": [
+      1275,
+      7113,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "9800034",
+     "parent": "a7c9fbc",
+     "box": [
+      1307,
+      7282,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "47e10dc",
+     "parent": "198237e",
+     "box": [
+      80,
+      7505,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "fc7aab5",
+     "parent": "47e10dc",
+     "box": [
+      112,
+      7646,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "d3da982",
+     "parent": "198237e",
+     "box": [
+      677,
+      7505,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "9271275",
+     "parent": "d3da982",
+     "box": [
+      709,
+      7646,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "e070a5b",
+     "parent": "198237e",
+     "box": [
+      1275,
+      7505,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "d682070",
+     "parent": "e070a5b",
+     "box": [
+      1307,
+      7646,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "5478162",
+     "parent": "198237e",
+     "box": [
+      80,
+      7897,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "9b45a4a",
+     "parent": "5478162",
+     "box": [
+      112,
+      8066,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "1d06d9d",
+     "parent": "198237e",
+     "box": [
+      677,
+      7897,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "7d684bc",
+     "parent": "1d06d9d",
+     "box": [
+      709,
+      8038,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "8808d81",
+     "parent": "198237e",
+     "box": [
+      1275,
+      7897,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "f1fcd43",
+     "parent": "8808d81",
+     "box": [
+      1307,
+      8066,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "f4c076b",
+     "parent": "198237e",
+     "box": [
+      80,
+      8289,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "3b077f2",
+     "parent": "f4c076b",
+     "box": [
+      112,
+      8430,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "3a4e4c6",
+     "parent": "198237e",
+     "box": [
+      677,
+      8289,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "5b3a447",
+     "parent": "3a4e4c6",
+     "box": [
+      709,
+      8458,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "84c3ab0",
+     "parent": "198237e",
+     "box": [
+      1275,
+      8289,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "21f16f6",
+     "parent": "84c3ab0",
+     "box": [
+      1307,
+      8458,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "13dd77e",
+     "box": [
+      80,
+      6986,
+      606,
+      67
+     ],
+     "anim": "",
+     "tag": "h2",
+     "html": "Other Services We Offered",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "heading",
+     "con": "529b15a",
+     "box": [
+      112,
+      7282,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Door Installation",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "529b15a",
+     "box": [
+      112,
+      7330,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Our expert team guarantees precise door installation, tailoring each project to enhance both function and style. We focus on delivering seamless results that integrate seamlessly with your home’s design and architecture.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "bfa2e68",
+     "box": [
+      709,
+      7282,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Benches &amp; Built-Ins",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "bfa2e68",
+     "box": [
+      709,
+      7330,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Transform your home with our custom-built benches and built-ins, designed to combine charm with functionality. These unique pieces not only optimize your space but also elevate your comfort, creating a stylish and practical living environment.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "9800034",
+     "box": [
+      1307,
+      7282,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Barn Doors",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "9800034",
+     "box": [
+      1307,
+      7330,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Our custom-designed barn doors combine functionality with charm, adding a rustic touch to your interiors. They are ideal for saving space while providing a stylish, timeless look that enhances any room.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "fc7aab5",
+     "box": [
+      112,
+      7646,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Secret Doors",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "fc7aab5",
+     "box": [
+      112,
+      7694,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>Transform your home into a realm of hidden wonders with our expertly crafted secret doors. Designed to integrate flawlessly with your wall paneling or bookcases, these doors add an element of mystery and elegance while maintaining a sophisticated, unobtrusive appearance.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "9271275",
+     "box": [
+      709,
+      7646,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Pivot Doors",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "9271275",
+     "box": [
+      709,
+      7694,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>Our pivot doors combine a contemporary, streamlined design with an advanced swinging mechanism, ensuring effortless operation and striking visual appeal. Their minimalist aesthetic enhances the overall look of your space and provides a distinctive focal point at any entrance.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "d682070",
+     "box": [
+      1307,
+      7646,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Mantels / Fireplaces",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "d682070",
+     "box": [
+      1307,
+      7694,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>We design and craft exquisite, custom mantels and fireplace surrounds that enhance the aesthetic appeal of your home and serve as a captivating centerpiece for any room. Our creations are tailored to reflect your personal style while elevating the overall ambiance of your living space.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "9b45a4a",
+     "box": [
+      112,
+      8066,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Beams",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "9b45a4a",
+     "box": [
+      112,
+      8114,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>From enhancing structural integrity to serving as stylish focal points, our custom beams offer essential support and aesthetic appeal. Tailored to complement your home’s unique design, they bring a distinctive charm to any space.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "7d684bc",
+     "box": [
+      709,
+      8038,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Wall Paneling",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "7d684bc",
+     "box": [
+      709,
+      8086,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>Elevate your interior design with our versatile wall paneling options, which offer a range of styles to complement any aesthetic. These panels not only add texture and dimension but also enhance the overall ambiance of your rooms, creating a sophisticated and polished look.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "f1fcd43",
+     "box": [
+      1307,
+      8066,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Crown Molding",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "f1fcd43",
+     "box": [
+      1307,
+      8114,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Our crown molding services offer a refined and elegant touch to any space, seamlessly blending traditional craftsmanship with modern design. This enhancement elevates a room’s visual appeal and adds a touch of sophistication and character.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "3b077f2",
+     "box": [
+      112,
+      8430,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Staircases",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "3b077f2",
+     "box": [
+      112,
+      8478,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>We specialize in designing and installing bespoke staircases, meticulously crafting each one to perfectly complement the unique space and aesthetic of your home. Our attention to detail ensures a seamless integration with your interior, enhancing both functionality and style.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "5b3a447",
+     "box": [
+      709,
+      8458,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Closet Shelving",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "5b3a447",
+     "box": [
+      709,
+      8506,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Transform your space with our tailor-made closet shelving solutions that optimize every inch to meet your unique storage needs. Designed with precision to fit your specific dimensions, our shelves ensure efficient organization and maximum usability.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "21f16f6",
+     "box": [
+      1307,
+      8458,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Custom Woodwork",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "21f16f6",
+     "box": [
+      1307,
+      8506,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Our skilled craftsmen specialize in creating one-of-a-kind, custom woodwork pieces tailored to your specific needs and design preferences. Each piece is meticulously crafted to ensure a perfect fit and enhance the overall aesthetic of your space.</p>",
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "id": "c0a2d6c",
+   "box": [
+    0,
+    8749,
+    1920,
+    891
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "2d8f1c3",
+     "parent": "c0a2d6c",
+     "box": [
+      80,
+      8849,
+      1760,
+      691
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "50px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "100px 50px 150px",
+     "ipad": "100px 50px 150px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "2d8f1c3",
+     "box": [
+      836,
+      8960,
+      248,
+      67
+     ],
+     "anim": "fadeInUp",
+     "tag": "h2",
+     "html": "<strong> Contact Us </strong>",
+     "align": "center",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "2d8f1c3",
+     "box": [
+      500,
+      9088,
+      920,
+      180
+     ],
+     "anim": "",
+     "html": "<p>At Willamette Carpentry, we are passionate about helping you transform your home with beautiful, functional barn doors. Our dedication to quality craftsmanship and customer satisfaction ensures you’ll receive a product that exceeds your expectations. Ready to get started? Contact us today to schedule your design consultation and discover the endless possibilities with custom barn doors from Willamette Carpentry.</p><p> Enhance your home’s character and functionality with a custom barn door that’s uniquely yours. Choose Willamette Carpentry for a seamless, professional experience and a stunning result.</p>",
+     "align": "center"
+    },
+    {
+     "type": "button",
+     "con": "2d8f1c3",
+     "box": [
+      780,
+      9328,
+      360,
+      50
+     ],
+     "anim": "",
+     "text": "CONTACT US TODAY",
+     "href": "https://willamettecarpentry.com/contact/"
+    }
+   ]
+  }
+ ]
+}

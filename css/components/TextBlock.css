@@ -1,0 +1,81 @@
+/* TextBlock — becomes the <style> of src/components/TextBlock.astro
+   Services › heading + text and/or accordion with no image ("Get Inspired", "FAQs…").
+   --center: centred heading/text in a 1400px column, accordions held to 832px.
+   --dark: black band (hard-coded on live), content in an 832px column on the left. */
+
+.text-block {
+  padding-block: var(--space-section);
+}
+
+.text-block__inner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.text-block--center .text-block__inner {
+  max-width: 87.5rem;   /* 1400px */
+  margin-inline: auto;
+  text-align: center;
+}
+
+.text-block--center .text-block__inner > .t-h2 {
+  margin-block-end: var(--space-s);
+}
+
+.text-block--center .accordion {
+  width: min(52rem, 100%);  /* 832px */
+  margin-inline: auto;
+  text-align: start;
+}
+
+.text-block--faq .text-block__inner {
+  max-width: 56.25rem;  /* 900px: centred heading + accordion (FAQ sections) */
+}
+
+.text-block--faq .text-block__inner > .t-h2 {
+  margin-block-end: 2.125rem;  /* 50px to the accordion with the 16px flex gap */
+}
+
+.text-block--faq .accordion {
+  width: 100%;
+}
+
+.text-block--dark {
+  margin-block-start: var(--space-section);  /* live: 100px white gap above the band */
+  --color-fg: var(--color-white);
+  --color-bg: var(--color-black);
+  background-color: var(--color-black);
+  color: var(--color-white);
+}
+
+.text-block--dark .text-block__inner > *,
+.text-block--dark .text-block__inner > .t-body {
+  max-width: 52rem;     /* 832px, left column of the container */
+}
+
+.text-block[style*="--min-h"] {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: var(--min-h);
+}
+
+.text-block[style*="--min-h"] > .container {
+  width: min(var(--container-max), calc(100% - var(--container-gutter)));
+}
+
+.text-block--inset {
+  padding-inline-start: 10%;       /* live Mission-style block on area pages */
+}
+
+.text-block--inset .text-block__inner {
+  width: auto;
+  max-width: 56.675rem;            /* 906.8px */
+  margin-inline: 0;
+  padding-inline-end: var(--space-m);
+}
+
+.text-block .t-body {
+  max-width: none;
+}

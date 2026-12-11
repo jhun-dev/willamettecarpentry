@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mantels &amp; Fireplaces Vancouver, WA | Willamette Carpentry</title>
+  <meta name="description" content="Find expertly crafted mantels &amp; fireplaces Vancouver, WA. Willamette Carpentry offers custom designs to enhance your home. Contact us today!">
+  <link rel="icon" type="image/png" sizes="32x32" href="Web%20assets/Favicon/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="Web%20assets/Favicon/favicon-192.png">
+  <link rel="apple-touch-icon" href="Web%20assets/Favicon/apple-touch-icon.png">
+  <!-- Lato + Roboto are the site's Google fonts. Times Now is self-hosted (css/global.css @font-face). -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400&family=Roboto:wght@400&display=swap">
+  <!-- Layout: src/layouts/BaseLayout.astro imports global.css; each component imports its own CSS -->
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/components/SiteHeader.css">
+  <link rel="stylesheet" href="css/components/PageHero.css">
+  <link rel="stylesheet" href="css/components/MediaText.css">
+  <link rel="stylesheet" href="css/components/Accordion.css">
+  <link rel="stylesheet" href="css/components/TextBlock.css">
+  <link rel="stylesheet" href="css/components/Gallery.css">
+  <link rel="stylesheet" href="css/components/ServiceCards.css">
+  <link rel="stylesheet" href="css/components/CtaPanel.css">
+  <link rel="stylesheet" href="css/components/SiteFooter.css">
+  <link rel="stylesheet" href="css/components/MobileMenu.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <!-- ===== Component: SiteHeader (src/components/SiteHeader.astro) ===== -->
+  <!-- Header A: transparent over the hero -->
+  <header class="site-header site-header--a">
+    <div class="container site-header__inner">
+      <div class="site-header__top">
+        <a class="site-header__phone t-label" href="tel:971-500-0996">971-500-0996</a>
+        <a class="site-header__logo" href="index.html" aria-label="Willamette Carpentry home">
+          <img src="Web%20assets/Logos/willamette-logo-white.png" width="1024" height="326" alt="">
+        </a>
+        <a class="site-header__email t-label" href="mailto:office@willamettecarpentry.com">office@willamettecarpentry.com</a>
+      </div>
+      <div class="site-header__bar">
+        <button class="site-header__toggle" type="button" aria-controls="site-menu" aria-expanded="false" aria-label="Open menu" data-menu-open>
+          <img class="icon" src="Web%20assets/Icons/icon-menu.svg" width="448" height="512" alt="">
+        </button>
+        <nav class="nav" aria-label="Primary">
+          <ul class="nav__list">
+            <li class="nav__item"><a class="nav__link" href="index.html">Home</a></li>
+            <li class="nav__item"><a class="nav__link" href="about.html">About</a></li>
+            <li class="nav__item"><a class="nav__link" href="portfolio.html">Portfolio</a></li>
+            <li class="nav__item nav__item--has-sub">
+              <a class="nav__link" href="#" aria-haspopup="true">Services <img class="icon" src="Web%20assets/Icons/icon-caret-down.svg" width="320" height="512" alt=""></a>
+              <ul class="nav__sub">
+                  <li><a href="services-staircase.html">Staircase</a></li>
+                  <li><a href="services-crown.html">Crown</a></li>
+                  <li><a href="services-barn-doors.html">Barn Doors</a></li>
+                  <li><a href="services-door-install.html">Door Install</a></li>
+                  <li><a href="services-benches-built-ins.html">Benches &amp; Built-ins</a></li>
+                  <li><a href="services-closet-shelving.html">Closet Shelving</a></li>
+                  <li><a href="services-custom-woodwork.html">Custom Woodwork</a></li>
+                  <li><a href="services-wall-paneling.html">Wall Paneling</a></li>
+                  <li><a href="services-pivot-doors.html">Pivot Doors</a></li>
+                  <li><a href="services-mantels-fireplace.html" aria-current="page">Mantels &amp; Fireplace</a></li>
+                  <li><a href="services-secret-doors.html">Secret Doors</a></li>
+                  <li><a href="services-beams-ceilings.html">Beams &amp; Ceilings</a></li>
+                  <li><a href="services-custom-sauna.html">Custom Sauna</a></li>
+              </ul>
+            </li>
+            <li class="nav__item"><a class="nav__link" href="testimonials.html">Testimonials</a></li>
+            <li class="nav__item"><a class="nav__link" href="careers.html">Careers</a></li>
+            <li class="nav__item"><a class="nav__link" href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <a class="site-header__bar-logo" href="index.html" aria-label="Willamette Carpentry home">
+          <img src="Web%20assets/Logos/willamette-logo-white.png" width="1024" height="326" alt="">
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Header B: scrolled-state copy, fixed behind the hero (visual duplicate; follows the section theme) -->
+  <header class="site-header site-header--b" aria-hidden="true">
+    <div class="container site-header__inner">
+      <div class="site-header__bar">
+        <button class="site-header__toggle" type="button" tabindex="-1" aria-controls="site-menu" aria-expanded="false" aria-label="Open menu" data-menu-open>
+          <img class="icon" src="Web%20assets/Icons/icon-menu.svg" width="448" height="512" alt="">
+        </button>
+        <nav class="nav">
+          <ul class="nav__list">
+            <li class="nav__item"><a class="nav__link" href="index.html" tabindex="-1">Home</a></li>
+            <li class="nav__item"><a class="nav__link" href="about.html" tabindex="-1">About</a></li>
+            <li class="nav__item"><a class="nav__link" href="portfolio.html" tabindex="-1">Portfolio</a></li>
+            <li class="nav__item nav__item--has-sub">
+              <a class="nav__link" href="#" tabindex="-1">Services <img class="icon" src="Web%20assets/Icons/icon-caret-down.svg" width="320" height="512" alt=""></a>
+              <ul class="nav__sub">
+                  <li><a href="services-staircase.html" tabindex="-1">Staircase</a></li>
+                  <li><a href="services-crown.html" tabindex="-1">Crown</a></li>
+                  <li><a href="services-barn-doors.html" tabindex="-1">Barn Doors</a></li>
+                  <li><a href="services-door-install.html" tabindex="-1">Door Install</a></li>
+                  <li><a href="services-benches-built-ins.html" tabindex="-1">Benches &amp; Built-ins</a></li>
+                  <li><a href="services-closet-shelving.html" tabindex="-1">Closet Shelving</a></li>
+                  <li><a href="services-custom-woodwork.html" tabindex="-1">Custom Woodwork</a></li>
+                  <li><a href="services-wall-paneling.html" tabindex="-1">Wall Paneling</a></li>
+                  <li><a href="services-pivot-doors.html" tabindex="-1">Pivot Doors</a></li>
+                  <li><a href="services-mantels-fireplace.html" tabindex="-1" aria-current="page">Mantels &amp; Fireplace</a></li>
+                  <li><a href="services-secret-doors.html" tabindex="-1">Secret Doors</a></li>
+                  <li><a href="services-beams-ceilings.html" tabindex="-1">Beams &amp; Ceilings</a></li>
+                  <li><a href="services-custom-sauna.html" tabindex="-1">Custom Sauna</a></li>
+              </ul>
+            </li>
+            <li class="nav__item"><a class="nav__link" href="testimonials.html" tabindex="-1">Testimonials</a></li>
+            <li class="nav__item"><a class="nav__link" href="careers.html" tabindex="-1">Careers</a></li>
+            <li class="nav__item"><a class="nav__link" href="contact.html" tabindex="-1">Contact</a></li>
+          </ul>
+        </nav>
+        <a class="site-header__bar-logo" href="index.html" tabindex="-1">
+          <img src="Web%20assets/Logos/willamette-logo-white.png" width="1024" height="326" alt="">
+        </a>
+      </div>
+    </div>
+  </header>
+  <!-- ===== /Component: SiteHeader ===== -->
+
+  <main id="content">
+    <!-- ===== Component: PageHero (src/components/PageHero.astro) ===== -->
+    <section class="page-hero" style="--hero-pos: 100% 100%" aria-labelledby="page-title" data-theme="dark">
+      <img class="page-hero__bg" src="Web%20assets/Images/Services/mantels-fireplace/hero.jpg" width="1836" height="1365" alt="">
+      <div class="page-hero__inner">
+        <div class="page-hero__content page-hero__content--md">
+          <h1 class="t-display" id="page-title">Custom Mantels &amp; Fireplaces in Vancouver, WA</h1>
+          <p class="t-body page-hero__text"><strong>Mantels &amp; Fireplaces Vancouver, WA</strong> – At Willamette Carpentry, we know that a fireplace is more than just a feature; it’s the heart of your home. Our custom mantels and fireplace built-ins are expertly crafted to merge style and functionality, creating a striking focal point for your living space. Whether you envision a timeless classic design or a sleek, modern aesthetic, our skilled team delivers personalized solutions that reflect your unique taste while adding warmth and charm to your home. Let us transform your fireplace into a captivating statement piece with our unmatched craftsmanship.</p>
+        </div>
+      </div>
+    </section>
+    <!-- ===== /Component: PageHero ===== -->
+
+    <!-- ===== Component: MediaText (src/components/MediaText.astro) ===== -->
+    <section class="surface-light media-text media-text--media-top" aria-labelledby="s1-title" data-theme="light" data-anim="fade-in">
+      <div class="container media-text__grid">
+        <div class="media-text__body">
+          <h2 class="t-h2 media-text__title--narrow" id="s1-title" data-anim="fade-in-left">Custom Mantel Design in Vancouver, WA</h2>
+          <div class="prose t-body">
+            <p>Our custom mantels are designed to be the centerpiece of any room, adding style and warmth to your Vancouver, WA home. We work with you to choose the right materials, finishes, and details that match your home’s look. Whether you prefer a modern mantel or a classic design, we make sure it fits your style and brings out the best in your space. Let us help you create a mantel that feels like home.</p>
+          </div>
+        </div>
+        <div class="media-text__media">
+          <img class="media-text__img" src="Web%20assets/Images/Services/mantels-fireplace/mantels-fireplace-01.jpg" width="1066" height="1600" alt="Mantels &amp; Fireplaces Vancouver, WA" loading="lazy" style="--img-pos: 50% 100%">
+        </div>
+      </div>
+    </section>
+    <!-- ===== /Component: MediaText ===== -->
+
+    <!-- ===== Component: MediaText (src/components/MediaText.astro) ===== -->
+    <section class="surface-light media-text media-text--media-top" aria-labelledby="s2-title" data-theme="light" data-anim="fade-in">
+      <div class="container media-text__grid">
+        <div class="media-text__media">
+          <img class="media-text__img" src="Web%20assets/Images/Services/mantels-fireplace/mantels-fireplace-02.jpg" width="1064" height="1600" alt="Mantels &amp; Fireplaces Vancouver, WA" loading="lazy">
+        </div>
+        <div class="media-text__body">
+          <h2 class="t-h2 media-text__title--narrow" id="s2-title" data-anim="fade-in-right">Custom Fireplace Built-Ins for Your Vancouver Home</h2>
+          <div class="prose t-body">
+            <p>Transform your living room with custom fireplace built-ins from <a href="index.html">Willamette Carpentry</a>. Our designs combine style and function, offering shelves, hidden storage, or decorative trim tailored to your needs. Showcase books, photos, or keepsakes while adding warmth and charm to your fireplace area. Let us help you create a cozy and inviting centerpiece for your home in Vancouver, WA.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ===== /Component: MediaText ===== -->
+
+    <!-- ===== Component: MediaText (src/components/MediaText.astro) ===== -->
+    <section class="surface-light media-text media-text--media-top" aria-labelledby="s3-title" data-theme="light" data-anim="fade-in">
+      <div class="container media-text__grid">
+        <div class="media-text__body">
+          <h2 class="t-h2 media-text__title--narrow" id="s3-title" data-anim="fade-in-left">Tailored to Your Preferences</h2>
+          <div class="prose t-body">
+            <p>Every project at Willamette Carpentry begins with a comprehensive consultation to ensure that every aspect of the design aligns with your unique vision and requirements. Our team carefully considers the size of your space, your lifestyle preferences, and your budget constraints to deliver solutions that are not only aesthetically pleasing but also practical for everyday use. We believe in collaborating closely with you throughout the process, ensuring that your ideas and feedback are integral to the design. Ultimately, our goal is to create a space that perfectly reflects your style while meeting all functional needs.</p>
+          </div>
+        </div>
+        <div class="media-text__media">
+          <img class="media-text__img" src="Web%20assets/Images/Services/mantels-fireplace/mantels-fireplace-03.jpg" width="1600" height="1362" alt="Mantels &amp; Fireplaces Portland, OR" loading="lazy">
+        </div>
+      </div>
+    </section>
+    <!-- ===== /Component: MediaText ===== -->
+
+    <!-- ===== Component: MediaText (src/components/MediaText.astro) ===== -->
+    <section class="surface-light media-text media-text--media-top" aria-labelledby="s4-title" data-theme="light" data-anim="fade-in">
+      <div class="container media-text__grid">
+        <div class="media-text__media">
+          <img class="media-text__img" src="Web%20assets/Images/Services/mantels-fireplace/mantels-fireplace-04.jpg" width="1200" height="1600" alt="" loading="lazy" style="--img-pos: 50% 100%">
+        </div>
+        <div class="media-text__body">
+          <h2 class="t-h2 media-text__title--narrow" id="s4-title" data-anim="fade-in-left">Personalized Designs for Every Home</h2>
+          <div class="prose t-body">
+            <p>At Willamette Carpentry, we take the time to understand your unique needs and preferences. Our team works closely with you to design solutions that fit your space, lifestyle, and budget. Whether you’re looking for custom carpentry that’s stylish or practical, our goal is to create a space that matches your vision and works perfectly for your everyday life.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ===== /Component: MediaText ===== -->
+
+    <!-- ===== Component: MediaText (src/components/MediaText.astro) ===== -->
+    <section class="surface-light media-text media-text--media-top" aria-labelledby="s5-title" data-theme="light" data-anim="fade-in">
+      <div class="container media-text__grid">
+        <div class="media-text__body">
+          <h2 class="t-h2 media-text__title--narrow" id="s5-title" data-anim="fade-in-right">Why Choose Willamette Carpentry?</h2>
+          <div class="prose t-body">
+            <ul><li><strong>Craftsmanship: </strong>Our artisans bring years of experience to their craft, honing their skills to create exceptional pieces. Their passion for woodworking is evident in every detail, ensuring each project reflects their dedication and artistry.</li><li><strong>Customization:</strong>&nbsp;We offer fully customizable designs tailored to address the unique preferences and requirements of each client. Our approach ensures that every project reflects the client’s vision while maintaining high quality and functionality.</li><li><strong>Quality:</strong> We prioritize using only the highest quality materials, which not only enhances the durability of our products but also contributes to their overall aesthetic appeal. This commitment ensures that our offerings stand the test of time while maintaining an elegant look.</li><li><strong>Customer Satisfaction:</strong> At Willamette Carpentry, your satisfaction is our top priority, and it drives everything we do. We collaborate closely with you at every stage of the project to ensure your vision is not only met but perfectly realized.</li></ul>
+          </div>
+        </div>
+        <div class="media-text__media">
+          <img class="media-text__img" src="Web%20assets/Images/Services/mantels-fireplace/mantels-fireplace-05.jpg" width="1200" height="1600" alt="" loading="lazy" style="--img-pos: 50% 100%">
+        </div>
+      </div>
+    </section>
+    <!-- ===== /Component: MediaText ===== -->
+
+    <!-- ===== Component: TextBlock (src/components/TextBlock.astro) ===== -->
+    <section class="surface-light text-block text-block--center" aria-labelledby="s6-title" data-theme="light" data-anim="fade-in">
+      <div class="container text-block__inner">
+        <h2 class="t-h2" id="s6-title">Your Vision, Our Expertise</h2>
+        <div class="prose t-body">
+          <p>At Willamette Carpentry, we understand the importance of a well-designed fireplace as both a functional and visual centerpiece in your home. Our team is dedicated to delivering high-quality mantels and fireplaces that combine precision craftsmanship with timeless design, tailored to meet your unique requirements. Let us create a solution that enhances your living space with sophistication and practicality.</p>
+        </div>
+      </div>
+    </section>
+    <!-- ===== /Component: TextBlock ===== -->
+
+    <!-- ===== Component: Gallery (src/components/Gallery.astro) ===== -->
+    <section class="surface-light gallery" aria-labelledby="s7-title" data-theme="light">
+      <div class="container gallery__inner">
+        <h2 class="t-h2" id="s7-title" data-anim="fade-in-left">Mantels &amp; Fireplace Portfolio</h2>
+        <!-- Live tiles open an Elementor lightbox (not converted); here they link to the full image. -->
+        <div class="gallery__grid">
+          <a class="gallery__item" href="Web%20assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-01.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-01.jpg" width="1200" height="928" alt="Mantels &amp; Fireplace project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-02.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-02.jpg" width="800" height="1200" alt="Mantels &amp; Fireplace project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-03.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-03.jpg" width="800" height="1200" alt="Mantels &amp; Fireplace project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-04.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-04.jpg" width="800" height="1200" alt="Mantels &amp; Fireplace project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-05.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-05.jpg" width="800" height="1200" alt="Mantels &amp; Fireplace project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-06.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-06.jpg" width="800" height="1200" alt="Mantels &amp; Fireplace project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-07.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-07.jpg" width="1200" height="800" alt="Mantels &amp; Fireplace project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-08.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-08.jpg" width="1200" height="1022" alt="Mantels &amp; Fireplace project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-09.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-09.jpg" width="900" height="1200" alt="Mantels &amp; Fireplace project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-10.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-10.jpg" width="1200" height="900" alt="Mantels &amp; Fireplace project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-11.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-11.jpg" width="900" height="1200" alt="Mantels &amp; Fireplace project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-12.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-12.jpg" width="1200" height="800" alt="Mantels &amp; Fireplace project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-13.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-13.jpg" width="1200" height="798" alt="Mantels &amp; Fireplace project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-14.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-14.jpg" width="798" height="1200" alt="Mantels &amp; Fireplace project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-15.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-15.jpg" width="798" height="1200" alt="Mantels &amp; Fireplace project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-16.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-16.jpg" width="800" height="1200" alt="Mantels &amp; Fireplace project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-17.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-17.jpg" width="800" height="1200" alt="Mantels &amp; Fireplace project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-18.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-18.jpg" width="499" height="1200" alt="Mantels &amp; Fireplace project by Willamette Carpentry" loading="lazy"></a>
+        </div>
+      </div>
+    </section>
+    <!-- ===== /Component: Gallery ===== -->
+
+    <!-- ===== Component: ServiceCards (src/components/ServiceCards.astro) ===== -->
+    <section class="surface-light service-cards" aria-labelledby="other-services-title" data-theme="light">
+      <div class="container service-cards__inner">
+        <h2 class="t-h2" id="other-services-title">Other Services We Offered</h2>
+        <div class="service-cards__grid">
+          <a class="service-card" href="services-door-install.html" style="--pos: bottom center">
+            <img class="service-card__img" src="Web%20assets/Images/Services/Cards/door-install.jpg" width="798" height="1200" alt="" loading="lazy">
+            <div class="service-card__body">
+              <h3 class="t-h3">Door Installation</h3>
+              <p class="t-body">Our expert team guarantees precise door installation, tailoring each project to enhance both function and style. We focus on delivering seamless results that integrate seamlessly with your home’s design and architecture.</p>
+            </div>
+          </a>
+          <a class="service-card" href="services-benches-built-ins.html">
+            <img class="service-card__img" src="Web%20assets/Images/Services/Cards/benches-built-ins.jpg" width="1200" height="1200" alt="" loading="lazy">
+            <div class="service-card__body">
+              <h3 class="t-h3">Benches / Built-Ins</h3>
+              <p class="t-body">Transform your home with our custom-built benches and built-ins, designed to combine charm with functionality. These unique pieces not only optimize your space but also elevate your comfort, creating a stylish and practical living environment.</p>
+            </div>
+          </a>
+          <a class="service-card" href="services-barn-doors.html" style="--pos: bottom center">
+            <img class="service-card__img" src="Web%20assets/Images/Services/Cards/barn-doors.jpg" width="1200" height="1200" alt="" loading="lazy">
+            <div class="service-card__body">
+              <h3 class="t-h3">Barn Doors</h3>
+              <p class="t-body">Our custom-designed barn doors combine functionality with charm, adding a rustic touch to your interiors. They are ideal for saving space while providing a stylish, timeless look that enhances any room.</p>
+            </div>
+          </a>
+          <a class="service-card" href="services-secret-doors.html">
+            <img class="service-card__img" src="Web%20assets/Images/Services/Cards/secret-doors.webp" width="1709" height="2560" alt="" loading="lazy">
+            <div class="service-card__body">
+              <h3 class="t-h3">Secret Doors</h3>
+              <p class="t-body">Transform your home into a realm of hidden wonders with our expertly crafted secret doors. Designed to integrate flawlessly with your wall paneling or bookcases, these doors add an element of mystery and elegance while maintaining a sophisticated, unobtrusive appearance.</p>
+            </div>
+          </a>
+          <a class="service-card" href="services-pivot-doors.html">
+            <img class="service-card__img" src="Web%20assets/Images/Services/Cards/pivot-doors.jpg" width="1200" height="1200" alt="" loading="lazy">
+            <div class="service-card__body">
+              <h3 class="t-h3">Pivot Doors</h3>
+              <p class="t-body">Our pivot doors combine a contemporary, streamlined design with an advanced swinging mechanism, ensuring effortless operation and striking visual appeal. Their minimalist aesthetic enhances the overall look of your space and provides a distinctive focal point at any entrance.</p>
+            </div>
+          </a>
+          <a class="service-card" href="services-mantels-fireplace.html" style="--pos: bottom center">
+            <img class="service-card__img" src="Web%20assets/Images/Services/Cards/mantels-fireplace.jpg" width="1200" height="1200" alt="" loading="lazy">
+            <div class="service-card__body">
+              <h3 class="t-h3">Mantels / Fireplaces</h3>
+              <p class="t-body">We design and craft exquisite, custom mantels and fireplace surrounds that enhance the aesthetic appeal of your home and serve as a captivating centerpiece for any room. Our creations are tailored to reflect your personal style while elevating the overall ambiance of your living space.</p>
+            </div>
+          </a>
+          <a class="service-card" href="services-beams-ceilings.html">
+            <img class="service-card__img" src="Web%20assets/Images/Services/Cards/beams.jpg" width="821" height="1200" alt="" loading="lazy">
+            <div class="service-card__body">
+              <h3 class="t-h3">Beams</h3>
+              <p class="t-body">From enhancing structural integrity to serving as stylish focal points, our custom beams offer essential support and aesthetic appeal. Tailored to complement your home’s unique design, they bring a distinctive charm to any space.</p>
+            </div>
+          </a>
+          <a class="service-card" href="services-wall-paneling.html" style="--pos: center left">
+            <img class="service-card__img" src="Web%20assets/Images/Services/Cards/wall-paneling.jpg" width="1200" height="1200" alt="" loading="lazy">
+            <div class="service-card__body">
+              <h3 class="t-h3">Wall Paneling</h3>
+              <p class="t-body">Elevate your interior design with our versatile wall paneling options, which offer a range of styles to complement any aesthetic. These panels not only add texture and dimension but also enhance the overall ambiance of your rooms, creating a sophisticated and polished look.</p>
+            </div>
+          </a>
+          <a class="service-card" href="services-crown.html" style="--pos: bottom center">
+            <img class="service-card__img" src="Web%20assets/Images/Services/Cards/crown.jpg" width="1200" height="800" alt="" loading="lazy">
+            <div class="service-card__body">
+              <h3 class="t-h3">Crown Molding</h3>
+              <p class="t-body">Our crown molding services offer a refined and elegant touch to any space, seamlessly blending traditional craftsmanship with modern design. This enhancement elevates a room’s visual appeal and adds a touch of sophistication and character.</p>
+            </div>
+          </a>
+          <a class="service-card" href="services-staircase.html">
+            <img class="service-card__img" src="Web%20assets/Images/Services/Cards/staircase.webp" width="2560" height="1710" alt="" loading="lazy">
+            <div class="service-card__body">
+              <h3 class="t-h3">Staircases</h3>
+              <p class="t-body">We specialize in designing and installing bespoke staircases, meticulously crafting each one to perfectly complement the unique space and aesthetic of your home. Our attention to detail ensures a seamless integration with your interior, enhancing both functionality and style.</p>
+            </div>
+          </a>
+          <a class="service-card" href="services-closet-shelving.html" style="--pos: bottom center">
+            <img class="service-card__img" src="Web%20assets/Images/Services/Cards/closet-shelving.webp" width="1703" height="2560" alt="" loading="lazy">
+            <div class="service-card__body">
+              <h3 class="t-h3">Closet Shelving</h3>
+              <p class="t-body">Transform your space with our tailor-made closet shelving solutions that optimize every inch to meet your unique storage needs. Designed with precision to fit your specific dimensions, our shelves ensure efficient organization and maximum usability.</p>
+            </div>
+          </a>
+          <a class="service-card" href="services-custom-woodwork.html" style="--pos: bottom center">
+            <img class="service-card__img" src="Web%20assets/Images/Services/Cards/custom-woodwork.jpg" width="1200" height="1200" alt="" loading="lazy">
+            <div class="service-card__body">
+              <h3 class="t-h3">Custom Woodwork</h3>
+              <p class="t-body">Our skilled craftsmen specialize in creating one-of-a-kind, custom woodwork pieces tailored to your specific needs and design preferences. Each piece is meticulously crafted to ensure a perfect fit and enhance the overall aesthetic of your space.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- ===== /Component: ServiceCards ===== -->
+
+    <!-- ===== Component: CtaPanel (src/components/CtaPanel.astro) ===== -->
+    <section class="surface-light cta-panel" aria-labelledby="s9-title" data-theme="light">
+      <div class="container">
+        <div class="cta-panel__box">
+          <img class="cta-panel__img" src="Web%20assets/Images/Services/mantels-fireplace/cta.jpg" width="1920" height="1281" alt="" loading="lazy">
+          <h2 class="t-h2" id="s9-title" data-anim="fade-in-up"><strong> Get Started on Your Dream Fireplace Today! </strong></h2>
+          <div class="t-body prose cta-panel__text">
+            <p>Are you ready to transform your home with a custom-designed mantel or fireplace built-in? Contact Willamette Carpentry today to discuss your project. Visit us online or call us to arrange a consultation. Let us help you create a warm, inviting focal point in your home that you and your family will enjoy for years to come.</p><p>To begin your journey with Willamette Carpentry, explore our website<a href="index.html"> here</a> for more information and to view our gallery of past projects. We look forward to crafting something extraordinary for you!</p>
+          </div>
+          <a class="cta-panel__button t-label" href="contact.html">CONTACT US TODAY</a>
+        </div>
+      </div>
+    </section>
+    <!-- ===== /Component: CtaPanel ===== -->
+  </main>
+
+  <!-- ===== Component: SiteFooter (src/components/SiteFooter.astro) ===== -->
+  <footer class="site-footer" data-theme="light">
+    <div class="container site-footer__main">
+      <div class="site-footer__cta">
+        <h2 class="t-h2 site-footer__heading">INSPIRATION, DELIVERED.</h2>
+        <p class="t-label">Discover our products, places, services and spaces.</p>
+        <a class="site-footer__button t-label" href="contact.html">Schedule a free Estimate</a>
+      </div>
+
+      <div class="site-footer__grid">
+        <nav class="footer-col" aria-labelledby="footer-resources">
+          <h2 class="t-label" id="footer-resources">RESOURCES</h2>
+          <ul class="footer-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="blog.html">Community</a></li>
+            <li><a href="careers.html">Careers</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-labelledby="footer-legal">
+          <h2 class="t-label" id="footer-legal">Legal</h2>
+          <ul class="footer-list">
+            <li><a href="https://willamettecarpentry.com/">Terms</a></li>
+            <li><a href="https://willamettecarpentry.com/">Privacy Policy</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="careers.html">Careers</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-labelledby="footer-services">
+          <h2 class="t-label" id="footer-services">Services</h2>
+          <div class="footer-col__lists">
+            <ul class="footer-list">
+              <li><a href="services-window-baseboard-trim.html">Window &amp; Baseboard Trim</a></li>
+              <li><a href="services-crown.html">Crown molding</a></li>
+              <li><a href="services-door-install.html">Door Install</a></li>
+              <li><a href="services-closet-shelving.html">Closet Shelving</a></li>
+              <li><a href="services-wall-paneling.html">Wall Paneling</a></li>
+              <li><a href="services-mantels-fireplace.html">Mantels &amp; Fireplace</a></li>
+              <li><a href="services-beams-ceilings.html">Beams &amp; Ceilings</a></li>
+            </ul>
+            <ul class="footer-list">
+              <li><a href="services-staircase.html">Staircase</a></li>
+              <li><a href="services-barn-doors.html">Barn Doors</a></li>
+              <li><a href="services-benches-built-ins.html">Benches &amp; Built-Ins</a></li>
+              <li><a href="services-custom-woodwork.html">Custom Woodwork</a></li>
+              <li><a href="services-pivot-doors.html">Pivot Doors</a></li>
+              <li><a href="services-secret-doors.html">Secret Doors</a></li>
+              <li><a href="services-custom-sauna.html">Custom Sauna</a></li>
+            </ul>
+          </div>
+        </nav>
+        <nav class="footer-col" aria-labelledby="footer-areas">
+          <h2 class="t-label" id="footer-areas">Service Areas</h2>
+          <div class="footer-col__lists">
+            <ul class="footer-list">
+              <li><a href="area-felida-wa.html">Felida, WA</a></li>
+              <li><a href="area-salmon-creek-wa.html">Salmon Creek, WA</a></li>
+              <li><a href="area-ridgefield-wa.html">Ridgefield, WA</a></li>
+              <li><a href="area-la-center-wa.html">La Center, WA</a></li>
+              <li><a href="area-battleground-wa.html">Battleground, WA</a></li>
+              <li><a href="area-camas-wa.html">Camas, WA</a></li>
+              <li><a href="area-washougal-wa.html">Washougal, WA</a></li>
+            </ul>
+            <ul class="footer-list">
+              <li><a href="area-tigard-or.html">Tigard, OR</a></li>
+              <li><a href="area-beaverton-or.html">Beaverton, OR</a></li>
+              <li><a href="area-lake-oswego-or.html">Lake Oswego, OR</a></li>
+              <li><a href="area-west-linn-or.html">West Linn, OR</a></li>
+              <li><a href="area-happy-valley-or.html">Happy Valley, OR</a></li>
+              <li><a href="area-hillsboro-or.html">Hillsboro, OR</a></li>
+              <li><a href="area-clackamas-or.html">Clackamas, OR</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+
+      <div class="site-footer__social">
+        <a href="https://www.instagram.com/willamette_carpentry/?hl=en" aria-label="Instagram"><img class="icon" src="Web%20assets/Icons/icon-instagram.svg" width="448" height="512" alt=""></a>
+        <a href="https://www.linkedin.com/company/willamette-carpentry-inc/" aria-label="LinkedIn"><img class="icon" src="Web%20assets/Icons/icon-linkedin.svg" width="448" height="512" alt=""></a>
+      </div>
+    </div>
+
+    <div class="container site-footer__legal">
+      <p class="site-footer__copy">© 2024 WILLAMETTE CARPENTRY INC.</p>
+      <ul class="site-footer__licenses t-label">
+        <li>OR CCB License Number: 206958</li>
+        <li>WA License No: WILLACI855CP</li>
+      </ul>
+    </div>
+  </footer>
+  <!-- ===== /Component: SiteFooter ===== -->
+
+  <!-- ===== Component: MobileMenu (src/components/MobileMenu.astro) ===== -->
+  <!-- Menu overlay (tablet/mobile hamburger) -->
+  <div class="menu" id="site-menu" hidden>
+    <div class="menu__panel" role="dialog" aria-modal="true" aria-label="Menu">
+      <img class="menu__logo" src="Web%20assets/Logos/willamette-logo-white.png" width="1024" height="326" alt="Willamette Carpentry">
+      <button class="menu__close" type="button" aria-label="Close menu" data-menu-close></button>
+      <nav class="menu__nav" aria-label="Main">
+        <ul>
+          <li><a class="menu__link" href="index.html">Home</a></li>
+          <li><a class="menu__link" href="about.html">About</a></li>
+          <li><a class="menu__link" href="portfolio.html">Portfolio</a></li>
+          <li>
+            <button class="menu__sub-toggle" type="button" aria-expanded="false" aria-controls="menu-services" data-menu-sub>Services <img class="icon" src="Web%20assets/Icons/icon-caret-down.svg" width="320" height="512" alt=""></button>
+            <!-- Placeholder styling: the live expanded submenu could not be read -->
+            <ul class="menu__sub" id="menu-services" hidden>
+              <li><a href="services-staircase.html">Staircase</a></li>
+              <li><a href="services-crown.html">Crown</a></li>
+              <li><a href="services-barn-doors.html">Barn Doors</a></li>
+              <li><a href="services-door-install.html">Door Install</a></li>
+              <li><a href="services-benches-built-ins.html">Benches &amp; Built-ins</a></li>
+              <li><a href="services-closet-shelving.html">Closet Shelving</a></li>
+              <li><a href="services-custom-woodwork.html">Custom Woodwork</a></li>
+              <li><a href="services-wall-paneling.html">Wall Paneling</a></li>
+              <li><a href="services-pivot-doors.html">Pivot Doors</a></li>
+              <li><a href="services-mantels-fireplace.html">Mantels &amp; Fireplace</a></li>
+              <li><a href="services-secret-doors.html">Secret Doors</a></li>
+              <li><a href="services-beams-ceilings.html">Beams &amp; Ceilings</a></li>
+              <li><a href="services-custom-sauna.html">Custom Sauna</a></li>
+            </ul>
+          </li>
+          <li><a class="menu__link" href="testimonials.html">Testimonials</a></li>
+          <li><a class="menu__link" href="careers.html">Careers</a></li>
+          <li><a class="menu__link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <hr class="menu__rule">
+      <div class="menu__social">
+        <a href="https://www.instagram.com/willamette_carpentry/?hl=en" aria-label="Instagram"><img class="icon" src="Web%20assets/Icons/icon-instagram.svg" width="448" height="512" alt=""></a>
+        <a href="https://www.linkedin.com/company/willamette-carpentry-inc/" aria-label="LinkedIn"><img class="icon" src="Web%20assets/Icons/icon-linkedin.svg" width="448" height="512" alt=""></a>
+      </div>
+    </div>
+  </div>
+  <!-- ===== /Component: MobileMenu ===== -->
+
+  <!-- Scripts: component <script> blocks in Astro (menu.js → MobileMenu, theme.js + reveal.js → BaseLayout) -->
+  <script src="js/menu.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/reveal.js"></script>
+</body>
+</html>

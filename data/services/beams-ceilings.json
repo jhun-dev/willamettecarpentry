@@ -1,0 +1,347 @@
+{
+  "slug": "beams-ceilings",
+  "liveSlug": "beams-ceilings",
+  "file": "services-beams-ceilings.html",
+  "astroHref": "/services/beams-ceilings/",
+  "title": "Beams Vancouver, WA | Willamette Carpentry",
+  "description": "Discover top-quality custom beams Vancouver with Willamette Carpentry. Expert craftsmanship for durable, stylish beams to enhance your space.",
+  "sections": [
+    {
+      "type": "hero",
+      "tag": "h1",
+      "title": "Beams Installation &amp; Restoration in Vancouver, WA",
+      "text": "Beams Vancouver, WA – At Willamette Carpentry, we specialize in top-quality beam installation and restoration services, serving Vancouver, WA, and throughout Oregon and Washington. Our expertly crafted beams are designed to enhance both structural integrity and aesthetic appeal, making them a vital feature in any space. Whether you’re constructing a modern building or preserving historical architecture, our team delivers meticulous craftsmanship and uses premium materials to ensure durable, visually striking results. We work closely with clients to tailor solutions to their unique architectural needs, seamlessly blending functionality with beauty to exceed expectations.",
+      "image": "Web assets/Images/Services/beams-ceilings/hero.jpg",
+      "pos": "50% 50%",
+      "width": ""
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Excellence in Beam Craftsmanship",
+      "narrow": false,
+      "narrowTitle": true,
+      "anim": "fade-in-left",
+      "mediaFirst": false,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Services/beams-ceilings/beams-ceilings-01.jpg",
+          "alt": "",
+          "pos": "50% 100%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>At <a href=\"index.html\">Willamette Carpentry</a>, we focus on delivering premium beam installation and restoration services that combine structural integrity with timeless design. Our team of experts ensures each project is completed with precision, using the highest-quality materials to meet the demands of both modern and traditional architecture. With over 20 years of experience serving the Vancouver area, we have built a reputation for reliability, attention to detail, and craftsmanship that stands the test of time. Whether you need beams for structural support or decorative enhancement, we tailor our services to align with your project goals. Let us elevate your space with expertly crafted beam solutions designed to last.</p>"
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Ceilings",
+      "narrow": false,
+      "narrowTitle": true,
+      "anim": "fade-in-left",
+      "mediaFirst": true,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Services/beams-ceilings/beams-ceilings-02.jpg",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>At Willamette Carpentry, we also specialize in custom ceilings that transform any room into a striking architectural feature. From timeless wood ceilings that add warmth and character to sleek modern ceiling beams and elegant decorative ceilings, we offer a range of styles to match your design vision. Each ceiling is crafted with precision and tailored to complement your space, ensuring both beauty and durability. Our team works closely with you to create ceiling solutions that seamlessly blend style, function, and craftsmanship.</p>"
+        }
+      ]
+    },
+    {
+      "type": "imageCards",
+      "title": "Types of Beams",
+      "items": [
+        {
+          "label": "Structural Beams",
+          "title": "Structural Beams",
+          "blocks": [
+            {
+              "type": "html",
+              "html": "<p>Our structural beams are designed to combine strength and visual appeal. Whether you’re building a new home or renovating an existing space, these beams are crafted to support open layouts or complex architectural designs. Each beam is precision-engineered to ensure durability and a seamless fit within your project, making them both functional and visually striking.</p>"
+            }
+          ],
+          "image": "Web assets/Images/Services/beams-ceilings/beams-ceilings-03.jpg",
+          "pos": "50% 50%"
+        },
+        {
+          "label": "Decorative Beams",
+          "title": "Decorative Beams",
+          "blocks": [
+            {
+              "type": "html",
+              "html": "<p>Decorative beams enhance the look and feel of any space. Perfect for adding charm and style, these beams can match a variety of interior designs, from sleek and modern to rustic and traditional. Our team will work with you to select the right materials and finishes, creating a focal point that adds personality to your home or office.</p>"
+            }
+          ],
+          "image": "Web assets/Images/Services/beams-ceilings/beams-ceilings-04.jpg",
+          "pos": "50% 50%"
+        },
+        {
+          "label": "Reclaimed Beams",
+          "title": "Reclaimed Beams",
+          "blocks": [
+            {
+              "type": "html",
+              "html": "<p>Reclaimed beams bring a unique story and timeless character to your project. Sourced from historical structures, these beams are carefully restored to maintain their original charm while meeting modern structural standards. They’re an eco-friendly option that adds warmth, texture, and a sense of history to your space.</p>"
+            }
+          ],
+          "image": "Web assets/Images/Services/beams-ceilings/beams-ceilings-05.jpg",
+          "pos": "50% 50%"
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Factors to Consider When Crafting Beams",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in-right",
+      "mediaFirst": true,
+      "layout": "pair",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Services/beams-ceilings/beams-ceilings-06.jpg",
+          "alt": "Beams Vancouver",
+          "pos": "50% 50%",
+          "h": 600
+        },
+        {
+          "src": "Web assets/Images/Services/beams-ceilings/beams-ceilings-07.jpg",
+          "alt": "Beams Vancouver",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "accordion",
+          "openFirst": true,
+          "items": [
+            {
+              "title": "Material Quality",
+              "html": "<p>The quality of materials used in crafting beams in Vancouver, WA significantly impacts their performance and durability. High-grade materials ensure that these beams can bear loads effectively and resist various environmental stresses, providing long-lasting support for structures.</p>"
+            },
+            {
+              "title": "Design Specifications",
+              "html": "<p>Design specifications must be carefully considered to ensure that beams fit perfectly within the overall structural framework. This includes dimensions, load-bearing capacity, and aesthetic considerations.</p>"
+            },
+            {
+              "title": "Load-Bearing Capacity",
+              "html": "<p>Understanding the load-bearing capacity of beams is essential for ensuring they can support the intended loads. This involves calculating the forces that will act on the beams and selecting materials and designs that can handle these forces.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "textBlock",
+      "title": "Enhance Your Space with <br>Our Beam Expertise",
+      "dark": true,
+      "center": false,
+      "blocks": [
+        {
+          "type": "accordion",
+          "openFirst": false,
+          "items": [
+            {
+              "title": "Customization at Its Best",
+              "html": "<p>At Willamette Carpentry, we specialize in tailoring beam installations and restorations to align with your distinctive style preferences while ensuring structural integrity. Our expertise spans from incorporating reclaimed wood for a timeless rustic ambiance to utilizing engineered beams for a sleek, contemporary appeal, ensuring that every project meets both aesthetic and functional requirements seamlessly. Let us transform your space with craftsmanship that reflects your vision and enhances the character of your property.</p>"
+            },
+            {
+              "title": "Seamless Integration with Existing Structures",
+              "html": "<p>Our expertise extends beyond mere beam installation; it focuses on seamlessly integrating new elements with your building’s existing architecture. By carefully blending new installations with your structure’s aesthetics, we ensure a cohesive and visually pleasing outcome while enhancing structural stability. This approach guarantees that our work not only improves the appearance but also contributes to the long-term durability of your property.</p>"
+            },
+            {
+              "title": "Eco-Friendly Options",
+              "html": "<p>We prioritize sustainability in every aspect of our operations. Our eco-friendly beam options feature wood sourced from sustainable forests, ensuring minimal environmental impact. We employ treatments that further enhance durability while adhering to strict environmental standards, enabling you to construct responsibly and in line with your green initiatives.</p>"
+            },
+            {
+              "title": "Consultation and Support",
+              "html": "<p>At Willamette Carpentry, each project commences with a thorough consultation aimed at grasping your unique needs and aspirations. We are committed to providing ongoing support post-project, ensuring your complete satisfaction and the enduring quality of your beams. Our dedication extends to ensuring that your vision is realized with craftsmanship that withstands the test of time.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "stickyCards",
+      "title": "Exceptional Service, Unmatched Results",
+      "reverse": true,
+      "centerTitle": false,
+      "items": [
+        {
+          "title": "Tailored Support for Architects and Designers",
+          "blocks": [
+            {
+              "type": "html",
+              "html": "<p>Willamette Carpentry works in close partnership with architects and designers, offering specialized knowledge in selecting and applying beams. This ensures that every structural component not only meets but enhances the design vision and technical requirements of each project. Their collaborative approach aims to integrate craftsmanship seamlessly into architectural plans, ensuring both aesthetic appeal and structural integrity.</p>"
+            }
+          ]
+        },
+        {
+          "title": "Educational Workshops and Seminars",
+          "blocks": [
+            {
+              "type": "html",
+              "html": "<p>We are dedicated to fostering knowledge and self-reliance through tailored educational experiences. Our workshops and seminars cater specifically to homeowners, contractors, and design professionals, equipping them with comprehensive insights into beam installation techniques, essential maintenance practices, and cutting-edge trends in carpentry. By empowering participants with this expertise, we aim to enhance their confidence and capabilities in handling beam-related projects effectively.</p>"
+            }
+          ]
+        },
+        {
+          "title": "Commitment to Community and Sustainability",
+          "blocks": [
+            {
+              "type": "html",
+              "html": "<p>Our commitment extends beyond our core services to encompass active participation in community-building projects. By promoting sustainable practices within our industry, we strive to foster a healthier environment and contribute to the strength of our community. This dedication underscores our holistic approach to making a positive impact both locally and environmentally.</p>"
+            }
+          ]
+        }
+      ],
+      "after": []
+    },
+    {
+      "type": "gallery",
+      "title": "Beams &amp; Ceilings Portfolio",
+      "groups": [
+        34
+      ],
+      "images": [
+        {
+          "src": "Web assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-01.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-02.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-03.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-04.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-05.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-06.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-07.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-08.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-09.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-10.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-11.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-12.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-13.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-14.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-15.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-16.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-17.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-18.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-19.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-20.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-21.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-22.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-23.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-24.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-25.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-26.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-27.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-28.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-29.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-30.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-31.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-32.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-33.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-34.jpg"
+        }
+      ]
+    },
+    {
+      "type": "otherServices"
+    },
+    {
+      "type": "cta",
+      "title": "<strong> Start Your Project with Confidence </strong>",
+      "html": "<p>Willamette Carpentry specializes in providing expert beam solutions tailored for both historic renovations and new commercial constructions. With a commitment to quality craftsmanship and extensive industry experience, our team ensures that each project receives personalized attention and precision. Whether you’re preserving the authenticity of a historic property or seeking durable, aesthetic beams for a modern space, Willamette Carpentry delivers reliable expertise and a collaborative approach. Contact us today to schedule your consultation and start transforming your project with our trusted craftsmanship and dedicated service.</p>",
+      "button": {
+        "text": "CONTACT US TODAY",
+        "href": "contact.html"
+      },
+      "image": "Web assets/Images/Services/beams-ceilings/cta.jpg",
+      "pos": "bottom center"
+    }
+  ]
+}

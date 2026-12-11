@@ -1,0 +1,84 @@
+/* FeaturedIn — becomes the <style> of src/components/FeaturedIn.astro */
+
+.featured {
+  padding-block: var(--space-section);
+}
+
+.featured__inner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-block);
+}
+
+.featured__head {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-xs);
+  align-items: start;
+}
+
+.featured__logos {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-xs);
+  align-items: center;
+  justify-items: center;
+}
+
+.featured__logos a {
+  display: block;
+}
+
+.featured__head .t-body {
+  max-width: none;
+}
+
+.featured__logo--luxe {
+  width: 21.875rem;
+}
+
+.featured__logo--stjude {
+  width: 17.0625rem;
+}
+
+.featured__logo--portrait {
+  width: 17.5rem;
+}
+
+.featured__logo--mhb {
+  width: 10.625rem;
+}
+
+@media (max-width: 1024px) {
+  .featured__logos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .featured__head,
+  .featured__logos {
+    grid-template-columns: 1fr;
+  }
+  .featured__logos {
+    gap: var(--space-m);
+  }
+}
+
+/* Blog page variant: 3 logos (Luxe full column, St. Jude colour logo 150px, Portrait 378px), centred in 16px-gap columns */
+.featured--three .featured__logos {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.featured__logo--stjude-color {
+  width: 9.375rem;   /* 150px */
+}
+
+.featured--three .featured__logo--luxe {
+  width: 100%;
+}
+
+.featured--three .featured__logo--portrait {
+  width: 23.625rem;  /* 378px */
+}

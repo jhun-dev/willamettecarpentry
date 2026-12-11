@@ -1,0 +1,64 @@
+/* Features — becomes the <style> of src/components/Features.astro */
+
+.features {
+  padding-block: var(--space-section);
+}
+
+.features__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-block);
+}
+
+.features__grid {
+  display: grid;
+  grid-template-columns: repeat(var(--cols, 3), minmax(0, 1fr));
+  gap: var(--space-m);
+  width: 100%;
+}
+
+.feature {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.feature__icon {
+  width: 5rem;
+  height: 5rem;
+  margin-block-end: 1.4375rem;
+}
+
+.feature__title {
+  margin-block-end: var(--space-xs);
+}
+
+.feature__text {
+  font-family: var(--font-alt);
+  font-size: var(--fs-small);
+  line-height: var(--lh-heading);
+}
+
+/* Area pages: live icon boxes (70px icon, 15px gap, title margin 8px 0 16px) */
+.features--compact .feature__icon {
+  width: 4.375rem;
+  height: 4.375rem;
+}
+
+.features--compact .feature__text {
+  gap: 0.9em;
+}
+
+@media (max-width: 1024px) {
+  .features__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  .features__grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "slug": "crown",
+  "liveSlug": "crown",
+  "file": "services-crown.html",
+  "astroHref": "/services/crown/",
+  "title": "Crown Molding Vancouver, WA | Willamette Carpentry",
+  "description": "Transform your space with expert Crown Molding Vancouver, WA. Willamette Carpentry offers precision, quality, and timeless craftsmanship.",
+  "sections": [
+    {
+      "type": "hero",
+      "tag": "h1",
+      "title": "Custom Crown Molding in Vancouver, WA",
+      "text": "Crown Molding Vancouver, WA: At Willamette Carpentry, we specialize in delivering precise and custom crown molding installations that enhance the elegance and style of your interiors. Our expert team offers a wide range of styles and finishes to complement any architectural design, ensuring a seamless integration with your space. Whether you’re drawn to timeless classic profiles or sleek modern designs, we customize each project to reflect your unique style while adding value to your home. With unparalleled craftsmanship and meticulous attention to detail, Willamette Carpentry provides crown molding solutions that bring sophistication and character to every room.",
+      "image": "Web assets/Images/Services/crown/hero.jpg",
+      "pos": "50% 50%",
+      "width": "md"
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Crown Molding Styles and Installation in Vancouver, WA",
+      "narrow": false,
+      "narrowTitle": true,
+      "anim": "fade-in-left",
+      "mediaFirst": false,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Services/crown/crown-01.jpg",
+          "alt": "Finish Carpentry Services in Happy Valley",
+          "pos": "50% 0%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Crown molding is a timeless architectural feature that adds sophistication and value to any room. Whether you prefer a classic, ornate design or a sleek, modern look, we have the perfect crown molding solution for you. Our extensive selection includes:</p>"
+        },
+        {
+          "type": "html",
+          "html": "<ul><li><p><strong>Traditional Crown Molding:</strong> This option is ideal for adding a touch of sophistication to living rooms, dining areas, and bedrooms. Its elegant design enhances the overall ambiance, making these spaces feel more refined and inviting.</p></li><li><p><strong>Modern Crown Molding:</strong> Sleek and minimalist designs enhance the elegance of contemporary interiors, focusing on clean lines and understated beauty. Often featuring a neutral color palette and simple shapes, these designs create a harmonious and uncluttered space that highlights the sophistication of modern living.</p></li><li><p><strong>Custom Crown Molding:</strong> Experience one-of-a-kind creations meticulously tailored to your precise needs and preferences. Our <strong>custom crown molding Vancouver, WA</strong>, offers a personalized touch that perfectly reflects your style and complements your home.</p></li></ul>"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "Why Choose Our Crown Molding Services?",
+      "cols": 4,
+      "narrow": false,
+      "items": [
+        {
+          "title": "Precision Meets Durability",
+          "blocks": [
+            {
+              "type": "html",
+              "html": "<p>At Willamette Carpentry, we transform spaces with trims that add lasting beauty and value. Our craftsmen ensure seamless joints using advanced tools, preventing gaps and warping over time.</p>"
+            }
+          ]
+        },
+        {
+          "title": "Eco-Friendly Options",
+          "blocks": [
+            {
+              "type": "html",
+              "html": "<p>We use sustainable materials that meet high-quality standards while supporting ethical practices. Choosing our trims means prioritizing style and environmental responsibility.</p>"
+            }
+          ]
+        },
+        {
+          "title": "Maintenance and Longevity",
+          "blocks": [
+            {
+              "type": "html",
+              "html": "<p>Designed for durability, our trims endure daily wear while maintaining their elegance. With proper care, they remain a timeless feature for years.</p>"
+            }
+          ]
+        },
+        {
+          "title": "Seamless Integration",
+          "blocks": [
+            {
+              "type": "html",
+              "html": "<p>Our trims blend flawlessly into new or updated spaces, enhancing your home’s aesthetic. We work closely with you to match colors, finishes, and styles to your vision.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Crown Molding Installation with Durable Materials",
+      "narrow": false,
+      "narrowTitle": true,
+      "anim": "fade-in-right",
+      "mediaFirst": true,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Services/crown/crown-02.jpg",
+          "alt": "Crown Molding Vancouver, WA",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>At <a href=\"index.html\">Willamette Carpentry</a>, we use only premium materials to ensure durability and a flawless finish for every crown molding project. Our skilled team brings expertise and precision to each installation, carefully crafting each detail to enhance the aesthetic of your space. This meticulous approach guarantees that your crown molding perfectly matches your home’s design while standing the test of time.</p>"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "Guarantee of Satisfaction",
+      "cols": 2,
+      "narrow": false,
+      "items": [
+        {
+          "title": "Our Promise to You",
+          "blocks": [
+            {
+              "type": "html",
+              "html": "<p>At Willamette Carpentry, your satisfaction is paramount to our mission. We dedicate ourselves to delivering exceptional craftsmanship and meticulously detailed installations that exceed your expectations. Our commitment extends beyond completion, offering a guarantee that ensures our work meets the highest standards of quality. Trust Willamette Carpentry for a reliable partner in creating spaces that inspire and endure.</p>"
+            }
+          ]
+        },
+        {
+          "title": "Post-Installation Support",
+          "blocks": [
+            {
+              "type": "html",
+              "html": "<p>After the installation, our commitment extends beyond mere completion. We offer comprehensive ongoing support aimed at preserving the pristine appearance of your crown molding. Whether addressing concerns or maintaining its aesthetic appeal, our dedicated team remains accessible with prompt solutions. Rest assured, our service is designed to uphold the longevity and visual allure of your installation for years to come.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "title": "Crown Portfolio",
+      "groups": [
+        26
+      ],
+      "images": [
+        {
+          "src": "Web assets/Images/Services/crown/Gallery/crown-01.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/crown/Gallery/crown-02.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/crown/Gallery/crown-03.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/crown/Gallery/crown-04.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/crown/Gallery/crown-05.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/crown/Gallery/crown-06.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/crown/Gallery/crown-07.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/crown/Gallery/crown-08.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/crown/Gallery/crown-09.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/crown/Gallery/crown-10.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/crown/Gallery/crown-11.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/crown/Gallery/crown-12.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/crown/Gallery/crown-13.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/crown/Gallery/crown-14.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/crown/Gallery/crown-15.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/crown/Gallery/crown-16.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/crown/Gallery/crown-17.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/crown/Gallery/crown-18.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/crown/Gallery/crown-19.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/crown/Gallery/crown-20.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/crown/Gallery/crown-21.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/crown/Gallery/crown-22.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/crown/Gallery/crown-23.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/crown/Gallery/crown-24.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/crown/Gallery/crown-25.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/crown/Gallery/crown-26.jpg"
+        }
+      ]
+    },
+    {
+      "type": "otherServices"
+    },
+    {
+      "type": "cta",
+      "title": "<strong> Get Started Today </strong>",
+      "html": "<p>Elevate your living space with the timeless beauty of crown molding. Contact Willamette Carpentry today to explore our full range of options and to start transforming your home. Whether you’re looking for a subtle enhancement or a dramatic transformation, our team is equipped to bring your design dreams to fruition.</p><p>Visit our website at <a href=\"index.html\">Willamette Carpentry</a> or call us to schedule your personalized consultation. Let us help you make a lasting impression with high-quality, beautifully installed crown molding that reflects your unique style and enhances every room in your home. Your journey to a more elegant home begins with Willamette Carpentry – where craftsmanship meets sophistication.</p>",
+      "button": {
+        "text": "CONTACT US TODAY",
+        "href": "contact.html"
+      },
+      "image": "Web assets/Images/Services/crown/cta.jpg",
+      "pos": "bottom center"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+/* PageHero — becomes the <style> of src/components/PageHero.astro
+   Inner-page hero (About, Portfolio, Testimonials, Careers, Contact, Services).
+   Live: 100vh container, cover image, transparent → black gradient, content pinned to the bottom.
+   Props → modifiers: width="narrow" (1300px inner, Testimonials/Careers/Contact),
+   width="about" (1240px inner), default = full container (Portfolio, Services).
+   --hero-pos (inline style) = live background-position. */
+
+.page-hero {
+  position: relative;
+  z-index: var(--z-hero);
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 100vh;
+  min-height: 100svh;
+  padding-block: 6.25rem;
+  overflow: hidden;
+  background-color: var(--color-black);
+  color: var(--color-white);
+}
+
+.page-hero__bg {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: var(--hero-pos, 50% 50%);
+}
+
+.page-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, var(--color-black) 100%);
+}
+
+.page-hero__inner {
+  width: min(var(--hero-inner, var(--container-max)), calc(100% - var(--container-gutter)));
+  margin-inline: auto;
+}
+
+.page-hero--narrow {
+  --hero-inner: 81.25rem;      /* 1300px */
+}
+
+.page-hero--about {
+  --hero-inner: 77.5rem;       /* 1240px */
+  filter: grayscale(1);        /* live custom CSS: #17407cb { filter: grayscale() } */
+}
+
+.page-hero__content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-s);
+  max-width: var(--hero-content, 75.05rem); /* 1200.8px */
+}
+
+.page-hero__content--md {
+  --hero-content: 44.175rem;   /* 706.8px */
+}
+
+.page-hero__content--lg {
+  --hero-content: 56.3rem;     /* 900.8px */
+}
+
+.page-hero__text {
+  max-width: none;
+  margin-block-end: var(--space-m);  /* live text-editor: 32px bottom margin */
+}
+
+.page-hero__text--short {
+  max-width: 37.5rem;          /* 600px (Portfolio) */
+}
+
+@media (max-width: 1440px) {
+  .page-hero {
+    padding-block: 5.625rem;
+  }
+}
+
+@media (max-width: 1024px) {
+  .page-hero {
+    padding-block: 3.75rem;
+  }
+  .page-hero--portfolio {
+    --hero-pos: 0 0 !important;
+  }
+  /* About: the cut-out team photo sits on top, text below (live tablet/mobile background swap) */
+  .page-hero--about {
+    min-height: 0;
+    padding-block: 36.25rem 3.75rem;
+  }
+  .page-hero--about .page-hero__bg {
+    object-fit: contain;
+    object-position: top center;
+  }
+  .page-hero--about .page-hero__text {
+    margin-block-end: 0;
+  }
+  .page-hero--about .text-btn {
+    margin-block-start: var(--space-xs);
+  }
+}
+
+@media (max-width: 767px) {
+  .page-hero {
+    padding-block: 3.125rem;
+  }
+  .page-hero--about {
+    padding-block: 18.75rem 3.125rem;
+  }
+}
+
+/* Portfolio project pages: live title sits between (empty) date and category lines, 20px gaps each */
+.page-hero--project .page-hero__content {
+  padding-block: 1.25rem;
+}
+
+/* Blog posts: date (label) above the title, excerpt below, 1006.8px column */
+.page-hero--post {
+  --hero-content: 62.925rem;
+}
+
+.page-hero__kicker {
+  color: var(--color-white);
+  text-transform: uppercase;
+}
+
+.page-hero--post .page-hero__text {
+  margin-block-end: 0;
+}

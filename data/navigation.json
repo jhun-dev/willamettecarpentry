@@ -1,0 +1,12 @@
+{
+  "_comment": "Primary navigation (Header A, Header B, MobileMenu). 'href' is the local file; 'astroHref' is the route to use in Astro.",
+  "items": [
+    { "key": "home", "label": "Home", "href": "index.html", "astroHref": "/" },
+    { "key": "about", "label": "About", "href": "about.html", "astroHref": "/about/" },
+    { "key": "portfolio", "label": "Portfolio", "href": "portfolio.html", "astroHref": "/portfolio-services/" },
+    { "key": "services", "label": "Services", "href": "#", "astroHref": "#", "children": "services" },
+    { "key": "testimonials", "label": "Testimonials", "href": "testimonials.html", "astroHref": "/testimonials/" },
+    { "key": "careers", "label": "Careers", "href": "careers.html", "astroHref": "/career/" },
+    { "key": "contact", "label": "Contact", "href": "contact.html", "astroHref": "/contact-us/" }
+  ]
+}

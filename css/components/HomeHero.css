@@ -1,0 +1,68 @@
+/* HomeHero — becomes the <style> of src/components/HomeHero.astro */
+
+.hero {
+  position: relative;
+  z-index: var(--z-hero);
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 100vh;
+  min-height: 100svh;
+  padding-block: 3.125rem;
+  background-color: var(--color-white);
+  overflow: hidden;
+}
+
+.hero__video {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--color-black);
+  opacity: var(--overlay-40);
+}
+
+.hero__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2xs);
+  text-align: center;
+  color: var(--color-white);
+}
+
+.hero__eyebrow {
+  font-family: var(--font-heading);
+  font-size: var(--fs-h3);
+  line-height: var(--lh-tight);
+}
+
+.hero__cta {
+  margin-block-start: 0.5625rem;
+}
+
+@media (max-width: 1024px) {
+  .hero {
+    min-height: 0;
+    padding-block: 28.125rem 1.875rem;
+  }
+  .hero::before {
+    opacity: 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .hero {
+    padding-block: 22.5rem 1.25rem;
+  }
+}

@@ -1,0 +1,116 @@
+/* PortfolioCarousel — becomes the <style> of src/components/PortfolioCarousel.astro */
+
+.work {
+  padding-block: var(--space-section) var(--space-section-lg);
+}
+
+.work__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4rem;
+}
+
+.work__intro {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3xs);
+}
+
+.work__intro .text-btn {
+  margin-block-start: var(--space-btn);
+}
+
+.work__carousel {
+  --slide-gap: 0.625rem;
+  --slide-offset: 12.5rem;
+  grid-column: span 2;
+  position: relative;
+  min-width: 0;
+  timeline-scope: --work-track;
+}
+
+.work__track {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% - var(--slide-offset) - var(--slide-gap)) / 2);
+  gap: var(--slide-gap);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  scroll-timeline: --work-track x;
+}
+
+.work__track::-webkit-scrollbar {
+  display: none;
+}
+
+.work-card {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: flex-end;
+  min-height: clamp(20rem, 30vw, 36rem);
+  padding: var(--space-m);
+  scroll-snap-align: start;
+  color: var(--color-white);
+}
+
+.work-card__img {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.work-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--color-black);
+  opacity: var(--overlay-20);
+  transition: background 0.3s, opacity 0.3s;
+}
+
+.work__progress {
+  position: absolute;
+  top: calc(100% + 3.625rem);
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--color-black-25);
+}
+
+.work__progress-fill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 40%;
+  background: var(--color-black);
+}
+
+@supports (animation-timeline: scroll()) {
+  .work__progress-fill {
+    width: 100%;
+    transform-origin: left;
+    animation: work-progress linear both;
+    animation-timeline: --work-track;
+  }
+  @keyframes work-progress { from { transform: scaleX(0.4); } to { transform: scaleX(1); } }
+}
+
+@media (max-width: 1024px) {
+  .work__grid {
+    grid-template-columns: 1fr;
+  }
+  .work__carousel {
+    grid-column: auto;
+  }
+}
+
+@media (max-width: 767px) {
+  .work__carousel {
+    --slide-offset: 0rem;
+  }
+}

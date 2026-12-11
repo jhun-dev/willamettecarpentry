@@ -1,0 +1,52 @@
+/* ProjectCard — becomes src/components/ProjectCard.astro (props: title, href, image)
+   Live loop item 355 (Portfolio grid, project "Related Portfolio"): 576px card, cover image,
+   20% black overlay, title bottom-left (Times Semi Light 31.9px), 32px padding.
+   Live: 350px tall at ≤1440px, 16px padding at ≤767px, hover scales the card to 0.97. */
+
+.project-card {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 36rem;     /* 576px */
+  padding: var(--space-m);
+  overflow: hidden;
+  color: var(--color-white);
+  transition: transform 0.4s;
+}
+
+.project-card__img {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.project-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--color-black);
+  opacity: var(--overlay-20);
+  transition: opacity 0.3s;
+}
+
+.project-card:hover {
+  transform: scale(0.97);
+}
+
+@media (max-width: 1440px) {
+  .project-card {
+    min-height: 21.875rem;  /* 350px */
+  }
+}
+
+@media (max-width: 767px) {
+  .project-card {
+    padding: 1rem;
+  }
+}

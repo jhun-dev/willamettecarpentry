@@ -1,0 +1,18 @@
+{
+  "_comment": "Services submenu order (header + mobile menu). All service pages are converted (services-*.html).",
+  "items": [
+    { "label": "Staircase", "href": "services-staircase.html", "astroHref": "/services/staircase-components/" },
+    { "label": "Crown", "href": "services-crown.html", "astroHref": "/services/crown/" },
+    { "label": "Barn Doors", "href": "services-barn-doors.html", "astroHref": "/services/barn-doors/" },
+    { "label": "Door Install", "href": "services-door-install.html", "astroHref": "/services/door-install/" },
+    { "label": "Benches & Built-ins", "href": "services-benches-built-ins.html", "astroHref": "/services/benches-built-ins/" },
+    { "label": "Closet Shelving", "href": "services-closet-shelving.html", "astroHref": "/services/closet-shelving/" },
+    { "label": "Custom Woodwork", "href": "services-custom-woodwork.html", "astroHref": "/services/custom-woodwork/" },
+    { "label": "Wall Paneling", "href": "services-wall-paneling.html", "astroHref": "/services/wall-paneling/" },
+    { "label": "Pivot Doors", "href": "services-pivot-doors.html", "astroHref": "/services/pivot-doors/" },
+    { "label": "Mantels & Fireplace", "href": "services-mantels-fireplace.html", "astroHref": "/services/mantels-fireplace/" },
+    { "label": "Secret Doors", "href": "services-secret-doors.html", "astroHref": "/services/secrete-doors/" },
+    { "label": "Beams & Ceilings", "href": "services-beams-ceilings.html", "astroHref": "/services/beams-ceilings/" },
+    { "label": "Custom Sauna", "href": "services-custom-sauna.html", "astroHref": "/services/custom-sauna/" }
+  ]
+}

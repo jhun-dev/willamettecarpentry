@@ -1,0 +1,151 @@
+/* LightForm — becomes the <style> of src/components/LightForm.astro
+   Black-on-white Elementor forms (Careers application, Contact "Start Your Project Today").
+   Live: 2-column field grid (32px column gap, 20px row gap), underline-only fields
+   (Careers: #383838, Contact: #00000040), 6px 16px 6px 0 padding, send button with paper-plane icon.
+   Submission is not connected (action="#"). */
+
+.light-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem var(--space-m);
+  --field-line: var(--color-charcoal);
+}
+
+.light-form--soft {
+  --field-line: var(--color-black-40);
+}
+
+.light-form__field {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.light-form__field--full {
+  grid-column: 1 / -1;
+}
+
+.light-form__input {
+  width: 100%;
+  min-height: 2.9375rem;  /* 47px */
+  padding: 0.375rem 1rem 0.375rem 0;
+  border: 0;
+  border-bottom: 1px solid var(--field-line);
+  border-radius: 0;
+  background: transparent;
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+}
+
+.light-form__input::placeholder {
+  color: var(--color-black);
+  opacity: 0.6;
+}
+
+.light-form__input:focus {
+  outline: none;
+  border-bottom-color: var(--color-black);
+}
+
+textarea.light-form__input {
+  min-height: 7.75rem;    /* 124px (rows="4") */
+  resize: vertical;
+}
+
+.light-form__select {
+  position: relative;
+}
+
+.light-form__select select {
+  appearance: none;
+  padding-inline-end: 1.25rem;
+  cursor: pointer;
+}
+
+.light-form__select::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: 0.625rem;
+  width: 0.6875rem;
+  height: 0.6875rem;
+  background: url("../../Web%20assets/Icons/icon-select-caret.svg") center / contain no-repeat;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.light-form__legend {
+  padding-block-end: 0.625rem;
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+}
+
+.light-form__checks {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.light-form__check {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding-inline-end: 0.625rem;
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+}
+
+.light-form__check input {
+  flex: none;
+  margin: 0;
+}
+
+.light-form__check--note {
+  align-items: flex-start;
+  font-size: var(--fs-email);
+}
+
+.light-form__check--note input {
+  margin-block-start: 0.4em;
+}
+
+.light-form__submit {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 1.1875rem;         /* 19px */
+  grid-column: 1 / -1;
+  justify-self: start;
+  padding: 0.75rem 0 0.375rem;
+}
+
+.light-form__submit--spaced {
+  padding-block-start: var(--space-m);
+}
+
+.light-form__submit::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 1px;
+  background: currentColor;
+  opacity: var(--overlay-40);
+}
+
+.light-form__submit .icon {
+  font-size: var(--fs-label);
+}
+
+@media (max-width: 767px) {
+  .light-form,
+  .light-form__checks {
+    grid-template-columns: 1fr;
+  }
+}

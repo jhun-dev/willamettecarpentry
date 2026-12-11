@@ -1,0 +1,260 @@
+{
+ "title": "Invisible Hinges for Interior Doors: Types, Pros & Cons",
+ "desc": "Invisible hinges for interior doors: the 3 types, how they work, what your door and frame need, the pros and cons, and when to skip them.",
+ "h": 15265,
+ "hero": {
+  "bg": {
+   "src": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05118.jpg",
+   "pos": "50% 50%"
+  },
+  "date": "December 7, 2026",
+  "heading": "Invisible Hinges for Interior Doors: Types, Pros & Cons (and When to Skip Them)",
+  "tag": "H1",
+  "excerpt": "Invisible hinges for interior doors: the 3 types, how they work, what your door and frame need, the pros and cons, and when to skip them.",
+  "st": {
+   "date": {
+    "box": [
+     80,
+     633,
+     1007,
+     18
+    ],
+    "font": "-apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\" 16px/24px none",
+    "color": "rgb(51, 51, 51)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "border": "0px none rgb(51, 51, 51) | 0px none rgb(51, 51, 51)"
+   },
+   "h": {
+    "box": [
+     80,
+     671,
+     1007,
+     234
+    ],
+    "font": "\"Times Now Extra Light\", sans-serif 77.952px/77.952px none",
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "border": "0px none rgb(255, 255, 255) | 0px none rgb(255, 255, 255)"
+   },
+   "ex": {
+    "box": [
+     80,
+     925,
+     1007,
+     55
+    ],
+    "font": "-apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\" 16px/24px none",
+    "color": "rgb(51, 51, 51)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "border": "0px none rgb(51, 51, 51) | 0px none rgb(51, 51, 51)"
+   },
+   "con": {
+    "box": [
+     80,
+     633,
+     1007,
+     347
+    ],
+    "font": "-apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\" 16px/24px none",
+    "color": "rgb(51, 51, 51)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "border": "0px none rgb(51, 51, 51) | 0px none rgb(51, 51, 51)"
+   }
+  }
+ },
+ "other": {
+  "title": "Other Blog",
+  "button": "View Blog",
+  "cards": [
+   {
+    "href": "https://willamettecarpentry.com/finish-carpentry-bid-checklist/",
+    "title": "Trim & Finish Carpentry Bid Checklist: Hiring a Finish Carpentry Subcontractor, from Prequal to Punch List",
+    "img": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05215-683x1024.jpg",
+    "texts": [
+     "November 30, 2026"
+    ]
+   },
+   {
+    "href": "https://willamettecarpentry.com/exterior-trim-rot-prevention/",
+    "title": "Exterior Trim Rot Prevention: A PNW Maintenance Checklist for Portland-Area Homes",
+    "img": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00792-1024x684.webp",
+    "texts": [
+     "November 27, 2026"
+    ]
+   },
+   {
+    "href": "https://willamettecarpentry.com/pivot-door-cost/",
+    "title": "Pivot Door Cost in 2026: Door, Hardware & Installation (Portland Guide)",
+    "img": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-123-scaled-e1730687590342-1024x878.webp",
+    "texts": [
+     "November 25, 2026"
+    ]
+   },
+   {
+    "href": "https://willamettecarpentry.com/curved-stair-railing/",
+    "title": "Curved Stair Railing: Wood vs. Metal vs. Glass, and How a Curved Handrail Is Built (Portland Guide)",
+    "img": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Interior-Home-2-17-681x1024.webp",
+    "texts": [
+     "December 9, 2026"
+    ]
+   },
+   {
+    "href": "https://willamettecarpentry.com/whole-house-trim-replacement-cost/",
+    "title": "Whole-House Trim Replacement Cost (2026): Baseboard & Casing, with a Portland Example",
+    "img": "https://willamettecarpentry.com/wp-content/uploads/2026/06/ceiling-domed-1024x684.jpg",
+    "texts": [
+     "December 4, 2026"
+    ]
+   },
+   {
+    "href": "https://willamettecarpentry.com/staircase-remodel-cost/",
+    "title": "Staircase Remodel Cost in 2026: Treads, Balusters & Railings (Portland Guide)",
+    "img": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02319-1024x684.jpg",
+    "texts": [
+     "December 2, 2026"
+    ]
+   }
+  ],
+  "settings": {
+   "template_id": 1614,
+   "speed": 800,
+   "pagination": "progressbar",
+   "_animation": "fadeInUp",
+   "_skin": "post",
+   "slides_to_show": "3",
+   "slides_to_show_laptop": "3",
+   "slides_to_show_tablet": "2",
+   "slides_to_show_mobile": "1",
+   "slides_to_scroll": "1",
+   "edit_handle_selector": ".elementor-loop-container",
+   "infinite": "yes",
+   "offset_sides": "none",
+   "arrows": "yes",
+   "image_spacing_custom": {
+    "unit": "px",
+    "size": 10,
+    "sizes": []
+   },
+   "image_spacing_custom_laptop": {
+    "unit": "px",
+    "size": "",
+    "sizes": []
+   },
+   "image_spacing_custom_tablet": {
+    "unit": "px",
+    "size": "",
+    "sizes": []
+   },
+   "image_spacing_custom_mobile": {
+    "unit": "px",
+    "size": "",
+    "sizes": []
+   }
+  },
+  "st": {
+   "sec": {
+    "box": [
+     0,
+     13551,
+     1920,
+     765
+    ],
+    "font": "-apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\" 16px/24px none",
+    "color": "rgb(51, 51, 51)",
+    "bg": "rgb(255, 255, 255)",
+    "pad": "0px 80px",
+    "border": "0px none rgb(51, 51, 51) | 0px none rgb(51, 51, 51)"
+   },
+   "h2": {
+    "box": [
+     80,
+     13551,
+     248,
+     67
+    ],
+    "font": "\"Times Now Extra Light\", sans-serif 55.872px/67.0464px none",
+    "color": "rgb(0, 0, 0)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "border": "0px none rgb(0, 0, 0) | 0px none rgb(0, 0, 0)"
+   },
+   "btn": {
+    "box": [
+     80,
+     13639,
+     100,
+     18
+    ],
+    "font": "\"Times Now Semi Light\", sans-serif 17.856px/17.856px uppercase",
+    "color": "rgb(0, 0, 0)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "border": "0px none rgb(0, 0, 0) | 0px none rgb(0, 0, 0)"
+   },
+   "card": {
+    "box": [
+     -1690,
+     13690,
+     580,
+     476
+    ],
+    "font": "-apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\" 16px/24px none",
+    "color": "rgb(51, 51, 51)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "border": "0px none rgb(51, 51, 51) | 0px none rgb(51, 51, 51)"
+   },
+   "cardA": {
+    "box": [
+     -1690,
+     13690,
+     580,
+     476
+    ],
+    "font": "-apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\" 16px/24px none",
+    "color": "rgb(204, 51, 102)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px 32px",
+    "border": "0px none rgb(204, 51, 102) | 0px none rgb(204, 51, 102)"
+   },
+   "img": {
+    "box": [
+     -1690,
+     13690,
+     580,
+     476
+    ],
+    "font": "-apple-system, \"system-ui\", \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, \"Noto Sans\", sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\" 16px/24px none",
+    "color": "rgb(204, 51, 102)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "border": "0px none rgb(204, 51, 102) | 0px none rgb(204, 51, 102)"
+   },
+   "title": {
+    "box": [
+     -1658,
+     14014,
+     516,
+     84
+    ],
+    "font": "\"Times Now Semi Light\", sans-serif 27.84px/27.84px none",
+    "color": "rgb(255, 255, 255)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "pad": "0px",
+    "border": "0px none rgb(255, 255, 255) | 0px none rgb(255, 255, 255)"
+   },
+   "texts": [
+    "image.default {\"box\":[-1690,13690,580,476],\"font\":\"-apple-system, \\\"system-ui\\\", \\\"Segoe UI\\\", Roboto, \\\"Helvetica Neue\\\", Arial, \\\"Noto Sans\\\", sans-serif, \\\"Apple Color Emoji\\\", \\\"Segoe UI Emoji\\\", \\\"Segoe UI Symbol\\\", \\\"Noto Color Emoji\\\" 16px/24px none\",\"color\":\"rgb(204, 51, 102)\",\"bg\":\"rgba(0, 0, 0, 0)\",\"pad\":\"0px\",\"border\":\"0px none rgb(204, 51, 102) | 0px none rgb(204, 51, 102)\"}",
+    "heading.default {\"box\":[-1658,14014,516,84],\"font\":\"\\\"Times Now Semi Light\\\", sans-serif 27.84px/27.84px none\",\"color\":\"rgb(255, 255, 255)\",\"bg\":\"rgba(0, 0, 0, 0)\",\"pad\":\"0px\",\"border\":\"0px none rgb(255, 255, 255) | 0px none rgb(255, 255, 255)\"}",
+    "post-info.default {\"box\":[-1666,14106,532,28],\"font\":\"-apple-system, \\\"system-ui\\\", \\\"Segoe UI\\\", Roboto, \\\"Helvetica Neue\\\", Arial, \\\"Noto Sans\\\", sans-serif, \\\"Apple Color Emoji\\\", \\\"Segoe UI Emoji\\\", \\\"Segoe UI Symbol\\\", \\\"Noto Color Emoji\\\" 16px/24px none\",\"color\":\"rgb(204, 51, 102)\",\"bg\":\"rgba(0, 0, 0, 0)\",\"pad\":\"0px\",\"border\":\"0px none rgb(204, 51, 102) | 0px none rgb(204, 51, 102)\"}"
+   ]
+  },
+  "cardHtml": "<div data-elementor-type=\"loop-item\" data-elementor-id=\"1614\" class=\"elementor elementor-1614 swiper-slide e-loop-item e-loop-item-13041 post-13041 post type-post status-publish format-standard has-post-thumbnail hentry category-finish-carpenters swiper-slide-duplicate\" data-elementor-post-type=\"elementor_library\" role=\"group\" aria-roledescription=\"slide\" data-custom-edit-handle=\"1\" aria-label=\"4 / 6\" data-swiper-slide-index=\"3\" aria-hidden=\"true\" inert=\"\" style=\"width: 580px; margin-right: 10px;\"> <a class=\"elementor-element elementor-element-e9f0906 e-flex e-con-boxed e-con e-parent\" href=\"https://willamettecarpentry.com/finish-carpentry-bid-checklist/\"> <div class=\"e-con-inner\"> <div class=\"elementor-element elementor-element-8c5417c elementor-widget__width-inherit elementor-absolute post-feature-img elementor-widget elementor-widget-image\" data-settings=\"{&quot;_position&quot;:&quot;absolute&quot;}\" data-widget_type=\"image.default\"> <div class=\"elementor-widget-container\"> <img alt=\"\" class=\"attachment-large size-large wp-image-9392\" height=\"1024\" sizes=\"(max-width: 683px) 100vw, 683px\" src=\"https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05215-683x1024.jpg\" srcset=\"https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05215-683x1024.jpg 683w, https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05215-200x300.jpg 200w, https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05215-768x1151.jpg 768w, https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05215-1025x1536.jpg 1025w, https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05215.jpg 1080w\" width=\"683\"> </div> </div> <div class=\"elementor-element elementor-element-593ede7 elementor-widget elementor-widget-heading\" data-widget_type=\"heading.default\"> <div class=\"elementor-widget-container\"> <h4 class=\"elementor-heading-title elementor-size-default\">Trim &amp; Finish Carpentry Bid Checklist: Hiring a Finish Carpentry Subcontractor, from Prequal to Punch List</h4> </div> </div> <div class=\"elementor-element elementor-element-f650144 elementor-widget elementor-widget-post-info\" data-widget_type=\"post-info.default\"> <div class=\"elementor-widget-container\"> <ul class=\"elementor-inline-items elementor-icon-list-items elementor-post-info\"> <li class=\"elementor-icon-list-item elementor-repeater-item-b412f4f elementor-inline-item\" itemprop=\"datePublished\"> <span class=\"elementor-icon-list-text elementor-post-info__item elementor-post-info__item--type-da",
+  "arrows": true,
+  "dots": true
+ }
+}

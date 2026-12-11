@@ -1,0 +1,192 @@
+{
+  "slug": "lake-oswego-or",
+  "liveSlug": "lake-oswego-or",
+  "file": "area-lake-oswego-or.html",
+  "astroHref": "/lake-oswego-or/",
+  "title": "Finish Carpentry Services in Lake Oswego, OR | Willamette Carpentry",
+  "description": "Professional finish carpentry services in Lake Oswego, OR. Custom woodwork, trim installation, and quality craftsmanship tailored yo your needs.",
+  "sections": [
+    {
+      "type": "hero",
+      "tag": "h1",
+      "title": "Finish Carpentry Services<br> in Lake Oswego, OR",
+      "text": "Finish Carpentry Services in Lake Oswego with Willamette Carpentry offer expert craftsmanship to enhance your space. From custom shelving to crown molding and more, we bring your vision to life.",
+      "image": "Web assets/Images/Areas/img-0385.jpg",
+      "pos": "50% 0%",
+      "width": "lg"
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Expert Finish Carpentry in <br>Lake Oswego, OR",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in",
+      "mediaFirst": true,
+      "layout": "pair",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/img-0449.jpg",
+          "alt": "Finish Carpentry Services in Lake Oswego",
+          "pos": "0% 50%",
+          "h": 600
+        },
+        {
+          "src": "Web assets/Images/Areas/img-0385.jpg",
+          "alt": "Finish Carpentry Services in Lake Oswego",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Welcome to <a href=\"index.html\">Willamette Carpentry</a>, your premier provider of exceptional finish carpentry services in Lake Oswego, Oregon. We specialize in transforming ordinary spaces into stunning showcases of craftsmanship and style, ensuring every detail reflects our commitment to quality. Whether you’re renovating your home or completing a new construction project, our skilled team is equipped to bring your vision to life with precision and elegance, making your space uniquely yours. With years of experience and a passion for excellence, we take pride in delivering results that exceed expectations and enhance the beauty of your living or working environment.</p>"
+        }
+      ]
+    },
+    {
+      "type": "workCarousel",
+      "order": [
+        "modern-mediterranean-project",
+        "the-loftline-project",
+        "contemporary-craftsman-project",
+        "glenn-project",
+        "echo-project",
+        "hudson-project",
+        "luv-wood-cabin-project",
+        "hillside-remodel-project",
+        "the-summit-project",
+        "sunset-ridge-project"
+      ]
+    },
+    {
+      "type": "otherServices",
+      "title": "Services We Offered"
+    },
+    {
+      "type": "features",
+      "title": "Why Choose Us?",
+      "cols": 4,
+      "items": [
+        {
+          "icon": "icon-carpenter.svg",
+          "title": "Expert Craftsmanship",
+          "html": "With years of experience in the industry, our carpenters are masters of their craft, ensuring every cut, join, and finish is executed flawlessly."
+        },
+        {
+          "icon": "icon-tools.svg",
+          "title": "Customization",
+          "html": "We tailor every project to meet your specific aesthetic and functional requirements, making each piece uniquely yours."
+        },
+        {
+          "icon": "icon-hand-care.svg",
+          "title": "Quality Materials",
+          "html": "We use only the highest quality woods and finishing materials to ensure durability and a superior finish that lasts."
+        },
+        {
+          "icon": "icon-house-user.svg",
+          "title": "Local Focus",
+          "html": "As a local business, we are committed to the community of Lake Oswego and strive to enhance our neighborhood with beautiful, quality carpentry work."
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Portfolio of Excellence",
+      "narrow": false,
+      "narrowTitle": true,
+      "anim": "fade-in-right",
+      "mediaFirst": false,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/copy-of-getattachmentthumbnail-1-1-e1730687645953.jpg",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 500
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>At Willamette Carpentry, we believe our work speaks for itself through the quality and craftsmanship we deliver in every project. We invite you to explore our extensive <a href=\"portfolio.html\">portfolio</a>, where you can see a wide range of projects we’ve completed right here in Lake Oswego. Our work includes everything from intricate moldings to custom-designed built-ins, each meticulously crafted to meet our high standards. Every project showcases our unwavering commitment to quality and attention to detail, ensuring that our clients receive the best possible results.</p>"
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Community Involvement",
+      "narrow": false,
+      "narrowTitle": true,
+      "anim": "fade-in-right",
+      "mediaFirst": true,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/dsc00563.webp",
+          "alt": "Finish Carpentry Services in Hillsboro",
+          "pos": "50% 50%",
+          "h": 500
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>At Willamette Carpentry, we’re more than just carpenters; we’re proud, active members of the Lake Oswego community. We firmly believe in the importance of giving back, which is why we engage in various community service projects and form <a href=\"https://en.wikipedia.org/wiki/Partnership\">partnerships</a> with local organizations. By participating in these initiatives, we aim to enhance our neighborhoods while providing valuable services to our fellow residents. Our commitment to community involvement ensures that we’re not only improving homes but also actively strengthening the bonds that connect us all.</p>"
+        }
+      ]
+    },
+    {
+      "type": "textBlock",
+      "title": "Dedicated to Lake Oswego",
+      "dark": true,
+      "center": false,
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Our commitment to Lake Oswego goes beyond carpentry; it encompasses a genuine desire to enhance our community. We are dedicated to providing our neighbors with not only the finest craftsmanship but also outstanding customer service, making every project a collaborative experience. By working closely with you throughout the entire process—from the initial design consultation to the final touches—we ensure that your vision is brought to life and that you are delighted with the results.</p><p>Ready to elevate your home with professional finish carpentry? Visit us at<a href=\"index.html\"> Willamette Carpentry</a> or contact us at [contact information] to schedule a consultation. Let us help you enhance the beauty and functionality of your Lake Oswego home with our bespoke carpentry solutions.</p>"
+        }
+      ]
+    },
+    {
+      "type": "textBlock",
+      "title": "FAQs",
+      "dark": false,
+      "center": true,
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>To help you get started, here are answers to some frequently asked questions about our finish carpentry services:</p>"
+        },
+        {
+          "type": "accordion",
+          "openFirst": false,
+          "items": [
+            {
+              "title": "What is the timeline for a typical project?",
+              "html": "<p>Each project is unique, but we always strive to meet your timeline while ensuring the highest quality. Contact us with details of your project for a more specific timeframe.</p>"
+            },
+            {
+              "title": "Do you provide consultations and estimates?",
+              "html": "<p>Yes, we offer free consultations to discuss your carpentry needs and provide detailed estimates based on your project scope.</p>"
+            },
+            {
+              "title": "What kind of materials do you use?",
+              "html": "<p>We use a variety of high-quality materials, including sustainable options, best to suit the needs of your project and environmental concerns.</p>"
+            },
+            {
+              "title": "How do we get started?",
+              "html": "<p>Give us a call or send an email, and we’ll schedule a consultation to discuss your needs and how we can help.</p>"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

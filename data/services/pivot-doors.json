@@ -1,0 +1,177 @@
+{
+  "slug": "pivot-doors",
+  "liveSlug": "pivot-doors",
+  "file": "services-pivot-doors.html",
+  "astroHref": "/services/pivot-doors/",
+  "title": "Pivot Doors Vancouver, WA | Willamette Carpentry",
+  "description": "Discover custom-crafted pivot doors Vancouver, WA, by Willamette Carpentry. Elevate your home's style with our premium woodworking solutions.",
+  "sections": [
+    {
+      "type": "hero",
+      "tag": "h1",
+      "title": "Custom Pivot Doors in Vancouver, WA",
+      "text": "<strong>Pivot Doors Vancouver, WA</strong> – Willamette Carpentry specializes in designing and installing custom pivot doors that combine modern aesthetics with exceptional functionality. Our pivot doors make a striking architectural statement, enhancing the flow between spaces with their sleek design and effortless operation. Each door is meticulously crafted using premium materials and tailored to match your home’s style and specific needs. Serving Vancouver, WA, and the surrounding areas, we take pride in delivering outstanding craftsmanship and personalized service. Transform your space with a custom pivot door from Willamette Carpentry.",
+      "image": "Web assets/Images/Services/pivot-doors/hero.webp",
+      "pos": "50% 100%",
+      "width": "md"
+    },
+    {
+      "type": "stickyCards",
+      "title": "Types of Pivot Doors",
+      "reverse": true,
+      "centerTitle": false,
+      "items": [
+        {
+          "title": "1. Single Pivot Doors",
+          "blocks": [
+            {
+              "type": "html",
+              "html": "<p>Single-pivot doors are the most common type. They are characterized by a single door panel that pivots on a central axis, allowing it to open smoothly and efficiently. Their simplicity and functionality make them suitable for a wide range of applications, including main entrances, room dividers, and closet doors, where they can enhance both aesthetic appeal and practicality. Additionally, single-pivot doors are often valued for their sleek, modern look and ease of use in both residential and commercial settings.</p>"
+            }
+          ]
+        },
+        {
+          "title": "2. Double Pivot Doors",
+          "blocks": [
+            {
+              "type": "html",
+              "html": "<p>Double pivot doors are designed with two panels that swing outward from a central point, allowing for a broad and impressive entrance. This functionality is particularly effective in spaces where a grand and open feel is needed, such as in high-end residential homes or expansive commercial buildings. The simultaneous movement of the panels enhances both the aesthetic appeal and the accessibility of the entryway.</p>"
+            }
+          ]
+        },
+        {
+          "title": "3. Hidden Pivot Doors",
+          "blocks": [
+            {
+              "type": "html",
+              "html": "<p>Hidden pivot doors are crafted to merge effortlessly with their surrounding walls, offering a sleek and minimalist aesthetic. Their unique pivot mechanism is cleverly hidden within the door frame, so when the door is closed, it creates the illusion of an uninterrupted wall surface. This design not only enhances the visual flow of a room but also maintains a modern and sophisticated look.</p>"
+            }
+          ]
+        }
+      ],
+      "after": []
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Benefits of Choosing Custom Pivot Doors",
+      "narrow": false,
+      "narrowTitle": true,
+      "anim": "fade-in-left",
+      "mediaFirst": false,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Services/pivot-doors/pivot-doors-01.jpg",
+          "alt": "Finish carpentry services in Battle Ground, WA",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Pivot doors in Vancouver, WA, offer a perfect blend of modern design, space efficiency, and exceptional durability. These custom doors make a striking architectural statement, enhancing the aesthetic appeal of homes and businesses with their sleek, minimalist style. Unlike traditional doors, pivot doors provide wider openings and seamless transitions, making them ideal for high-traffic areas or creating a sophisticated indoor-outdoor connection. Crafted with premium materials and expert craftsmanship, they ensure long-lasting performance, stability, and smooth operation. Willamette Carpentry specializes in custom pivot doors tailored to your exact specifications, combining style and functionality to elevate any space in Vancouver, WA.</p>"
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Our Installation Process",
+      "narrow": false,
+      "narrowTitle": true,
+      "anim": "fade-in-right",
+      "mediaFirst": false,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Services/pivot-doors/pivot-doors-02.webp",
+          "alt": "Pivot Doors Vancouver, WA",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>At Willamette Carpentry, our installation process is designed to ensure precision, efficiency, and customer satisfaction. We begin with a thorough consultation to understand your unique needs and preferences, tailoring our pivot door solutions to fit both residential and commercial spaces. Following this, we create a custom design that seamlessly integrates with your architectural vision, prioritizing both aesthetics and functionality to ensure the final product enhances your space.</p><p>Our skilled carpenters handle the installation with accuracy and expertise, ensuring a flawless finish. We incorporate high-quality European hardware to enhance the door’s functionality while complementing its elegant design. To finalize the process, we conduct a comprehensive quality check to guarantee the pivot door operates smoothly and meets your expectations. If any adjustments are needed, they are promptly addressed, ensuring the highest level of satisfaction.</p>"
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Why Choose Willamette Carpentry for Custom Pivot Doors?",
+      "narrow": false,
+      "narrowTitle": true,
+      "anim": "fade-in-left",
+      "mediaFirst": true,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Services/pivot-doors/pivot-doors-03.webp",
+          "alt": "Pivot Doors Vancouver, WA",
+          "pos": "0% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Willamette Carpentry combines craftsmanship, innovation, and attention to detail to deliver custom pivot doors that redefine style and functionality. With a focus on precision and premium materials, we create pivot doors that are as durable as they are elegant. Our personalized approach ensures every design reflects your unique vision while seamlessly enhancing your space. Backed by a reputation for excellence and a commitment to customer satisfaction, Willamette Carpentry is the trusted choice for modern custom pivot door installation in Vancouver, WA.</p>"
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "title": "Pivot Doors Portfolio",
+      "groups": [
+        8
+      ],
+      "images": [
+        {
+          "src": "Web assets/Images/Services/pivot-doors/Gallery/pivot-doors-01.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/pivot-doors/Gallery/pivot-doors-02.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/pivot-doors/Gallery/pivot-doors-03.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/pivot-doors/Gallery/pivot-doors-04.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/pivot-doors/Gallery/pivot-doors-05.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/pivot-doors/Gallery/pivot-doors-06.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/pivot-doors/Gallery/pivot-doors-07.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/pivot-doors/Gallery/pivot-doors-08.jpg"
+        }
+      ]
+    },
+    {
+      "type": "otherServices"
+    },
+    {
+      "type": "cta",
+      "title": "<strong> Schedule Your Free Consultation </strong>",
+      "html": "<p>Are you ready to elevate your space with our bespoke pivot doors and premium European hardware? Reach out to us today to schedule your complimentary consultation. Our experienced team will collaborate with you to evaluate your unique needs, provide tailored recommendations, and present a transparent and honest quote. We’re excited to assist you in achieving both the ideal aesthetic and functionality for your home or business.</p>",
+      "button": {
+        "text": "CONTACT US TODAY",
+        "href": "contact.html"
+      },
+      "image": "Web assets/Images/Services/pivot-doors/cta.jpg",
+      "pos": "bottom center"
+    }
+  ]
+}

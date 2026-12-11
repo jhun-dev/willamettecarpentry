@@ -1,0 +1,60 @@
+/* PortfolioGrid — becomes the <style> of src/components/PortfolioGrid.astro
+   Live d479354: heading, taxonomy filter (pill buttons, 32px padding + 1px charcoal rule),
+   3-column loop grid (3px gaps) of ProjectCard (css/components/ProjectCard.css). */
+
+.portfolio {
+  padding-block: var(--space-section);
+}
+
+.portfolio__inner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-block);
+}
+
+.portfolio__filter {
+  display: flex;
+  gap: 0.625rem;
+  padding-block-end: var(--space-m);
+  border-bottom: 1px solid var(--color-charcoal);
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.portfolio__filter-item {
+  flex: none;
+  padding: 0.25rem 0.625rem;
+  border: 1px solid var(--color-fg);
+  border-radius: 62.5rem;
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  transition: all 0.3s ease-out;
+}
+
+.portfolio__filter-item:hover,
+.portfolio__filter-item[aria-current="page"] {
+  background-color: var(--color-fg);
+  color: var(--color-bg);
+}
+
+.portfolio__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 3px;
+}
+
+@media (max-width: 1024px) {
+  .portfolio__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  .portfolio__filter {
+    gap: var(--space-2xs);
+  }
+  .portfolio__grid {
+    grid-template-columns: 1fr;
+  }
+}

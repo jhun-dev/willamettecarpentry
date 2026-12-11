@@ -1,0 +1,210 @@
+{
+  "slug": "battleground-wa",
+  "liveSlug": "battleground-wa",
+  "file": "area-battleground-wa.html",
+  "astroHref": "/battleground-wa/",
+  "title": "Finish Carpentry Services in Battle Ground, WA",
+  "description": "Professional finish carpentry services in Battle Ground, WA. Custom woodwork, trim installation, and quality craftsmanship tailored to your needs.",
+  "sections": [
+    {
+      "type": "hero",
+      "tag": "h1",
+      "title": "Finish Carpentry Services<br> in Battleground, WA",
+      "text": "Finish carpentry services in Battle Ground, WA, can transform your home with custom trim, molding, built-ins, and more. Contact Willamette Carpentry today for expert craftsmanship!",
+      "image": "Web assets/Images/Areas/copy-of-getattachmentthumbnail-1-1-e1730687645953.jpg",
+      "pos": "50% 50%",
+      "width": "lg"
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Expert Finish Carpentry Services in Battle Ground, WA",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in",
+      "mediaFirst": true,
+      "layout": "pair",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/dsc01070.jpg",
+          "alt": "Finish carpentry services in Battle Ground",
+          "pos": "50% 50%",
+          "h": 600
+        },
+        {
+          "src": "Web assets/Images/Areas/dsc00538.webp",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Welcome to Willamette Carpentry, your trusted partner for top-notch finish carpentry services in Battleground, WA. Our team of skilled craftsmen is dedicated to enhancing the beauty and functionality of your home through meticulous attention to detail and superior craftsmanship. Whether you’re renovating an existing space or building your dream home, our finish carpentry services will add the perfect touch of elegance and sophistication.</p>"
+        }
+      ]
+    },
+    {
+      "type": "workCarousel",
+      "order": [
+        "modern-mediterranean-project",
+        "the-loftline-project",
+        "contemporary-craftsman-project",
+        "glenn-project",
+        "echo-project",
+        "hudson-project",
+        "luv-wood-cabin-project",
+        "hillside-remodel-project",
+        "the-summit-project",
+        "sunset-ridge-project"
+      ]
+    },
+    {
+      "type": "otherServices",
+      "title": "Services We Offered"
+    },
+    {
+      "type": "features",
+      "title": "Why Choose Willamette Carpentry?",
+      "cols": 4,
+      "items": [
+        {
+          "icon": "icon-carpenter.svg",
+          "title": "Experienced Craftsmanship",
+          "html": "With over 20 years of experience, our team ensures each project is completed with precision and exceptional attention to detail. At Willamette Carpentry, we take pride in delivering high-quality finishes that endure over time."
+        },
+        {
+          "icon": "icon-tools.svg",
+          "title": "Personalized Service",
+          "html": "We believe every home is unique. That’s why we work closely with you to bring your vision to life, offering personalized designs that align perfectly with your style and preferences. From start to finish, your satisfaction is our priority."
+        },
+        {
+          "icon": "icon-hand-care.svg",
+          "title": "Quality Materials",
+          "html": "We use only top-quality materials to create durable, stunning pieces. Whether it’s custom woodwork or intricate molding, our projects are built to last while maintaining exceptional beauty."
+        },
+        {
+          "icon": "icon-house-user.svg",
+          "title": "Competitive Pricing",
+          "html": "Quality craftsmanship doesn’t have to come at a premium. Willamette Carpentry provides competitive pricing without compromising on excellence, ensuring you get the best value for your investment."
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Our Process",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in-right",
+      "mediaFirst": false,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/dsc01848.jpg",
+          "alt": "Finish carpentry services in Battle Ground, WA",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "accordion",
+          "openFirst": true,
+          "items": [
+            {
+              "title": "Consultation",
+              "html": "<p>Every project starts with an in-depth consultation to listen to your ideas and understand your needs. We then carefully assess your space to ensure we grasp all relevant details. This process enables us to offer precise recommendations and customize our services to match your specific requirements perfectly.</p>"
+            },
+            {
+              "title": "Design and Planning",
+              "html": "<p>Once we understand your vision clearly, our team will craft comprehensive designs and plans tailored to your goals. We collaborate thoroughly with you to refine each detail, ensuring it perfectly aligns with your style preferences and functional requirements. This iterative process guarantees that the final outcome meets your expectations and fulfills your needs.</p>"
+            },
+            {
+              "title": "Craftsmanship",
+              "html": "<p>Our skilled carpenters bring the design to life with exceptional precision and care, meticulously crafting each cut and joint. Every piece is carefully constructed to ensure it fits flawlessly and enhances the overall aesthetic. We take immense pride in our craftsmanship, striving to achieve stunning results that exceed expectations.</p>"
+            },
+            {
+              "title": "Installation",
+              "html": "<p>The final step is installation, where we meticulously place each element with great care and precision. Our experienced team takes the time to ensure that everything is securely and beautifully installed. This meticulous process guarantees a flawless finish, meeting the highest standards of quality and craftsmanship.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Our Commitment to <br> Battleground, WA",
+      "narrow": true,
+      "narrowTitle": false,
+      "anim": "fade-in",
+      "mediaFirst": true,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/dsc01393.webp",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 500
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>At Willamette Carpentry, we are proud to serve the Battleground community, recognizing its unique character and charm. Our expert finish carpentry services are designed to preserve and enhance the aesthetic of homes in this area, blending seamlessly with their existing beauty. We are committed to exceeding your expectations by delivering high-quality <a href=\"https://dictionary.cambridge.org/us/dictionary/english/craftsmanship\">craftsmanship</a> and attention to detail. Our ultimate goal is to help you create a living space that is not only visually appealing but also highly functional.</p>"
+        }
+      ]
+    },
+    {
+      "type": "textBlock",
+      "title": "Get Started with Willamette Carpentry",
+      "dark": true,
+      "center": false,
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Transform your home with the expert touch of <a href=\"index.html\">Willamette Carpentry</a>. Our finish carpentry services in Battleground, WA, are designed to enhance the beauty and functionality of your living space. Whether you’re looking for custom trim and molding, built-in shelving, or intricate wainscoting, we have the skills and experience to deliver outstanding results.</p><p>Ready to transform your home with our expert finish carpentry services in Battleground, WA? Contact Willamette Carpentry today to schedule a consultation. Let us bring your vision to life with our dedication to excellence and passion for craftsmanship.</p>"
+        }
+      ]
+    },
+    {
+      "type": "textBlock",
+      "title": "Frequently Asked Questions",
+      "dark": false,
+      "center": true,
+      "blocks": [
+        {
+          "type": "accordion",
+          "openFirst": false,
+          "items": [
+            {
+              "title": "What is finish carpentry?",
+              "html": "<p>Finish carpentry involves the final touches that complete a home’s aesthetic and functional aspects. This includes installing trim, molding, built-in carpentry, wainscoting, and other detailed woodwork that enhance a space’s overall appearance.</p>"
+            },
+            {
+              "title": "Why should I choose Willamette Carpentry for my finish carpentry needs?",
+              "html": "<p>At Willamette Carpentry, we combine years of experience, skilled craftsmanship, and a dedication to customer satisfaction. Our team uses only high-quality materials and precise techniques to ensure your home receives the best possible finish.</p>"
+            },
+            {
+              "title": "How long does a typical finish carpentry project take?",
+              "html": "<p>The duration of a project depends on its scope and complexity. During our initial consultation, we will provide you with a detailed timeline so you know what to expect. We strive to complete all projects efficiently while maintaining our high standards of quality.</p>"
+            },
+            {
+              "title": "Can you help with design ideas for my finished carpentry project?",
+              "html": "<p>Absolutely! Our team is skilled in both craftsmanship and design. We can offer suggestions and work with you to create a plan that meets your needs and reflects your personal style.</p>"
+            },
+            {
+              "title": "Do you offer any warranties or guarantees on your work?",
+              "html": "<p>Yes, we stand by the quality of our work and offer warranties on our craftsmanship. If you encounter any issues, we are committed to making it suitable.</p>"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

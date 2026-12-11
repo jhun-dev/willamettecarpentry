@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Invisible Hinges for Interior Doors: Types, Pros &amp; Cons</title>
+  <meta name="description" content="Invisible hinges for interior doors: the 3 types, how they work, what your door and frame need, the pros and cons, and when to skip them.">
+  <link rel="icon" type="image/png" sizes="32x32" href="Web%20assets/Favicon/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="Web%20assets/Favicon/favicon-192.png">
+  <link rel="apple-touch-icon" href="Web%20assets/Favicon/apple-touch-icon.png">
+  <!-- Lato + Roboto are the site's Google fonts. Times Now is self-hosted (css/global.css @font-face). -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400&family=Roboto:wght@400&display=swap">
+  <!-- Layout: src/layouts/BaseLayout.astro imports global.css; each component imports its own CSS -->
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/components/SiteHeader.css">
+  <link rel="stylesheet" href="css/components/PageHero.css">
+  <link rel="stylesheet" href="css/components/MediaText.css">
+  <link rel="stylesheet" href="css/components/Accordion.css">
+  <link rel="stylesheet" href="css/components/TextBlock.css">
+  <link rel="stylesheet" href="css/components/PostBody.css">
+  <link rel="stylesheet" href="css/components/PostCarousel.css">
+  <link rel="stylesheet" href="css/components/SiteFooter.css">
+  <link rel="stylesheet" href="css/components/MobileMenu.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <!-- ===== Component: SiteHeader (src/components/SiteHeader.astro) ===== -->
+  <!-- Header A: transparent over the hero -->
+  <header class="site-header site-header--a">
+    <div class="container site-header__inner">
+      <div class="site-header__top">
+        <a class="site-header__phone t-label" href="tel:971-500-0996">971-500-0996</a>
+        <a class="site-header__logo" href="index.html" aria-label="Willamette Carpentry home">
+          <img src="Web%20assets/Logos/willamette-logo-white.png" width="1024" height="326" alt="">
+        </a>
+        <a class="site-header__email t-label" href="mailto:office@willamettecarpentry.com">office@willamettecarpentry.com</a>
+      </div>
+      <div class="site-header__bar">
+        <button class="site-header__toggle" type="button" aria-controls="site-menu" aria-expanded="false" aria-label="Open menu" data-menu-open>
+          <img class="icon" src="Web%20assets/Icons/icon-menu.svg" width="448" height="512" alt="">
+        </button>
+        <nav class="nav" aria-label="Primary">
+          <ul class="nav__list">
+            <li class="nav__item"><a class="nav__link" href="index.html">Home</a></li>
+            <li class="nav__item"><a class="nav__link" href="about.html">About</a></li>
+            <li class="nav__item"><a class="nav__link" href="portfolio.html">Portfolio</a></li>
+            <li class="nav__item nav__item--has-sub">
+              <a class="nav__link" href="#" aria-haspopup="true">Services <img class="icon" src="Web%20assets/Icons/icon-caret-down.svg" width="320" height="512" alt=""></a>
+              <ul class="nav__sub">
+                  <li><a href="services-staircase.html">Staircase</a></li>
+                  <li><a href="services-crown.html">Crown</a></li>
+                  <li><a href="services-barn-doors.html">Barn Doors</a></li>
+                  <li><a href="services-door-install.html">Door Install</a></li>
+                  <li><a href="services-benches-built-ins.html">Benches &amp; Built-ins</a></li>
+                  <li><a href="services-closet-shelving.html">Closet Shelving</a></li>
+                  <li><a href="services-custom-woodwork.html">Custom Woodwork</a></li>
+                  <li><a href="services-wall-paneling.html">Wall Paneling</a></li>
+                  <li><a href="services-pivot-doors.html">Pivot Doors</a></li>
+                  <li><a href="services-mantels-fireplace.html">Mantels &amp; Fireplace</a></li>
+                  <li><a href="services-secret-doors.html">Secret Doors</a></li>
+                  <li><a href="services-beams-ceilings.html">Beams &amp; Ceilings</a></li>
+                  <li><a href="services-custom-sauna.html">Custom Sauna</a></li>
+              </ul>
+            </li>
+            <li class="nav__item"><a class="nav__link" href="testimonials.html">Testimonials</a></li>
+            <li class="nav__item"><a class="nav__link" href="careers.html">Careers</a></li>
+            <li class="nav__item"><a class="nav__link" href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <a class="site-header__bar-logo" href="index.html" aria-label="Willamette Carpentry home">
+          <img src="Web%20assets/Logos/willamette-logo-white.png" width="1024" height="326" alt="">
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Header B: scrolled-state copy, fixed behind the hero (visual duplicate; follows the section theme) -->
+  <header class="site-header site-header--b" aria-hidden="true">
+    <div class="container site-header__inner">
+      <div class="site-header__bar">
+        <button class="site-header__toggle" type="button" tabindex="-1" aria-controls="site-menu" aria-expanded="false" aria-label="Open menu" data-menu-open>
+          <img class="icon" src="Web%20assets/Icons/icon-menu.svg" width="448" height="512" alt="">
+        </button>
+        <nav class="nav">
+          <ul class="nav__list">
+            <li class="nav__item"><a class="nav__link" href="index.html" tabindex="-1">Home</a></li>
+            <li class="nav__item"><a class="nav__link" href="about.html" tabindex="-1">About</a></li>
+            <li class="nav__item"><a class="nav__link" href="portfolio.html" tabindex="-1">Portfolio</a></li>
+            <li class="nav__item nav__item--has-sub">
+              <a class="nav__link" href="#" tabindex="-1">Services <img class="icon" src="Web%20assets/Icons/icon-caret-down.svg" width="320" height="512" alt=""></a>
+              <ul class="nav__sub">
+                  <li><a href="services-staircase.html" tabindex="-1">Staircase</a></li>
+                  <li><a href="services-crown.html" tabindex="-1">Crown</a></li>
+                  <li><a href="services-barn-doors.html" tabindex="-1">Barn Doors</a></li>
+                  <li><a href="services-door-install.html" tabindex="-1">Door Install</a></li>
+                  <li><a href="services-benches-built-ins.html" tabindex="-1">Benches &amp; Built-ins</a></li>
+                  <li><a href="services-closet-shelving.html" tabindex="-1">Closet Shelving</a></li>
+                  <li><a href="services-custom-woodwork.html" tabindex="-1">Custom Woodwork</a></li>
+                  <li><a href="services-wall-paneling.html" tabindex="-1">Wall Paneling</a></li>
+                  <li><a href="services-pivot-doors.html" tabindex="-1">Pivot Doors</a></li>
+                  <li><a href="services-mantels-fireplace.html" tabindex="-1">Mantels &amp; Fireplace</a></li>
+                  <li><a href="services-secret-doors.html" tabindex="-1">Secret Doors</a></li>
+                  <li><a href="services-beams-ceilings.html" tabindex="-1">Beams &amp; Ceilings</a></li>
+                  <li><a href="services-custom-sauna.html" tabindex="-1">Custom Sauna</a></li>
+              </ul>
+            </li>
+            <li class="nav__item"><a class="nav__link" href="testimonials.html" tabindex="-1">Testimonials</a></li>
+            <li class="nav__item"><a class="nav__link" href="careers.html" tabindex="-1">Careers</a></li>
+            <li class="nav__item"><a class="nav__link" href="contact.html" tabindex="-1">Contact</a></li>
+          </ul>
+        </nav>
+        <a class="site-header__bar-logo" href="index.html" tabindex="-1">
+          <img src="Web%20assets/Logos/willamette-logo-white.png" width="1024" height="326" alt="">
+        </a>
+      </div>
+    </div>
+  </header>
+  <!-- ===== /Component: SiteHeader ===== -->
+
+  <main id="content">
+    <!-- ===== Component: PageHero (src/components/PageHero.astro) ===== -->
+    <section class="page-hero page-hero--post" aria-labelledby="page-title" data-theme="dark">
+      <img class="page-hero__bg" src="Web%20assets/Images/Blog/invisible-hinges-for-interior-doors/hero.jpg" width="1440" height="960" alt="">
+      <div class="page-hero__inner">
+        <div class="page-hero__content">
+          <time class="t-label page-hero__kicker">December 7, 2026</time>
+          <h1 class="t-display" id="page-title">Invisible Hinges for Interior Doors: Types, Pros &amp; Cons (and When to Skip Them)</h1>
+          <p class="t-body page-hero__text">Invisible hinges for interior doors: the 3 types, how they work, what your door and frame need, the pros and cons, and when to skip them.</p>
+        </div>
+      </div>
+    </section>
+    <!-- ===== /Component: PageHero ===== -->
+
+    <!-- ===== Component: PostBody (src/components/PostBody.astro) ===== -->
+    <div class="post-body">
+      <!-- ===== Component: MediaText (src/components/MediaText.astro) ===== -->
+      <section class="surface-light media-text media-text--post media-text--media-top" aria-labelledby="s1-title" data-theme="light" data-anim="fade-in">
+        <div class="container media-text__grid">
+          <div class="media-text__media media-text__media--pair">
+            <img class="media-text__img" src="Web%20assets/Images/Blog/invisible-hinges-for-interior-doors/invisible-hinges-for-interior-doors-01.jpg" width="1067" height="1600" alt="" loading="lazy">
+            <img class="media-text__img" src="Web%20assets/Images/Blog/invisible-hinges-for-interior-doors/invisible-hinges-for-interior-doors-02.jpg" width="1068" height="1600" alt="Door Installation Vancouver, WA" loading="lazy">
+          </div>
+          <div class="media-text__body">
+            <h2 class="t-h2" id="s1-title" data-anim="fade-in">Invisible Hinges for Interior Doors: Types, Pros &amp; Cons (and When to Skip Them)</h2>
+            <div class="prose t-body">
+              <p>Invisible hinges for interior doors hide inside the door edge and the frame, so no hinge shows when the door is closed. They come in three main types: barrel-style hinges like SOSS, 3-way adjustable concealed hinges, and pivot hinges. They’re a good choice for flush, modern doors and doors hidden in a wall. They’re usually a poor fit for a traditional door with standard casing, or a door with molding on its face.</p><p>Most pages that rank for this search are hinge stores. This guide is written from the carpenter’s side of the job. It covers how each type works, what your door and frame need, how to make the whole door disappear, and when a regular hinge is the better choice.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ===== /Component: MediaText ===== -->
+
+      <!-- ===== Component: MediaText (src/components/MediaText.astro) ===== -->
+      <section class="surface-light media-text media-text--post media-text--media-top" aria-labelledby="s2-title" data-theme="light" data-anim="fade-in">
+        <div class="container media-text__grid">
+          <div class="media-text__body">
+            <h2 class="t-h2" id="s2-title" data-anim="fade-in-left">Key Takeaways</h2>
+            <div class="prose t-body">
+              <ul><li><b>Three types:</b> barrel-style invisible hinges (the classic SOSS), 3-way adjustable concealed hinges (Sugatsune, Anselmi, Tectus) and pivot hinges for heavy doors or doors with molding.</li><li><b>Adjustability is the big split.</b> Finish carpenter Gary Katz notes that SOSS hinges “can’t be adjusted after installation”, while 3D hinges can be tuned up and down, side to side and in and out.</li><li><b>Check door thickness first.</b> The SOSS #218 needs a 1-3/4 in. door, the Sugatsune HES3D-E190 needs at least 1-1/2 in., and models like the Tectus TE 240 3D are made for 1-3/8 in. doors.</li><li><b>Precision is the job.</b> Builder Matt Risinger says hidden doors need a carpenter with “the patience and precision” to hold 1/8-inch reveals (gaps) around the door.</li><li><b>The hinge is only half the look.</b> A door that disappears also needs a flush jamb, even gaps and a wall finish that runs right up to it.</li><li><b>Skip them</b> on beveled doors, doors with applied molding, very heavy bookcase doors (use a pivot) and older homes where you want to keep traditional casing.</li></ul>
+            </div>
+          </div>
+          <div class="media-text__media">
+            <img class="media-text__img" src="Web%20assets/Images/Blog/invisible-hinges-for-interior-doors/invisible-hinges-for-interior-doors-03.webp" width="4240" height="2832" alt="" loading="lazy">
+          </div>
+        </div>
+      </section>
+      <!-- ===== /Component: MediaText ===== -->
+
+      <!-- ===== Component: MediaText (src/components/MediaText.astro) ===== -->
+      <section class="surface-light media-text media-text--post media-text--media-top" aria-labelledby="s3-title" data-theme="light" data-anim="fade-in">
+        <div class="container media-text__grid">
+          <div class="media-text__media">
+            <img class="media-text__img" src="Web%20assets/Images/Blog/invisible-hinges-for-interior-doors/invisible-hinges-for-interior-doors-04.jpg" width="1067" height="1600" alt="" loading="lazy" style="--img-pos: 50% 0%">
+          </div>
+          <div class="media-text__body">
+            <h2 class="t-h2" id="s3-title" data-anim="fade-in-left">What Are Invisible Hinges, and How Do They Work?</h2>
+            <div class="prose t-body">
+              <p>Invisible hinges are hinges that mortise (cut) into the edge of the door and the side of the jamb, so the whole mechanism sits inside the wood. When the door closes, the hinge folds into those two pockets and nothing shows. When it opens, linked arms swing out of the pockets and carry the door.</p><p>Many models open a full 180 degrees, including the SOSS #218 (<a href="https://www.fergusonhome.com/soss-218/s119143">Ferguson Home</a>) and the Anselmi AN 170 3D (<a href="https://realcraft.com/products/anselmi-concealed-interior-door-hinge">RealCraft</a>).</p><p>People use several names for the same idea: invisible hinges, concealed hinges, hidden hinges and flush door hinges. Be careful with “European” or “cup” hinges. That term usually means cabinet hinges, which are a different product. Sugatsune, for example, makes its HES3D concealed hinge in five sizes, from the 190 mm door size down to a 70 mm size made for 3/4 in. cabinet doors (<a href="https://www.sugatsune.com/blog/flush-door-solutions-with-sugatsunes-hes3d-e190-concealed-hinge/">Sugatsune</a>, May 2019). For cabinet hardware, see our guide to<a href="https://willamettecarpentry.com/how-to-install-soft-close-hinges-on-cabinet-doors-easy-diy-guide/"> soft-close cabinet hinges</a>.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ===== /Component: MediaText ===== -->
+
+      <!-- ===== Component: MediaText (src/components/MediaText.astro) ===== -->
+      <section class="surface-light media-text media-text--post media-text--media-top" aria-labelledby="s4-title" data-theme="light" data-anim="fade-in">
+        <div class="container media-text__grid">
+          <div class="media-text__body">
+            <h2 class="t-h2" id="s4-title" data-anim="fade-in-left">The 3 Types of Invisible Door Hinges</h2>
+            <div class="prose t-body">
+              <p>There are three main kinds of hidden hinges for interior doors: barrel-style invisible hinges, 3-way adjustable concealed hinges and pivot hinges. They differ in how deep you cut, whether you can adjust them later, and how much weight they carry.</p><table><tbody><tr><td><p><b>Type</b></p></td><td><p><b>Examples</b></p></td><td><p><b>Adjust after install?</b></p></td><td><p><b>Best for</b></p></td><td><p><b>Watch out for</b></p></td></tr><tr><td><p>Barrel-style invisible hinge</p></td><td><p><a href="https://www.soss.com/en/index.html">SOSS</a> #212, #216, #218, #220</p></td><td><p>No</p></td><td><p>Light to heavy doors where the install can be very precise</p></td><td><p>Very deep mortises; binds if not cut exactly</p></td></tr><tr><td><p>3-way adjustable concealed hinge</p></td><td><p>Sugatsune HES3D, Anselmi AN 170 3D,<a href="https://us.simonswerk.com/en/product-brands/tectus"> Simonswerk Tectus</a></p></td><td><p>Yes (up/down, side to side, in/out)</p></td><td><p>Flush interior doors, doors in paneled walls</p></td><td><p>Weight rating and door thickness</p></td></tr><tr><td><p>Pivot hinge</p></td><td><p>Rixson pivots,<a href="https://www.fritsjurgens.com/"> FritsJurgens</a> pivot systems</p></td><td><p>Depends on model</p></td><td><p>Heavy or wide doors; doors with molding on the face</p></td><td><p>More layout work at the top and bottom of the door</p></td></tr></tbody></table>
+            </div>
+            <!-- ===== Component: Accordion (src/components/Accordion.astro) ===== -->
+            <div class="accordion">
+              <details class="accordion__item" name="s4-acc1" open>
+                <summary class="accordion__title">
+                  <span>Barrel-style invisible hinges (SOSS)</span>
+                  <img class="icon accordion__icon accordion__icon--plus" src="Web%20assets/Icons/icon-plus.svg" width="448" height="512" alt="">
+                  <img class="icon accordion__icon accordion__icon--minus" src="Web%20assets/Icons/icon-minus.svg" width="448" height="512" alt="">
+                </summary>
+                <div class="accordion__content t-body">
+                  <p>SOSS is “probably the best-known hidden hinges on the market,” according to Gary Katz, a finish carpenter in Reseda, California, writing in the<a href="https://www.jlconline.com/how-to/interiors/hidden-hinge-options_o/"> Journal of Light Construction</a> (Dec 2007, updated Dec 2020). He also lists their weak spots. Their small backset leaves little frame clearance, which causes trouble if you add molding or a mirror to the door. They bind if the hinge edge of the door is beveled or if the mortises aren’t cut to the exact same depth. And they need very deep mortises, so you risk hitting nails while you cut.</p><p>An installer on the<a href="https://www.finehomebuilding.com/forum/soss-hinges"> Fine Homebuilding forum</a> who had installed “alot of soss hinges” over four years gave the same advice: “be very precise in the installation,” for the door, the jamb and the mortise itself (Dec 2001).</p>
+                </div>
+              </details>
+              <details class="accordion__item" name="s4-acc1">
+                <summary class="accordion__title">
+                  <span>3-way adjustable concealed hinges</span>
+                  <img class="icon accordion__icon accordion__icon--plus" src="Web%20assets/Icons/icon-plus.svg" width="448" height="512" alt="">
+                  <img class="icon accordion__icon accordion__icon--minus" src="Web%20assets/Icons/icon-minus.svg" width="448" height="512" alt="">
+                </summary>
+                <div class="accordion__content t-body">
+                  <p>Because of those SOSS problems, Katz writes, “many carpenters prefer to use Sugatsune hinges.” They have a larger backset and shallower mortises, and they can be adjusted after the door is hung.</p><p>Builder Matt Risinger used the same hinge on a hidden pantry he built with architect Nick Deaver. “Standard hinges won’t work. You need a hidden hinge,” he wrote in<a href="https://www.jlconline.com/how-to/interiors/hidden-pantry-doors-3-tips-to-conceal-a-door_o/"> JLC</a> (Nov 2014). The Sugatsune HES-3D 190’s three-way adjustment, he said, is “critical to ensuring you’ve got a very fine line between the door and jamb.”</p><p>Ratings vary a lot within this group. The Sugatsune HES3D-E190 is rated for a 220 lb door on two hinges or 275 lb on three (<a href="https://www.sugatsune.com/content/site-assets/501_PDF/HES3D-E190.pdf">Sugatsune spec sheet</a>). The Anselmi AN 170 3D is rated for 132 lb.</p>
+                </div>
+              </details>
+              <details class="accordion__item" name="s4-acc1">
+                <summary class="accordion__title">
+                  <span>Pivot hinges</span>
+                  <img class="icon accordion__icon accordion__icon--plus" src="Web%20assets/Icons/icon-plus.svg" width="448" height="512" alt="">
+                  <img class="icon accordion__icon accordion__icon--minus" src="Web%20assets/Icons/icon-minus.svg" width="448" height="512" alt="">
+                </summary>
+                <div class="accordion__content t-body">
+                  <p>When a door has baseboard, wainscoting or other molding applied to its face, Katz prefers pivot hinges. A pivot works from the top and bottom of the door, not the edge, so with “the proper layout” it allows almost any thickness of molding. The gaps can be very tight, so “the door becomes virtually invisible.”</p><p>A contractor who signed his posts Ed Williams gave the rule of thumb on a 2000<a href="https://www.finehomebuilding.com/forum/concealed-interior-doors"> Fine Homebuilding forum thread</a> about a concealed door in a wainscoted wall. SOSS hinges wouldn’t work there, he wrote, because of “the projected layering of the attached woodwork.” The pivot point has to sit farther from the door edge than the woodwork is thick: with about 2 in. of wood, put the pivot about 3 in. in.</p><p>This Old House’s Tom Silva took the same route on a basement door disguised as a paneled accent wall. He trimmed a slab door with poplar boards and hung it on butler-door hardware, which swings on a pin socket and spring (<a href="https://www.thisoldhouse.com/doors/how-to-build-a-hidden-door">This Old House</a>, updated May 2026). Heavy-duty pivots also carry the most weight: a FritsJurgens System One set is rated for 1,100 lb (<a href="https://www.hardwaresource.com/collections/invisible-door-hinges">HardwareSource</a>). That’s the class of hardware used on large pivot doors.</p>
+                </div>
+              </details>
+            </div>
+            <!-- ===== /Component: Accordion ===== -->
+          </div>
+          <div class="media-text__media">
+            <img class="media-text__img" src="Web%20assets/Images/Blog/invisible-hinges-for-interior-doors/invisible-hinges-for-interior-doors-05.jpg" width="1600" height="1068" alt="" loading="lazy">
+          </div>
+        </div>
+      </section>
+      <!-- ===== /Component: MediaText ===== -->
+
+      <!-- ===== Component: MediaText (src/components/MediaText.astro) ===== -->
+      <section class="surface-light media-text media-text--post media-text--media-top" aria-labelledby="s5-title" data-theme="light" data-anim="fade-in">
+        <div class="container media-text__grid">
+          <div class="media-text__media">
+            <img class="media-text__img" src="Web%20assets/Images/Blog/invisible-hinges-for-interior-doors/invisible-hinges-for-interior-doors-06.jpg" width="1064" height="1600" alt="" loading="lazy">
+          </div>
+          <div class="media-text__body">
+            <h2 class="t-h2" id="s5-title" data-anim="fade-in-left">How to Compare Invisible Hinges: The Specs That Matter</h2>
+            <div class="prose t-body">
+              <p>Compare invisible hinges by five specs: door weight, door thickness, adjustment, opening angle and fire rating. Hinge Outlet’s<a href="https://www.hingeoutlet.com/collections/concealed-door-hinges"> buying guide</a> covers most of the same ground: door weight and size, adjustment, opening angle, door and frame material, and installation.</p><table><tbody><tr><td><p><b>Hinge</b></p></td><td><p><b>Weight rating</b></p></td><td><p><b>Door thickness</b></p></td><td><p><b>Adjustable after install</b></p></td><td><p><b>Opening angle</b></p></td><td><p><b>Fire rating</b></p></td></tr><tr><td><p>SOSS #218</p></td><td><p>Per SOSS sizing chart (4 hinges for a 30 in., 200 lb door)</p></td><td><p>1-3/4 in. minimum</p></td><td><p>No</p></td><td><p>180°</p></td><td><p>UL-rated version (#218FR)</p></td></tr><tr><td><p>Sugatsune HES3D-E190</p></td><td><p>220 lb on 2 hinges; 275 lb on 3</p></td><td><p>1-1/2 in. minimum</p></td><td><p>Yes, 3 ways</p></td><td><p>Not listed on the spec sheet</p></td><td><p>UL rated, up to 3 hours</p></td></tr><tr><td><p>Anselmi AN 170 3D</p></td><td><p>132 lb (2 hinges, 36 × 83 in. door)</p></td><td><p>Residential, unrebated doors</p></td><td><p>Yes, 3 ways</p></td><td><p>180°</p></td><td><p>Not listed</p></td></tr><tr><td><p>Tectus TE 240 3D</p></td><td><p>See maker’s data</p></td><td><p>Made for 1-3/8 in. doors</p></td><td><p>Yes, 3 ways</p></td><td><p>See maker’s data</p></td><td><p>See maker’s data</p></td></tr></tbody></table><p>Sources:<a href="https://cdn.shopify.com/s/files/1/0562/3493/4478/files/SOSS_Product_Catalog.pdf"> SOSS catalog</a> (2006),<a href="https://www.sugatsune.com/content/site-assets/501_PDF/HES3D-E190.pdf"> Sugatsune</a>,<a href="https://realcraft.com/products/anselmi-concealed-interior-door-hinge"> RealCraft</a>,<a href="https://www.hardwaresource.com/collections/invisible-door-hinges"> HardwareSource</a> (read Dec 2026). Always check the current spec sheet for your exact model and finish.</p>
+            </div>
+            <!-- ===== Component: Accordion (src/components/Accordion.astro) ===== -->
+            <div class="accordion">
+              <details class="accordion__item" name="s5-acc1" open>
+                <summary class="accordion__title">
+                  <span>How many hinges?</span>
+                  <img class="icon accordion__icon accordion__icon--plus" src="Web%20assets/Icons/icon-plus.svg" width="448" height="512" alt="">
+                  <img class="icon accordion__icon accordion__icon--minus" src="Web%20assets/Icons/icon-minus.svg" width="448" height="512" alt="">
+                </summary>
+                <div class="accordion__content t-body">
+                  <p>SOSS’s rule is at least one hinge for every 30 inches of door height, so a 90-inch door needs three and a 91-inch door needs four. Heavy or wide doors may need more, per the maker’s chart. On a three-hinge door, SOSS places the “center” hinge halfway between the door’s center line and the top hinge, not in the middle of the door.</p>
+                </div>
+              </details>
+              <details class="accordion__item" name="s5-acc1">
+                <summary class="accordion__title">
+                  <span>Fire-rated doors.</span>
+                  <img class="icon accordion__icon accordion__icon--plus" src="Web%20assets/Icons/icon-plus.svg" width="448" height="512" alt="">
+                  <img class="icon accordion__icon accordion__icon--minus" src="Web%20assets/Icons/icon-minus.svg" width="448" height="512" alt="">
+                </summary>
+                <div class="accordion__content t-body">
+                  <p>SOSS’s catalog lists UL fire-rated versions from 20 minutes to three hours, and the Sugatsune HES3D-E190 is UL rated up to three hours. Not every concealed hinge is listed, so if your door must be fire-rated, choose a hinge listed for that door and check with your building department.</p>
+                </div>
+              </details>
+            </div>
+            <!-- ===== /Component: Accordion ===== -->
+          </div>
+        </div>
+      </section>
+      <!-- ===== /Component: MediaText ===== -->
+
+      <!-- ===== Component: MediaText (src/components/MediaText.astro) ===== -->
+      <section class="surface-light media-text media-text--post media-text--media-top" aria-labelledby="s6-title" data-theme="light" data-anim="fade-in">
+        <div class="container media-text__grid">
+          <div class="media-text__body">
+            <h2 class="t-h2" id="s6-title" data-anim="fade-in-left">Are Invisible Hinges Worth It? Pros and Cons</h2>
+            <div class="prose t-body">
+              <p>Invisible hinges are worth it when a clean, flush look is the point of the door, and the door and frame can be built for them. They’re not worth it when the door is meant to look traditional, or when the hinge would fight the trim.</p><table><tbody><tr><td><p><b>Pros</b></p></td><td><p><b>Cons</b></p></td></tr><tr><td><p>No hinge knuckles on show; clean, modern look</p></td><td><p>Deep, precise mortises; harder to install</p></td></tr><tr><td><p>180-degree swing on many models</p></td><td><p>SOSS-style hinges can’t be adjusted once cut (Katz)</p></td></tr><tr><td><p>3D models can be tuned after install</p></td><td><p>Need the right door thickness and weight rating</p></td></tr><tr><td><p>Let a door blend into a paneled or painted wall</p></td><td><p>Small backsets clash with molding on the door (Katz)</p></td></tr><tr><td><p>Fire-rated versions exist</p></td><td><p>More expensive hardware and more install time than standard hinges</p></td></tr></tbody></table>
+            </div>
+          </div>
+          <div class="media-text__media">
+            <img class="media-text__img" src="Web%20assets/Images/Blog/invisible-hinges-for-interior-doors/invisible-hinges-for-interior-doors-07.jpg" width="1064" height="1600" alt="" loading="lazy">
+          </div>
+        </div>
+      </section>
+      <!-- ===== /Component: MediaText ===== -->
+
+      <!-- ===== Component: MediaText (src/components/MediaText.astro) ===== -->
+      <section class="surface-light media-text media-text--post media-text--media-top" aria-labelledby="s7-title" data-theme="light" data-anim="fade-in">
+        <div class="container media-text__grid">
+          <div class="media-text__media">
+            <img class="media-text__img" src="Web%20assets/Images/Blog/invisible-hinges-for-interior-doors/invisible-hinges-for-interior-doors-08.jpg" width="1064" height="1600" alt="Expert Custom Finishing Carpentry" loading="lazy">
+          </div>
+          <div class="media-text__body">
+            <h2 class="t-h2" id="s7-title" data-anim="fade-in-left">What Your Door and Frame Need</h2>
+            <div class="prose t-body">
+              <p>An invisible hinge only works if the door and frame are made for it. Check these five things before you buy anything.</p><ol><li><b>Door thickness.</b> Each hinge has a minimum, from 1-3/8 in. (Tectus TE 240 3D) to 1-3/4 in. (SOSS #218). Measure your door before you order.</li><li><b>Door weight.</b> Match the hinge rating to what the door actually weighs, including any paneling, mirror or shelves you add to it. Willamette’s<a href="https://willamettecarpentry.com/hidden-charm-how-to-add-secret-doors-to-your-portland-home-design/"> secret door guide</a> makes the same point: factor in “the extra weight of books, finishes, or mirrors.”</li><li><b>A square edge.</b> Katz warns that SOSS hinges bind if the hinge edge of the door is beveled. Check your door’s edge before you order.</li><li><b>A solid jamb.</b> The hinge needs enough wood to screw into. One Fine Homebuilding forum pro advised a thicker jamb on the hinge side when using the large SOSS #218.</li><li><b>Room for the swing.</b> Check the opening angle and what the door will hit. Willamette’s<a href="https://willamettecarpentry.com/blending-function-and-fun-custom-carpentry-for-hidden-rooms-in-the-pacific-northwest/"> hidden-room guide</a> lists lights, baseboard heaters and furniture as common things in a swing path.</li></ol>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ===== /Component: MediaText ===== -->
+
+      <!-- ===== Component: MediaText (src/components/MediaText.astro) ===== -->
+      <section class="surface-light media-text media-text--post media-text--media-top" aria-labelledby="s8-title" data-theme="light" data-anim="fade-in">
+        <div class="container media-text__grid">
+          <div class="media-text__body">
+            <h2 class="t-h2" id="s8-title" data-anim="fade-in-left">How to Make the Whole Door Disappear</h2>
+            <div class="prose t-body">
+              <p>Hiding the hinge doesn’t hide the door. On a standard door, you still see the casing, the gap and the latch. For a door that reads as part of the wall, the jamb sits flush with the wall finish, the gaps stay small and even, and the wall paint or paneling runs right up to the door.</p><p><b>Keep the reveals tight and even.</b> Risinger’s target was 1/8-inch reveals around the door. Willamette’s hidden-room guide says the same thing about flush wall panel doors: they rely “on tight reveals (even gaps), so it demands careful carpentry and patient finishing.”</p><p><b>Expect a shadow line on a plain wall.</b> In the 2000 forum thread, Ed Williams admitted he had “not found a way yet to perfectly hide door revels in a blank white wall. Even with mitred revels, you still see a shadow line.” The door needs some gap to open. That’s why paneling, shiplap and slats hide a door better than flat drywall: the door’s edges can line up with joints that are already there.</p><p><b>Finish the jamb into the wall.</b> The 2001 forum installer described one method on a hidden storage door under a staircase. His crew rabbeted (cut a step into) the edge of the jamb to take the 5/8 in. drywall, glued the drywall into it, and left about 1/4 in. of jamb showing for the drywall finisher. Flush casings work on the same idea: Willamette’s<a href="https://willamettecarpentry.com/trim-carpentry-ideas-for-modern-homes/"> modern trim guide</a> describes them as sitting “perfectly in line with the wall surface.”</p><p>That’s the same goal as our<a href="services-secret-doors.html"> secret doors</a>, where wall panel doors are “crafted to mimic the existing walls,” and our hidden pivot doors, which create “the illusion of an uninterrupted wall surface.” A flush door with invisible hinges is often the simplest version of the same idea.</p>
+            </div>
+          </div>
+          <div class="media-text__media">
+            <img class="media-text__img" src="Web%20assets/Images/Blog/invisible-hinges-for-interior-doors/invisible-hinges-for-interior-doors-09.jpg" width="1064" height="1600" alt="" loading="lazy">
+          </div>
+        </div>
+      </section>
+      <!-- ===== /Component: MediaText ===== -->
+
+      <!-- ===== Component: MediaText (src/components/MediaText.astro) ===== -->
+      <section class="surface-light media-text media-text--post media-text--media-top" aria-labelledby="s9-title" data-theme="light" data-anim="fade-in">
+        <div class="container media-text__grid">
+          <div class="media-text__media">
+            <img class="media-text__img" src="Web%20assets/Images/Blog/invisible-hinges-for-interior-doors/invisible-hinges-for-interior-doors-10.jpg" width="1068" height="1600" alt="" loading="lazy">
+          </div>
+          <div class="media-text__body">
+            <h2 class="t-h2" id="s9-title" data-anim="fade-in-left">Invisible Hinges in Damp Northwest Homes</h2>
+            <div class="prose t-body">
+              <p>Wood moves with the seasons, and a hidden door has less room to hide it. Willamette’s hidden-room guide warns that in the Pacific Northwest, “wood movement and musty air can turn a tight-fitting secret door into a rubbing, sticky mess.” Jeff Clarke, a pro in the same 2000 forum thread, noted that “if the wood shrinks you’ll see the overlap” on a door trimmed to blend into a wainscoted wall.</p><p>That’s one more point for 3D hinges. Hinge Outlet notes that adjustable concealed hinges let you fine-tune “alignment, reveal, and sag” after installation. A SOSS-style hinge has no screws for that, so the fit has to be right from day one.</p><p>Plan for service too. The hidden-room guide asks a simple question about hardware: “if the latch fails, can you open it without tearing the trim apart?” The same goes for the hinges.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ===== /Component: MediaText ===== -->
+
+      <!-- ===== Component: MediaText (src/components/MediaText.astro) ===== -->
+      <section class="surface-light media-text media-text--post media-text--media-top" aria-labelledby="s10-title" data-theme="light" data-anim="fade-in">
+        <div class="container media-text__grid">
+          <div class="media-text__body">
+            <h2 class="t-h2" id="s10-title" data-anim="fade-in-left">When to Skip Invisible Hinges</h2>
+            <div class="prose t-body">
+              <p>Use regular hinges, or a pivot, when an invisible hinge would fight the door. These are the common cases.</p><ul><li><b>Doors with applied molding.</b> Katz prefers pivots here; the small backset on SOSS hinges leaves too little clearance for molding.</li><li><b>Wainscoted or base-trimmed walls.</b> In the 2000 thread, Jeff Clarke, whose crew often builds “jib doors” (doors flush with the wall), said you “can’t use Soss hinges” there; his crew used butt hinges, special-ordered without holes on one leaf, and beveled the baseboard on the hinge side.</li><li><b>Beveled hinge edges.</b> SOSS-style hinges bind on them unless the edge is squared.</li><li><b>Very heavy doors.</b> A loaded bookcase door can weigh 250 lb or more, as cabinetmaker Joel Wheeler noted in<a href="https://www.finehomebuilding.com/project-guides/windows-doors/the-secrets-behind-hidden-doors"> Fine Homebuilding</a>. That’s pivot territory.</li><li><b>Traditional casing you want to keep.</b> In an older home with wide, detailed door trim, the casing already frames the door, so hiding the hinge changes the look less.</li><li><b>Doors that don’t need to hide.</b> One option is to use invisible hinges only where they show: a hidden door, a feature wall or one modern room.</li></ul>
+            </div>
+          </div>
+          <div class="media-text__media">
+            <img class="media-text__img" src="Web%20assets/Images/Blog/invisible-hinges-for-interior-doors/invisible-hinges-for-interior-doors-11.jpg" width="1600" height="1069" alt="" loading="lazy">
+          </div>
+        </div>
+      </section>
+      <!-- ===== /Component: MediaText ===== -->
+
+      <!-- ===== Component: MediaText (src/components/MediaText.astro) ===== -->
+      <section class="surface-light media-text media-text--post media-text--media-top" aria-labelledby="s11-title" data-theme="light" data-anim="fade-in">
+        <div class="container media-text__grid">
+          <div class="media-text__media">
+            <img class="media-text__img" src="Web%20assets/Images/Blog/invisible-hinges-for-interior-doors/invisible-hinges-for-interior-doors-12.jpg" width="1200" height="1600" alt="" loading="lazy">
+          </div>
+          <div class="media-text__body">
+            <h2 class="t-h2" id="s11-title" data-anim="fade-in-left">Best Uses for Invisible Hinges</h2>
+            <div class="prose t-body">
+              <p>Invisible hinges do the most for a door whose job is to look quiet. These are the places they earn their keep.</p><ul><li><b>Flush, modern interior doors.</b> A plain slab door with no visible hinge reads as one clean surface. Flush doors are one of the<a href="services-door-install.html"> door types we install</a>.</li><li><b>Doors in paneled walls.</b> On a<a href="services-wall-paneling.html"> wall paneling</a> project, the door can be paneled to match. Willamette’s secret door guide notes that flush panel doors “disappear into shiplap, vertical slats, or painted wall paneling.”</li><li><b>Hidden pantries and closets.</b> Risinger’s hidden pantry is the textbook case: the owners keep the doors open while cooking and shut them after cleaning up. Willamette’s guide also points to hallways with long, blank walls for hidden linen closets and offices.</li><li><b>Hidden rooms.</b> A door that’s meant to disappear needs hidden hardware. Willamette’s hidden-room guide covers the planning side. One rule: a secret door generally can’t be the only or main required exit from a bedroom or living space.</li></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ===== /Component: MediaText ===== -->
+
+      <!-- ===== Component: MediaText (src/components/MediaText.astro) ===== -->
+      <section class="surface-light media-text media-text--post media-text--media-top" aria-labelledby="s12-title" data-theme="light" data-anim="fade-in">
+        <div class="container media-text__grid">
+          <div class="media-text__body">
+            <h2 class="t-h2" id="s12-title" data-anim="fade-in-left">How Invisible Hinges Are Installed (Overview)</h2>
+            <div class="prose t-body">
+              <p>Installing invisible hinges takes four main steps, and every one depends on accuracy. This is an overview, not a how-to. For standard hinges, see our<a href="https://willamettecarpentry.com/how-to-install-door-hinges-effortlessly/"> guide to installing door hinges</a>.</p><ol><li><b>Lay out</b> the hinge positions on the door and jamb so they match exactly, using the maker’s spacing.</li><li><b>Route the mortises</b> with a template from the hinge maker. Each pocket must be the same depth on the door and the frame.</li><li><b>Fit and hang</b> the door. The Sugatsune HES3D-E190 splits into a frame part and a door part and can be hung temporarily before the screws go in.</li><li><b>Adjust</b> the gaps. 3D hinges are tuned with screws; SOSS-style hinges must be right from the start.</li></ol><p>Risinger is blunt about who should do it: “This isn’t a rookie finish carpenter job.” Willamette’s Instagram says the same thing in its own words: “Every cut, join, and alignment is measured twice so the final fit feels effortless.”</p>
+            </div>
+          </div>
+          <div class="media-text__media">
+            <img class="media-text__img" src="Web%20assets/Images/Blog/invisible-hinges-for-interior-doors/invisible-hinges-for-interior-doors-13.jpg" width="1067" height="1600" alt="" loading="lazy">
+          </div>
+        </div>
+      </section>
+      <!-- ===== /Component: MediaText ===== -->
+
+      <!-- ===== Component: MediaText (src/components/MediaText.astro) ===== -->
+      <section class="surface-light media-text media-text--post media-text--media-top" aria-labelledby="s13-title" data-theme="light" data-anim="fade-in">
+        <div class="container media-text__grid">
+          <div class="media-text__media">
+            <img class="media-text__img" src="Web%20assets/Images/Blog/invisible-hinges-for-interior-doors/invisible-hinges-for-interior-doors-14.webp" width="1709" height="2560" alt="" loading="lazy">
+          </div>
+          <div class="media-text__body">
+            <h2 class="t-h2" id="s13-title" data-anim="fade-in-left">Planning a Flush or Hidden Door?</h2>
+            <div class="prose t-body">
+              <p>Invisible hinges are a small part that only looks right when the door, the jamb and the wall are planned together. That’s finish carpentry work. Willamette Carpentry designs, builds and installs custom doors,<a href="services-pivot-doors.html"> pivot doors</a>,<a href="services-secret-doors.html"> secret doors</a> and<a href="services-custom-woodwork.html"> custom woodwork</a> across the Portland Metro area and Clark County, WA. Willamette Carpentry Inc. is licensed in Oregon (CCB #206958) and Washington (WILLACI855CP), bonded and insured.</p><p>Builders notice the detail work. “They strive to get every detail right!” wrote Brian Kashas of Kashas Design Build on Willamette’s<a href="testimonials.html"> testimonials page</a>.</p><p>If you’re planning flush doors or a hidden door,<a href="contact.html"> request a free estimate</a>. You can read more<a href="about.html"> about our team</a> first.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ===== /Component: MediaText ===== -->
+
+      <!-- ===== Component: TextBlock (src/components/TextBlock.astro) ===== -->
+      <section class="text-block text-block--dark" aria-labelledby="s14-title" data-theme="light" data-anim="fade-in">
+        <div class="container text-block__inner">
+          <h2 class="t-h2" id="s14-title">Invisible Hinges for Interior Doors: FAQs</h2>
+          <!-- ===== Component: Accordion (src/components/Accordion.astro) ===== -->
+          <div class="accordion">
+            <details class="accordion__item" name="s14-acc1">
+              <summary class="accordion__title">
+                <span>What are the best hidden door hinges?</span>
+                <img class="icon accordion__icon accordion__icon--plus" src="Web%20assets/Icons/icon-plus.svg" width="448" height="512" alt="">
+                <img class="icon accordion__icon accordion__icon--minus" src="Web%20assets/Icons/icon-minus.svg" width="448" height="512" alt="">
+              </summary>
+              <div class="accordion__content t-body">
+                <p>It depends on the door. For flush interior doors, 3-way adjustable hinges like the Sugatsune HES3D are a common pick because they can be tuned after install. Pivots suit heavy doors or doors with molding.</p>
+              </div>
+            </details>
+            <details class="accordion__item" name="s14-acc1">
+              <summary class="accordion__title">
+                <span>How do invisible door hinges work?</span>
+                <img class="icon accordion__icon accordion__icon--plus" src="Web%20assets/Icons/icon-plus.svg" width="448" height="512" alt="">
+                <img class="icon accordion__icon accordion__icon--minus" src="Web%20assets/Icons/icon-minus.svg" width="448" height="512" alt="">
+              </summary>
+              <div class="accordion__content t-body">
+                <p>They sit in pockets cut into the door edge and the jamb. The hinge folds inside when the door closes, and linked arms swing out to carry it when it opens.</p>
+              </div>
+            </details>
+            <details class="accordion__item" name="s14-acc1">
+              <summary class="accordion__title">
+                <span>What are the three types of concealed door hinges?</span>
+                <img class="icon accordion__icon accordion__icon--plus" src="Web%20assets/Icons/icon-plus.svg" width="448" height="512" alt="">
+                <img class="icon accordion__icon accordion__icon--minus" src="Web%20assets/Icons/icon-minus.svg" width="448" height="512" alt="">
+              </summary>
+              <div class="accordion__content t-body">
+                <p>For interior doors: barrel-style invisible hinges (like SOSS), 3-way adjustable concealed hinges (like Sugatsune, Anselmi and Tectus) and pivot hinges.</p>
+              </div>
+            </details>
+            <details class="accordion__item" name="s14-acc1">
+              <summary class="accordion__title">
+                <span>What type of hinge is best for internal doors?</span>
+                <img class="icon accordion__icon accordion__icon--plus" src="Web%20assets/Icons/icon-plus.svg" width="448" height="512" alt="">
+                <img class="icon accordion__icon accordion__icon--minus" src="Web%20assets/Icons/icon-minus.svg" width="448" height="512" alt="">
+              </summary>
+              <div class="accordion__content t-body">
+                <p>For most interior doors, a standard butt hinge. Choose invisible hinges for flush doors or doors hidden in a wall, and a pivot for heavy doors.</p>
+              </div>
+            </details>
+            <details class="accordion__item" name="s14-acc1">
+              <summary class="accordion__title">
+                <span>Are concealed door hinges worth it?</span>
+                <img class="icon accordion__icon accordion__icon--plus" src="Web%20assets/Icons/icon-plus.svg" width="448" height="512" alt="">
+                <img class="icon accordion__icon accordion__icon--minus" src="Web%20assets/Icons/icon-minus.svg" width="448" height="512" alt="">
+              </summary>
+              <div class="accordion__content t-body">
+                <p>Yes, when a flush look is the point and the door and frame are built for them. On a traditional door with standard casing, they change little about the look.</p>
+              </div>
+            </details>
+            <details class="accordion__item" name="s14-acc1">
+              <summary class="accordion__title">
+                <span>Do interior doors need 3 hinges?</span>
+                <img class="icon accordion__icon accordion__icon--plus" src="Web%20assets/Icons/icon-plus.svg" width="448" height="512" alt="">
+                <img class="icon accordion__icon accordion__icon--minus" src="Web%20assets/Icons/icon-minus.svg" width="448" height="512" alt="">
+              </summary>
+              <div class="accordion__content t-body">
+                <p>Most do. SOSS’s rule is one hinge for every 30 inches of door height, so a standard 80-inch door needs three.</p>
+              </div>
+            </details>
+          </div>
+          <!-- ===== /Component: Accordion ===== -->
+        </div>
+      </section>
+      <!-- ===== /Component: TextBlock ===== -->
+    </div>
+    <!-- ===== /Component: PostBody ===== -->
+
+    <!-- ===== Component: PostCarousel (src/components/PostCarousel.astro) ===== -->
+    <section class="surface-light post-carousel" data-post-carousel aria-labelledby="other-title" data-theme="light">
+      <div class="container post-carousel__inner">
+        <div class="post-carousel__head">
+          <h2 class="t-h2" id="other-title">Other Blog</h2>
+          <a class="text-btn" href="blog.html">View Blog</a>
+        </div>
+        <!-- Live: Elementor loop carousel (Swiper, infinite, 3 / 2 / 1 per view, progress bar). Here: CSS scroll-snap
+             track + js/post-carousel.js for the arrows and progress bar (no infinite loop). -->
+        <div class="post-carousel__viewport">
+          <ul class="post-carousel__track" data-anim="fade-in-up">
+            <li class="post-carousel__slide">
+              <a class="post-card" href="https://willamettecarpentry.com/finish-carpentry-bid-checklist/">
+                <img class="post-card__img" src="Web%20assets/Images/Blog/cards/finish-carpentry-bid-checklist.jpg" width="800" height="1200" alt="" loading="lazy">
+                <h3 class="t-h4 post-card__title">Trim &amp; Finish Carpentry Bid Checklist: Hiring a Finish Carpentry Subcontractor, from Prequal to Punch List</h3>
+                <time class="t-body post-card__date">November 30, 2026</time>
+              </a>
+            </li>
+            <li class="post-carousel__slide">
+              <a class="post-card" href="https://willamettecarpentry.com/exterior-trim-rot-prevention/">
+                <img class="post-card__img" src="Web%20assets/Images/Blog/cards/exterior-trim-rot-prevention.webp" width="2560" height="1710" alt="" loading="lazy">
+                <h3 class="t-h4 post-card__title">Exterior Trim Rot Prevention: A PNW Maintenance Checklist for Portland-Area Homes</h3>
+                <time class="t-body post-card__date">November 27, 2026</time>
+              </a>
+            </li>
+            <li class="post-carousel__slide">
+              <a class="post-card" href="https://willamettecarpentry.com/pivot-door-cost/">
+                <img class="post-card__img" src="Web%20assets/Images/Blog/cards/pivot-door-cost.webp" width="1984" height="1702" alt="" loading="lazy">
+                <h3 class="t-h4 post-card__title">Pivot Door Cost in 2026: Door, Hardware &amp; Installation (Portland Guide)</h3>
+                <time class="t-body post-card__date">November 25, 2026</time>
+              </a>
+            </li>
+            <li class="post-carousel__slide">
+              <a class="post-card" href="blog-curved-stair-railing.html">
+                <img class="post-card__img" src="Web%20assets/Images/Blog/cards/curved-stair-railing.webp" width="1703" height="2560" alt="" loading="lazy">
+                <h3 class="t-h4 post-card__title">Curved Stair Railing: Wood vs. Metal vs. Glass, and How a Curved Handrail Is Built (Portland Guide)</h3>
+                <time class="t-body post-card__date">December 9, 2026</time>
+              </a>
+            </li>
+            <li class="post-carousel__slide">
+              <a class="post-card" href="blog-whole-house-trim-replacement-cost.html">
+                <img class="post-card__img" src="Web%20assets/Images/Blog/cards/whole-house-trim-replacement-cost.jpg" width="1200" height="801" alt="" loading="lazy">
+                <h3 class="t-h4 post-card__title">Whole-House Trim Replacement Cost (2026): Baseboard &amp; Casing, with a Portland Example</h3>
+                <time class="t-body post-card__date">December 4, 2026</time>
+              </a>
+            </li>
+            <li class="post-carousel__slide">
+              <a class="post-card" href="https://willamettecarpentry.com/staircase-remodel-cost/">
+                <img class="post-card__img" src="Web%20assets/Images/Blog/cards/staircase-remodel-cost.jpg" width="1200" height="801" alt="" loading="lazy">
+                <h3 class="t-h4 post-card__title">Staircase Remodel Cost in 2026: Treads, Balusters &amp; Railings (Portland Guide)</h3>
+                <time class="t-body post-card__date">December 2, 2026</time>
+              </a>
+            </li>
+          </ul>
+          <button class="post-carousel__arrow post-carousel__arrow--prev" type="button" aria-label="Previous posts" data-carousel-prev><img class="post-carousel__arrow-icon" src="Web%20assets/Icons/icon-chevron-left.svg" width="1000" height="1000" alt=""></button>
+          <button class="post-carousel__arrow post-carousel__arrow--next" type="button" aria-label="Next posts" data-carousel-next><img class="post-carousel__arrow-icon" src="Web%20assets/Icons/icon-chevron-right.svg" width="1000" height="1000" alt=""></button>
+        </div>
+        <div class="post-carousel__progress" aria-hidden="true"><span class="post-carousel__progress-fill"></span></div>
+      </div>
+    </section>
+    <!-- ===== /Component: PostCarousel ===== -->
+  </main>
+
+  <!-- ===== Component: SiteFooter (src/components/SiteFooter.astro) ===== -->
+  <footer class="site-footer" data-theme="light">
+    <div class="container site-footer__main">
+      <div class="site-footer__cta">
+        <h2 class="t-h2 site-footer__heading">INSPIRATION, DELIVERED.</h2>
+        <p class="t-label">Discover our products, places, services and spaces.</p>
+        <a class="site-footer__button t-label" href="contact.html">Schedule a free Estimate</a>
+      </div>
+
+      <div class="site-footer__grid">
+        <nav class="footer-col" aria-labelledby="footer-resources">
+          <h2 class="t-label" id="footer-resources">RESOURCES</h2>
+          <ul class="footer-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="blog.html">Community</a></li>
+            <li><a href="careers.html">Careers</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-labelledby="footer-legal">
+          <h2 class="t-label" id="footer-legal">Legal</h2>
+          <ul class="footer-list">
+            <li><a href="https://willamettecarpentry.com/">Terms</a></li>
+            <li><a href="https://willamettecarpentry.com/">Privacy Policy</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="careers.html">Careers</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-labelledby="footer-services">
+          <h2 class="t-label" id="footer-services">Services</h2>
+          <div class="footer-col__lists">
+            <ul class="footer-list">
+              <li><a href="services-window-baseboard-trim.html">Window &amp; Baseboard Trim</a></li>
+              <li><a href="services-crown.html">Crown molding</a></li>
+              <li><a href="services-door-install.html">Door Install</a></li>
+              <li><a href="services-closet-shelving.html">Closet Shelving</a></li>
+              <li><a href="services-wall-paneling.html">Wall Paneling</a></li>
+              <li><a href="services-mantels-fireplace.html">Mantels &amp; Fireplace</a></li>
+              <li><a href="services-beams-ceilings.html">Beams &amp; Ceilings</a></li>
+            </ul>
+            <ul class="footer-list">
+              <li><a href="services-staircase.html">Staircase</a></li>
+              <li><a href="services-barn-doors.html">Barn Doors</a></li>
+              <li><a href="services-benches-built-ins.html">Benches &amp; Built-Ins</a></li>
+              <li><a href="services-custom-woodwork.html">Custom Woodwork</a></li>
+              <li><a href="services-pivot-doors.html">Pivot Doors</a></li>
+              <li><a href="services-secret-doors.html">Secret Doors</a></li>
+              <li><a href="services-custom-sauna.html">Custom Sauna</a></li>
+            </ul>
+          </div>
+        </nav>
+        <nav class="footer-col" aria-labelledby="footer-areas">
+          <h2 class="t-label" id="footer-areas">Service Areas</h2>
+          <div class="footer-col__lists">
+            <ul class="footer-list">
+              <li><a href="area-felida-wa.html">Felida, WA</a></li>
+              <li><a href="area-salmon-creek-wa.html">Salmon Creek, WA</a></li>
+              <li><a href="area-ridgefield-wa.html">Ridgefield, WA</a></li>
+              <li><a href="area-la-center-wa.html">La Center, WA</a></li>
+              <li><a href="area-battleground-wa.html">Battleground, WA</a></li>
+              <li><a href="area-camas-wa.html">Camas, WA</a></li>
+              <li><a href="area-washougal-wa.html">Washougal, WA</a></li>
+            </ul>
+            <ul class="footer-list">
+              <li><a href="area-tigard-or.html">Tigard, OR</a></li>
+              <li><a href="area-beaverton-or.html">Beaverton, OR</a></li>
+              <li><a href="area-lake-oswego-or.html">Lake Oswego, OR</a></li>
+              <li><a href="area-west-linn-or.html">West Linn, OR</a></li>
+              <li><a href="area-happy-valley-or.html">Happy Valley, OR</a></li>
+              <li><a href="area-hillsboro-or.html">Hillsboro, OR</a></li>
+              <li><a href="area-clackamas-or.html">Clackamas, OR</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+
+      <div class="site-footer__social">
+        <a href="https://www.instagram.com/willamette_carpentry/?hl=en" aria-label="Instagram"><img class="icon" src="Web%20assets/Icons/icon-instagram.svg" width="448" height="512" alt=""></a>
+        <a href="https://www.linkedin.com/company/willamette-carpentry-inc/" aria-label="LinkedIn"><img class="icon" src="Web%20assets/Icons/icon-linkedin.svg" width="448" height="512" alt=""></a>
+      </div>
+    </div>
+
+    <div class="container site-footer__legal">
+      <p class="site-footer__copy">© 2024 WILLAMETTE CARPENTRY INC.</p>
+      <ul class="site-footer__licenses t-label">
+        <li>OR CCB License Number: 206958</li>
+        <li>WA License No: WILLACI855CP</li>
+      </ul>
+    </div>
+  </footer>
+  <!-- ===== /Component: SiteFooter ===== -->
+
+  <!-- ===== Component: MobileMenu (src/components/MobileMenu.astro) ===== -->
+  <!-- Menu overlay (tablet/mobile hamburger) -->
+  <div class="menu" id="site-menu" hidden>
+    <div class="menu__panel" role="dialog" aria-modal="true" aria-label="Menu">
+      <img class="menu__logo" src="Web%20assets/Logos/willamette-logo-white.png" width="1024" height="326" alt="Willamette Carpentry">
+      <button class="menu__close" type="button" aria-label="Close menu" data-menu-close></button>
+      <nav class="menu__nav" aria-label="Main">
+        <ul>
+          <li><a class="menu__link" href="index.html">Home</a></li>
+          <li><a class="menu__link" href="about.html">About</a></li>
+          <li><a class="menu__link" href="portfolio.html">Portfolio</a></li>
+          <li>
+            <button class="menu__sub-toggle" type="button" aria-expanded="false" aria-controls="menu-services" data-menu-sub>Services <img class="icon" src="Web%20assets/Icons/icon-caret-down.svg" width="320" height="512" alt=""></button>
+            <!-- Placeholder styling: the live expanded submenu could not be read -->
+            <ul class="menu__sub" id="menu-services" hidden>
+              <li><a href="services-staircase.html">Staircase</a></li>
+              <li><a href="services-crown.html">Crown</a></li>
+              <li><a href="services-barn-doors.html">Barn Doors</a></li>
+              <li><a href="services-door-install.html">Door Install</a></li>
+              <li><a href="services-benches-built-ins.html">Benches &amp; Built-ins</a></li>
+              <li><a href="services-closet-shelving.html">Closet Shelving</a></li>
+              <li><a href="services-custom-woodwork.html">Custom Woodwork</a></li>
+              <li><a href="services-wall-paneling.html">Wall Paneling</a></li>
+              <li><a href="services-pivot-doors.html">Pivot Doors</a></li>
+              <li><a href="services-mantels-fireplace.html">Mantels &amp; Fireplace</a></li>
+              <li><a href="services-secret-doors.html">Secret Doors</a></li>
+              <li><a href="services-beams-ceilings.html">Beams &amp; Ceilings</a></li>
+              <li><a href="services-custom-sauna.html">Custom Sauna</a></li>
+            </ul>
+          </li>
+          <li><a class="menu__link" href="testimonials.html">Testimonials</a></li>
+          <li><a class="menu__link" href="careers.html">Careers</a></li>
+          <li><a class="menu__link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <hr class="menu__rule">
+      <div class="menu__social">
+        <a href="https://www.instagram.com/willamette_carpentry/?hl=en" aria-label="Instagram"><img class="icon" src="Web%20assets/Icons/icon-instagram.svg" width="448" height="512" alt=""></a>
+        <a href="https://www.linkedin.com/company/willamette-carpentry-inc/" aria-label="LinkedIn"><img class="icon" src="Web%20assets/Icons/icon-linkedin.svg" width="448" height="512" alt=""></a>
+      </div>
+    </div>
+  </div>
+  <!-- ===== /Component: MobileMenu ===== -->
+
+  <!-- Scripts: component <script> blocks in Astro (menu.js → MobileMenu, theme.js + reveal.js → BaseLayout) -->
+  <script src="js/post-carousel.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/reveal.js"></script>
+</body>
+</html>

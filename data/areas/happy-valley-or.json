@@ -1,0 +1,266 @@
+{
+  "slug": "happy-valley-or",
+  "liveSlug": "happy-valley-or",
+  "file": "area-happy-valley-or.html",
+  "astroHref": "/happy-valley-or/",
+  "title": "Finish Carpentry Services in Happy Valley, OR",
+  "description": "Professional finish carpentry services in Happy Valley, OR. Custom woodwork, trim installation, and quality craftsmanship tailored yo your needs.",
+  "sections": [
+    {
+      "type": "hero",
+      "tag": "h2",
+      "title": "Finish Carpentry Services<br>in Happy Valley, OR",
+      "text": "Finish Carpentry Services in Happy Valley, OR. Expert craftsmanship and custom designs to enhance your home. Willamette Carpentry delivers quality you can trust.",
+      "image": "Web assets/Images/Areas/413415747-1132946384534779-4797506606314627734-n.jpg",
+      "pos": "50% 0%",
+      "width": "lg"
+    },
+    {
+      "type": "mediaText",
+      "tag": "h1",
+      "title": "Expert Finish Carpentry Services in Happy Valley, OR",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in",
+      "mediaFirst": true,
+      "layout": "pair",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/yes-7.jpg",
+          "alt": "Finish Carpentry Services in Happy Valley",
+          "pos": "50% 50%",
+          "h": 600
+        },
+        {
+          "src": "Web assets/Images/Areas/img-0454-1.jpg",
+          "alt": "Finish Carpentry Services in Happy Valley",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Welcome to <a href=\"index.html\">Willamette Carpentry</a>, your trusted provider of premium finish carpentry services in Happy Valley, Oregon. At Willamette Carpentry, we believe in transforming spaces with precision craftsmanship and an eye for detail, ensuring every project reflects the highest standards of quality. Whether you’re renovating your home or finishing a new construction project, our team of skilled carpenters is here to bring your vision to life, blending functionality with aesthetic appeal. From intricate woodwork to seamless installations, we are committed to delivering results that exceed your expectations and elevate your space.</p>"
+        }
+      ]
+    },
+    {
+      "type": "workCarousel",
+      "order": [
+        "modern-mediterranean-project",
+        "the-loftline-project",
+        "contemporary-craftsman-project",
+        "glenn-project",
+        "echo-project",
+        "hudson-project",
+        "luv-wood-cabin-project",
+        "hillside-remodel-project",
+        "the-summit-project",
+        "sunset-ridge-project"
+      ]
+    },
+    {
+      "type": "otherServices",
+      "title": "Services We Offered"
+    },
+    {
+      "type": "features",
+      "title": "Why Choose Us?",
+      "cols": 4,
+      "items": [
+        {
+          "icon": "icon-carpenter.svg",
+          "title": "Local Expertise",
+          "html": "Based in Happy Valley, we have a deep understanding of local building codes and aesthetic preferences. Our local expertise ensures that every project is executed with precision and meets all regional requirements."
+        },
+        {
+          "icon": "icon-tools.svg",
+          "title": "High-Quality Materials",
+          "html": "We use only the finest materials to ensure durability and beauty in all our carpentry projects. From sustainable hardwoods to high-grade fixtures, every element is chosen for its quality and longevity."
+        },
+        {
+          "icon": "icon-hand-care.svg",
+          "title": "Customization",
+          "html": "Every home is unique, and so is every project we undertake. We work closely with you to understand your needs and preferences, ensuring the final product is exactly as you envisioned."
+        },
+        {
+          "icon": "icon-house-user.svg",
+          "title": "Commitment to Excellence",
+          "html": "Our reputation is built on a foundation of trust and exceptional craftsmanship. We are committed to maintaining the highest standards of workmanship and customer service."
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Our Process",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in-right",
+      "mediaFirst": true,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/6a511f-f9f2e87de7694a7e8e3820d6c5d68ed0mv2.jpg",
+          "alt": "Wall Paneling Vancouver, WA",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>At Willamette Carpentry, we ensure that each project is managed with meticulous attention to detail from start to finish. Here’s how we work:</p>"
+        },
+        {
+          "type": "accordion",
+          "openFirst": true,
+          "items": [
+            {
+              "title": "Initial Consultation",
+              "html": "<p>Every successful project begins with a conversation. We listen to your needs, ideas, and preferences. This helps us understand your vision and how best we can bring it to life.</p>"
+            },
+            {
+              "title": "Design and Planning",
+              "html": "<p>Once we have your requirements, our team drafts a detailed plan. We incorporate your feedback throughout the design process, ensuring the final plans perfectly align with your expectations.</p>"
+            },
+            {
+              "title": "Material Selection",
+              "html": "<p>With designs in hand, we move on to selecting the highest-quality materials that fit your budget and style. We offer a range of options and advise you on the best choices for durability and aesthetics.</p>"
+            },
+            {
+              "title": "Craftsmanship",
+              "html": "<p>Our skilled carpenters execute the plan with precision. We take pride in our craftsmanship, paying close attention to every detail, ensuring seamless integration and a flawless finish.</p>"
+            },
+            {
+              "title": "Final Walkthrough",
+              "html": "<p>Upon completion, we conduct a thorough walkthrough with you to ensure every aspect of the project meets your standards. We only consider the job done once you are delighted.</p>"
+            },
+            {
+              "title": "Ongoing Support",
+              "html": "<p>Even after the project is completed, we remain available for any further needs or additional projects. Our relationship with clients often extends beyond a single project, as we aim to be your go-to carpentry experts.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "joinNext": true,
+      "tag": "h4",
+      "title": "Portfolio of Excellence",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in",
+      "mediaFirst": false,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/dsc00563.webp",
+          "alt": "Finish Carpentry Services in Hillsboro",
+          "pos": "50% 50%",
+          "h": 500
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Explore our extensive <a href=\"portfolio.html\">portfolio</a> to discover the wide range of projects we’ve completed in Happy Valley and the surrounding areas. Each project in our gallery reflects the meticulous craftsmanship and attention to detail that Willamette Carpentry is known for, ensuring that every piece, whether large or small, meets the highest standards. From beautifully crafted intricate trims to expansive custom-built installations, our work exemplifies our commitment to quality, durability, and aesthetic excellence, leaving a lasting impression on all who see it.</p>"
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "joinGap": 60,
+      "tag": "h3",
+      "title": "Commitment to Quality Craftsmanship",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in",
+      "mediaFirst": true,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/dsc00602.webp",
+          "alt": "Finish Carpentry Services in Hillsboro",
+          "pos": "50% 50%",
+          "h": 500
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>At Willamette Carpentry, we pride ourselves on delivering exceptional craftsmanship in every project. Our materials are carefully selected from trusted suppliers to ensure durability and beauty, while our meticulous attention to detail guarantees results that exceed expectations. By choosing us, you’re investing in a home that blends timeless style with superior <a href=\"https://www.merriam-webster.com/dictionary/functionality\">functionality</a>, tailored to suit your unique vision.</p>"
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "<h2><span>Commitment to Happy Valley, OR </h2></span>",
+      "narrow": false,
+      "narrowTitle": true,
+      "anim": "fade-in-left",
+      "mediaFirst": false,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/img-0399.jpg",
+          "alt": "Mantels & Fireplaces Vancouver, WA",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Willamette Carpentry is deeply rooted in Happy Valley. Our commitment to this community goes beyond providing exceptional carpentry services:</p>"
+        },
+        {
+          "type": "accordion",
+          "openFirst": false,
+          "items": [
+            {
+              "title": "Local Engagement",
+              "html": "<p>We actively participate in community events and support local initiatives. We need to give back to the place that supports our business.</p>"
+            },
+            {
+              "title": "Economic Contribution",
+              "html": "<p>By hiring local artisans and purchasing from local suppliers, we help stimulate Happy Valley’s economy, creating more opportunities within the community.</p>"
+            },
+            {
+              "title": "Customized Solutions for Local Clients",
+              "html": "<p>Understanding the specific styles and needs of Happy Valley residents allows us to provide personalized services that truly enhance their homes.</p>"
+            },
+            {
+              "title": "Building Lasting Relationships",
+              "html": "<p>We believe in building long-term relationships with our clients. Our commitment is not just to meet but also to exceed expectations, ensuring that all of our local clients are ambassadors of our craftsmanship.</p>"
+            }
+          ]
+        },
+        {
+          "type": "html",
+          "html": "<p>At Willamette Carpentry, we are more than just a carpentry service provider; we are an integral part of Happy Valley. We take pride in each project we undertake, ensuring it reflects our standards of excellence and our dedication to the community we serve.</p>"
+        }
+      ]
+    },
+    {
+      "type": "textBlock",
+      "title": "Get Started Today",
+      "dark": true,
+      "center": false,
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Ready to transform your home with exceptional finish carpentry? Contact us today to discuss your project. Our team is prepared to provide you with a detailed consultation, helping you make informed decisions about your carpentry needs. Whether you’re updating a single room or redesigning your entire home, Willamette Carpentry is here to ensure a seamless and satisfying renovation experience.</p><p>Visit our website at Willamette Carpentry or call us to schedule your consultation. Discover how our expert team in Happy Valley can elevate your home’s design with superior craftsmanship and a personal touch.</p>"
+        }
+      ]
+    }
+  ]
+}

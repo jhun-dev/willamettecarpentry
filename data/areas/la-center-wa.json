@@ -1,0 +1,255 @@
+{
+  "slug": "la-center-wa",
+  "liveSlug": "la-center-wa",
+  "file": "area-la-center-wa.html",
+  "astroHref": "/la-center-wa/",
+  "title": "Finish Carpentry Services in La Center, WA",
+  "description": "Professional finish carpentry services in La Center, WA. Custom woodwork, trim installation, and exceptional craftsmanship tailored yo your needs.",
+  "sections": [
+    {
+      "type": "hero",
+      "tag": "h2",
+      "title": "Finish Carpentry Services<br> in La Center, WA",
+      "text": "Finish carpentry services in La Center, WA, are expertly provided by Willamette Carpentry. From custom doors and trim to shelving and mantels, we enhance your home with precision and style.&nbsp;",
+      "image": "Web assets/Images/Areas/dsc00616-scaled.webp",
+      "pos": "50% 50%",
+      "width": "lg"
+    },
+    {
+      "type": "mediaText",
+      "tag": "h1",
+      "title": "Expert Finish Carpentry Services in La Center, WA",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in",
+      "mediaFirst": true,
+      "layout": "pair",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/dsc00645.webp",
+          "alt": "finish carpentry services in La Center",
+          "pos": "50% 50%",
+          "h": 600
+        },
+        {
+          "src": "Web assets/Images/Areas/dsc00686.webp",
+          "alt": "barn doors Vancouver",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Welcome to Willamette Carpentry, where craftsmanship meets elegance in every project we undertake. Serving La Center, WA, we specialize in providing top-notch finish carpentry services that transform your home into a masterpiece of design and functionality. Our team of skilled artisans is dedicated to delivering high-quality finishes that add value and beauty to your living spaces.</p>"
+        }
+      ]
+    },
+    {
+      "type": "workCarousel",
+      "order": [
+        "modern-mediterranean-project",
+        "the-loftline-project",
+        "contemporary-craftsman-project",
+        "glenn-project",
+        "echo-project",
+        "hudson-project",
+        "luv-wood-cabin-project",
+        "hillside-remodel-project",
+        "the-summit-project",
+        "sunset-ridge-project"
+      ]
+    },
+    {
+      "type": "otherServices",
+      "title": "Services We Offered"
+    },
+    {
+      "type": "features",
+      "title": "Why Choose Willamette Carpentry?",
+      "cols": 4,
+      "items": [
+        {
+          "icon": "icon-carpenter.svg",
+          "title": "Expert Craftsmanship",
+          "html": "Our team consists of highly skilled carpenters with years of experience in finishing carpentry. Their expertise and attention to detail ensure that every project is executed to perfection."
+        },
+        {
+          "icon": "icon-tools.svg",
+          "title": "High-Quality Materials",
+          "html": "We believe that great craftsmanship starts with great materials. That’s why we source only the highest quality wood and hardware to ensure durability and a beautiful finish."
+        },
+        {
+          "icon": "icon-hand-care.svg",
+          "title": "Customized Solutions",
+          "html": "No two homes are alike, and neither are our solutions. We tailor our services to match your specific needs and preferences, creating custom pieces that are unique to your space."
+        },
+        {
+          "icon": "icon-house-user.svg",
+          "title": "Attention to Detail",
+          "html": "We understand that the little things matter. From precise cuts and seamless joints to flawless finishes, we pay attention to every detail to ensure a perfect outcome."
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Our Process",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in-right",
+      "mediaFirst": false,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/dsc01942.jpg",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>At Willamette Carpentry, we believe in a transparent and collaborative approach to each project. Here’s what you can expect when you choose us for your finish carpentry needs:</p>"
+        },
+        {
+          "type": "accordion",
+          "openFirst": true,
+          "items": [
+            {
+              "title": "Consultation",
+              "html": "<p>We start with an in-depth consultation to gain a clear understanding of your vision, needs, and budget. Our team of experts will then offer tailored advice and strategic <a href=\"https://dictionary.cambridge.org/us/dictionary/english/recommendation\">recommendations</a> to align your project with your goals. This collaborative approach ensures that every detail meets your expectations and sets the stage for a successful outcome.</p>"
+            },
+            {
+              "title": "Design and Planning",
+              "html": "<p>Based on our consultation, we create comprehensive design plans and detailed sketches tailored to your needs. We collaborate closely with you throughout the process, refining the designs to ensure that every detail meets your expectations. Only when you are delighted with the final plans do we proceed with the implementation.</p>"
+            },
+            {
+              "title": "Custom Fabrication",
+              "html": "<p>Our skilled artisans employ top-tier materials and cutting-edge techniques to create custom pieces that adhere to our stringent standards. From unique doors to intricate trim and bespoke carpentry, every element is crafted with meticulous attention to detail. We prioritize precision in every cut and joint, ensuring exceptional quality in each project.</p>"
+            },
+            {
+              "title": "Installation",
+              "html": "<p>Our skilled team meticulously installs your custom carpentry with exceptional care and precision, guaranteeing a perfect fit and flawless finish. We take great care to respect your home environment, aiming to minimize any disruption during the installation process. Our commitment to excellence ensures that the final result will not only meet but exceed your expectations.</p>"
+            },
+            {
+              "title": "Final Inspection",
+              "html": "<p>Before we consider the job complete, we conduct a thorough final inspection to confirm that every detail aligns with both your expectations and our stringent standards. Any last-minute adjustments or corrections are promptly addressed to ensure the highest quality outcome. Our goal is to guarantee your complete satisfaction with the finished work.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Our Commitment to Quality",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in-right",
+      "mediaFirst": true,
+      "layout": "pair",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/382917092-812415937291506-7493876309963093589-n.jpg",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 600
+        },
+        {
+          "src": "Web assets/Images/Areas/425164228-367568129473283-1269603294583704756-n.jpg",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>At Willamette Carpentry, quality is at the heart of everything we do. From the selection of the finest materials to the meticulous craftsmanship that goes into each project, we are dedicated to exceeding your expectations. Here’s what sets us apart:</p>"
+        },
+        {
+          "type": "accordion",
+          "openFirst": false,
+          "items": [
+            {
+              "title": "Expert Craftsmanship",
+              "html": "<ul><li>Our team consists of highly skilled carpenters with years of experience in finishing carpentry. Their expertise and attention to detail ensure that every project is executed to perfection.</li></ul>"
+            },
+            {
+              "title": "High-Quality Materials",
+              "html": "<p>We believe that great craftsmanship starts with great materials. That’s why we source only the highest quality wood and hardware to ensure durability and a beautiful finish.</p>"
+            },
+            {
+              "title": "Customized Solutions",
+              "html": "<p>No two homes are alike, and neither are our solutions. We tailor our services to match your specific needs and preferences, creating custom pieces that are unique to your space.</p>"
+            },
+            {
+              "title": "Attention to Detail",
+              "html": "<p>We understand that the little things matter. From precise cuts and seamless joints to flawless finishes, we pay attention to every detail to ensure a perfect outcome.</p>"
+            },
+            {
+              "title": "Customer Satisfaction",
+              "html": "<p>Your satisfaction is our top priority. We work closely with you throughout the project, keeping you informed and involved and ensuring that the final result is exactly what you envisioned.</p>"
+            }
+          ]
+        }
+      ],
+      "wordStrip": {
+        "word": "OUR COMMITMENT",
+        "count": 5,
+        "top": 100
+      }
+    },
+    {
+      "type": "textBlock",
+      "title": "Contact Us Today",
+      "dark": true,
+      "center": false,
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Elevate your home with the expert touch of Willamette Carpentry. Whether you’re looking to enhance a single room or undertake a complete home transformation, our team is here to bring your vision to life.</p><p>Visit our <a href=\"index.html\">website</a> to learn more about our services, view our portfolio, and read additional testimonials from our satisfied clients. Schedule your consultation today and experience the difference of working with true craftsmen.</p><p>At Willamette Carpentry, we don’t just build; we create lasting beauty and value in every project. Let’s make your home in La Center, WA, a true reflection of your style and personality.</p>"
+        }
+      ]
+    },
+    {
+      "type": "textBlock",
+      "title": "FAQs About Our Finish Carpentry Services",
+      "dark": false,
+      "center": true,
+      "blocks": [
+        {
+          "type": "accordion",
+          "openFirst": false,
+          "items": [
+            {
+              "title": "What is finish carpentry?",
+              "html": "<p>Finish carpentry involves the final touches that complete the interior look of your home. This includes installing trim, molding, doors, custom carpentry, and other decorative elements. It’s about adding those beautiful, detailed features that enhance the overall aesthetic of your space.</p>"
+            },
+            {
+              "title": "Why should I choose Willamette Carpentry for my project?",
+              "html": "<p>Willamette Carpentry is renowned for its commitment to quality, attention to detail, and personalized service. Our team of experienced craftsmen takes pride in their work and ensures that each project is completed to the highest standards. We work closely with you to understand your vision and bring it to life with precision and care.</p>"
+            },
+            {
+              "title": "How long does a typical finish carpentry project take?",
+              "html": "<p>The duration of a finished carpentry project can vary depending on the scope and complexity of the work. During our initial consultation, we will provide you with a detailed timeline to give you a clear understanding of the project’s duration. We strive to complete all projects efficiently while maintaining our commitment to quality.</p>"
+            },
+            {
+              "title": "Can you work with my existing design plans?",
+              "html": "<p>Absolutely! Whether you have detailed design plans or just a rough idea of what you want, we can work with you to create the perfect finish carpentry solution. Our team is experienced in collaborating with homeowners, designers, and architects to ensure your vision is realized.</p>"
+            },
+            {
+              "title": "Do you offer custom carpentry services?",
+              "html": "<p>Yes, we specialize in custom carpentry. From unique built-ins to intricate trim work and one-of-a-kind wood pieces, we tailor our services to meet your specific needs and preferences. Custom projects are our specialty, and we love bringing unique ideas to life.</p>"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

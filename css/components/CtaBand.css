@@ -1,0 +1,60 @@
+/* CtaBand — becomes the <style> of src/components/CtaBand.astro
+   Testimonials › Get in Touch. Live 74a862d7: black band, 1440px row, 60px padding,
+   white button with arrow (14px 28px padding). */
+
+.cta-band {
+  padding-block: 3.75rem;
+  background-color: var(--color-black);
+  color: var(--color-white);
+}
+
+.cta-band__inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-block);
+  width: min(90rem, calc(100% - var(--container-gutter)));
+  margin-inline: auto;
+}
+
+.cta-band__content {
+  flex: 0 1 54.3125rem;  /* 869px */
+}
+
+.cta-band__text {
+  max-width: 50rem;      /* 800px */
+}
+
+.cta-band__action {
+  display: flex;
+  flex: 1 1 0;
+  justify-content: center;
+}
+
+.cta-band__button {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  padding: 0.875rem 1.75rem;
+  background: var(--color-white);
+  color: var(--color-black);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.cta-band__button .icon {
+  font-size: var(--fs-label);
+}
+
+@media (max-width: 1024px) {
+  .cta-band__inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .cta-band__content,
+  .cta-band__action {
+    flex: none;  /* the row flex-basis (869px) would otherwise become a height */
+  }
+  .cta-band__action {
+    justify-content: flex-start;
+  }
+}

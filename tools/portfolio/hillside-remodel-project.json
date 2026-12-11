@@ -1,0 +1,281 @@
+{
+ "title": "Hillside Remodel Project | Willamette Carpentry",
+ "desc": "Glenn Project showcases innovative designs and creative solutions. Explore a dynamic portfolio featuring unique projects, expert craftsmanship, and vision.",
+ "h": 4413,
+ "heading": "Hillside Remodel Project",
+ "tag": "H1",
+ "date": "February 12, 2025",
+ "cat": [],
+ "hero": {
+  "src": "https://willamettecarpentry.com/wp-content/uploads/2025/02/brandywine-featured-image.jpg",
+  "pos": "50% 100%"
+ },
+ "secH": [
+  1080,
+  1451,
+  932
+ ],
+ "galH": 1175,
+ "gallery": {
+  "settings": {
+   "columns": 3,
+   "gap": {
+    "unit": "px",
+    "size": 3,
+    "sizes": []
+   },
+   "gap_laptop": {
+    "unit": "px",
+    "size": 3,
+    "sizes": []
+   },
+   "gap_tablet": {
+    "unit": "px",
+    "size": 3,
+    "sizes": []
+   },
+   "gap_mobile": {
+    "unit": "px",
+    "size": 3,
+    "sizes": []
+   },
+   "lazyload": "yes",
+   "gallery_layout": "grid",
+   "columns_tablet": 2,
+   "columns_mobile": 1,
+   "link_to": "file",
+   "aspect_ratio": "3:2",
+   "overlay_background": "yes",
+   "content_hover_animation": "fade-in"
+  },
+  "items": [
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02151.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02151.jpg",
+    "w": 1920,
+    "h": 1282,
+    "alt": "",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02156.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02156.jpg",
+    "w": 1920,
+    "h": 1282,
+    "alt": "",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02160.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02160.jpg",
+    "w": 1920,
+    "h": 1282,
+    "alt": "",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02166.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02166.jpg",
+    "w": 1920,
+    "h": 1282,
+    "alt": "",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02168.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02168.jpg",
+    "w": 1920,
+    "h": 1282,
+    "alt": "",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02173.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02173.jpg",
+    "w": 1920,
+    "h": 1282,
+    "alt": "",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02185.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02185.jpg",
+    "w": 1920,
+    "h": 1282,
+    "alt": "",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02199.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02199.jpg",
+    "w": 1920,
+    "h": 1282,
+    "alt": "",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02201.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02201.jpg",
+    "w": 1920,
+    "h": 1282,
+    "alt": "",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02204.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02204.jpg",
+    "w": 1920,
+    "h": 1282,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02215.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02215.jpg",
+    "w": 1920,
+    "h": 1282,
+    "alt": "Integrating Electrical Work in Your Custom Cabinetry or Shelving Project",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02231.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02231.jpg",
+    "w": 1920,
+    "h": 1282,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02272.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02272.jpg",
+    "w": 1920,
+    "h": 1282,
+    "alt": "What Is Rough Carpentry?",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02280.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02280.jpg",
+    "w": 1920,
+    "h": 1282,
+    "alt": "How Much Does Custom Carpentry Cost?",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02287.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02287.jpg",
+    "w": 1920,
+    "h": 1282,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02295.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02295.jpg",
+    "w": 1920,
+    "h": 1282,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02296.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02296.jpg",
+    "w": 1920,
+    "h": 1282,
+    "alt": "How Much Does It Cost to Build or Replace a Staircase?",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02311.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02311.jpg",
+    "w": 1920,
+    "h": 1588,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02319.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02319.jpg",
+    "w": 1920,
+    "h": 1282,
+    "alt": "How Carpenters Help Complete Custom Work on Any Project",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02320.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02320.jpg",
+    "w": 1920,
+    "h": 1282,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02341.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02341.jpg",
+    "w": 1920,
+    "h": 1282,
+    "alt": "Standard Stair Dimensions & How To Calculate Sizes",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02361.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02361.jpg",
+    "w": 1920,
+    "h": 1282,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02368.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02368.jpg",
+    "w": 1920,
+    "h": 1282,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02371.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02371.jpg",
+    "w": 1920,
+    "h": 1282,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02377.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02377.jpg",
+    "w": 1920,
+    "h": 1282,
+    "alt": "",
+    "hidden": true
+   }
+  ],
+  "classes": "elementor-element elementor-element-e363338 wc-gallery elementor-widget elementor-widget-gallery",
+  "more": true
+ },
+ "related": {
+  "title": "Related Portfolio",
+  "text": "<div class=\"elementor-widget-container\"> <p><span style=\"font-weight: 400;\">Curious about the work we’ve done? Take a glimpse into our portfolio to see examples of our past projects. From elegant trim work to intricate cabinetry, our portfolio showcases the craftsmanship and attention to detail that sets Willamette Carpentry apart.</span></p> </div>",
+  "button": "VIEW PORTFOLIO",
+  "cards": [
+   {
+    "href": "https://willamettecarpentry.com/portfolio-page/modern-mediterranean-project/",
+    "img": "https://willamettecarpentry.com/wp-content/uploads/2025/04/kirkland-hero.jpg",
+    "pos": "50% 50%",
+    "text": [],
+    "html": 854
+   },
+   {
+    "href": "https://willamettecarpentry.com/portfolio-page/the-loftline-project/",
+    "img": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC05236.jpg",
+    "pos": "50% 50%",
+    "text": [],
+    "html": 838
+   }
+  ]
+ },
+ "postContentExtra": [
+  "gallery.default",
+  "button.default"
+ ]
+}

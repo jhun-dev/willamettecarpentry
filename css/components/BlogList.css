@@ -1,0 +1,80 @@
+/* BlogList — becomes the <style> of src/components/BlogList.astro (blog index)
+   Live page 921, section 709b35f: 100px padding, 1449px column, heading | text (724.5px each),
+   search form 50px below, then the post list (30px between cards). */
+
+.blog-list {
+  padding-block: var(--space-section);
+}
+
+.blog-list__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 3.125rem;                 /* 50px head → search → list */
+}
+
+.blog-list__head {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+}
+
+.blog-list__head .prose {
+  max-width: none;
+}
+
+.blog-list__items {
+  display: flex;
+  flex-direction: column;
+  gap: 1.875rem;                 /* 30px */
+}
+
+/* Search (live Elementor search form: 435 × 50px, 1px black border, 3px radius, 50px black button) */
+.blog-search {
+  display: flex;
+  width: min(27.1875rem, 100%);
+  height: 3.125rem;
+  border: 1px solid var(--color-black);
+  border-radius: 3px;
+  background: var(--color-white);
+  overflow: hidden;
+}
+
+.blog-search__input {
+  flex: 1;
+  min-width: 0;
+  padding-inline: 1.0417rem;     /* 16.67px */
+  border: 0;
+  background: none;
+  color: var(--color-black);
+}
+
+.blog-search__input:focus {
+  outline: none;
+}
+
+.blog-search:focus-within {
+  outline: 2px solid var(--color-black);
+  outline-offset: 2px;
+}
+
+.blog-search__submit {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 3.125rem;
+  border: 0;
+  background: var(--color-black);
+  cursor: pointer;
+}
+
+.blog-search__icon {
+  width: 1rem;
+  height: 1rem;
+}
+
+@media (max-width: 767px) {
+  .blog-list__head {
+    grid-template-columns: 1fr;
+    gap: var(--space-s);
+  }
+}

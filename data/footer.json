@@ -1,0 +1,60 @@
+{
+  "cta": { "heading": "INSPIRATION, DELIVERED.", "text": "Discover our products, places, services and spaces.", "button": { "label": "Schedule a free Estimate", "href": "contact.html" } },
+  "columns": [
+    { "id": "resources", "title": "RESOURCES", "lists": [[
+      { "label": "Home", "href": "index.html" },
+      { "label": "About", "href": "about.html" },
+      { "label": "Portfolio", "href": "portfolio.html" },
+      { "label": "Testimonials", "href": "testimonials.html" },
+      { "label": "Community", "href": "https://willamettecarpentry.com/blog/" },
+      { "label": "Careers", "href": "careers.html" }
+    ]]},
+    { "id": "legal", "title": "Legal", "lists": [[
+      { "label": "Terms", "href": "https://willamettecarpentry.com/" },
+      { "label": "Privacy Policy", "href": "https://willamettecarpentry.com/" },
+      { "label": "Contact", "href": "contact.html" },
+      { "label": "Blog", "href": "https://willamettecarpentry.com/blog/" },
+      { "label": "Careers", "href": "careers.html" }
+    ]]},
+    { "id": "services", "title": "Services", "lists": [[
+      { "label": "Window & Baseboard Trim", "href": "services-window-baseboard-trim.html" },
+      { "label": "Crown molding", "href": "services-crown.html" },
+      { "label": "Door Install", "href": "services-door-install.html" },
+      { "label": "Closet Shelving", "href": "services-closet-shelving.html" },
+      { "label": "Wall Paneling", "href": "services-wall-paneling.html" },
+      { "label": "Mantels & Fireplace", "href": "services-mantels-fireplace.html" },
+      { "label": "Beams & Ceilings", "href": "services-beams-ceilings.html" }
+    ], [
+      { "label": "Staircase", "href": "services-staircase.html" },
+      { "label": "Barn Doors", "href": "services-barn-doors.html" },
+      { "label": "Benches & Built-Ins", "href": "services-benches-built-ins.html" },
+      { "label": "Custom Woodwork", "href": "services-custom-woodwork.html" },
+      { "label": "Pivot Doors", "href": "services-pivot-doors.html" },
+      { "label": "Secret Doors", "href": "services-secret-doors.html" },
+      { "label": "Custom Sauna", "href": "services-custom-sauna.html" }
+    ]]},
+    { "id": "areas", "title": "Service Areas", "lists": [[
+      { "label": "Felida, WA", "href": "area-felida-wa.html" },
+      { "label": "Salmon Creek, WA", "href": "area-salmon-creek-wa.html" },
+      { "label": "Ridgefield, WA", "href": "area-ridgefield-wa.html" },
+      { "label": "La Center, WA", "href": "area-la-center-wa.html" },
+      { "label": "Battleground, WA", "href": "area-battleground-wa.html" },
+      { "label": "Camas, WA", "href": "area-camas-wa.html" },
+      { "label": "Washougal, WA", "href": "area-washougal-wa.html" }
+    ], [
+      { "label": "Tigard, OR", "href": "area-tigard-or.html" },
+      { "label": "Beaverton, OR", "href": "area-beaverton-or.html" },
+      { "label": "Lake Oswego, OR", "href": "area-lake-oswego-or.html" },
+      { "label": "West Linn, OR", "href": "area-west-linn-or.html" },
+      { "label": "Happy Valley, OR", "href": "area-happy-valley-or.html" },
+      { "label": "Hillsboro, OR", "href": "area-hillsboro-or.html" },
+      { "label": "Clackamas, OR", "href": "area-clackamas-or.html" }
+    ]]}
+  ],
+  "social": [
+    { "label": "Instagram", "href": "https://www.instagram.com/willamette_carpentry/?hl=en", "icon": "icon-instagram.svg" },
+    { "label": "LinkedIn", "href": "https://www.linkedin.com/company/willamette-carpentry-inc/", "icon": "icon-linkedin.svg" }
+  ],
+  "copyright": "© 2024 WILLAMETTE CARPENTRY INC.",
+  "licenses": ["OR CCB License Number: 206958", "WA License No: WILLACI855CP"]
+}

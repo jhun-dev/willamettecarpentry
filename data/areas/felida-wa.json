@@ -1,0 +1,221 @@
+{
+  "slug": "felida-wa",
+  "liveSlug": "felida-wa",
+  "file": "area-felida-wa.html",
+  "astroHref": "/felida-wa/",
+  "title": "Finish Carpentry Services in Felida, WA",
+  "description": "Professional finish carpentry services in Felida, WA. Custom woodwork, trim installation, and quality craftsmanship tailored yo your needs.",
+  "sections": [
+    {
+      "type": "hero",
+      "tag": "h2",
+      "title": "Finish Carpentry Services<br> in Felida, WA",
+      "text": "Finish Carpentry Services in Felida, WA, by Willamette Carpentry can transform your home with expert craftsmanship. From custom doors to bespoke woodwork, we bring quality and elegance to every project.",
+      "image": "Web assets/Images/Areas/willamette-carpentry-6-scaled.webp",
+      "pos": "50% 0%",
+      "width": "lg"
+    },
+    {
+      "type": "mediaText",
+      "tag": "h1",
+      "title": "Expert Finish Carpentry Services in Felida, WA",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in",
+      "mediaFirst": true,
+      "layout": "pair",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/154039655-2904842876415556-7062874193462246803-n.jpg",
+          "alt": "Finish Carpentry Services in Felida",
+          "pos": "50% 50%",
+          "h": 600
+        },
+        {
+          "src": "Web assets/Images/Areas/willamette-carpentry-43.jpg",
+          "alt": "Finish Carpentry Services in Felida",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Willamette Carpentry specializes in delivering premium finish carpentry services to Felida, WA. With over 20 years of experience, our skilled team crafts custom solutions to elevate your home’s beauty and functionality. Whether you’re upgrading a single room or enhancing your entire home, we’re here to bring your vision to life.</p>"
+        }
+      ]
+    },
+    {
+      "type": "workCarousel",
+      "order": [
+        "modern-mediterranean-project",
+        "the-loftline-project",
+        "contemporary-craftsman-project",
+        "glenn-project",
+        "echo-project",
+        "hudson-project",
+        "luv-wood-cabin-project",
+        "hillside-remodel-project",
+        "the-summit-project",
+        "sunset-ridge-project"
+      ]
+    },
+    {
+      "type": "otherServices",
+      "title": "Services We Offered"
+    },
+    {
+      "type": "textBlock",
+      "title": "Your Local Felida <br>Carpentry Experts",
+      "dark": false,
+      "center": false,
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>At <a href=\"index.html\">Willamette Carpentry</a>, we are committed to providing exceptional service and unparalleled craftsmanship. Each project in Felida, WA, receives our full attention, guaranteeing that your vision becomes a reality with finishes that are as durable as they are beautiful. Contact us today to schedule a consultation and bring your carpentry projects to life with the experts at Willamette Carpentry.</p>"
+        }
+      ],
+      "wordStrip": {
+        "word": "ESSENTIAL",
+        "count": 5,
+        "top": 140
+      }
+    },
+    {
+      "type": "features",
+      "title": "Why Choose Willamette Carpentry?",
+      "cols": 3,
+      "items": [
+        {
+          "icon": "icon-carpenter.svg",
+          "title": "Precision Craftsmanship",
+          "html": "Our commitment to meticulous craftsmanship guarantees each project is executed with precision, elevating both its functionality and aesthetic appeal. By focusing on the finest details, we create spaces that blend sophistication with lasting quality."
+        },
+        {
+          "icon": "icon-tools.svg",
+          "title": "Customized Solutions",
+          "html": "With our meticulous attention to detail, we ensure every project is executed flawlessly, blending functionality and aesthetics to create spaces that exude value, elegance, and lasting appeal."
+        },
+        {
+          "icon": "icon-hand-care.svg",
+          "title": "High-Quality Materials",
+          "html": "We use only the finest materials to ensure the longevity and beauty of your carpentry projects. Our commitment to quality means that every piece we craft is built to withstand the test of time."
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Craftsmanship and Care at Willamette Carpentry",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in-right",
+      "mediaFirst": true,
+      "layout": "pair",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/382917092-812415937291506-7493876309963093589-n.jpg",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 600
+        },
+        {
+          "src": "Web assets/Images/Areas/425164228-367568129473283-1269603294583704756-n.jpg",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>At Willamette Carpentry, our focus is on delivering exceptional craftsmanship while ensuring every detail enhances the beauty and functionality of your home. Our practices reflect precision, quality, and a <a href=\"https://dictionary.cambridge.org/us/dictionary/english/dedication\">dedication</a> to meeting your needs.</p>"
+        },
+        {
+          "type": "accordion",
+          "openFirst": true,
+          "items": [
+            {
+              "title": "Thoughtful Design",
+              "html": "<p>Every project is approached with meticulous attention to detail, from custom designs to precise installations, ensuring a perfect fit and finish.</p>"
+            },
+            {
+              "title": "Efficient Practices",
+              "html": "<p>Our process is streamlined to maximize efficiency, reducing project timelines while maintaining exceptional standards of workmanship.</p>"
+            },
+            {
+              "title": "Finishing Touches",
+              "html": "<p>We use top-tier finishes and adhesives to create stunning, long-lasting results that elevate your home’s aesthetic.</p>"
+            },
+            {
+              "title": "Community Involvement",
+              "html": "<p>As a local business, we are proud to serve our community, delivering results that reflect the values and standards of the neighborhoods we call home.</p>"
+            }
+          ]
+        },
+        {
+          "type": "html",
+          "html": "<p>When you choose Willamette Carpentry, you’re choosing quality, care, and a team dedicated to transforming your vision into reality.</p>"
+        }
+      ],
+      "wordStrip": {
+        "word": "OUR COMMITMENT",
+        "count": 5,
+        "top": 100
+      }
+    },
+    {
+      "type": "textBlock",
+      "minHeight": 540,
+      "title": "Get Started Today",
+      "dark": true,
+      "center": false,
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Ready to enhance your home with exquisite finish carpentry? Contact Willamette Carpentry today to schedule your consultation and explore the possibilities. Our friendly and knowledgeable team is dedicated to answering all your questions and guiding you through every step of the process. Trust us to bring your vision to life with our expert carpentry services, serving Felida, WA, and the surrounding areas.</p>"
+        }
+      ]
+    },
+    {
+      "type": "textBlock",
+      "title": "FAQs",
+      "dark": false,
+      "center": true,
+      "blocks": [
+        {
+          "type": "accordion",
+          "openFirst": false,
+          "items": [
+            {
+              "title": "What types of doors do you install?",
+              "html": "<p>We install a variety of doors, including standard, barn, and pivot doors, each designed to enhance the aesthetics and functionality of your space.</p>"
+            },
+            {
+              "title": "Do you offer custom woodwork services?",
+              "html": "<p>Yes, we specialize in custom woodwork tailored to your specific needs, including built-ins, shelving, and unique design elements.</p>"
+            },
+            {
+              "title": "How do you ensure the quality of your materials?",
+              "html": "<p>We source high-quality, sustainably sourced materials and use eco-friendly finishes to ensure durability and environmental responsibility.</p>"
+            },
+            {
+              "title": "Can you help with storage solutions?",
+              "html": "<p>Absolutely! We design and install custom closet shelving, benches, and other built-in storage solutions to maximize your space.</p>"
+            },
+            {
+              "title": "Do you provide consultations?",
+              "html": "<p>Yes, we offer consultations to discuss your project needs and design preferences and provide a detailed plan and estimate.</p>"
+            },
+            {
+              "title": "What areas do you serve?",
+              "html": "<p>We proudly serve Felida, WA, and the surrounding areas, bringing our expert carpentry services to your doorstep.</p>"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

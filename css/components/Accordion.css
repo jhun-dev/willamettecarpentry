@@ -1,0 +1,70 @@
+/* Accordion — becomes the <style> of src/components/Accordion.astro
+   Live nested-accordion: one item open at a time (native <details name="…">), 16px 0 padding,
+   1px bottom rule in the text colour, label typography, 15px plus/minus icon. */
+
+.accordion {
+  width: 100%;
+}
+
+.accordion__item {
+  border-bottom: 1px solid var(--color-fg);
+  transition: border-color var(--theme-transition);
+}
+
+.accordion__title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-xs);
+  padding-block: var(--space-xs);
+  font-family: var(--font-heading);
+  font-size: clamp(0.875rem, 0.93vw, 1.125rem);  /* accent: clamp(14px, 0.93vw, 18px) */
+  line-height: var(--lh-tight);
+  text-transform: uppercase;
+  list-style: none;
+  cursor: pointer;
+}
+
+.accordion__title::-webkit-details-marker {
+  display: none;
+}
+
+.accordion__title:focus-visible {
+  outline-offset: 2px;
+}
+
+.accordion__icon {
+  width: 0.9375rem;  /* 15px */
+  height: 0.9375rem;
+  transition: filter var(--theme-transition);
+}
+
+.accordion__icon--minus,
+.accordion__item[open] .accordion__icon--plus {
+  display: none;
+}
+
+.accordion__item[open] .accordion__icon--minus {
+  display: block;
+}
+
+:root.is-dark .accordion__icon {
+  filter: invert(1);
+}
+
+.accordion__content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9em;
+  padding-block: var(--space-xs);
+}
+
+.accordion__content ul {
+  padding-inline-start: 2.5rem;
+  list-style: disc;
+}
+
+/* Live nested accordion: the panel text spans the full accordion width (not the 700px body measure) */
+.accordion__content {
+  max-width: none;
+}

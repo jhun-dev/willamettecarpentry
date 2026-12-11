@@ -1,0 +1,37 @@
+/* LeadershipBanner — becomes the <style> of src/components/LeadershipBanner.astro
+   Live d30f1c2: padding 100px 80px 0, WordStrip, cut-out team photo (840×561) pulled up by 5%. */
+
+.leadership {
+  position: relative;
+  overflow: hidden;
+  padding-block: 6.25rem 0;
+  --strip-top: 6.25rem;
+}
+
+.leadership__img {
+  position: relative;
+  width: 52.5rem;        /* 840px */
+  max-width: 100%;
+  margin: calc(var(--fs-marquee) - 4.583%) auto 0;  /* strip height minus the live -5% pull-up */
+}
+
+@media (max-width: 1440px) {
+  .leadership {
+    padding-block-start: 5.625rem;
+    --strip-top: 5.625rem;
+  }
+}
+
+@media (max-width: 1024px) {
+  .leadership {
+    padding-block-start: 3.75rem;
+    --strip-top: 3.75rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .leadership {
+    padding-block-start: 3.125rem;
+    --strip-top: 3.125rem;
+  }
+}

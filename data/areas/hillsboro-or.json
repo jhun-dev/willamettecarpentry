@@ -1,0 +1,282 @@
+{
+  "slug": "hillsboro-or",
+  "liveSlug": "hillsboro-or",
+  "file": "area-hillsboro-or.html",
+  "astroHref": "/hillsboro-or/",
+  "title": "Finish Carpentry Services in Hillsboro, OR | Willamette Carpentry",
+  "description": "Professional finish carpentry services in Hillsboro, OR. Custom woodwork, trim installation, and quality craftsmanship tailored yo your needs.",
+  "sections": [
+    {
+      "type": "hero",
+      "tag": "h1",
+      "title": "Finish Carpentry Services<br>in Hillsboro, OR",
+      "text": "Finish Carpentry Services in Hillsboro, OR, tailored to your needs. Experience custom designs, exceptional craftsmanship, and dedication to the community. Let us transform your space with precision and care!",
+      "image": "Web assets/Images/Areas/337176580-232949925791205-5943297914327889911-n.jpg",
+      "pos": "50% 50%",
+      "width": "lg"
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Expert Finish Carpentry Services in Hillsboro, OR",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in",
+      "mediaFirst": true,
+      "layout": "pair",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/dsc00616.webp",
+          "alt": "Finish Carpentry Services in Clackamas",
+          "pos": "50% 50%",
+          "h": 600
+        },
+        {
+          "src": "Web assets/Images/Areas/dsc00569.webp",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Welcome to <a href=\"index.html\">Willamette Carpentry</a>, your premier destination for expert finish carpentry services in Hillsboro, Oregon. We pride ourselves on our commitment to craftsmanship and an unwavering passion for detail, specializing in transforming ordinary spaces into extraordinary living experiences. Our dedicated team of skilled carpenters and designers collaborates closely with you, ensuring that your vision is brought to life with meticulous attention to every detail. By adhering to our high standards of quality and precision, we guarantee results that not only meet but exceed your expectations.</p>"
+        }
+      ]
+    },
+    {
+      "type": "workCarousel",
+      "order": [
+        "modern-mediterranean-project",
+        "the-loftline-project",
+        "contemporary-craftsman-project",
+        "glenn-project",
+        "echo-project",
+        "hudson-project",
+        "luv-wood-cabin-project",
+        "hillside-remodel-project",
+        "the-summit-project",
+        "sunset-ridge-project"
+      ]
+    },
+    {
+      "type": "otherServices",
+      "title": "Services We Offered"
+    },
+    {
+      "type": "features",
+      "title": "Why Choose Us?",
+      "cols": 3,
+      "items": [
+        {
+          "icon": "icon-carpenter.svg",
+          "title": "Local Expertise",
+          "html": "As locals of Hillsboro, we understand the specific needs and preferences of homeowners in the area. We are committed to providing personalized service that respects your time and investment."
+        },
+        {
+          "icon": "icon-tools.svg",
+          "title": "Quality Craftsmanship",
+          "html": "Our team combines years of experience with exceptional craftsmanship, ensuring every project exceeds industry standards. We use only the finest materials to deliver lasting quality and durability."
+        },
+        {
+          "icon": "icon-hand-care.svg",
+          "title": "Customer Satisfaction",
+          "html": "Customer satisfaction is our top priority at Willamette Carpentry, where we deliver exceptional results tailored to your vision. We work closely with you to ensure the final product exceeds expectations."
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Our Process",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in-right",
+      "mediaFirst": true,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/willamette-carpentry-119-scaled.webp",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>At Willamette Carpentry, we ensure that every project is handled with the utmost professionalism and precision. Here’s what you can expect when you choose us for your carpentry needs in Hillsboro:</p>"
+        },
+        {
+          "type": "accordion",
+          "openFirst": true,
+          "items": [
+            {
+              "title": "Initial Consultation",
+              "html": "<p>Contact us via phone, email, or through our website. We will schedule a time to discuss your project details, vision, and expectations.</p>"
+            },
+            {
+              "title": "Site Evaluation",
+              "html": "<p>Our team will visit your home to assess the space and take necessary measurements. This step helps us understand the project scope and any potential challenges.</p>"
+            },
+            {
+              "title": "Design and Proposal",
+              "html": "<p>Based on the initial consultation and site evaluation, we will create a customized design proposal. This includes detailed sketches, material selections, and a clear, itemized quote.</p>"
+            },
+            {
+              "title": "Project Approval",
+              "html": "<p>Once you review and approve the design and proposal, we will set project timelines and milestones. We ensure everything aligns with your expectations before moving forward.</p>"
+            },
+            {
+              "title": "Execution",
+              "html": "<p>Our skilled carpenters and project managers begin work, adhering strictly to the agreed-upon design and timelines. We maintain open communication throughout this phase to keep you updated on our progress.</p>"
+            },
+            {
+              "title": "Final Walkthrough",
+              "html": "<p>Upon completion, we conduct a final walkthrough with you to ensure every detail meets your satisfaction and our high standards. We address any concerns and make necessary adjustments.</p>"
+            },
+            {
+              "title": "Post-Project Support",
+              "html": "<p>Even after the project is completed, we are here to help. We provide care instructions and maintenance tips and are available for any follow-up service you may need.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "joinNext": true,
+      "tag": "h4",
+      "title": "Portfolio and Testimonials",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in",
+      "mediaFirst": false,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/dsc00563.webp",
+          "alt": "Finish Carpentry Services in Hillsboro",
+          "pos": "50% 50%",
+          "h": 500
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Explore our online <a href=\"portfolio.html\">portfolio</a> to view a diverse selection of our previous projects and witness the exceptional quality of workmanship we deliver on every job. Our testimonials from satisfied Hillsboro customers offer a glimpse into our unwavering commitment to excellence and their overall satisfaction with our services. We take great pride in the strong relationships we’ve cultivated and the remarkable transformations we’ve achieved in the spaces we’ve worked on.</p>"
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "joinGap": 60,
+      "tag": "h3",
+      "title": "Building for a Better Future",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in",
+      "mediaFirst": true,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/dsc00602.webp",
+          "alt": "Finish Carpentry Services in Hillsboro",
+          "pos": "50% 50%",
+          "h": 500
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>At Willamette Carpentry, we prioritize smart, forward-thinking construction methods in every project. By using <a href=\"https://www.merriam-webster.com/dictionary/high-quality#:~:text=%3A%20very%20good%20of%20its%20kind,received%20a%20high%2Dquality%20education\">high-quality</a> materials and efficient techniques, we create homes that are built to last while reducing unnecessary waste. Our focus on thoughtful craftsmanship reflects our commitment to the well-being of our community and the spaces we share.</p>"
+        }
+      ]
+    },
+    {
+      "type": "textBlock",
+      "title": "Custom Solutions Tailored to Your Needs",
+      "dark": false,
+      "center": false,
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Every home is unique, and so are your needs, which is why we provide tailored carpentry services designed to match your individual preferences and requirements. Our team excels in both modern renovations and historic restorations, ensuring that every project is approached with the utmost care and precision. From enhancing the charm of a classic home to perfecting the details of a contemporary design, our expertise ensures that every element complements your vision seamlessly.</p>"
+        }
+      ],
+      "wordStrip": {
+        "word": "SOLUTIONS",
+        "count": 5,
+        "top": 140
+      }
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "<h2><span>Commitment to Hillsboro's Community</h2></span>",
+      "narrow": false,
+      "narrowTitle": true,
+      "anim": "fade-in-left",
+      "mediaFirst": false,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/willamette-carpentry-115-scaled.webp",
+          "alt": "Finish Carpentry Services in Ridgefield",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Willamette Carpentry is not just committed to delivering exceptional carpentry services; we are dedicated to contributing positively to the Hillsboro community. Our commitment extends beyond our craftsmanship to include:</p>"
+        },
+        {
+          "type": "accordion",
+          "openFirst": false,
+          "items": [
+            {
+              "title": "Local Engagement",
+              "html": "<p>We actively participate in local events and sponsor community projects. By being involved, we help foster a strong community spirit and contribute to local growth.</p>"
+            },
+            {
+              "title": "Supporting Local Businesses",
+              "html": "<p>We source materials from local suppliers whenever possible, supporting other businesses in Hillsboro and helping to boost the local economy.</p>"
+            },
+            {
+              "title": "Environmental Stewardship",
+              "html": "<p>We adopt sustainable practices in our projects, including using environmentally friendly materials and recycling waste. We aim to minimize our environmental impact while promoting sustainability in the community.</p>"
+            },
+            {
+              "title": "Educational Initiatives",
+              "html": "<p>We offer workshops and training sessions for those interested in learning more about carpentry and DIY home improvement. These initiatives help to educate our community members and inspire future craftsmen and craftswomen.</p>"
+            }
+          ]
+        },
+        {
+          "type": "html",
+          "html": "<p>Through these actions, Willamette Carpentry strives to be a valuable and responsible member of the Hillsboro community, ensuring that our success also contributes to the well-being and growth of our hometown.</p>"
+        }
+      ]
+    },
+    {
+      "type": "textBlock",
+      "title": "Ready to Transform Your Space?",
+      "dark": true,
+      "center": false,
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Whether you’re looking to update your home with sophisticated trim, need practical built-in storage, or dream of a custom stairway, Willamette Carpentry is here to make it happen. Our expert team is ready to guide you through every step of the process, ensuring a smooth and satisfying experience from start to finish.</p><p>Visit our website at<a href=\"index.html\"> Willamette Carpentry</a> or contact us directly to start planning your next carpentry project in Hillsboro, OR. We look forward to crafting your ideas into reality and making your home truly your own.</p>"
+        }
+      ]
+    }
+  ]
+}

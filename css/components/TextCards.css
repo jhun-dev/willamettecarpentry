@@ -1,0 +1,60 @@
+/* TextCards — becomes the <style> of src/components/TextCards.astro
+   Services › centred heading + N columns of title/text cards ("Why Choose…", "Additional Features…").
+   Live: 1760px row, 60px heading gap, grid gap 50px, centred h4 (27.84px) + body.
+   --narrow: 1400px row, 2 columns, 100px gap, h3 (31.87px) titles ("Guarantee of Satisfaction"). */
+
+.text-cards {
+  padding-block: var(--space-section);
+}
+
+.text-cards__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 3.75rem;
+}
+
+.text-cards__title {
+  text-align: center;
+}
+
+.text-cards__grid {
+  display: grid;
+  grid-template-columns: repeat(var(--cols, 4), minmax(0, 1fr));
+  gap: 3.125rem;
+}
+
+.text-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  text-align: center;
+}
+
+.text-card .t-body {
+  max-width: none;
+}
+
+.text-cards--narrow .text-cards__inner {
+  max-width: 87.5rem;   /* 1400px */
+  margin-inline: auto;
+}
+
+.text-cards--narrow .text-cards__grid {
+  gap: 6.25rem;
+}
+
+@media (max-width: 1024px) {
+  .text-cards__grid {
+    grid-template-columns: repeat(min(var(--cols, 4), 2), minmax(0, 1fr));
+    gap: var(--space-block);
+  }
+}
+
+@media (max-width: 767px) {
+  .text-cards__inner {
+    gap: var(--space-block);
+  }
+  .text-cards__grid {
+    grid-template-columns: 1fr;
+  }
+}

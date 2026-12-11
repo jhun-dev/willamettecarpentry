@@ -1,0 +1,71 @@
+/* HomeWelcome — becomes the <style> of src/components/HomeWelcome.astro */
+
+.welcome {
+  position: relative;
+  overflow: hidden;
+  padding-block: var(--space-section);
+}
+
+.welcome__marquee {
+  position: absolute;
+  top: 8.75rem;
+  left: 50%;
+  display: flex;
+  gap: var(--space-xs);
+  transform: translateX(-50%);
+  opacity: var(--overlay-20);
+  pointer-events: none;
+  font-family: var(--font-display);
+  font-size: var(--fs-marquee);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--ls-display);
+  white-space: nowrap;
+}
+
+.welcome__grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  align-items: center;
+  gap: 5vw;
+}
+
+.welcome__img {
+  width: 100%;
+  height: 37.5rem;
+  object-fit: cover;
+}
+
+.welcome__text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  padding-inline-start: 3.125rem;
+}
+
+.welcome__text .t-h2 {
+  text-wrap: balance;
+}
+
+.welcome__text .text-btn {
+  margin-block-start: 3.375rem;
+}
+
+@media (max-width: 1024px) {
+  .welcome {
+    margin-block-start: 3.75rem;
+  }
+  .welcome__grid {
+    grid-template-columns: 1fr;
+  }
+  .welcome__text {
+    padding-inline-start: 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .welcome {
+    margin-block-start: 0;
+  }
+}

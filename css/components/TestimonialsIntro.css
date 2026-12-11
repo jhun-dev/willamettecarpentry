@@ -1,0 +1,39 @@
+/* TestimonialsIntro — becomes the <style> of src/components/TestimonialsIntro.astro
+   Testimonials page. Live b882ca2: 1449px column, 80px gap between the intro grid and the slider. */
+
+.testimonials-intro {
+  padding-block: var(--space-section);
+}
+
+.testimonials-intro__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 5rem;
+}
+
+.testimonials-intro__head {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: var(--space-xs);
+  row-gap: var(--space-m);
+}
+
+.testimonials-intro__text {
+  max-width: none;
+}
+
+.testimonials-intro__head .text-btn {
+  grid-column: 1;
+}
+
+@media (max-width: 1024px) {
+  .testimonials-intro__inner {
+    gap: var(--space-block);
+  }
+}
+
+@media (max-width: 767px) {
+  .testimonials-intro__head {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "_comment": "Portfolio projects in live order (Portfolio page grid). The first 10 also feed the Home carousel. 'categories' = live taxonomy filter (service_portfolio_category).",
+  "projects": [
+    {
+      "title": "Modern Mediterranean Project",
+      "href": "https://willamettecarpentry.com/portfolio-page/modern-mediterranean-project/",
+      "image": "Web assets/Images/Portfolio/modern-mediterranean.jpg",
+      "width": 2048,
+      "height": 1366
+    },
+    {
+      "title": "The Loftline Project",
+      "href": "https://willamettecarpentry.com/portfolio-page/the-loftline-project/",
+      "image": "Web assets/Images/Portfolio/the-loftline.jpg",
+      "width": 1920,
+      "height": 1486
+    },
+    {
+      "title": "Contemporary Craftsman Project",
+      "href": "https://willamettecarpentry.com/portfolio-page/contemporary-craftsman-project/",
+      "image": "Web assets/Images/Portfolio/contemporary-craftsman.jpg",
+      "width": 1920,
+      "height": 1280
+    },
+    {
+      "title": "Glenn Project",
+      "href": "https://willamettecarpentry.com/portfolio-page/glenn-project/",
+      "image": "Web assets/Images/Portfolio/glenn.jpg",
+      "width": 1920,
+      "height": 1280
+    },
+    {
+      "title": "Echo Project",
+      "href": "https://willamettecarpentry.com/portfolio-page/echo-project/",
+      "image": "Web assets/Images/Portfolio/echo.jpg",
+      "width": 2048,
+      "height": 1368
+    },
+    {
+      "title": "Hudson Project",
+      "href": "https://willamettecarpentry.com/portfolio-page/hudson-project/",
+      "image": "Web assets/Images/Portfolio/hudson.webp",
+      "width": 2560,
+      "height": 1703
+    },
+    {
+      "title": "Luv-Wood Cabin Project",
+      "href": "https://willamettecarpentry.com/portfolio-page/luv-wood-cabin-project/",
+      "image": "Web assets/Images/Portfolio/luv-wood-cabin.jpg",
+      "width": 1920,
+      "height": 1438
+    },
+    {
+      "title": "Hillside Remodel Project",
+      "href": "https://willamettecarpentry.com/portfolio-page/hillside-remodel-project/",
+      "image": "Web assets/Images/Portfolio/hillside-remodel.jpg",
+      "width": 1920,
+      "height": 1282
+    },
+    {
+      "title": "The Summit Project",
+      "href": "https://willamettecarpentry.com/portfolio-page/the-summit-project/",
+      "image": "Web assets/Images/Portfolio/the-summit.jpg",
+      "width": 2048,
+      "height": 1365
+    },
+    {
+      "title": "Sunset Ridge Project",
+      "href": "https://willamettecarpentry.com/portfolio-page/sunset-ridge-project/",
+      "image": "Web assets/Images/Portfolio/sunset-ridge.jpg",
+      "width": 2048,
+      "height": 1365
+    },
+    {
+      "title": "Kensworth Project",
+      "href": "https://willamettecarpentry.com/portfolio-page/kensworth-project/",
+      "image": "Web assets/Images/Portfolio/kensworth.webp",
+      "width": 2560,
+      "height": 1710
+    },
+    {
+      "title": "Thurman Luxury Condos",
+      "href": "https://willamettecarpentry.com/portfolio-page/miller-project/",
+      "image": "Web assets/Images/Portfolio/thurman-luxury-condos.webp",
+      "width": 768,
+      "height": 576
+    },
+    {
+      "title": "Everett Project",
+      "href": "https://willamettecarpentry.com/portfolio-page/everett-project/",
+      "image": "Web assets/Images/Portfolio/everett.webp",
+      "width": 2560,
+      "height": 1703
+    },
+    {
+      "title": "Vista Project",
+      "href": "https://willamettecarpentry.com/portfolio-page/vista-project/",
+      "image": "Web assets/Images/Portfolio/vista.webp",
+      "width": 2560,
+      "height": 1710
+    },
+    {
+      "title": "Arcadia Project",
+      "href": "https://willamettecarpentry.com/portfolio-page/arcadia-project/",
+      "image": "Web assets/Images/Portfolio/arcadia.webp",
+      "width": 1710,
+      "height": 2560
+    }
+  ],
+  "categories": [
+    {
+      "label": "All",
+      "slug": "__all"
+    },
+    {
+      "label": "Barn Doors",
+      "slug": "barn-doors"
+    },
+    {
+      "label": "Beams",
+      "slug": "beams"
+    },
+    {
+      "label": "Benches & Built-Ins",
+      "slug": "benches-built-ins"
+    },
+    {
+      "label": "Closet Shelving",
+      "slug": "closet-shelving"
+    },
+    {
+      "label": "Crown",
+      "slug": "crown"
+    },
+    {
+      "label": "Custom Woodwork",
+      "slug": "custom-woodwork"
+    },
+    {
+      "label": "Door Install",
+      "slug": "door-install"
+    },
+    {
+      "label": "Mantels & Fireplace",
+      "slug": "mantels-fireplace"
+    },
+    {
+      "label": "Pivot Doors",
+      "slug": "pivot-doors"
+    },
+    {
+      "label": "Staircase",
+      "slug": "staircase"
+    },
+    {
+      "label": "Wall Paneling",
+      "slug": "wall-paneling"
+    },
+    {
+      "label": "Window & Baseboard Trim",
+      "slug": "window-baseboard-trim"
+    }
+  ]
+}

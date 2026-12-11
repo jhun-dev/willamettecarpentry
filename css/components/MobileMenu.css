@@ -1,0 +1,137 @@
+/* MobileMenu — becomes the <style> of src/components/MobileMenu.astro */
+
+html.is-menu-open {
+  overflow: hidden;
+}
+
+.menu .icon {
+  filter: invert(1);
+}
+
+.menu {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-menu);
+  background: var(--color-overlay);
+}
+
+.menu[hidden] {
+  display: none;
+}
+
+.menu__panel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-s);
+  width: min(40rem, 100%);
+  height: 100%;
+  overflow-y: auto;
+  padding: 1.5rem 1.5rem 3.125rem;
+  background: var(--color-black);
+  color: var(--color-white);
+  box-shadow: var(--shadow-menu);
+  transform: translateX(-100%);
+  transition: transform var(--menu-duration) var(--menu-ease);
+}
+
+.menu.is-open .menu__panel {
+  transform: none;
+}
+
+.menu__logo {
+  width: 9.25rem;
+}
+
+.menu__close {
+  position: absolute;
+  top: var(--space-m);
+  right: 1.5rem;
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.menu__close::before,
+.menu__close::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: currentColor;
+}
+
+.menu__close::before {
+  transform: rotate(45deg);
+}
+
+.menu__close::after {
+  transform: rotate(-45deg);
+}
+
+.menu__nav {
+  margin-block-start: 0.625rem;
+}
+
+.menu__link,
+.menu__sub-toggle {
+  display: inline-block;
+  padding-block: 0.625rem;
+  font-family: var(--font-heading);
+  font-size: var(--fs-label);
+  line-height: 1.25rem;
+  text-transform: uppercase;
+}
+
+.menu__link[aria-current="page"] {
+  box-shadow: inset 0 -1px 0 currentColor;
+}
+
+.menu__sub-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  text-align: start;
+}
+
+.menu__sub-toggle[aria-expanded="true"] .icon {
+  transform: rotate(180deg);
+}
+
+.menu__sub {
+  padding-inline-start: var(--space-xs);
+}
+
+.menu__sub a {
+  display: inline-block;
+  padding-block: var(--space-3xs);
+  font-family: var(--font-system);
+  font-size: var(--fs-dropdown);
+  text-transform: capitalize;
+}
+
+.menu__rule {
+  width: 100%;
+  height: 0;
+  margin: var(--space-s) 0 0;
+  border: 0;
+  border-top: 1px solid var(--color-white);
+}
+
+.menu__social {
+  display: flex;
+  gap: var(--space-s);
+}
+
+.menu__social a {
+  font-size: 1.5625rem;
+  line-height: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .menu__panel {
+    transition: none;
+  }
+}

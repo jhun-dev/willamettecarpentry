@@ -1,0 +1,72 @@
+{
+  "_comment": "featured = Home + Testimonials page slider (avatar initial, linked name, company). about = About page slider (text, name, optional title).",
+  "featured": [
+    {
+      "initial": "T",
+      "text": "Working with Serge, Alex, Eugene and team has been a game-changer, their craftsmanship is top-notch. They understand the flow of a project and adapt seamlessly to changing client demands. The quality of their finish work consistently exceeds expectations and makes our homes stand out. Their attention to listen to our clients, their detail, reliability, and pride in their work consistently elevates the final product. Couldn’t ask for a better team to have onsite!",
+      "name": "Tim Walker",
+      "company": "Dreambuilder Custom Homes",
+      "href": "http://conwaylaw.net"
+    },
+    {
+      "initial": "P",
+      "text": "Willamette Carpentry has done a great job on our projects for Riddle Construction. We have used them now on multiple luxury custom homes and they are our preferred partner on our projects. Professional, on time and high quality work. We can’t recommended them enough to all of your clients for our projects.",
+      "name": "Paul & Dani Wessinger",
+      "company": "Riddle Construction",
+      "href": "http://brianschmidtbuilder.com"
+    },
+    {
+      "initial": "M",
+      "text": "Willamette Carpentry is a very professional company. The attention to detail and quality is “top notch”. They excel design ideas and are able to convey their vision in a comprehensive way. Awesome company to work with!",
+      "name": "Mark Mansfield",
+      "company": "Medallion Industries",
+      "href": "http://doriotconstruction.com"
+    },
+    {
+      "initial": "J",
+      "text": "Working with Willamette Carpentry has been nothing short of excellent. Their team is reliable, professional, and incredibly detail-oriented. Every project is completed with precision and pride, and their craftsmanship truly stands out. They communicate clearly, stay on schedule, and make the whole process smooth. I’d recommend them to anyone looking for high-quality carpentry work.",
+      "name": "Janette Ashcraft",
+      "company": "Westlake Developement LLC",
+      "href": "http://wollamassociates.com"
+    },
+    {
+      "initial": "M",
+      "text": "While pride, craftsmanship, and integrity in the trades has waned in the last several decades, Willamette continuers to hold the torch high in all of those areas. When I want a team that will get it done correctly the first time, regardless of complexity, this is who I choose again and again.",
+      "name": "Michael Spatzek",
+      "company": "Green Hammer",
+      "href": "http://kashas.com"
+    }
+  ],
+  "about": [
+    {
+      "text": "\"We recently started working with Willamette Carpentry on a couple large, complex remodel projects. I have been very impressed with their organization, quality, and communication. They strive to get every detail right! Their craftsman are hardworking, friendly, and they clean up after themselves (much appreciated!). I look forward to a long and successful relationship with Serge, Alex, Eugene and the whole Willamette team.\"",
+      "name": "Brian Kashas"
+    },
+    {
+      "text": "\"I am so grateful for the Willamette team and their commitment and excitement for seeing our vision become a reality! The team was willing to think outside of the box and their work was impeccable. Our project was not an easy one but the end result is everything we hoped for. It would not be what it is without the expertise, creativity, and attention to detail from Willamette. Willamette Carpentry will be my first call for any future projects and l wholeheartedly recommend them to anyone.\"",
+      "name": "Nicole Wollam"
+    },
+    {
+      "text": "“They’re good guys and they know their stuff. They show up on time and do what they say they’re going to do and that’s as unique in this industry as you can find. They are a can-do type of company who don’t walk away and instead stay to finish the right way.”",
+      "name": "Loren, Brian Schmidt",
+      "title": "Builder"
+    },
+    {
+      "text": "“Serge, Alex and the great craftsmen at Willamette Carpentry are a rare find. These folks are responsive, they do what they say they will do and perform at the high level we expect for our projects. Our expectations have been met and exceeded.”",
+      "name": "Tracy O. Doriot",
+      "title": "Doriot Construction"
+    },
+    {
+      "text": "Willamette is a top-notch outfit that does quality work. They went above and beyond on my project and its shows. I get a ton of compliments on their work. I would highly recommend.",
+      "name": "Jesse"
+    },
+    {
+      "text": "Have never worked with a team that is as concerned about doing it right, as Willamette Carpentry.",
+      "name": "Alex"
+    },
+    {
+      "text": "Professional, timely, and extremely high quality of work. Highly recommended.",
+      "name": "Green Hammer Construction"
+    }
+  ]
+}

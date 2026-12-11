@@ -1,0 +1,342 @@
+{
+  "_comment": "Services pages. 'otherServices' = the 'Other Services We Offered' grid (shared by every service page). 'galleries.staircase' = Staircase Portfolio gallery (live order).",
+  "otherServices": [
+    {
+      "title": "Door Installation",
+      "text": "Our expert team guarantees precise door installation, tailoring each project to enhance both function and style. We focus on delivering seamless results that integrate seamlessly with your home’s design and architecture.",
+      "href": "services-door-install.html",
+      "image": "Web assets/Images/Services/Cards/door-install.jpg",
+      "width": 798,
+      "height": 1200,
+      "position": "bottom center"
+    },
+    {
+      "title": "Benches / Built-Ins",
+      "text": "Transform your home with our custom-built benches and built-ins, designed to combine charm with functionality. These unique pieces not only optimize your space but also elevate your comfort, creating a stylish and practical living environment.",
+      "href": "services-benches-built-ins.html",
+      "image": "Web assets/Images/Services/Cards/benches-built-ins.jpg",
+      "width": 1200,
+      "height": 1200,
+      "position": "center center"
+    },
+    {
+      "title": "Barn Doors",
+      "text": "Our custom-designed barn doors combine functionality with charm, adding a rustic touch to your interiors. They are ideal for saving space while providing a stylish, timeless look that enhances any room.",
+      "href": "services-barn-doors.html",
+      "image": "Web assets/Images/Services/Cards/barn-doors.jpg",
+      "width": 1200,
+      "height": 1200,
+      "position": "bottom center"
+    },
+    {
+      "title": "Secret Doors",
+      "text": "Transform your home into a realm of hidden wonders with our expertly crafted secret doors. Designed to integrate flawlessly with your wall paneling or bookcases, these doors add an element of mystery and elegance while maintaining a sophisticated, unobtrusive appearance.",
+      "href": "services-secret-doors.html",
+      "image": "Web assets/Images/Services/Cards/secret-doors.webp",
+      "width": 1709,
+      "height": 2560,
+      "position": "center center"
+    },
+    {
+      "title": "Pivot Doors",
+      "text": "Our pivot doors combine a contemporary, streamlined design with an advanced swinging mechanism, ensuring effortless operation and striking visual appeal. Their minimalist aesthetic enhances the overall look of your space and provides a distinctive focal point at any entrance.",
+      "href": "services-pivot-doors.html",
+      "image": "Web assets/Images/Services/Cards/pivot-doors.jpg",
+      "width": 1200,
+      "height": 1200,
+      "position": "center center"
+    },
+    {
+      "title": "Mantels / Fireplaces",
+      "text": "We design and craft exquisite, custom mantels and fireplace surrounds that enhance the aesthetic appeal of your home and serve as a captivating centerpiece for any room. Our creations are tailored to reflect your personal style while elevating the overall ambiance of your living space.",
+      "href": "services-mantels-fireplace.html",
+      "image": "Web assets/Images/Services/Cards/mantels-fireplace.jpg",
+      "width": 1200,
+      "height": 1200,
+      "position": "bottom center"
+    },
+    {
+      "title": "Beams",
+      "text": "From enhancing structural integrity to serving as stylish focal points, our custom beams offer essential support and aesthetic appeal. Tailored to complement your home’s unique design, they bring a distinctive charm to any space.",
+      "href": "services-beams-ceilings.html",
+      "image": "Web assets/Images/Services/Cards/beams.jpg",
+      "width": 821,
+      "height": 1200,
+      "position": "center center"
+    },
+    {
+      "title": "Wall Paneling",
+      "text": "Elevate your interior design with our versatile wall paneling options, which offer a range of styles to complement any aesthetic. These panels not only add texture and dimension but also enhance the overall ambiance of your rooms, creating a sophisticated and polished look.",
+      "href": "services-wall-paneling.html",
+      "image": "Web assets/Images/Services/Cards/wall-paneling.jpg",
+      "width": 1200,
+      "height": 1200,
+      "position": "center left"
+    },
+    {
+      "title": "Crown Molding",
+      "text": "Our crown molding services offer a refined and elegant touch to any space, seamlessly blending traditional craftsmanship with modern design. This enhancement elevates a room’s visual appeal and adds a touch of sophistication and character.",
+      "href": "services-crown.html",
+      "image": "Web assets/Images/Services/Cards/crown.jpg",
+      "width": 1200,
+      "height": 800,
+      "position": "bottom center"
+    },
+    {
+      "title": "Staircases",
+      "text": "We specialize in designing and installing bespoke staircases, meticulously crafting each one to perfectly complement the unique space and aesthetic of your home. Our attention to detail ensures a seamless integration with your interior, enhancing both functionality and style.",
+      "href": "services-staircase.html",
+      "image": "Web assets/Images/Services/Cards/staircase.webp",
+      "width": 2560,
+      "height": 1710,
+      "position": "center center"
+    },
+    {
+      "title": "Closet Shelving",
+      "text": "Transform your space with our tailor-made closet shelving solutions that optimize every inch to meet your unique storage needs. Designed with precision to fit your specific dimensions, our shelves ensure efficient organization and maximum usability.",
+      "href": "services-closet-shelving.html",
+      "image": "Web assets/Images/Services/Cards/closet-shelving.webp",
+      "width": 1703,
+      "height": 2560,
+      "position": "bottom center"
+    },
+    {
+      "title": "Custom Woodwork",
+      "text": "Our skilled craftsmen specialize in creating one-of-a-kind, custom woodwork pieces tailored to your specific needs and design preferences. Each piece is meticulously crafted to ensure a perfect fit and enhance the overall aesthetic of your space.",
+      "href": "services-custom-woodwork.html",
+      "image": "Web assets/Images/Services/Cards/custom-woodwork.jpg",
+      "width": 1200,
+      "height": 1200,
+      "position": "bottom center"
+    }
+  ],
+  "galleries": {
+    "staircase": [
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-01.jpg",
+        "width": 1200,
+        "height": 801
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-02.jpg",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-03.jpg",
+        "width": 800,
+        "height": 1200
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-04.jpg",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-05.jpg",
+        "width": 800,
+        "height": 1200
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-06.jpg",
+        "width": 800,
+        "height": 1200
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-07.jpg",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-08.jpg",
+        "width": 800,
+        "height": 1200
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-09.jpg",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-10.jpg",
+        "width": 800,
+        "height": 1200
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-11.jpg",
+        "width": 800,
+        "height": 1200
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-12.jpg",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-13.jpg",
+        "width": 800,
+        "height": 1200
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-14.jpg",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-15.jpg",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-16.jpg",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-17.jpg",
+        "width": 1200,
+        "height": 802
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-18.jpg",
+        "width": 1200,
+        "height": 802
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-19.jpg",
+        "width": 1200,
+        "height": 802
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-20.jpg",
+        "width": 1200,
+        "height": 802
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-21.jpg",
+        "width": 1200,
+        "height": 802
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-22.jpg",
+        "width": 1200,
+        "height": 802
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-23.jpg",
+        "width": 1200,
+        "height": 802
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-24.jpg",
+        "width": 1200,
+        "height": 802
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-25.jpg",
+        "width": 800,
+        "height": 1200
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-26.jpg",
+        "width": 800,
+        "height": 1200
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-27.jpg",
+        "width": 1200,
+        "height": 802
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-28.jpg",
+        "width": 1200,
+        "height": 802
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-29.jpg",
+        "width": 1200,
+        "height": 802
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-30.jpg",
+        "width": 1200,
+        "height": 802
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-31.jpg",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-32.jpg",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-33.jpg",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-34.jpg",
+        "width": 800,
+        "height": 1200
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-35.jpg",
+        "width": 900,
+        "height": 1200
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-36.jpg",
+        "width": 798,
+        "height": 1200
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-37.jpg",
+        "width": 1200,
+        "height": 798
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-38.jpg",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-39.jpg",
+        "width": 798,
+        "height": 1200
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-40.jpg",
+        "width": 798,
+        "height": 1200
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-41.jpg",
+        "width": 1200,
+        "height": 798
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-42.jpg",
+        "width": 798,
+        "height": 1200
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-43.jpg",
+        "width": 1200,
+        "height": 799
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-44.jpg",
+        "width": 1200,
+        "height": 800
+      },
+      {
+        "image": "Web assets/Images/Services/Staircase/Gallery/staircase-45.jpg",
+        "width": 1200,
+        "height": 800
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "slug": "custom-woodwork",
+  "liveSlug": "custom-woodwork",
+  "file": "services-custom-woodwork.html",
+  "astroHref": "/services/custom-woodwork/",
+  "title": "Custom Woodwork Vancouver, WA | Willamette Carpentry",
+  "description": "Transform your space with Willamette Carpentry's custom woodwork Vancouver, WA, combining timeless craftsmanship and modern design for unique interiors.",
+  "sections": [
+    {
+      "type": "hero",
+      "tag": "h1",
+      "title": "Custom Woodwork in Vancouver, WA",
+      "text": "<strong>Custom Woodwork Vancouver, WA</strong> – Willamette Carpentry specializes in blending traditional craftsmanship with modern techniques to create stunning and functional woodwork designs. Located in Vancouver, WA, our skilled team delivers custom pieces tailored to enhance homes and offices alike. With a strong commitment to quality and meticulous attention to detail, we craft one-of-a-kind creations that reflect your personal style and are built to last. Transform your space with expertly designed custom woodwork made to your exact specifications.",
+      "image": "Web assets/Images/Services/custom-woodwork/hero.jpg",
+      "pos": "50% 50%",
+      "width": "md"
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Why Choose Willamette for Custom Woodwork?",
+      "narrow": false,
+      "narrowTitle": true,
+      "anim": "fade-in-left",
+      "mediaFirst": false,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Services/custom-woodwork/custom-woodwork-01.jpg",
+          "alt": "Benches & Built-ins Portland, OR",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>At <a href=\"index.html\">Willamette Carpentry</a>, we pride ourselves on delivering exceptional custom woodwork that transforms your space with elegance and precision. Our skilled craftsmen use only the finest materials and expert techniques, ensuring that every piece is durable, functional, and visually stunning. We believe that each client’s needs are unique, which is why we work closely with you to create woodwork that perfectly reflects your style and complements your space. From intricate detailing to flawless finishes, every step of our process is executed with unmatched attention to detail. As a local business serving Vancouver, WA, we are dedicated to providing personalized service and designs tailored to the needs of our community.</p>"
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "<h2><span>Experience the Willamette Difference</h2></span>",
+      "narrow": false,
+      "narrowTitle": true,
+      "anim": "fade-in-left",
+      "mediaFirst": true,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Services/custom-woodwork/custom-woodwork-02.webp",
+          "alt": "Custom Woodwork Vancouver, WA",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>At Willamette Carpentry, we specialize in <strong>custom woodwork Vancouver, WA</strong>, with sustainability at the heart of everything we do. We prioritize eco-friendly materials and techniques that minimize environmental impact while maintaining the highest quality standards. Collaboration is central to our process, ensuring your vision is realized every step of the way. By blending modern woodworking technology with time-honored craftsmanship, we create intricate, precise designs that stand out. Choose Willamette Carpentry for expertly crafted, sustainable woodwork tailored to your unique needs.</p>"
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "title": "Custom Woodwork Portfolio",
+      "groups": [
+        12
+      ],
+      "images": [
+        {
+          "src": "Web assets/Images/Services/custom-woodwork/Gallery/custom-woodwork-01.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/custom-woodwork/Gallery/custom-woodwork-02.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/custom-woodwork/Gallery/custom-woodwork-03.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/custom-woodwork/Gallery/custom-woodwork-04.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/custom-woodwork/Gallery/custom-woodwork-05.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/custom-woodwork/Gallery/custom-woodwork-06.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/custom-woodwork/Gallery/custom-woodwork-07.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/custom-woodwork/Gallery/custom-woodwork-08.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/custom-woodwork/Gallery/custom-woodwork-09.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/custom-woodwork/Gallery/custom-woodwork-10.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/custom-woodwork/Gallery/custom-woodwork-11.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/custom-woodwork/Gallery/custom-woodwork-12.jpg"
+        }
+      ]
+    },
+    {
+      "type": "otherServices"
+    },
+    {
+      "type": "cta",
+      "title": "<strong> Start Your Project with Us </strong>",
+      "html": "<p>If you’re ready to elevate your space with custom woodwork, reach out to Willamette Carpentry. We are more than just carpenters; we are artists and craftsmen dedicated to creating beauty that lasts a lifetime. Contact us today to begin your transformation and experience the art of fine woodworking with Willamette Carpentry.</p>",
+      "button": {
+        "text": "CONTACT US TODAY",
+        "href": "contact.html"
+      },
+      "image": "Web assets/Images/Services/custom-woodwork/cta.jpg",
+      "pos": "center center"
+    }
+  ]
+}

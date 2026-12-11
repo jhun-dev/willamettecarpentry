@@ -1,0 +1,275 @@
+{
+  "slug": "window-baseboard-trim",
+  "liveSlug": "window-baseboard-trim",
+  "file": "services-window-baseboard-trim.html",
+  "astroHref": "/services/window-baseboard-trim/",
+  "title": "Window & Baseboard Trim Vancouver, WA | Willamette Carpentry",
+  "description": "Upgrade your home with Willamette Carpentry's window & baseboard trim Vancouver, WA—expert craftsmanship for stylish, lasting finishes.",
+  "sections": [
+    {
+      "type": "hero",
+      "tag": "h1",
+      "title": "Window &amp; Baseboard Trim <br> in Vancouver, WA",
+      "text": "<strong>Window &amp; Baseboard Trim Vancouver, WA</strong> – At <a href=\"index.html\">Willamette Carpentry</a>, our skilled artisans specialize in crafting exceptional trim work that enhances the beauty of your home. Using only the finest materials, we deliver results that not only meet but exceed your expectations. Our meticulous attention to detail ensures every installation is executed with care and precision. By tailoring our services to your unique design preferences, we create a seamless aesthetic that elevates the ambiance of your space. Whether you’re renovating a historic home or adding the finishing touches to a new build, our window and baseboard trim services provide the perfect accent to any room.",
+      "image": "Web assets/Images/Services/window-baseboard-trim/hero.jpg",
+      "pos": "50% 0%",
+      "width": "md"
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Types of Window Trim",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in-right",
+      "mediaFirst": false,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Services/window-baseboard-trim/window-baseboard-trim-01.jpg",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "accordion",
+          "openFirst": true,
+          "items": [
+            {
+              "title": "Standard Window Trim",
+              "html": "<p>Standard window trim, commonly seen in traditional homes, features basic designs that frame the window, providing a clean and simple finish. This type of trim is highly versatile and complements various interior styles, offering a neat border around windows. It enhances the overall aesthetic without overwhelming other design elements in the room.</p>"
+            },
+            {
+              "title": "Decorative Window Trim",
+              "html": "<p>For those looking to add a touch of elegance, decorative window trim offers more intricate designs with detailed molding. These trims can feature carvings, layered profiles, and even custom motifs, making them ideal for historic homes or spaces where you want to highlight architectural details.</p>"
+            },
+            {
+              "title": "Modern Window Trim",
+              "html": "<p>Modern window trim emphasizes sleek, minimalist lines, offering a clean and uncluttered appearance. This style typically features flat, wide boards that lack intricate detailing, which enhances the streamlined look and complements contemporary interiors. It’s an ideal choice for homes with a modern or industrial design aesthetic, adding a touch of sophistication and simplicity.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Types of Baseboard Trim",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in-right",
+      "mediaFirst": true,
+      "layout": "single",
+      "tall": true,
+      "images": [
+        {
+          "src": "Web assets/Images/Services/window-baseboard-trim/window-baseboard-trim-02.jpg",
+          "alt": "Window & Baseboard Trim Vancouver, WA",
+          "pos": "50% 100%",
+          "h": 700
+        }
+      ],
+      "blocks": [
+        {
+          "type": "accordion",
+          "openFirst": true,
+          "items": [
+            {
+              "title": "Traditional Baseboards",
+              "html": "<p>Traditional baseboards are distinguished by their tall profiles and intricate moldings, which lend a sophisticated appearance to any space. They enhance the aesthetic appeal of rooms, making them look more refined and polished. Often found in historic or classic home designs, these baseboards contribute to timeless and elegant interior decor.</p>"
+            },
+            {
+              "title": "Modern Baseboards",
+              "html": "<p>Modern baseboards are designed with clean lines and straightforward profiles, reflecting a contemporary aesthetic. They are usually shorter and less decorative than traditional baseboards, which aligns with the minimalist trends in modern interior design. This simplicity not only enhances a space’s sleek look but also makes the baseboards easier to clean and maintain.</p>"
+            },
+            {
+              "title": "Custom Baseboards",
+              "html": "<p>Custom baseboards offer a way to incorporate your style into your home’s decor. They can be designed to match or contrast with your existing architectural elements, providing a cohesive or distinctive look. This tailored approach ensures that the baseboards not only serve their functional purpose but also enhance the overall aesthetic of your space.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Why Choose Our Trim Services?",
+      "narrow": false,
+      "narrowTitle": true,
+      "anim": "fade-in-left",
+      "mediaFirst": false,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Services/window-baseboard-trim/window-baseboard-trim-03.jpg",
+          "alt": "Window & Baseboard Trim Vancouver, WA",
+          "pos": "50% 100%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<ul><li><strong>Custom Designs:</strong> Tailor your trim to suit your aesthetic preferences and functional needs. Whether you prefer a modern, minimalist look or a more ornate, classical appearance, we have the expertise to bring your vision to life.</li><li><strong>High-Quality Materials:</strong> We use only the best materials, from durable woods to eco-friendly composites, ensuring that your trim not only looks great but also stands the test of time.</li><li><strong>Expert Installation:</strong> Our skilled carpenters are meticulous in their work, ensuring a seamless fit and finish that prevents gaps and imperfections. We pride ourselves on creating a polished look that elevates the overall appeal of your spaces.</li></ul>"
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Why Willamette Carpentry?",
+      "narrow": false,
+      "narrowTitle": true,
+      "anim": "fade-in-left",
+      "mediaFirst": true,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Services/window-baseboard-trim/window-baseboard-trim-04.jpg",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<ul><li><strong>Expert Craftsmen:</strong> Our team is made up of experienced carpenters who bring a high level of craftsmanship and expertise to every project. They are deeply passionate about their work and consistently strive for excellence and precision in every detail.</li><li><strong>Attention to Detail:</strong> We are proud of our thorough and detailed approach, which guarantees that each project is executed with precision and meets the highest quality standards. Our commitment to excellence ensures that every detail is carefully considered and perfected.</li><li><strong>Customer Satisfaction:</strong> Your satisfaction is our top priority, and we are dedicated to providing exceptional service. We work diligently to understand your needs, meet your specifications, and go above and beyond to exceed your expectations.</li></ul>"
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "title": "Window &amp; Baseboard Trim Portfolio",
+      "groups": [
+        35
+      ],
+      "images": [
+        {
+          "src": "Web assets/Images/Services/window-baseboard-trim/Gallery/window-baseboard-trim-01.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/window-baseboard-trim/Gallery/window-baseboard-trim-02.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/window-baseboard-trim/Gallery/window-baseboard-trim-03.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/window-baseboard-trim/Gallery/window-baseboard-trim-04.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/window-baseboard-trim/Gallery/window-baseboard-trim-05.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/window-baseboard-trim/Gallery/window-baseboard-trim-06.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/window-baseboard-trim/Gallery/window-baseboard-trim-07.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/window-baseboard-trim/Gallery/window-baseboard-trim-08.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/window-baseboard-trim/Gallery/window-baseboard-trim-09.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/window-baseboard-trim/Gallery/window-baseboard-trim-10.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/window-baseboard-trim/Gallery/window-baseboard-trim-11.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/window-baseboard-trim/Gallery/window-baseboard-trim-12.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/window-baseboard-trim/Gallery/window-baseboard-trim-13.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/window-baseboard-trim/Gallery/window-baseboard-trim-14.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/window-baseboard-trim/Gallery/window-baseboard-trim-15.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/window-baseboard-trim/Gallery/window-baseboard-trim-16.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/window-baseboard-trim/Gallery/window-baseboard-trim-17.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/window-baseboard-trim/Gallery/window-baseboard-trim-18.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/window-baseboard-trim/Gallery/window-baseboard-trim-19.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/window-baseboard-trim/Gallery/window-baseboard-trim-20.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/window-baseboard-trim/Gallery/window-baseboard-trim-21.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/window-baseboard-trim/Gallery/window-baseboard-trim-22.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/window-baseboard-trim/Gallery/window-baseboard-trim-23.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/window-baseboard-trim/Gallery/window-baseboard-trim-24.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/window-baseboard-trim/Gallery/window-baseboard-trim-25.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/window-baseboard-trim/Gallery/window-baseboard-trim-26.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/window-baseboard-trim/Gallery/window-baseboard-trim-27.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/window-baseboard-trim/Gallery/window-baseboard-trim-28.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/window-baseboard-trim/Gallery/window-baseboard-trim-29.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/window-baseboard-trim/Gallery/window-baseboard-trim-30.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/window-baseboard-trim/Gallery/window-baseboard-trim-31.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/window-baseboard-trim/Gallery/window-baseboard-trim-32.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/window-baseboard-trim/Gallery/window-baseboard-trim-33.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/window-baseboard-trim/Gallery/window-baseboard-trim-34.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/window-baseboard-trim/Gallery/window-baseboard-trim-35.jpg"
+        }
+      ]
+    },
+    {
+      "type": "otherServices"
+    },
+    {
+      "type": "cta",
+      "title": "<strong> Get a Free Quote Today! </strong>",
+      "html": "<p>Looking to elevate the aesthetic appeal of your home? Our bespoke window and baseboard trim services are designed to add elegance and style to any room. Reach out to us today to schedule a consultation, where we will provide you with a free, no-obligation quote tailored to your specific needs. At Willamette Carpentry, our team is eager to bring your vision to life with exceptional craftsmanship and an unwavering commitment to detail.</p>",
+      "button": {
+        "text": "CONTACT US TODAY",
+        "href": "contact.html"
+      },
+      "image": "Web assets/Images/Services/window-baseboard-trim/cta.jpg",
+      "pos": "bottom center"
+    }
+  ]
+}

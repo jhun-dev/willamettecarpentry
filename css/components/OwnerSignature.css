@@ -1,0 +1,21 @@
+/* OwnerSignature — becomes the <style> of src/components/OwnerSignature.astro
+   Live image-box: signature image at 30% width, title (label style) + Roboto description. */
+
+.signature__img {
+  width: 30%;
+}
+
+.signature__name {
+  margin-block: 0.5rem 0.125rem;
+}
+
+.signature__role {
+  font-family: var(--font-alt);
+  font-size: var(--fs-small);
+  line-height: var(--lh-heading);
+}
+
+/* Signature artwork is black: invert it while the dark theme is active */
+:root.is-dark .signature__img {
+  filter: invert(1);
+}

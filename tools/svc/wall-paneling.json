@@ -1,0 +1,1691 @@
+{
+ "title": "Wall Paneling Vancouver, WA | Willamette Carpentry",
+ "desc": "Expert wall paneling Vancouver, WA. Willamette Carpentry offers high-quality installation for stunning, durable home interiors. Contact us today!",
+ "h": 13050,
+ "secs": [
+  {
+   "id": "352a663",
+   "box": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "bg": {
+    "src": "https://willamettecarpentry.com/wp-content/uploads/2026/06/paneling-hallway.jpg",
+    "pos": "50% 50%",
+    "size": "cover"
+   },
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "a38ddc7",
+     "parent": "352a663",
+     "box": [
+      80,
+      445,
+      707,
+      535
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "706.8px"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "a38ddc7",
+     "box": [
+      80,
+      445,
+      707,
+      234
+     ],
+     "anim": "",
+     "tag": "h1",
+     "html": "Wall Paneling Services in Vancouver, WA",
+     "align": "start",
+     "fs": "77.952px"
+    },
+    {
+     "type": "text-editor",
+     "con": "a38ddc7",
+     "box": [
+      80,
+      699,
+      707,
+      281
+     ],
+     "anim": "",
+     "html": "<p><strong>Wall Paneling Vancouver, WA</strong> – At Willamette Carpentry, we specialize in creating custom wall paneling solutions that enhance both the aesthetics and functionality of your interiors. Whether you prefer sleek, modern styles or classic, textured finishes, our wall paneling is tailored to complement your unique design vision and elevate your space. Each panel is carefully crafted and expertly installed to ensure a perfect fit and lasting durability. From living rooms and bedrooms to offices, our skilled team uses premium materials and precise techniques to deliver stunning, customized wall paneling that transforms your environment. Trust Willamette Carpentry for superior craftsmanship and exceptional interior design solutions in Vancouver, WA.</p>",
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "id": "b8a2575",
+   "box": [
+    0,
+    1080,
+    1920,
+    800
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "2161e27",
+     "parent": "b8a2575",
+     "box": [
+      0,
+      1080,
+      1920,
+      800
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "6e855a4",
+     "parent": "2161e27",
+     "box": [
+      0,
+      1080,
+      1920,
+      800
+     ],
+     "grid": "832px 832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "100px 80px",
+     "ipad": "100px 80px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "040b369",
+     "parent": "6e855a4",
+     "box": [
+      80,
+      1238,
+      832,
+      485
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "6165762",
+     "parent": "6e855a4",
+     "box": [
+      1008,
+      1180,
+      832,
+      600
+     ],
+     "grid": "832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "040b369",
+     "box": [
+      80,
+      1238,
+      500,
+      134
+     ],
+     "anim": "fadeInLeft",
+     "tag": "h2",
+     "html": "Custom Wall Paneling Vancouver, WA",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "040b369",
+     "box": [
+      80,
+      1388,
+      680,
+      335
+     ],
+     "anim": "",
+     "html": "<p>Willamette Carpentry provides a wide selection of <strong>custom wall paneling solutions in Vancouver, WA</strong>, designed to match your unique style and functional needs. Whether you’re looking for sleek modern finishes or classic wood textures, we craft and install high-quality wall panels that enhance the elegance of any space. Our offerings include:</p><ul><li><strong>Wood Veneer Panels</strong> for a natural and cost-effective wood appearance.</li><li><strong>Solid Wood Panels</strong> for timeless beauty and unmatched durability.</li><li><strong>MDF and Laminate Panels</strong> for versatile designs in high-traffic areas.</li><li><strong>Upholstered Panels</strong> to add warmth and soundproofing for a cozy, acoustic-friendly atmosphere.</li></ul><p>Elevate your interiors with wall paneling tailored to your preferences, delivering both aesthetic appeal and long-lasting value.</p>",
+     "align": "start"
+    },
+    {
+     "type": "image",
+     "con": "6165762",
+     "box": [
+      1008,
+      1180,
+      832,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2024/10/6a511f_f9f2e87de7694a7e8e3820d6c5d68ed0mv2-2048x1586.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/6a511f_f9f2e87de7694a7e8e3820d6c5d68ed0mv2.jpg",
+     "alt": "Wall Paneling Vancouver, WA",
+     "nat": [
+      1919,
+      1486
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      1008,
+      1180,
+      832,
+      600
+     ]
+    }
+   ]
+  },
+  {
+   "id": "66a404c",
+   "box": [
+    0,
+    1880,
+    1920,
+    800
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "cd7833f",
+     "parent": "66a404c",
+     "box": [
+      0,
+      1880,
+      1920,
+      800
+     ],
+     "grid": "832px 832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "100px 80px",
+     "ipad": "100px 80px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "499d97c",
+     "parent": "cd7833f",
+     "box": [
+      80,
+      1980,
+      832,
+      600
+     ],
+     "grid": "832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "018c76a",
+     "parent": "cd7833f",
+     "box": [
+      1008,
+      2020,
+      832,
+      520
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "image",
+     "con": "499d97c",
+     "box": [
+      80,
+      1980,
+      832,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_0382-1-1.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_0382-1-1.jpg",
+     "alt": "Wall Paneling Vancouver, WA",
+     "nat": [
+      1920,
+      1283
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      80,
+      1980,
+      832,
+      600
+     ]
+    },
+    {
+     "type": "heading",
+     "con": "018c76a",
+     "box": [
+      1008,
+      2020,
+      500,
+      268
+     ],
+     "anim": "fadeInRight",
+     "tag": "h2",
+     "html": "Comprehensive Design and Consultation for Custom Wall Paneling",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "018c76a",
+     "box": [
+      1008,
+      2304,
+      832,
+      236
+     ],
+     "anim": "",
+     "html": "<p>At Willamette Carpentry, our <strong>design and consultation process</strong> is the cornerstone of delivering exceptional wall paneling solutions tailored to your unique preferences. We begin with an in-depth consultation to thoroughly understand your vision, style preferences, and the specific dimensions and features of your space.</p><p>Our skilled design team collaborates with you to explore material options, finishes, and design elements that best suit your needs. From selecting modern sleek veneers to intricately detailed wood panels, we provide professional guidance to ensure every decision enhances your space’s aesthetic and functional value.</p>",
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "id": "0b2dc20",
+   "box": [
+    0,
+    2680,
+    1920,
+    800
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "a5949be",
+     "parent": "0b2dc20",
+     "box": [
+      80,
+      2859,
+      832,
+      441
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "3003ede",
+     "parent": "0b2dc20",
+     "box": [
+      1008,
+      2780,
+      832,
+      600
+     ],
+     "grid": "832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "a5949be",
+     "box": [
+      80,
+      2859,
+      500,
+      201
+     ],
+     "anim": "fadeInLeft",
+     "tag": "h2",
+     "html": "Precision Wall Panel Installation in Vancouver, WA",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "a5949be",
+     "box": [
+      80,
+      3077,
+      700,
+      224
+     ],
+     "anim": "",
+     "html": "<p>At <a href=\"https://willamettecarpentry.com/\">Willamette Carpentry</a>, we excel in delivering quality wall panel installations that enhance the aesthetic and structural appeal of your spaces. Our approach ensures that each panel is expertly aligned and securely fastened, providing a seamless and durable finish.</p><p>We guarantee exceptional results while minimizing disruptions to your daily routine. Whether it’s a modern accent wall or a detailed classic design, our focus is on quality craftsmanship that transforms your home or business into a stunning environment.</p>",
+     "align": "start"
+    },
+    {
+     "type": "image",
+     "con": "3003ede",
+     "box": [
+      1008,
+      2780,
+      832,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2024/10/GetAttachmentThumbnail.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/GetAttachmentThumbnail.jpg",
+     "alt": "Transform Your Living Space with These Finish Carpentry Ideas",
+     "nat": [
+      1920,
+      1282
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      1008,
+      2780,
+      832,
+      600
+     ]
+    }
+   ]
+  },
+  {
+   "id": "449e256",
+   "box": [
+    0,
+    3480,
+    1920,
+    839
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "26ab2b7",
+     "parent": "449e256",
+     "box": [
+      80,
+      3600,
+      832,
+      600
+     ],
+     "grid": "832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "1d4dc84",
+     "parent": "449e256",
+     "box": [
+      1008,
+      3580,
+      832,
+      639
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "image",
+     "con": "26ab2b7",
+     "box": [
+      80,
+      3600,
+      832,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_7277.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_7277.jpg",
+     "alt": "How Much Money Does a Finish Carpenter Make",
+     "nat": [
+      1710,
+      2280
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      80,
+      3600,
+      832,
+      600
+     ]
+    },
+    {
+     "type": "heading",
+     "con": "1d4dc84",
+     "box": [
+      1008,
+      3580,
+      500,
+      201
+     ],
+     "anim": "fadeInLeft",
+     "tag": "h2",
+     "html": "Choose Willamette Carpentry for Custom Wall Paneling?",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "1d4dc84",
+     "box": [
+      1008,
+      3797,
+      700,
+      307
+     ],
+     "anim": "",
+     "html": "<p>At Willamette Carpentry, we focus on quality and customer satisfaction. Here’s why we’re the best choice for custom wall paneling:</p><ul><li><strong>Skilled Craftsmanship:</strong> Our team has years of experience creating beautiful, lasting designs.</li><li><strong>Custom Designs:</strong> We make wall paneling that fits your style and space perfectly.</li><li><strong>High-Quality Materials:</strong> We use the best materials to ensure durability and a polished finish.</li><li><strong>Attention to Detail:</strong> Every step, from design to installation, is handled with care.</li></ul><p>Let us help you enhance your space with our custom wall paneling. Contact us today to get started!</p>",
+     "align": "start"
+    },
+    {
+     "type": "text-editor",
+     "con": "1d4dc84",
+     "box": [
+      1008,
+      4120,
+      700,
+      99
+     ],
+     "anim": "",
+     "html": "<p>Transform your home or office with the elegance and sophistication of custom wall paneling from Willamette Carpentry. Contact us today to schedule a consultation and discover how we can enhance your space with our bespoke carpentry solutions.</p>",
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "id": "52f0691",
+   "box": [
+    0,
+    4319,
+    1920,
+    5027
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgb(255, 255, 255)",
+   "cons": [
+    {
+     "id": "d24bb10",
+     "parent": "52f0691",
+     "box": [
+      80,
+      4419,
+      1760,
+      67
+     ],
+     "grid": "872px 872px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "min(100%, 1920px)"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "d24bb10",
+     "box": [
+      80,
+      4419,
+      872,
+      67
+     ],
+     "anim": "fadeInLeft",
+     "tag": "h2",
+     "html": "Wall Paneling Portfolio",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "loop-grid",
+     "con": "52f0691",
+     "box": [
+      80,
+      4536,
+      1760,
+      4710
+     ],
+     "anim": "",
+     "title": "Wall Paneling Portfolio",
+     "gallery": [
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2026/06/paneling-hallway.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2026/06/paneling-hallway.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05278.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05278.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05277.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05277.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05272.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05272.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05222.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05222.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05203.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05203.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05207.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05207.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05206.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05206.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05148.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05148.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05153.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05153.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05154.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05154.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00677.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00677.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00038-1.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00038-1.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00602.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00602.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00717-scaled.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00717-scaled.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC01750.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC01750.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC01765.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC01765.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC01773.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC01773.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC01787.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC01787.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_0547.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_0547.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_7277.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_7277.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_8452.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_8452.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Interior-Home-2-31-scaled.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Interior-Home-2-31-scaled.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Interior-Home-2-38-scaled.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Interior-Home-2-38-scaled.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Interior-Home-2-41-scaled.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Interior-Home-2-41-scaled.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-crown-or-wall-paneling-services.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-crown-or-wall-paneling-services.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-wall-paneling-or-crown-services3.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-wall-paneling-or-crown-services3.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-wall-paneling-or-crown-services2.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-wall-paneling-or-crown-services2.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-wall-paneling-or-crown-services.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-wall-paneling-or-crown-services.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-wall-paneling-or-crown-services1.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-wall-paneling-or-crown-services1.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-wall-paneling-services.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-wall-paneling-services.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-wall-paneling-services1.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-wall-paneling-services1.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-wall-paneling-services2.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-wall-paneling-services2.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2026/06/paneling-hall2.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2026/06/paneling-hall2.jpg"
+      }
+     ],
+     "cards": []
+    }
+   ]
+  },
+  {
+   "id": "c6226db",
+   "box": [
+    0,
+    9347,
+    1920,
+    1863
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "8df9c96",
+     "parent": "c6226db",
+     "box": [
+      80,
+      9574,
+      1760,
+      1536
+     ],
+     "grid": "565.328px 565.328px 565.328px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "a3236b2",
+     "parent": "8df9c96",
+     "box": [
+      80,
+      9574,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "f0e03db",
+     "parent": "a3236b2",
+     "box": [
+      112,
+      9743,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "3cecac5",
+     "parent": "8df9c96",
+     "box": [
+      677,
+      9574,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "992b823",
+     "parent": "3cecac5",
+     "box": [
+      709,
+      9743,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "2f773de",
+     "parent": "8df9c96",
+     "box": [
+      1275,
+      9574,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "821f393",
+     "parent": "2f773de",
+     "box": [
+      1307,
+      9743,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "65e40e4",
+     "parent": "8df9c96",
+     "box": [
+      80,
+      9966,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "867a7f4",
+     "parent": "65e40e4",
+     "box": [
+      112,
+      10107,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "e965a8d",
+     "parent": "8df9c96",
+     "box": [
+      677,
+      9966,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "b8bc651",
+     "parent": "e965a8d",
+     "box": [
+      709,
+      10107,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "353ec81",
+     "parent": "8df9c96",
+     "box": [
+      1275,
+      9966,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "66878fe",
+     "parent": "353ec81",
+     "box": [
+      1307,
+      10107,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "3beb2bc",
+     "parent": "8df9c96",
+     "box": [
+      80,
+      10358,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "a08b572",
+     "parent": "3beb2bc",
+     "box": [
+      112,
+      10527,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "d9e6400",
+     "parent": "8df9c96",
+     "box": [
+      677,
+      10358,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "4a2f27a",
+     "parent": "d9e6400",
+     "box": [
+      709,
+      10499,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "92a799b",
+     "parent": "8df9c96",
+     "box": [
+      1275,
+      10358,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "71745d3",
+     "parent": "92a799b",
+     "box": [
+      1307,
+      10527,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "d368d3e",
+     "parent": "8df9c96",
+     "box": [
+      80,
+      10750,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "bf6b254",
+     "parent": "d368d3e",
+     "box": [
+      112,
+      10891,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "2da0160",
+     "parent": "8df9c96",
+     "box": [
+      677,
+      10750,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "20a38c6",
+     "parent": "2da0160",
+     "box": [
+      709,
+      10919,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "aab188b",
+     "parent": "8df9c96",
+     "box": [
+      1275,
+      10750,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "fbd6405",
+     "parent": "aab188b",
+     "box": [
+      1307,
+      10919,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "c6226db",
+     "box": [
+      80,
+      9447,
+      1760,
+      67
+     ],
+     "anim": "",
+     "tag": "h2",
+     "html": "Other Services We Offered",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "heading",
+     "con": "f0e03db",
+     "box": [
+      112,
+      9743,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Door Installation",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "f0e03db",
+     "box": [
+      112,
+      9791,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Our expert team guarantees precise door installation, tailoring each project to enhance both function and style. We focus on delivering seamless results that integrate seamlessly with your home’s design and architecture.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "992b823",
+     "box": [
+      709,
+      9743,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Benches / Built-Ins",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "992b823",
+     "box": [
+      709,
+      9791,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Transform your home with our custom-built benches and built-ins, designed to combine charm with functionality. These unique pieces not only optimize your space but also elevate your comfort, creating a stylish and practical living environment.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "821f393",
+     "box": [
+      1307,
+      9743,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Barn Doors",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "821f393",
+     "box": [
+      1307,
+      9791,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Our custom-designed barn doors combine functionality with charm, adding a rustic touch to your interiors. They are ideal for saving space while providing a stylish, timeless look that enhances any room.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "867a7f4",
+     "box": [
+      112,
+      10107,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Secret Doors",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "867a7f4",
+     "box": [
+      112,
+      10155,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>Transform your home into a realm of hidden wonders with our expertly crafted secret doors. Designed to integrate flawlessly with your wall paneling or bookcases, these doors add an element of mystery and elegance while maintaining a sophisticated, unobtrusive appearance.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "b8bc651",
+     "box": [
+      709,
+      10107,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Pivot Doors",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "b8bc651",
+     "box": [
+      709,
+      10155,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>Our pivot doors combine a contemporary, streamlined design with an advanced swinging mechanism, ensuring effortless operation and striking visual appeal. Their minimalist aesthetic enhances the overall look of your space and provides a distinctive focal point at any entrance.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "66878fe",
+     "box": [
+      1307,
+      10107,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Mantels / Fireplaces",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "66878fe",
+     "box": [
+      1307,
+      10155,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>We design and craft exquisite, custom mantels and fireplace surrounds that enhance the aesthetic appeal of your home and serve as a captivating centerpiece for any room. Our creations are tailored to reflect your personal style while elevating the overall ambiance of your living space.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "a08b572",
+     "box": [
+      112,
+      10527,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Beams",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "a08b572",
+     "box": [
+      112,
+      10575,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>From enhancing structural integrity to serving as stylish focal points, our custom beams offer essential support and aesthetic appeal. Tailored to complement your home’s unique design, they bring a distinctive charm to any space.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "4a2f27a",
+     "box": [
+      709,
+      10499,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Wall Paneling",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "4a2f27a",
+     "box": [
+      709,
+      10547,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>Elevate your interior design with our versatile wall paneling options, which offer a range of styles to complement any aesthetic. These panels not only add texture and dimension but also enhance the overall ambiance of your rooms, creating a sophisticated and polished look.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "71745d3",
+     "box": [
+      1307,
+      10527,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Crown Molding",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "71745d3",
+     "box": [
+      1307,
+      10575,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Our crown molding services offer a refined and elegant touch to any space, seamlessly blending traditional craftsmanship with modern design. This enhancement elevates a room’s visual appeal and adds a touch of sophistication and character.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "bf6b254",
+     "box": [
+      112,
+      10891,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Staircases",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "bf6b254",
+     "box": [
+      112,
+      10939,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>We specialize in designing and installing bespoke staircases, meticulously crafting each one to perfectly complement the unique space and aesthetic of your home. Our attention to detail ensures a seamless integration with your interior, enhancing both functionality and style.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "20a38c6",
+     "box": [
+      709,
+      10919,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Closet Shelving",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "20a38c6",
+     "box": [
+      709,
+      10967,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Transform your space with our tailor-made closet shelving solutions that optimize every inch to meet your unique storage needs. Designed with precision to fit your specific dimensions, our shelves ensure efficient organization and maximum usability.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "fbd6405",
+     "box": [
+      1307,
+      10919,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Custom Woodwork",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "fbd6405",
+     "box": [
+      1307,
+      10967,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Our skilled craftsmen specialize in creating one-of-a-kind, custom woodwork pieces tailored to your specific needs and design preferences. Each piece is meticulously crafted to ensure a perfect fit and enhance the overall aesthetic of your space.</p>",
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "id": "e054f23",
+   "box": [
+    0,
+    11210,
+    1920,
+    891
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "b8fd0bc",
+     "parent": "e054f23",
+     "box": [
+      80,
+      11310,
+      1760,
+      691
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "50px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "100px 50px 150px",
+     "ipad": "100px 50px 150px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "b8fd0bc",
+     "box": [
+      593,
+      11435,
+      734,
+      67
+     ],
+     "anim": "fadeInUp",
+     "tag": "h2",
+     "html": "<strong> Schedule Your Free Consultation </strong>",
+     "align": "center",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "b8fd0bc",
+     "box": [
+      500,
+      11563,
+      920,
+      153
+     ],
+     "anim": "",
+     "html": "<p>Ready to enhance your space with custom wall paneling? Contact Willamette Carpentry today to schedule your free consultation. Our team is eager to meet with you, discuss your ideas, and help you make an informed decision about adding a touch of elegance and style to your home or office.</p><p>Bring your vision to life with the artistry and precision of Willamette Carpentry’s wall paneling services. We look forward to creating a space that you’ll love and enjoy for years to come.</p>",
+     "align": "center"
+    },
+    {
+     "type": "button",
+     "con": "b8fd0bc",
+     "box": [
+      780,
+      11775,
+      360,
+      50
+     ],
+     "anim": "",
+     "text": "CONTACT US TODAY",
+     "href": "https://willamettecarpentry.com/contact/"
+    }
+   ]
+  }
+ ]
+}

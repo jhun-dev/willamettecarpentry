@@ -1,0 +1,219 @@
+{
+ "title": "Kensworth Project | Willamette Carpentry",
+ "desc": "Explore the Kensworth Project portfolio page showcasing innovative designs, creative solutions, and expert craftsmanship. See our latest work and achievements!",
+ "h": 4413,
+ "heading": "Kensworth Project",
+ "tag": "H1",
+ "date": "October 2, 2024",
+ "cat": [
+  "Residential"
+ ],
+ "hero": {
+  "src": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00677-scaled.webp",
+  "pos": "50% 100%"
+ },
+ "secH": [
+  1080,
+  1451,
+  932
+ ],
+ "galH": 1175,
+ "gallery": {
+  "settings": {
+   "columns": 3,
+   "gap": {
+    "unit": "px",
+    "size": 3,
+    "sizes": []
+   },
+   "gap_laptop": {
+    "unit": "px",
+    "size": 3,
+    "sizes": []
+   },
+   "gap_tablet": {
+    "unit": "px",
+    "size": 3,
+    "sizes": []
+   },
+   "gap_mobile": {
+    "unit": "px",
+    "size": 3,
+    "sizes": []
+   },
+   "lazyload": "yes",
+   "gallery_layout": "grid",
+   "columns_tablet": 2,
+   "columns_mobile": 1,
+   "link_to": "file",
+   "aspect_ratio": "3:2",
+   "overlay_background": "yes",
+   "content_hover_animation": "fade-in"
+  },
+  "items": [
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00538-scaled.webp",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00538-scaled.webp",
+    "w": 2560,
+    "h": 1710,
+    "alt": "",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00539-scaled.webp",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00539-scaled.webp",
+    "w": 2560,
+    "h": 1710,
+    "alt": "",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00545-scaled.webp",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00545-scaled.webp",
+    "w": 2560,
+    "h": 1710,
+    "alt": "5 Questions to Ask Before Hiring a Carpentry Contractor",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00548-scaled.webp",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00548-scaled.webp",
+    "w": 2560,
+    "h": 1710,
+    "alt": "Finish Carpentry Techniques",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00563-scaled.webp",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00563-scaled.webp",
+    "w": 2560,
+    "h": 1710,
+    "alt": "Finish Carpentry Services in Hillsboro",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00564-scaled.webp",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00564-scaled.webp",
+    "w": 2560,
+    "h": 1710,
+    "alt": "Custom Woodwork Vancouver, WA",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00568-scaled.webp",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00568-scaled.webp",
+    "w": 2560,
+    "h": 1710,
+    "alt": "",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00569-scaled.webp",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00569-scaled.webp",
+    "w": 1710,
+    "h": 2560,
+    "alt": "",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00578-scaled.webp",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00578-scaled.webp",
+    "w": 2560,
+    "h": 1710,
+    "alt": "",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00602-scaled.webp",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00602-scaled.webp",
+    "w": 2560,
+    "h": 1710,
+    "alt": "Finish Carpentry Services in Hillsboro",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00605-scaled.webp",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00605-scaled.webp",
+    "w": 2560,
+    "h": 1710,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00616-scaled.webp",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00616-scaled.webp",
+    "w": 2560,
+    "h": 1710,
+    "alt": "Finish Carpentry Services in Clackamas",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00620-scaled.webp",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00620-scaled.webp",
+    "w": 2560,
+    "h": 1710,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00645-scaled.webp",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00645-scaled.webp",
+    "w": 2560,
+    "h": 1710,
+    "alt": "finish carpentry services in La Center",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00682-scaled.webp",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00682-scaled.webp",
+    "w": 2560,
+    "h": 1710,
+    "alt": "Finish Carpentry Services in Washougal",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00686-scaled.webp",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00686-scaled.webp",
+    "w": 2560,
+    "h": 1710,
+    "alt": "barn doors Vancouver",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00725-scaled.webp",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00725-scaled.webp",
+    "w": 2560,
+    "h": 1710,
+    "alt": "finish carpentry services in La Center",
+    "hidden": true
+   }
+  ],
+  "classes": "elementor-element elementor-element-30813e8 wc-gallery elementor-widget elementor-widget-gallery",
+  "more": true
+ },
+ "related": {
+  "title": "Related Portfolio",
+  "text": "<div class=\"elementor-widget-container\"> <p><span style=\"font-weight: 400;\">Curious about the work we’ve done? Take a glimpse into our portfolio to see examples of our past projects. From elegant trim work to intricate cabinetry, our portfolio showcases the craftsmanship and attention to detail that sets Willamette Carpentry apart.</span></p> </div>",
+  "button": "VIEW PORTFOLIO",
+  "cards": [
+   {
+    "href": "https://willamettecarpentry.com/portfolio-page/modern-mediterranean-project/",
+    "img": "https://willamettecarpentry.com/wp-content/uploads/2025/04/kirkland-hero.jpg",
+    "pos": "50% 50%",
+    "text": [],
+    "html": 854
+   },
+   {
+    "href": "https://willamettecarpentry.com/portfolio-page/the-loftline-project/",
+    "img": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC05236.jpg",
+    "pos": "50% 50%",
+    "text": [],
+    "html": 838
+   }
+  ]
+ },
+ "postContentExtra": [
+  "gallery.default",
+  "button.default"
+ ]
+}

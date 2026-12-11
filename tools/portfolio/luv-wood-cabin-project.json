@@ -1,0 +1,753 @@
+{
+ "title": "Luv-Wood Cabin Project | Willamette Carpentry",
+ "desc": "Load more",
+ "h": 4413,
+ "heading": "Luv-Wood Cabin Project",
+ "tag": "H1",
+ "date": "April 7, 2025",
+ "cat": [],
+ "hero": {
+  "src": "https://willamettecarpentry.com/wp-content/uploads/2025/04/finken-hero.jpg",
+  "pos": "50% 100%"
+ },
+ "secH": [
+  1080,
+  1451,
+  932
+ ],
+ "galH": 1175,
+ "gallery": {
+  "settings": {
+   "columns": 3,
+   "gap": {
+    "unit": "px",
+    "size": 3,
+    "sizes": []
+   },
+   "gap_laptop": {
+    "unit": "px",
+    "size": 3,
+    "sizes": []
+   },
+   "gap_tablet": {
+    "unit": "px",
+    "size": 3,
+    "sizes": []
+   },
+   "gap_mobile": {
+    "unit": "px",
+    "size": 3,
+    "sizes": []
+   },
+   "lazyload": "yes",
+   "gallery_layout": "grid",
+   "columns_tablet": 2,
+   "columns_mobile": 1,
+   "link_to": "file",
+   "aspect_ratio": "3:2",
+   "overlay_background": "yes",
+   "content_hover_animation": "fade-in"
+  },
+  "items": [
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/3_DJI_0870.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/3_DJI_0870.jpg",
+    "w": 1440,
+    "h": 1079,
+    "alt": "",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/147_DJI_0858.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/147_DJI_0858.jpg",
+    "w": 1440,
+    "h": 1079,
+    "alt": "",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/8_DSC02691.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/8_DSC02691.jpg",
+    "w": 1920,
+    "h": 1281,
+    "alt": "",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/140_DSC03158.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/140_DSC03158.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/123_DSC03100.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/123_DSC03100.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/139_DSC03154.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/139_DSC03154.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/120_DSC03091.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/120_DSC03091.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/117_DSC03082.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/117_DSC03082.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/116_DSC03080.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/116_DSC03080.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/73_DSC02512.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/73_DSC02512.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/79_DSC02523.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/79_DSC02523.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/68_DSC02504.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/68_DSC02504.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/70_DSC02506.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/70_DSC02506.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/42_DSC02627.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/42_DSC02627.jpg",
+    "w": 1920,
+    "h": 1281,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/33_DSC02630.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/33_DSC02630.jpg",
+    "w": 1920,
+    "h": 1281,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/21_DSC02554.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/21_DSC02554.jpg",
+    "w": 1920,
+    "h": 1281,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/106_DSC03054.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/106_DSC03054.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/57_DSC02480.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/57_DSC02480.jpg",
+    "w": 2048,
+    "h": 1366,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/55_DSC02468.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/55_DSC02468.jpg",
+    "w": 2048,
+    "h": 1366,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/23_DSC02575.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/23_DSC02575.jpg",
+    "w": 1920,
+    "h": 1281,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/129_DSC03111.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/129_DSC03111.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/135_DSC03130.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/135_DSC03130.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/136_DSC03133.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/136_DSC03133.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/118_DSC03083.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/118_DSC03083.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/141_DSC03162.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/141_DSC03162.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/99_DSC02641.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/99_DSC02641.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/86_DSC02535.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/86_DSC02535.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/31_DSC02614.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/31_DSC02614.jpg",
+    "w": 1920,
+    "h": 1281,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/30_DSC02609.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/30_DSC02609.jpg",
+    "w": 1920,
+    "h": 1281,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/25_DSC02581.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/25_DSC02581.jpg",
+    "w": 1920,
+    "h": 1281,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/27_DSC02593.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/27_DSC02593.jpg",
+    "w": 1920,
+    "h": 1281,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/26_DSC02584.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/26_DSC02584.jpg",
+    "w": 1920,
+    "h": 1281,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/93_DSC02557.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/93_DSC02557.jpg",
+    "w": 1920,
+    "h": 1281,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/34_DSC02647.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/34_DSC02647.jpg",
+    "w": 1920,
+    "h": 1281,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/92_DSC02547.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/92_DSC02547.jpg",
+    "w": 1920,
+    "h": 1281,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/44_DSC02361.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/44_DSC02361.jpg",
+    "w": 1920,
+    "h": 1281,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/46_DSC02377.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/46_DSC02377.jpg",
+    "w": 1920,
+    "h": 1281,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/47_DSC02407.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/47_DSC02407.jpg",
+    "w": 1920,
+    "h": 1281,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/64_DSC02496.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/64_DSC02496.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/38_DSC02667.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/38_DSC02667.jpg",
+    "w": 1920,
+    "h": 1281,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/37_DSC02662.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/37_DSC02662.jpg",
+    "w": 1920,
+    "h": 1281,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/16_DSC02435.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/16_DSC02435.jpg",
+    "w": 1920,
+    "h": 1281,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/15_DSC02431.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/15_DSC02431.jpg",
+    "w": 1920,
+    "h": 1281,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/48_DSC02380.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/48_DSC02380.jpg",
+    "w": 1920,
+    "h": 1281,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/50_DSC02386.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/50_DSC02386.jpg",
+    "w": 1920,
+    "h": 1281,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/49_DSC02383.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/49_DSC02383.jpg",
+    "w": 1920,
+    "h": 1281,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/108_DSC03062.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/108_DSC03062.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/54_DSC02400.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/54_DSC02400.jpg",
+    "w": 1920,
+    "h": 1281,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/67_DSC02602-1.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/67_DSC02602-1.jpg",
+    "w": 2048,
+    "h": 1366,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/67_DSC02602.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/67_DSC02602.jpg",
+    "w": 2048,
+    "h": 1366,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/28_DSC02596.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/28_DSC02596.jpg",
+    "w": 1920,
+    "h": 1281,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/77_DSC02518.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/77_DSC02518.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/65_DSC02498.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/65_DSC02498.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/83_DSC02531.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/83_DSC02531.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/88_DSC02537.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/88_DSC02537.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/91_DSC02544.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/91_DSC02544.jpg",
+    "w": 1920,
+    "h": 1281,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/20_DSC02467.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/20_DSC02467.jpg",
+    "w": 1920,
+    "h": 1281,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/22_DSC02572.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/22_DSC02572.jpg",
+    "w": 1920,
+    "h": 1281,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/95_DSC02563.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/95_DSC02563.jpg",
+    "w": 1920,
+    "h": 1281,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/96_DSC02566.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/96_DSC02566.jpg",
+    "w": 2048,
+    "h": 1366,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/97_DSC02569.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/97_DSC02569.jpg",
+    "w": 2048,
+    "h": 1366,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/112_DSC03070.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/112_DSC03070.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/100_DSC03032.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/100_DSC03032.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/103_DSC03042.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/103_DSC03042.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/104_DSC03047.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/104_DSC03047.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/101_DSC03034.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/101_DSC03034.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/105_DSC03051.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/105_DSC03051.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/98_DSC02640.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/98_DSC02640.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/107_DSC03058.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/107_DSC03058.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/132_DSC03122.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/132_DSC03122.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/110_DSC03067.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/110_DSC03067.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/134_DSC03127.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/134_DSC03127.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/133_DSC03124.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/133_DSC03124.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/111_DSC03068.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/111_DSC03068.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/119_DSC03088.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/119_DSC03088.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/124_DSC03101.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/124_DSC03101.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/125_DSC03104.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/125_DSC03104.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/126_DSC03105.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/126_DSC03105.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/127_DSC03108.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/127_DSC03108.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/130_DSC03115.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/130_DSC03115.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/131_DSC03120-2.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/131_DSC03120-2.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/142_DSC03163.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/142_DSC03163.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/143_DSC03166.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/143_DSC03166.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/144_DSC03167.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/04/144_DSC03167.jpg",
+    "w": 1025,
+    "h": 1536,
+    "alt": "",
+    "hidden": true
+   }
+  ],
+  "classes": "elementor-element elementor-element-d1063ef wc-gallery elementor-widget elementor-widget-gallery",
+  "more": true
+ },
+ "related": {
+  "title": "Related Portfolio",
+  "text": "<div class=\"elementor-widget-container\"> <p><span style=\"font-weight: 400;\">Curious about the work we’ve done? Take a glimpse into our portfolio to see examples of our past projects. From elegant trim work to intricate cabinetry, our portfolio showcases the craftsmanship and attention to detail that sets Willamette Carpentry apart.</span></p> </div>",
+  "button": "VIEW PORTFOLIO",
+  "cards": [
+   {
+    "href": "https://willamettecarpentry.com/portfolio-page/modern-mediterranean-project/",
+    "img": "https://willamettecarpentry.com/wp-content/uploads/2025/04/kirkland-hero.jpg",
+    "pos": "50% 50%",
+    "text": [],
+    "html": 854
+   },
+   {
+    "href": "https://willamettecarpentry.com/portfolio-page/the-loftline-project/",
+    "img": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC05236.jpg",
+    "pos": "50% 50%",
+    "text": [],
+    "html": 838
+   }
+  ]
+ },
+ "postContentExtra": [
+  "gallery.default",
+  "button.default"
+ ]
+}

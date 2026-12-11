@@ -1,0 +1,2598 @@
+{
+ "title": "Finish Carpentry Services in Felida, WA",
+ "desc": "Professional finish carpentry services in Felida, WA. Custom woodwork, trim installation, and quality craftsmanship tailored yo your needs.",
+ "h": 8629,
+ "secs": [
+  {
+   "id": "886318f",
+   "box": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "bg": {
+    "src": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-6-scaled.webp",
+    "pos": "50% 0%",
+    "size": "cover"
+   },
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "d686e8e",
+     "parent": "886318f",
+     "box": [
+      310,
+      717,
+      901,
+      263
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "900.8px"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "d686e8e",
+     "box": [
+      310,
+      717,
+      901,
+      156
+     ],
+     "anim": "",
+     "tag": "h2",
+     "html": "Finish Carpentry Services<br> in Felida, WA",
+     "align": "start",
+     "fs": "77.952px"
+    },
+    {
+     "type": "text-editor",
+     "con": "d686e8e",
+     "box": [
+      310,
+      893,
+      901,
+      87
+     ],
+     "anim": "",
+     "html": "<p>Finish Carpentry Services in Felida, WA, by Willamette Carpentry can transform your home with expert craftsmanship. From custom doors to bespoke woodwork, we bring quality and elegance to every project.</p>",
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "id": "023bdbc",
+   "box": [
+    0,
+    1080,
+    1920,
+    800
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "e94778e",
+     "parent": "023bdbc",
+     "box": [
+      80,
+      1180,
+      832,
+      600
+     ],
+     "grid": "400px 400px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "4465cd6",
+     "parent": "023bdbc",
+     "box": [
+      1008,
+      1350,
+      832,
+      261
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px 0px 0px 50px",
+     "ipad": "0px 0px 0px 50px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "image",
+     "con": "e94778e",
+     "box": [
+      80,
+      1180,
+      400,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2024/06/154039655_2904842876415556_7062874193462246803_n-1024x1024.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2024/06/154039655_2904842876415556_7062874193462246803_n-1024x1024.jpg",
+     "alt": "Finish Carpentry Services in Felida",
+     "nat": [
+      800,
+      800
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      80,
+      1180,
+      400,
+      600
+     ]
+    },
+    {
+     "type": "image",
+     "con": "e94778e",
+     "box": [
+      512,
+      1180,
+      400,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-43-681x1024.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-43-681x1024.jpg",
+     "alt": "Finish Carpentry Services in Felida",
+     "nat": [
+      681,
+      1024
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      512,
+      1180,
+      400,
+      600
+     ]
+    },
+    {
+     "type": "heading",
+     "con": "4465cd6",
+     "box": [
+      1058,
+      1350,
+      782,
+      134
+     ],
+     "anim": "",
+     "tag": "h1",
+     "html": "Expert Finish Carpentry Services in Felida, WA",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "4465cd6",
+     "box": [
+      1058,
+      1500,
+      782,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Willamette Carpentry specializes in delivering premium finish carpentry services to Felida, WA. With over 20 years of experience, our skilled team crafts custom solutions to elevate your home’s beauty and functionality. Whether you’re upgrading a single room or enhancing your entire home, we’re here to bring your vision to life.</p>",
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "id": "bcc01f6",
+   "box": [
+    0,
+    1880,
+    1920,
+    836
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "716aeeb7",
+     "parent": "bcc01f6",
+     "box": [
+      0,
+      1880,
+      1920,
+      836
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px 80px",
+     "ipad": "100px 0px 160px",
+     "shadow": "none",
+     "maxw": "min(100%, 1920px)"
+    },
+    {
+     "id": "7c086e3",
+     "parent": "716aeeb7",
+     "box": [
+      80,
+      1980,
+      1760,
+      576
+     ],
+     "grid": "544px 544px 544px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "min(100%, 1920px)"
+    },
+    {
+     "id": "3f1ec0a5",
+     "parent": "7c086e3",
+     "box": [
+      80,
+      1980,
+      544,
+      576
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "47a64577",
+     "parent": "7c086e3",
+     "box": [
+      688,
+      1980,
+      1152,
+      576
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "8bdebcf",
+     "parent": "47a64577",
+     "box": [
+      -754,
+      1980,
+      471,
+      576
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": {
+      "src": "https://willamettecarpentry.com/wp-content/uploads/2025/02/brandywine-featured-image.jpg",
+      "pos": "50% 50%",
+      "size": "cover"
+     },
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "100%"
+    },
+    {
+     "id": "e1d55b2",
+     "parent": "8bdebcf",
+     "box": [
+      -722,
+      2492,
+      407,
+      32
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "8bdebcf",
+     "parent": "47a64577",
+     "box": [
+      -274,
+      1980,
+      471,
+      576
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": {
+      "src": "https://willamettecarpentry.com/wp-content/uploads/2026/06/2.jpg",
+      "pos": "50% 50%",
+      "size": "cover"
+     },
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "100%"
+    },
+    {
+     "id": "e1d55b2",
+     "parent": "8bdebcf",
+     "box": [
+      -242,
+      2492,
+      407,
+      32
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "8bdebcf",
+     "parent": "47a64577",
+     "box": [
+      207,
+      1980,
+      471,
+      576
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": {
+      "src": "https://willamettecarpentry.com/wp-content/uploads/2026/06/2F4A2788.jpg",
+      "pos": "50% 50%",
+      "size": "cover"
+     },
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "100%"
+    },
+    {
+     "id": "e1d55b2",
+     "parent": "8bdebcf",
+     "box": [
+      239,
+      2492,
+      407,
+      32
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "8bdebcf",
+     "parent": "47a64577",
+     "box": [
+      688,
+      1980,
+      471,
+      576
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": {
+      "src": "https://willamettecarpentry.com/wp-content/uploads/2025/04/kirkland-hero.jpg",
+      "pos": "50% 50%",
+      "size": "cover"
+     },
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "100%"
+    },
+    {
+     "id": "e1d55b2",
+     "parent": "8bdebcf",
+     "box": [
+      720,
+      2492,
+      407,
+      32
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "8bdebcf",
+     "parent": "47a64577",
+     "box": [
+      1169,
+      1980,
+      471,
+      576
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": {
+      "src": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC05236.jpg",
+      "pos": "50% 50%",
+      "size": "cover"
+     },
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "100%"
+    },
+    {
+     "id": "e1d55b2",
+     "parent": "8bdebcf",
+     "box": [
+      1201,
+      2492,
+      407,
+      32
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "8bdebcf",
+     "parent": "47a64577",
+     "box": [
+      1649,
+      1980,
+      471,
+      576
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": {
+      "src": "https://willamettecarpentry.com/wp-content/uploads/2025/04/herlitz-hero.jpg",
+      "pos": "50% 50%",
+      "size": "cover"
+     },
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "100%"
+    },
+    {
+     "id": "e1d55b2",
+     "parent": "8bdebcf",
+     "box": [
+      1681,
+      2460,
+      407,
+      64
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "8bdebcf",
+     "parent": "47a64577",
+     "box": [
+      2130,
+      1980,
+      471,
+      576
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": {
+      "src": "https://willamettecarpentry.com/wp-content/uploads/2024/11/20240620_TheMorrisons_JHL_Zavad_Gault_501-Edit.jpg",
+      "pos": "50% 50%",
+      "size": "cover"
+     },
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "100%"
+    },
+    {
+     "id": "e1d55b2",
+     "parent": "8bdebcf",
+     "box": [
+      2162,
+      2492,
+      407,
+      32
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "8bdebcf",
+     "parent": "47a64577",
+     "box": [
+      2611,
+      1980,
+      471,
+      576
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": {
+      "src": "https://willamettecarpentry.com/wp-content/uploads/2026/06/keep.jpg",
+      "pos": "50% 50%",
+      "size": "cover"
+     },
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "100%"
+    },
+    {
+     "id": "e1d55b2",
+     "parent": "8bdebcf",
+     "box": [
+      2643,
+      2492,
+      407,
+      32
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "8bdebcf",
+     "parent": "47a64577",
+     "box": [
+      3092,
+      1980,
+      471,
+      576
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": {
+      "src": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-6-scaled.webp",
+      "pos": "50% 50%",
+      "size": "cover"
+     },
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "100%"
+    },
+    {
+     "id": "e1d55b2",
+     "parent": "8bdebcf",
+     "box": [
+      3124,
+      2492,
+      407,
+      32
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "8bdebcf",
+     "parent": "47a64577",
+     "box": [
+      3572,
+      1980,
+      471,
+      576
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": {
+      "src": "https://willamettecarpentry.com/wp-content/uploads/2025/04/finken-hero.jpg",
+      "pos": "50% 50%",
+      "size": "cover"
+     },
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "100%"
+    },
+    {
+     "id": "e1d55b2",
+     "parent": "8bdebcf",
+     "box": [
+      3604,
+      2492,
+      407,
+      32
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "8bdebcf",
+     "parent": "47a64577",
+     "box": [
+      4053,
+      1980,
+      471,
+      576
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": {
+      "src": "https://willamettecarpentry.com/wp-content/uploads/2025/02/brandywine-featured-image.jpg",
+      "pos": "50% 50%",
+      "size": "cover"
+     },
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "100%"
+    },
+    {
+     "id": "e1d55b2",
+     "parent": "8bdebcf",
+     "box": [
+      4085,
+      2492,
+      407,
+      32
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "8bdebcf",
+     "parent": "47a64577",
+     "box": [
+      4534,
+      1980,
+      471,
+      576
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": {
+      "src": "https://willamettecarpentry.com/wp-content/uploads/2026/06/2.jpg",
+      "pos": "50% 50%",
+      "size": "cover"
+     },
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "100%"
+    },
+    {
+     "id": "e1d55b2",
+     "parent": "8bdebcf",
+     "box": [
+      4566,
+      2492,
+      407,
+      32
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "8bdebcf",
+     "parent": "47a64577",
+     "box": [
+      5015,
+      1980,
+      471,
+      576
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": {
+      "src": "https://willamettecarpentry.com/wp-content/uploads/2026/06/2F4A2788.jpg",
+      "pos": "50% 50%",
+      "size": "cover"
+     },
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "100%"
+    },
+    {
+     "id": "e1d55b2",
+     "parent": "8bdebcf",
+     "box": [
+      5047,
+      2492,
+      407,
+      32
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "8bdebcf",
+     "parent": "47a64577",
+     "box": [
+      5495,
+      1980,
+      471,
+      576
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": {
+      "src": "https://willamettecarpentry.com/wp-content/uploads/2025/04/kirkland-hero.jpg",
+      "pos": "50% 50%",
+      "size": "cover"
+     },
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "100%"
+    },
+    {
+     "id": "e1d55b2",
+     "parent": "8bdebcf",
+     "box": [
+      5527,
+      2492,
+      407,
+      32
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "8bdebcf",
+     "parent": "47a64577",
+     "box": [
+      5976,
+      1980,
+      471,
+      576
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": {
+      "src": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC05236.jpg",
+      "pos": "50% 50%",
+      "size": "cover"
+     },
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "100%"
+    },
+    {
+     "id": "e1d55b2",
+     "parent": "8bdebcf",
+     "box": [
+      6008,
+      2492,
+      407,
+      32
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "8bdebcf",
+     "parent": "47a64577",
+     "box": [
+      6457,
+      1980,
+      471,
+      576
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": {
+      "src": "https://willamettecarpentry.com/wp-content/uploads/2025/04/herlitz-hero.jpg",
+      "pos": "50% 50%",
+      "size": "cover"
+     },
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "100%"
+    },
+    {
+     "id": "e1d55b2",
+     "parent": "8bdebcf",
+     "box": [
+      6489,
+      2460,
+      407,
+      64
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "template",
+     "con": "bcc01f6",
+     "box": [
+      0,
+      1880,
+      1920,
+      836
+     ],
+     "anim": "",
+     "html": "<div> <div> <div data-element_type=\"container\"> <div> <div data-element_type=\"container\"> <div> <div data-element_type=\"container\"> <div data-element_type=\"widget\" data-widget_type=\"heading.default\"> <div> <h2>Our Work</h2> </div> </div> <div data-element_type=\"widget\" data-widget_type=\"text-editor.default\"> <div> <p>Take a look at the projects we’ve been trusted to build. From custom built-ins to"
+    }
+   ]
+  },
+  {
+   "id": "3cb60f65",
+   "box": [
+    0,
+    2716,
+    1920,
+    1863
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "697c308c",
+     "parent": "3cb60f65",
+     "box": [
+      80,
+      2943,
+      1760,
+      1536
+     ],
+     "grid": "565.328px 565.328px 565.328px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "569bb75f",
+     "parent": "697c308c",
+     "box": [
+      80,
+      2943,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "2c1c0fde",
+     "parent": "569bb75f",
+     "box": [
+      112,
+      3112,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "1d28f106",
+     "parent": "697c308c",
+     "box": [
+      677,
+      2943,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "366fc170",
+     "parent": "1d28f106",
+     "box": [
+      709,
+      3112,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "5c75b794",
+     "parent": "697c308c",
+     "box": [
+      1275,
+      2943,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "376026c",
+     "parent": "5c75b794",
+     "box": [
+      1307,
+      3112,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "35a31372",
+     "parent": "697c308c",
+     "box": [
+      80,
+      3335,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "487ecf1c",
+     "parent": "35a31372",
+     "box": [
+      112,
+      3477,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "6348c067",
+     "parent": "697c308c",
+     "box": [
+      677,
+      3335,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "786f33ab",
+     "parent": "6348c067",
+     "box": [
+      709,
+      3477,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "626ac16c",
+     "parent": "697c308c",
+     "box": [
+      1275,
+      3335,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "42191895",
+     "parent": "626ac16c",
+     "box": [
+      1307,
+      3477,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "69380ca5",
+     "parent": "697c308c",
+     "box": [
+      80,
+      3727,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "529393ee",
+     "parent": "69380ca5",
+     "box": [
+      112,
+      3896,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "1a65c411",
+     "parent": "697c308c",
+     "box": [
+      677,
+      3727,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "4dca9bc5",
+     "parent": "1a65c411",
+     "box": [
+      709,
+      3869,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "7bebfd8b",
+     "parent": "697c308c",
+     "box": [
+      1275,
+      3727,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "4f33bbec",
+     "parent": "7bebfd8b",
+     "box": [
+      1307,
+      3896,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "10de4566",
+     "parent": "697c308c",
+     "box": [
+      80,
+      4119,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "1bfdcad8",
+     "parent": "10de4566",
+     "box": [
+      112,
+      4261,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "12fda6c1",
+     "parent": "697c308c",
+     "box": [
+      677,
+      4119,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "20c1aad4",
+     "parent": "12fda6c1",
+     "box": [
+      709,
+      4288,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "77bb992b",
+     "parent": "697c308c",
+     "box": [
+      1275,
+      4119,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "29dc9e0c",
+     "parent": "77bb992b",
+     "box": [
+      1307,
+      4288,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "3cb60f65",
+     "box": [
+      80,
+      2816,
+      1760,
+      67
+     ],
+     "anim": "",
+     "tag": "h2",
+     "html": "Services We Offered",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "heading",
+     "con": "2c1c0fde",
+     "box": [
+      112,
+      3112,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Door Installation",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "2c1c0fde",
+     "box": [
+      112,
+      3160,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Our expert team guarantees precise door installation, tailoring each project to enhance both function and style. We focus on delivering seamless results that integrate seamlessly with your home’s design and architecture.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "366fc170",
+     "box": [
+      709,
+      3112,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Benches / Built-Ins",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "366fc170",
+     "box": [
+      709,
+      3160,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Transform your home with our custom-built benches and built-ins, designed to combine charm with functionality. These unique pieces not only optimize your space but also elevate your comfort, creating a stylish and practical living environment.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "376026c",
+     "box": [
+      1307,
+      3112,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Barn Doors",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "376026c",
+     "box": [
+      1307,
+      3160,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Our custom-designed barn doors combine functionality with charm, adding a rustic touch to your interiors. They are ideal for saving space while providing a stylish, timeless look that enhances any room.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "487ecf1c",
+     "box": [
+      112,
+      3477,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Secret Doors",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "487ecf1c",
+     "box": [
+      112,
+      3525,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>Transform your home into a realm of hidden wonders with our expertly crafted secret doors. Designed to integrate flawlessly with your wall paneling or bookcases, these doors add an element of mystery and elegance while maintaining a sophisticated, unobtrusive appearance.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "786f33ab",
+     "box": [
+      709,
+      3477,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Pivot Doors",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "786f33ab",
+     "box": [
+      709,
+      3525,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>Our pivot doors combine a contemporary, streamlined design with an advanced swinging mechanism, ensuring effortless operation and striking visual appeal. Their minimalist aesthetic enhances the overall look of your space and provides a distinctive focal point at any entrance.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "42191895",
+     "box": [
+      1307,
+      3477,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Mantels / Fireplaces",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "42191895",
+     "box": [
+      1307,
+      3525,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>We design and craft exquisite, custom mantels and fireplace surrounds that enhance the aesthetic appeal of your home and serve as a captivating centerpiece for any room. Our creations are tailored to reflect your personal style while elevating the overall ambiance of your living space.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "529393ee",
+     "box": [
+      112,
+      3896,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Beams",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "529393ee",
+     "box": [
+      112,
+      3944,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>From enhancing structural integrity to serving as stylish focal points, our custom beams offer essential support and aesthetic appeal. Tailored to complement your home’s unique design, they bring a distinctive charm to any space.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "4dca9bc5",
+     "box": [
+      709,
+      3869,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Wall Paneling",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "4dca9bc5",
+     "box": [
+      709,
+      3917,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>Elevate your interior design with our versatile wall paneling options, which offer a range of styles to complement any aesthetic. These panels not only add texture and dimension but also enhance the overall ambiance of your rooms, creating a sophisticated and polished look.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "4f33bbec",
+     "box": [
+      1307,
+      3896,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Crown Molding",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "4f33bbec",
+     "box": [
+      1307,
+      3944,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Our crown molding services offer a refined and elegant touch to any space, seamlessly blending traditional craftsmanship with modern design. This enhancement elevates a room’s visual appeal and adds a touch of sophistication and character.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "1bfdcad8",
+     "box": [
+      112,
+      4261,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Staircases",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "1bfdcad8",
+     "box": [
+      112,
+      4309,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>We specialize in designing and installing bespoke staircases, meticulously crafting each one to perfectly complement the unique space and aesthetic of your home. Our attention to detail ensures a seamless integration with your interior, enhancing both functionality and style.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "20c1aad4",
+     "box": [
+      709,
+      4288,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Closet Shelving",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "20c1aad4",
+     "box": [
+      709,
+      4336,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Transform your space with our tailor-made closet shelving solutions that optimize every inch to meet your unique storage needs. Designed with precision to fit your specific dimensions, our shelves ensure efficient organization and maximum usability.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "29dc9e0c",
+     "box": [
+      1307,
+      4288,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Custom Woodwork",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "29dc9e0c",
+     "box": [
+      1307,
+      4336,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Our skilled craftsmen specialize in creating one-of-a-kind, custom woodwork pieces tailored to your specific needs and design preferences. Each piece is meticulously crafted to ensure a perfect fit and enhance the overall aesthetic of your space.</p>",
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "id": "a7f6a21",
+   "box": [
+    0,
+    4579,
+    1920,
+    465
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "96a227a",
+     "parent": "a7f6a21",
+     "box": [
+      -2770,
+      4719,
+      5539,
+      200
+     ],
+     "grid": "none",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "26c9df2",
+     "parent": "a7f6a21",
+     "box": [
+      192,
+      4679,
+      907,
+      265
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "min(100%, 1920px)"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "96a227a",
+     "box": [
+      -2663,
+      4719,
+      1076,
+      200
+     ],
+     "anim": "",
+     "tag": "h2",
+     "html": "ESSENTIAL",
+     "align": "start",
+     "fs": "200px"
+    },
+    {
+     "type": "heading",
+     "con": "96a227a",
+     "box": [
+      -1548,
+      4719,
+      1076,
+      200
+     ],
+     "anim": "",
+     "tag": "h2",
+     "html": "ESSENTIAL",
+     "align": "start",
+     "fs": "200px"
+    },
+    {
+     "type": "heading",
+     "con": "96a227a",
+     "box": [
+      -432,
+      4719,
+      1076,
+      200
+     ],
+     "anim": "",
+     "tag": "h2",
+     "html": "ESSENTIAL",
+     "align": "start",
+     "fs": "200px"
+    },
+    {
+     "type": "heading",
+     "con": "96a227a",
+     "box": [
+      684,
+      4719,
+      1076,
+      200
+     ],
+     "anim": "",
+     "tag": "h2",
+     "html": "ESSENTIAL",
+     "align": "start",
+     "fs": "200px"
+    },
+    {
+     "type": "heading",
+     "con": "96a227a",
+     "box": [
+      1800,
+      4719,
+      1076,
+      200
+     ],
+     "anim": "",
+     "tag": "h2",
+     "html": "ESSENTIAL",
+     "align": "start",
+     "fs": "200px"
+    },
+    {
+     "type": "heading",
+     "con": "26c9df2",
+     "box": [
+      192,
+      4679,
+      907,
+      134
+     ],
+     "anim": "",
+     "tag": "h2",
+     "html": "Your Local Felida <br>Carpentry Experts",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "26c9df2",
+     "box": [
+      192,
+      4833,
+      907,
+      111
+     ],
+     "anim": "",
+     "html": "<p>At <a href=\"https://willamettecarpentry.com/\">Willamette Carpentry</a>, we are committed to providing exceptional service and unparalleled craftsmanship. Each project in Felida, WA, receives our full attention, guaranteeing that your vision becomes a reality with finishes that are as durable as they are beautiful. Contact us today to schedule a consultation and bring your carpentry projects to life with the experts at Willamette Carpentry.</p>",
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "id": "5f76ee2",
+   "box": [
+    0,
+    5044,
+    1920,
+    563
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "e92ebdb",
+     "parent": "5f76ee2",
+     "box": [
+      80,
+      5261,
+      1760,
+      246
+     ],
+     "grid": "565.328px 565.328px 565.328px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "85b0b00",
+     "parent": "e92ebdb",
+     "box": [
+      80,
+      5261,
+      565,
+      214
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "56fc817",
+     "parent": "e92ebdb",
+     "box": [
+      677,
+      5261,
+      565,
+      214
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "d2c5f90",
+     "parent": "e92ebdb",
+     "box": [
+      1275,
+      5261,
+      565,
+      214
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "8b48389",
+     "parent": "e92ebdb",
+     "box": [
+      80,
+      5507,
+      565,
+      0
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "31fdfc9",
+     "parent": "e92ebdb",
+     "box": [
+      677,
+      5507,
+      565,
+      0
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "5f76ee2",
+     "box": [
+      553,
+      5144,
+      814,
+      67
+     ],
+     "anim": "",
+     "tag": "h2",
+     "html": "Why Choose Willamette Carpentry?",
+     "align": "center",
+     "fs": "55.872px"
+    },
+    {
+     "type": "icon-box",
+     "con": "85b0b00",
+     "box": [
+      80,
+      5261,
+      565,
+      214
+     ],
+     "anim": "",
+     "icon": "path:M2355 4841 c",
+     "title": "Precision Craftsmanship",
+     "html": "Our commitment to meticulous craftsmanship guarantees each project is executed with precision, elevating both its functionality and aesthetic appeal. By focusing on the finest details, we create spaces that blend sophistication with lasting quality.",
+     "align": "start"
+    },
+    {
+     "type": "icon-box",
+     "con": "56fc817",
+     "box": [
+      677,
+      5261,
+      565,
+      194
+     ],
+     "anim": "",
+     "icon": "e-fas-tools",
+     "title": "Customized Solutions",
+     "html": "With our meticulous attention to detail, we ensure every project is executed flawlessly, blending functionality and aesthetics to create spaces that exude value, elegance, and lasting appeal.",
+     "align": "start"
+    },
+    {
+     "type": "icon-box",
+     "con": "d2c5f90",
+     "box": [
+      1275,
+      5261,
+      565,
+      194
+     ],
+     "anim": "",
+     "icon": "path:M2582 5105 c",
+     "title": "High-Quality Materials",
+     "html": "We use only the finest materials to ensure the longevity and beauty of your carpentry projects. Our commitment to quality means that every piece we craft is built to withstand the test of time.",
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "id": "6eb937f",
+   "box": [
+    0,
+    5607,
+    1920,
+    811
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "51ffb46",
+     "parent": "6eb937f",
+     "box": [
+      80,
+      5712,
+      832,
+      600
+     ],
+     "grid": "400px 400px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "343e55f",
+     "parent": "6eb937f",
+     "box": [
+      1008,
+      5707,
+      832,
+      611
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px 0px 0px 50px",
+     "ipad": "0px 0px 0px 50px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "6d8cc05",
+     "parent": "343e55f",
+     "box": [
+      1058,
+      6007,
+      782,
+      87
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "16px 0px",
+     "ipad": "16px 0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "03dffd1",
+     "parent": "6eb937f",
+     "box": [
+      -4758,
+      5707,
+      9516,
+      200
+     ],
+     "grid": "none",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "image",
+     "con": "51ffb46",
+     "box": [
+      80,
+      5712,
+      400,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2024/06/382917092_812415937291506_7493876309963093589_n-1024x1024.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2024/06/382917092_812415937291506_7493876309963093589_n-1024x1024.jpg",
+     "alt": "",
+     "nat": [
+      800,
+      800
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      80,
+      5712,
+      400,
+      600
+     ]
+    },
+    {
+     "type": "image",
+     "con": "51ffb46",
+     "box": [
+      512,
+      5712,
+      400,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2024/06/425164228_367568129473283_1269603294583704756_n-1024x1024.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2024/06/425164228_367568129473283_1269603294583704756_n-1024x1024.jpg",
+     "alt": "",
+     "nat": [
+      800,
+      800
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      512,
+      5712,
+      400,
+      600
+     ]
+    },
+    {
+     "type": "heading",
+     "con": "343e55f",
+     "box": [
+      1058,
+      5707,
+      782,
+      134
+     ],
+     "anim": "fadeInRight",
+     "tag": "h2",
+     "html": "Craftsmanship and Care at Willamette Carpentry",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "343e55f",
+     "box": [
+      1058,
+      5857,
+      782,
+      83
+     ],
+     "anim": "",
+     "html": "<p>At Willamette Carpentry, our focus is on delivering exceptional craftsmanship while ensuring every detail enhances the beauty and functionality of your home. Our practices reflect precision, quality, and a <a href=\"https://dictionary.cambridge.org/us/dictionary/english/dedication\" rel=\"nofollow noopener\" target=\"_blank\">dedication</a> to meeting your needs.</p>",
+     "align": "start"
+    },
+    {
+     "type": "nested-accordion",
+     "con": "343e55f",
+     "box": [
+      1058,
+      5956,
+      782,
+      291
+     ],
+     "anim": "",
+     "items": [
+      {
+       "title": "Thoughtful Design",
+       "html": "<p>Every project is approached with meticulous attention to detail, from custom designs to precise installations, ensuring a perfect fit and finish.</p>",
+       "open": true
+      },
+      {
+       "title": "Efficient Practices",
+       "html": "<p>Our process is streamlined to maximize efficiency, reducing project timelines while maintaining exceptional standards of workmanship.</p>",
+       "open": false
+      },
+      {
+       "title": "Finishing Touches",
+       "html": "<p>We use top-tier finishes and adhesives to create stunning, long-lasting results that elevate your home’s aesthetic.</p>",
+       "open": false
+      },
+      {
+       "title": "Community Involvement",
+       "html": "<p>As a local business, we are proud to serve our community, delivering results that reflect the values and standards of the neighborhoods we call home.</p>",
+       "open": false
+      }
+     ]
+    },
+    {
+     "type": "text-editor",
+     "con": "343e55f",
+     "box": [
+      1058,
+      6262,
+      782,
+      55
+     ],
+     "anim": "",
+     "html": "<div><div><div><div><p>When you choose Willamette Carpentry, you’re choosing quality, care, and a team dedicated to transforming your vision into reality.</p></div></div></div></div>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "03dffd1",
+     "box": [
+      -4573,
+      5707,
+      1871,
+      200
+     ],
+     "anim": "",
+     "tag": "h2",
+     "html": "OUR COMMITMENT",
+     "align": "start",
+     "fs": "200px"
+    },
+    {
+     "type": "heading",
+     "con": "03dffd1",
+     "box": [
+      -2662,
+      5707,
+      1871,
+      200
+     ],
+     "anim": "",
+     "tag": "h2",
+     "html": "OUR COMMITMENT",
+     "align": "start",
+     "fs": "200px"
+    },
+    {
+     "type": "heading",
+     "con": "03dffd1",
+     "box": [
+      -751,
+      5707,
+      1871,
+      200
+     ],
+     "anim": "",
+     "tag": "h2",
+     "html": "OUR COMMITMENT",
+     "align": "start",
+     "fs": "200px"
+    },
+    {
+     "type": "heading",
+     "con": "03dffd1",
+     "box": [
+      1160,
+      5707,
+      1871,
+      200
+     ],
+     "anim": "",
+     "tag": "h2",
+     "html": "OUR COMMITMENT",
+     "align": "start",
+     "fs": "200px"
+    },
+    {
+     "type": "heading",
+     "con": "03dffd1",
+     "box": [
+      3071,
+      5707,
+      1871,
+      200
+     ],
+     "anim": "",
+     "tag": "h2",
+     "html": "OUR COMMITMENT",
+     "align": "start",
+     "fs": "200px"
+    }
+   ]
+  },
+  {
+   "id": "64f68a3",
+   "box": [
+    0,
+    6518,
+    1920,
+    540
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgb(0, 0, 0)",
+   "cons": [
+    {
+     "id": "f6bf646",
+     "parent": "64f68a3",
+     "box": [
+      80,
+      6618,
+      832,
+      194
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "f6bf646",
+     "box": [
+      80,
+      6618,
+      832,
+      67
+     ],
+     "anim": "fadeInLeft",
+     "tag": "h2",
+     "html": "Get Started Today",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "f6bf646",
+     "box": [
+      80,
+      6701,
+      832,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Ready to enhance your home with exquisite finish carpentry? Contact Willamette Carpentry today to schedule your consultation and explore the possibilities. Our friendly and knowledgeable team is dedicated to answering all your questions and guiding you through every step of the process. Trust us to bring your vision to life with our expert carpentry services, serving Felida, WA, and the surrounding areas.</p>",
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "id": "a85c5d6",
+   "box": [
+    0,
+    7058,
+    1920,
+    622
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [],
+   "w": [
+    {
+     "type": "heading",
+     "con": "a85c5d6",
+     "box": [
+      897,
+      7158,
+      126,
+      67
+     ],
+     "anim": "",
+     "tag": "h2",
+     "html": "FAQs",
+     "align": "center",
+     "fs": "55.872px"
+    },
+    {
+     "type": "nested-accordion",
+     "con": "a85c5d6",
+     "box": [
+      510,
+      7275,
+      900,
+      305
+     ],
+     "anim": "",
+     "items": [
+      {
+       "title": "What types of doors do you install?",
+       "html": "<p>We install a variety of doors, including standard, barn, and pivot doors, each designed to enhance the aesthetics and functionality of your space.</p>",
+       "open": false
+      },
+      {
+       "title": "Do you offer custom woodwork services?",
+       "html": "<p>Yes, we specialize in custom woodwork tailored to your specific needs, including built-ins, shelving, and unique design elements.</p>",
+       "open": false
+      },
+      {
+       "title": "How do you ensure the quality of your materials?",
+       "html": "<p>We source high-quality, sustainably sourced materials and use eco-friendly finishes to ensure durability and environmental responsibility.</p>",
+       "open": false
+      },
+      {
+       "title": "Can you help with storage solutions?",
+       "html": "<p>Absolutely! We design and install custom closet shelving, benches, and other built-in storage solutions to maximize your space.</p>",
+       "open": false
+      },
+      {
+       "title": "Do you provide consultations?",
+       "html": "<p>Yes, we offer consultations to discuss your project needs and design preferences and provide a detailed plan and estimate.</p>",
+       "open": false
+      },
+      {
+       "title": "What areas do you serve?",
+       "html": "<p>We proudly serve Felida, WA, and the surrounding areas, bringing our expert carpentry services to your doorstep.</p>",
+       "open": false
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

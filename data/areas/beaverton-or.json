@@ -1,0 +1,181 @@
+{
+  "slug": "beaverton-or",
+  "liveSlug": "beaverton-or",
+  "file": "area-beaverton-or.html",
+  "astroHref": "/beaverton-or/",
+  "title": "Finish Carpentry Services in Beaverton, OR",
+  "description": "Professional finish carpentry services in Beaverton, OR. Custom woodwork, trim installation, and quality craftsmanship tailored yo your needs.",
+  "sections": [
+    {
+      "type": "hero",
+      "tag": "h2",
+      "title": "Finish Carpentry Services<br> in Beaverton, OR",
+      "text": "Finish Carpentry Services in Beaverton, OR – Enhance your home with custom woodwork and expert craftsmanship from Willamette Carpentry, bringing beauty and detail to every space.",
+      "image": "Web assets/Images/Areas/willamette-carpentry-29-scaled.webp",
+      "pos": "50% 0%",
+      "width": "lg"
+    },
+    {
+      "type": "mediaText",
+      "tag": "h1",
+      "title": "Expert Finish Carpentry Services in Beaverton, OR",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in",
+      "mediaFirst": true,
+      "layout": "pair",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/interior-home-2-38.jpg",
+          "alt": "finish carpentry services in Beaverton",
+          "pos": "50% 50%",
+          "h": 600
+        },
+        {
+          "src": "Web assets/Images/Areas/img-0449.jpg",
+          "alt": "Finish Carpentry Services in Lake Oswego",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>At Willamette Carpentry, we’re dedicated to elevating the interiors of Beaverton homes with our expert finish carpentry services. Our skilled team brings precision and artistry to every project, ensuring that your vision becomes a reality with the finest details in woodwork. From custom cabinetry to intricate trim work, we handle each element with care and expertise. Discover how our services can transform your space into a masterpiece of craftsmanship, reflecting your unique style and enhancing the beauty of your home.</p>"
+        }
+      ]
+    },
+    {
+      "type": "workCarousel",
+      "order": [
+        "modern-mediterranean-project",
+        "the-loftline-project",
+        "contemporary-craftsman-project",
+        "glenn-project",
+        "echo-project",
+        "hudson-project",
+        "luv-wood-cabin-project",
+        "hillside-remodel-project",
+        "the-summit-project",
+        "sunset-ridge-project"
+      ]
+    },
+    {
+      "type": "otherServices",
+      "title": "Services We Offered"
+    },
+    {
+      "type": "features",
+      "title": "Why Choose Willamette Carpentry?",
+      "cols": 4,
+      "items": [
+        {
+          "icon": "icon-carpenter.svg",
+          "title": "Local Expertise",
+          "html": "As a local business in Beaverton, we have a deep understanding of the architectural styles and preferences in the area. We're committed to supporting our community with services that enhance both the beauty and value of your home."
+        },
+        {
+          "icon": "icon-tools.svg",
+          "title": "High-Quality Materials",
+          "html": "We use only the finest materials to ensure that every project stands the test of time. Our selection includes sustainably sourced woods and top-grade finishes."
+        },
+        {
+          "icon": "icon-hand-care.svg",
+          "title": "Custom Solutions",
+          "html": "Every home is unique, and so are your needs. We offer fully customized services tailored to meet your specific requirements and vision."
+        },
+        {
+          "icon": "icon-house-user.svg",
+          "title": "Customer Satisfaction",
+          "html": "At Willamette Carpentry, your satisfaction is our priority. We work closely with you throughout the project to ensure the final product exceeds your expectations."
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Seamless Integration with Your Current Decor",
+      "narrow": false,
+      "narrowTitle": true,
+      "anim": "fade-in-right",
+      "mediaFirst": false,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/img-0399.jpg",
+          "alt": "Mantels & Fireplaces Vancouver, WA",
+          "pos": "50% 100%",
+          "h": 500
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>At Willamette Carpentry, we understand the importance of <a href=\"https://www.merriam-webster.com/dictionary/consistency\">consistency</a> in home design. Our expert carpenters are adept at creating additions that seamlessly integrate with your existing decor. Whether matching the historical trim of your vintage Beaverton home or complementing a more modern aesthetic, our craftsmanship ensures a cohesive look that enhances your overall design scheme.</p>"
+        }
+      ]
+    },
+    {
+      "type": "textBlock",
+      "title": "Our Commitment <br>to Excellence",
+      "dark": false,
+      "center": false,
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>At Willamette Carpentry, excellence isn’t just a goal—it’s our standard. Our team of skilled craftsmen are experts in their trade and passionate about delivering the highest-quality results to every client. We take pride in our meticulous craftsmanship and the lasting relationships we build with our clients in Beaverton and beyond.</p>"
+        }
+      ],
+      "wordStrip": {
+        "word": "EXCELLENCE",
+        "count": 5,
+        "top": 140
+      }
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Quality You Can Trust",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in-right",
+      "mediaFirst": true,
+      "layout": "pair",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/dsc00568.webp",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 600
+        },
+        {
+          "src": "Web assets/Images/Areas/dsc00832.webp",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>We understand that finish carpentry is not just about adding woodwork—it’s about enhancing the overall quality and value of your home. That’s why at Willamette Carpentry, we focus on delivering work that not only looks beautiful but also builds on the integrity and functionality of your space. We use techniques that ensure each piece is structurally sound and impeccably finished, giving you peace of mind and lasting satisfaction.</p>"
+        }
+      ]
+    },
+    {
+      "type": "textBlock",
+      "title": "Get Started Today",
+      "dark": true,
+      "center": false,
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p><a href=\"index.html\">Willamette Carpentry</a> specializes in high-quality finish carpentry in Beaverton, OR, tailored to meet the needs of residential and commercial clients. Our services include precision woodwork, installation of custom trim, cabinetry, molding, and other finish carpentry solutions designed to enhance the functionality and aesthetic of your space.</p><p>We prioritize efficiency, attention to detail, and exceptional craftsmanship to deliver results that meet the highest industry standards. Contact us today to discuss your project and request a comprehensive proposal.</p>"
+        }
+      ]
+    }
+  ]
+}

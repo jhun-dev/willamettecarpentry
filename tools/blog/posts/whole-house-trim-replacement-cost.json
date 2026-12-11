@@ -1,0 +1,1726 @@
+{
+ "title": "Whole-House Trim Replacement Cost (2026): Baseboard & Casing",
+ "desc": "Whole-house trim replacement cost in 2026: baseboard and door/window casing per foot and per door, a 2,000 sq ft example, hidden costs, and Portland labor.",
+ "h": 16699,
+ "secs": [
+  {
+   "id": "7bdd638c",
+   "box": [
+    0,
+    1080,
+    1920,
+    800
+   ],
+   "bg": null,
+   "color": "rgb(0, 0, 0)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "7e70c7ce",
+     "parent": "7bdd638c",
+     "box": [
+      80,
+      1180,
+      832,
+      600
+     ],
+     "grid": "404px 404px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "301c6151",
+     "parent": "7bdd638c",
+     "box": [
+      1008,
+      1232,
+      832,
+      497
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "image",
+     "con": "7e70c7ce",
+     "box": [
+      80,
+      1180,
+      404,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2026/06/paneling-hall2-1024x683.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2026/06/paneling-hall2-1024x683.jpg",
+     "alt": "",
+     "nat": [
+      800,
+      533
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      80,
+      1180,
+      404,
+      600
+     ]
+    },
+    {
+     "type": "image",
+     "con": "7e70c7ce",
+     "box": [
+      508,
+      1180,
+      404,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2026/06/woodwork-study-1024x683.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2026/06/woodwork-study-1024x683.jpg",
+     "alt": "",
+     "nat": [
+      800,
+      533
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      508,
+      1180,
+      404,
+      600
+     ]
+    },
+    {
+     "type": "heading",
+     "con": "301c6151",
+     "box": [
+      1008,
+      1232,
+      832,
+      201
+     ],
+     "anim": "",
+     "tag": "h2",
+     "html": "Whole-House Trim Replacement Cost (2026): Baseboard &amp; Casing, with a Portland Example",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "301c6151",
+     "box": [
+      1008,
+      1449,
+      700,
+      279
+     ],
+     "anim": "",
+     "html": "<p>Published figures and our own math put whole-house trim replacement cost for new baseboard and door and window casing in a 2,000 sq ft home at about <b>$4,000 to $12,500</b> in paint-grade trim. A Cape Cod finish carpentry company puts a full 2,000 sq ft home at <b>$4,000 to $9,000</b> (<a href=\"https://sumancustomcarpentry.com/interior-trim-installation-cost/\" rel=\"nofollow noopener\" target=\"_blank\">Suman Custom Carpentry</a>, 2026). When we add up national per-foot rates for every door (both sides) and window, the total comes to about <b>$5,200 to $12,400</b>.</p><p>Why do online answers range so widely? “Whole-house trim” can mean new baseboard only, or baseboard plus casing on every door and window, with or without removal and paint. This guide prices each part, shows how to measure your house, and adds it up for a sample home.</p>",
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "id": "1fe302d",
+   "box": [
+    0,
+    1880,
+    1920,
+    800
+   ],
+   "bg": null,
+   "color": "rgb(0, 0, 0)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "6b7855ac",
+     "parent": "1fe302d",
+     "box": [
+      80,
+      2092,
+      832,
+      376
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "5c83cf9f",
+     "parent": "1fe302d",
+     "box": [
+      1008,
+      1980,
+      832,
+      600
+     ],
+     "grid": "832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "6b7855ac",
+     "box": [
+      80,
+      2092,
+      832,
+      67
+     ],
+     "anim": "fadeInLeft",
+     "tag": "h2",
+     "html": "Key Takeaways",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "6b7855ac",
+     "box": [
+      80,
+      2175,
+      700,
+      293
+     ],
+     "anim": "",
+     "html": "<ul><li><b>Baseboard:</b> about 6–9 per linear foot installed (<a href=\"https://homeguide.com/costs/baseboard-installation-cost\" rel=\"nofollow noopener\" target=\"_blank\">HomeGuide</a>, Oct 2025), or 8.96–13.71 per foot including removal of the old base and disposal (<a href=\"https://www.homewyse.com/services/cost_to_install_baseboard.html\" rel=\"nofollow noopener\" target=\"_blank\">Homewyse</a>, May 2026).</li><li><b>Door casing:</b> about 150–250 per door, with an average of $175 (<a href=\"https://www.fixr.com/costs/door-trim-installation\" rel=\"nofollow noopener\" target=\"_blank\">Fixr</a>, Jan 2025). A door between two rooms needs casing on both sides, so count both.</li><li><b>A 2,000 sq ft example</b> with 400 feet of baseboard, 12 doors and 10 windows adds up to about 5,240–12,380 before painting.</li><li><b>Hidden costs</b> include removal, drywall repair (300–500 per hole or crack) and painting (1–4 per foot), per HomeGuide.</li><li><b>Portland labor costs more.</b> Carpenters in the Portland-Vancouver metro earn about 19% more than the U.S. average (<a href=\"https://data.bls.gov/oes/#/area/0038900/2025\" rel=\"nofollow noopener\" target=\"_blank\">BLS</a>, May 2025).</li></ul>",
+     "align": "start"
+    },
+    {
+     "type": "image",
+     "con": "5c83cf9f",
+     "box": [
+      1008,
+      1980,
+      832,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2026/06/DSC03841-HDR.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2026/06/DSC03841-HDR.jpg",
+     "alt": "",
+     "nat": [
+      1919,
+      1281
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      1008,
+      1980,
+      832,
+      600
+     ]
+    }
+   ]
+  },
+  {
+   "id": "66e2fe6f",
+   "box": [
+    0,
+    2680,
+    1920,
+    1218
+   ],
+   "bg": null,
+   "color": "rgb(0, 0, 0)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "603c71d4",
+     "parent": "66e2fe6f",
+     "box": [
+      80,
+      2989,
+      832,
+      600
+     ],
+     "grid": "832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "6489be97",
+     "parent": "66e2fe6f",
+     "box": [
+      1008,
+      2780,
+      832,
+      1018
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "image",
+     "con": "603c71d4",
+     "box": [
+      80,
+      2989,
+      832,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2026/06/DSC03220-HDR.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2026/06/DSC03220-HDR.jpg",
+     "alt": "",
+     "nat": [
+      1919,
+      1282
+     ],
+     "pos": "50% 0%",
+     "ibox": [
+      80,
+      2989,
+      832,
+      600
+     ]
+    },
+    {
+     "type": "heading",
+     "con": "6489be97",
+     "box": [
+      1008,
+      2780,
+      800,
+      134
+     ],
+     "anim": "fadeInLeft",
+     "tag": "h2",
+     "html": "How Much Does Whole-House Trim Replacement Cost?",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "6489be97",
+     "box": [
+      1008,
+      2930,
+      700,
+      868
+     ],
+     "anim": "",
+     "html": "<p>Whole-house trim replacement cost depends mostly on scope: what’s included and how many feet of trim your house has. Here’s how published figures compare, from one room to a whole house.</p><p>These are published figures and our own math from them, not Willamette Carpentry quotes.</p><table><tbody><tr><td><p><b>Scope</b></p></td><td><p><b>Typical cost</b></p></td><td><p><b>Source</b></p></td></tr><tr><td><p>One 10×10 bedroom: trim for one door and one window, with paint</p></td><td><p>About $500</p></td><td><p><a href=\"https://www.thumbtack.com/p/trim-installation-cost\" rel=\"nofollow noopener\" target=\"_blank\">Thumbtack</a> pro quote, Florida (Mar 2026)</p></td></tr><tr><td><p>One 12×12 bedroom: baseboard + door casing</p></td><td><p>350–800</p></td><td><p>Suman Custom Carpentry (2026)</p></td></tr><tr><td><p>Baseboard only, 200 linear feet</p></td><td><p>800–2,000</p></td><td><p>HomeGuide (Oct 2025)</p></td></tr><tr><td><p>Typical trim project (any single type)</p></td><td><p>424–1,448; most pay about $787</p></td><td><p>Thumbtack (Mar 2026)</p></td></tr><tr><td><p>Whole 2,000 sq ft home, base + casing</p></td><td><p>4,000–9,000</p></td><td><p>Suman Custom Carpentry (2026)</p></td></tr><tr><td><p>Our 2,000 sq ft example: base + both sides of 12 doors + 10 windows</p></td><td><p>5,240–12,380</p></td><td><p>Calculated below</p></td></tr><tr><td><p>Stain-grade hardwood instead of painted MDF</p></td><td><p>Add 1.50–3.00 per linear foot</p></td><td><p>Suman Custom Carpentry</p></td></tr></tbody></table><p>Thumbtack’s averages cover trim projects of every size, so they aren’t whole-house figures. Its national range for a baseboard project is 822–1,032, and for a casing project 892–1,120.</p>",
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "id": "7c846cc0",
+   "box": [
+    0,
+    3898,
+    1920,
+    1186
+   ],
+   "bg": null,
+   "color": "rgb(0, 0, 0)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "3b82b720",
+     "parent": "7c846cc0",
+     "box": [
+      80,
+      3998,
+      832,
+      986
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "298d0ef5",
+     "parent": "7c846cc0",
+     "box": [
+      1008,
+      4191,
+      832,
+      600
+     ],
+     "grid": "832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "3b82b720",
+     "box": [
+      80,
+      3998,
+      832,
+      134
+     ],
+     "anim": "fadeInLeft",
+     "tag": "h2",
+     "html": "Baseboard Replacement Cost per Linear Foot",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "3b82b720",
+     "box": [
+      80,
+      4148,
+      700,
+      836
+     ],
+     "anim": "",
+     "html": "<p>Baseboard installation costs about <b>$6 to $9 per linear foot</b>, or $400 to $1,500 for a typical 100–150 foot job, according to HomeGuide. The price depends on material, profile, labor and finish.</p><table><tbody><tr><td><p><b>Baseboard length</b></p></td><td><p><b>Average installed cost (HomeGuide)</b></p></td></tr><tr><td><p>50 feet</p></td><td><p>200–500</p></td></tr><tr><td><p>100 feet</p></td><td><p>400–1,000</p></td></tr><tr><td><p>150 feet</p></td><td><p>600–1,500</p></td></tr><tr><td><p>200 feet</p></td><td><p>800–2,000</p></td></tr></tbody></table><p>Homewyse’s estimate for replacing baseboard is higher, <b>$8.96 to $13.71 per foot</b> (May 2026). Its 125-foot example totals 1,119–1,712. That includes oak ranch-style base, 7.2 hours of basic labor, supplies, tool costs, removing the old molding and hauling it away. If you’re replacing trim, not adding it to a new room, the Homewyse number is closer to your job.</p><p><b>Related trims add to the bill.</b> HomeGuide puts shoe molding at 4–6 per foot installed and quarter round at 3–7.</p><p><b>What moves the price per foot:</b></p><ul><li><b>Profile and height.</b> Rounded, stepped or sculpted profiles cost more than flat boards (HomeGuide).</li><li><b>Corners and walls.</b> Rooms with many angles take longer. Crooked walls, common in older homes, also take longer and cost more (HomeGuide).</li><li><b>Job size.</b> Bigger jobs can cost less per foot because materials are bought in bulk (HomeGuide).</li></ul>",
+     "align": "start"
+    },
+    {
+     "type": "image",
+     "con": "298d0ef5",
+     "box": [
+      1008,
+      4191,
+      832,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2025/04/3-web-or-mls-_DSC7748.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/3-web-or-mls-_DSC7748.jpg",
+     "alt": "",
+     "nat": [
+      1025,
+      1536
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      1008,
+      4191,
+      832,
+      600
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f34bfd2",
+   "box": [
+    0,
+    5083,
+    1920,
+    1323
+   ],
+   "bg": null,
+   "color": "rgb(0, 0, 0)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "47a479f6",
+     "parent": "f34bfd2",
+     "box": [
+      80,
+      5445,
+      832,
+      600
+     ],
+     "grid": "832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "67658382",
+     "parent": "f34bfd2",
+     "box": [
+      1008,
+      5183,
+      832,
+      1123
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "1ef28e9",
+     "parent": "67658382",
+     "box": [
+      1008,
+      6039,
+      832,
+      115
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "16px 0px",
+     "ipad": "16px 0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "image",
+     "con": "47a479f6",
+     "box": [
+      80,
+      5445,
+      832,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2025/04/7-web-or-mls-_DSC7564.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/7-web-or-mls-_DSC7564.jpg",
+     "alt": "",
+     "nat": [
+      1920,
+      1281
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      80,
+      5445,
+      832,
+      600
+     ]
+    },
+    {
+     "type": "heading",
+     "con": "67658382",
+     "box": [
+      1008,
+      5183,
+      832,
+      134
+     ],
+     "anim": "fadeInLeft",
+     "tag": "h2",
+     "html": "Door and Window Casing Cost: Per Foot, Per Side or Per Door",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "67658382",
+     "box": [
+      1008,
+      5334,
+      700,
+      639
+     ],
+     "anim": "",
+     "html": "<p>Door casing costs about <b>$150 to $250 per door</b>, with an average of $175, according to Fixr. Prices run from about $90 for simple prefinished flat stock to $400 for custom Windsor-style trim.</p><p>The confusing part is that casing is priced three different ways:</p><table><tbody><tr><td><p><b>How it’s priced</b></p></td><td><p><b>Reported cost</b></p></td><td><p><b>Source</b></p></td></tr><tr><td><p>Per door</p></td><td><p>150–250 (average $175)</p></td><td><p>Fixr (Jan 2025)</p></td></tr><tr><td><p>Per linear foot, installed</p></td><td><p>5–10</p></td><td><p>HomeGuide (Oct 2025)</p></td></tr><tr><td><p>Per linear foot, interior, labor included</p></td><td><p>6–20</p></td><td><p>Fixr</p></td></tr><tr><td><p>Per linear foot, with removal and disposal</p></td><td><p>7.92–12.14</p></td><td><p><a href=\"https://www.homewyse.com/services/cost_to_install_door_casing.html\" rel=\"nofollow noopener\" target=\"_blank\">Homewyse</a> (May 2026)</p></td></tr><tr><td><p>Per linear foot, per side of the door</p></td><td><p>3–7</p></td><td><p>Suman Custom Carpentry (2026)</p></td></tr><tr><td><p>Window trim, per linear foot</p></td><td><p>4–9</p></td><td><p>Suman Custom Carpentry</p></td></tr></tbody></table>",
+     "align": "start"
+    },
+    {
+     "type": "nested-accordion",
+     "con": "67658382",
+     "box": [
+      1008,
+      5988,
+      832,
+      318
+     ],
+     "anim": "",
+     "items": [
+      {
+       "title": "Count both sides.",
+       "html": "<p>Fixr describes a door casing as the three pieces around a door: two side pieces and a head. A door that opens between two rooms shows casing in both rooms, so it needs two sets. A house with 12 such doors needs 24 sets. Ask whether a per-door quote covers one side or both.</p>",
+       "open": true
+      },
+      {
+       "title": "Windows cost about the same per foot.",
+       "html": "<p>Fixr notes that window trim uses the same materials as door trim, so the price difference comes from how much trim is needed and how detailed it is. Many windows get a stool (the inside sill) with an apron below it instead of a fourth piece of casing. That means more pieces to cut and fit, as in the Craftsman window trim described further down.</p>",
+       "open": false
+      },
+      {
+       "title": "Mitered or butted?",
+       "html": "<p>Fixr says the low end of its range is simpler casing and the high end is mitered casing, where the corners are cut at an angle. It also notes that casing can be layered and built up from several smaller pieces, which is part of why its price range is so wide.</p><p>Our guide on<a href=\"https://willamettecarpentry.com/how-to-match-trim-with-baseboards-and-doors-a-complete-2025-guide/\"> how to match trim with baseboards and doors</a> covers choosing casing and base that work together.</p>",
+       "open": false
+      },
+      {
+       "title": "Why curved and unusual windows cost more.",
+       "html": "<p>In a<a href=\"https://www.finehomebuilding.com/project-guides/finish-trim-carpentry/trim-out-a-curved-bay-window\" rel=\"nofollow noopener\" target=\"_blank\"> Fine Homebuilding project</a> (2020), finish carpenter Joseph Laskey trimmed one curved bay window. The curves meant every part had to be individually cut and fit. The stool was built from curved segments, and the curved head casing and apron were laminated by a millwork shop. The job took him a little over three days. Ask a carpenter to price curved or unusual windows separately.</p>",
+       "open": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "53319ae4",
+   "box": [
+    0,
+    6407,
+    1920,
+    800
+   ],
+   "bg": null,
+   "color": "rgb(0, 0, 0)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "29b93a48",
+     "parent": "53319ae4",
+     "box": [
+      80,
+      6508,
+      832,
+      598
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "614f0830",
+     "parent": "53319ae4",
+     "box": [
+      1008,
+      6507,
+      832,
+      600
+     ],
+     "grid": "832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "29b93a48",
+     "box": [
+      80,
+      6508,
+      832,
+      67
+     ],
+     "anim": "fadeInLeft",
+     "tag": "h2",
+     "html": "How to Measure Your House’s Trim",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "29b93a48",
+     "box": [
+      80,
+      6591,
+      700,
+      515
+     ],
+     "anim": "",
+     "html": "<p>You can estimate your trim in linear feet with a tape measure and some simple math. Do it room by room, then add the rooms up.</p><ol><li><b>Baseboard:</b> measure the perimeter of each room and subtract the door openings. A 12×12 bedroom has a 48-foot perimeter. Take off about 3 feet for the door and you need about 45 feet of base.</li><li><b>Door casing:</b> for a standard 32×80-inch interior door with 3½-inch casing, each side needs two legs of about 7 feet and a head of about 3¼ feet. That’s about <b>17 linear feet per side</b>, or 34 feet for both sides.</li><li><b>Window casing:</b> a 3×4-foot window cased on all four sides needs about <b>16 linear feet</b>. A stool and apron replace the bottom piece.</li><li><b>Add extra for waste.</b> Suman Custom Carpentry suggests adding 10–15% on top for cuts and mistakes.</li></ol><p>Count closets, halls and stairs separately, since they change the total.</p><p><b>A reality check from a trim company.</b> DF Carpentry, a Minnesota trim carpenter, budgets a 2,500 sq ft Twin Cities home at 300–400 feet of baseboard, 15–20 interior doors and 20–25 windows. Your counts should land in a similar range for a similar-size house. A carpenter will measure your house, but your own count helps you check a quote.</p>",
+     "align": "start"
+    },
+    {
+     "type": "image",
+     "con": "614f0830",
+     "box": [
+      1008,
+      6507,
+      832,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2025/04/22-web-or-mls-_DSC7644.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/22-web-or-mls-_DSC7644.jpg",
+     "alt": "",
+     "nat": [
+      1025,
+      1536
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      1008,
+      6507,
+      832,
+      600
+     ]
+    }
+   ]
+  },
+  {
+   "id": "7ea9b79",
+   "box": [
+    0,
+    7207,
+    1920,
+    1410
+   ],
+   "bg": null,
+   "color": "rgb(0, 0, 0)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "259a80fa",
+     "parent": "7ea9b79",
+     "box": [
+      80,
+      7612,
+      832,
+      600
+     ],
+     "grid": "832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "7f6f2532",
+     "parent": "7ea9b79",
+     "box": [
+      1008,
+      7307,
+      832,
+      1210
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "ff3af43",
+     "parent": "7f6f2532",
+     "box": [
+      1008,
+      8221,
+      832,
+      143
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "16px 0px",
+     "ipad": "16px 0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "image",
+     "con": "259a80fa",
+     "box": [
+      80,
+      7612,
+      832,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2024/06/382917092_812415937291506_7493876309963093589_n.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2024/06/382917092_812415937291506_7493876309963093589_n.jpg",
+     "alt": "",
+     "nat": [
+      1440,
+      1440
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      80,
+      7612,
+      832,
+      600
+     ]
+    },
+    {
+     "type": "heading",
+     "con": "7f6f2532",
+     "box": [
+      1008,
+      7307,
+      832,
+      134
+     ],
+     "anim": "fadeInLeft",
+     "tag": "h2",
+     "html": "Example: Trim Replacement Cost for a 2,000 Sq Ft House",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "7f6f2532",
+     "box": [
+      1008,
+      7457,
+      700,
+      698
+     ],
+     "anim": "",
+     "html": "<p>Here’s what replacing paint-grade baseboard and casing could cost in a sample 2,000 sq ft home. It adds up to roughly <b>$5,240 to $12,380</b> before painting.</p><p><b>The sample house is our assumption, not a measured plan.</b> Swap in your own counts:</p><ul><li>400 linear feet of baseboard</li><li>12 interior doors cased on both sides (24 sides × 17 feet = 408 feet)</li><li>10 windows at 16 feet each (160 feet)</li><li>Total casing: 568 linear feet</li></ul><table><tbody><tr><td><p><b>Part</b></p></td><td><p><b>Feet</b></p></td><td><p><b>Low</b></p></td><td><p><b>High</b></p></td><td><p><b>Rate used</b></p></td></tr><tr><td><p>Baseboard, installed</p></td><td><p>400</p></td><td><p>$2,400</p></td><td><p>$3,600</p></td><td><p>6–9/ft (HomeGuide)</p></td></tr><tr><td><p>Door and window casing, installed</p></td><td><p>568</p></td><td><p>$2,840</p></td><td><p>$5,680</p></td><td><p>5–10/ft (HomeGuide)</p></td></tr><tr><td><p><b>Total, installation only</b></p></td><td><p><b>968</b></p></td><td><p><b>$5,240</b></p></td><td><p><b>$9,280</b></p></td><td><p>Calculated</p></td></tr><tr><td><p>Baseboard, with removal and disposal</p></td><td><p>400</p></td><td><p>$3,584</p></td><td><p>$5,484</p></td><td><p>8.96–13.71/ft (Homewyse)</p></td></tr><tr><td><p>Casing, with removal and disposal</p></td><td><p>568</p></td><td><p>$4,499</p></td><td><p>$6,896</p></td><td><p>7.92–12.14/ft (Homewyse)</p></td></tr><tr><td><p><b>Total, with removal and disposal</b></p></td><td><p><b>968</b></p></td><td><p><b>$8,083</b></p></td><td><p><b>$12,380</b></p></td><td><p>Calculated</p></td></tr></tbody></table>",
+     "align": "start"
+    },
+    {
+     "type": "nested-accordion",
+     "con": "7f6f2532",
+     "box": [
+      1008,
+      8170,
+      832,
+      346
+     ],
+     "anim": "",
+     "items": [
+      {
+       "title": "Add-ons to budget for:",
+       "html": "<ul><li><b>Painting, if the trim isn’t prefinished:</b> 1–4 per foot (HomeGuide), or about 970–3,870 for 968 feet.</li><li><b>Stain-grade hardwood instead of painted MDF:</b> 1.50–3.00 more per foot (Suman), or about 1,450–2,900 more.</li><li><b>A general contractor running the job:</b> Homewyse says to add 13–22% for overhead and markup.</li></ul>",
+       "open": true
+      },
+      {
+       "title": "Check the door count with per-door pricing.",
+       "html": "<p>At Fixr’s 150–250 per casing set, 24 sides would cost 3,600–6,000. That overlaps the per-foot math for the doors alone (408 feet × 5–12.14 = about 2,040–4,950). Per-door and per-foot prices roughly agree once both sides are counted.</p>",
+       "open": false
+      },
+      {
+       "title": "What a bigger scope costs.",
+       "html": "<p>DF Carpentry’s whole-home budget for that 2,500 sq ft house goes further than ours: it adds crown molding and new solid-core interior doors. Its labor alone comes to 13,000–20,000+, and it puts the realistic total at 28,000–53,000 with materials. That’s why “whole-house trim” quotes can be several times apart: one includes new doors and crown, another is base and casing only.</p>",
+       "open": false
+      },
+      {
+       "title": "How long does it take?",
+       "html": "<p>HomeGuide says trim carpenters install about 20 linear feet of baseboard per hour. At that pace, 400 feet of base is about 20 hours of installing, before casing, removal and finishing.</p>",
+       "open": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1894e8d3",
+   "box": [
+    0,
+    8616,
+    1920,
+    1181
+   ],
+   "bg": null,
+   "color": "rgb(0, 0, 0)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "2eed5e60",
+     "parent": "1894e8d3",
+     "box": [
+      80,
+      8716,
+      832,
+      981
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "232deeb",
+     "parent": "1894e8d3",
+     "box": [
+      1008,
+      8907,
+      832,
+      600
+     ],
+     "grid": "832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "2eed5e60",
+     "box": [
+      80,
+      8716,
+      832,
+      134
+     ],
+     "anim": "fadeInLeft",
+     "tag": "h2",
+     "html": "The Hidden Costs: Removal, Repairs and Paint",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "2eed5e60",
+     "box": [
+      80,
+      8867,
+      700,
+      831
+     ],
+     "anim": "",
+     "html": "<p>The trim itself is only part of a replacement bill. Removing old trim, fixing the wall behind it and finishing the new trim can add hundreds or thousands of dollars.</p><table><tbody><tr><td><p><b>Hidden cost</b></p></td><td><p><b>Reported cost</b></p></td><td><p><b>Source</b></p></td></tr><tr><td><p>Remove old baseboards</p></td><td><p>50–100 per hour</p></td><td><p>HomeGuide</p></td></tr><tr><td><p>Remove old baseboard, 125 ft example</p></td><td><p>99–483 (3.3 hours)</p></td><td><p>Homewyse</p></td></tr><tr><td><p>Remove old door casing, 125 ft example</p></td><td><p>60–290 (2 hours)</p></td><td><p>Homewyse</p></td></tr><tr><td><p>Haul away debris</p></td><td><p>73–104 per job</p></td><td><p>Homewyse (baseboard and casing examples)</p></td></tr><tr><td><p>Drywall repair</p></td><td><p>300–500 per hole or crack, or 300–1,500+ total</p></td><td><p>HomeGuide</p></td></tr><tr><td><p>Paint or stain unfinished trim</p></td><td><p>1–4 per linear foot</p></td><td><p>HomeGuide</p></td></tr></tbody></table><p>Homewyse’s estimates leave out repairing the wall or floor finishes around old molding, testing for hazardous materials like lead, sales tax and permits. Ask whether your quote covers them.</p><p><b>Changing the base height?</b> If the new baseboard is a different height from the old one, ask who will touch up the wall above it, and whether that’s in the price.</p><p><b>Who paints?</b> Some carpenters fill, caulk and paint. Others leave that to a painter. Our guide on<a href=\"https://willamettecarpentry.com/should-you-paint-or-stain-trim-first-the-ultimate-homeowners-guide/\"> whether to paint or stain trim first</a> covers the order of work.</p>",
+     "align": "start"
+    },
+    {
+     "type": "image",
+     "con": "232deeb",
+     "box": [
+      1008,
+      8907,
+      832,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02368.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02368.jpg",
+     "alt": "",
+     "nat": [
+      1920,
+      1282
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      1008,
+      8907,
+      832,
+      600
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e421ef3",
+   "box": [
+    0,
+    9797,
+    1920,
+    907
+   ],
+   "bg": null,
+   "color": "rgb(0, 0, 0)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "93c6689",
+     "parent": "e421ef3",
+     "box": [
+      80,
+      9951,
+      832,
+      600
+     ],
+     "grid": "832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "310e5fb",
+     "parent": "e421ef3",
+     "box": [
+      1008,
+      9897,
+      832,
+      707
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "image",
+     "con": "93c6689",
+     "box": [
+      80,
+      9951,
+      832,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2024/06/103465182_266184627810319_2475619676073326437_n.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2024/06/103465182_266184627810319_2475619676073326437_n.jpg",
+     "alt": "",
+     "nat": [
+      899,
+      899
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      80,
+      9951,
+      832,
+      600
+     ]
+    },
+    {
+     "type": "heading",
+     "con": "310e5fb",
+     "box": [
+      1008,
+      9897,
+      832,
+      134
+     ],
+     "anim": "fadeInLeft",
+     "tag": "h2",
+     "html": "MDF, Pine or Hardwood: How Material Changes the Price",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "310e5fb",
+     "box": [
+      1008,
+      10047,
+      700,
+      557
+     ],
+     "anim": "",
+     "html": "<p>MDF is the cheapest common trim, and hardwood costs the most. HomeGuide puts MDF at 1.00–3.50 per linear foot, wood at 1–10 and PVC at 0.50–5, for materials only.</p><p>Material choice also changes how long the trim lasts in a damp house:</p><ul><li><b>MDF</b> paints smoothly and costs less, but it swells or breaks down when it gets wet. Our<a href=\"https://willamettecarpentry.com/mdf-vs-solid-wood-for-custom-trim-work/\"> MDF vs. solid wood guide</a> recommends it for dry rooms, not bathrooms, kitchens or basements.</li><li><b>Solid wood</b> can be stained to match floors and cabinets and refinished later. The same guide notes it can warp or crack if it isn’t acclimated and installed properly.</li><li><b>PVC</b> is a common choice for damp areas like bathrooms and basements, according to our guide on<a href=\"https://willamettecarpentry.com/best-practices-for-interior-trim-installation/\"> best practices for interior trim installation</a>.</li></ul><p><b>Let wood trim adjust before it goes up.</b> Remodeler Tyler Grace writes in<a href=\"https://www.finehomebuilding.com/project-guides/finish-trim-carpentry/10-essential-for-quality-trim-carpentry\" rel=\"nofollow noopener\" target=\"_blank\"> Fine Homebuilding</a> (Nov 2021) that trim usually arrives with a moisture content of 12–14%. He aims for 6–10% before installing it in a conditioned house, and for the trim and the wall behind it to be within 2–3% of each other. He measures both rather than waiting a set number of days, and warns that dry trim nailed to a much wetter wall causes trouble. A carpenter who checks moisture first may take a little longer to start, and that’s a good sign.</p><p>Willamette works with alder, oak, red fir, hemlock, poplar, maple, walnut and any wood species a client wants (<a href=\"https://willamettecarpentry.com/about/\">About Willamette</a>).</p>",
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "id": "945e892",
+   "box": [
+    0,
+    10704,
+    1920,
+    1010
+   ],
+   "bg": null,
+   "color": "rgb(0, 0, 0)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "8bc07e3",
+     "parent": "945e892",
+     "box": [
+      80,
+      10804,
+      832,
+      810
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "ad6ac47",
+     "parent": "8bc07e3",
+     "box": [
+      80,
+      11093,
+      832,
+      115
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "16px 0px",
+     "ipad": "16px 0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "770d0e2",
+     "parent": "945e892",
+     "box": [
+      1008,
+      10910,
+      832,
+      600
+     ],
+     "grid": "832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "8bc07e3",
+     "box": [
+      80,
+      10804,
+      832,
+      134
+     ],
+     "anim": "fadeInLeft",
+     "tag": "h2",
+     "html": "Trim Replacement Cost in Portland and Vancouver, WA",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "8bc07e3",
+     "box": [
+      80,
+      10955,
+      700,
+      71
+     ],
+     "anim": "",
+     "html": "<p>Expect trim replacement cost in Portland to sit at or above national averages. Two local facts explain why.</p>",
+     "align": "start"
+    },
+    {
+     "type": "nested-accordion",
+     "con": "8bc07e3",
+     "box": [
+      80,
+      11042,
+      832,
+      573
+     ],
+     "anim": "",
+     "items": [
+      {
+       "title": "Labor costs more here.",
+       "html": "<p>In May 2025, carpenters in the Portland-Vancouver-Hillsboro metro earned a mean wage of $37.47 an hour, compared with $31.55 nationally (<a href=\"https://data.bls.gov/oes/#/area/0038900/2025\" rel=\"nofollow noopener\" target=\"_blank\">U.S. Bureau of Labor Statistics</a>). That’s about 19% higher. Since labor makes up 50–70% of a trim job’s cost, according to Suman Custom Carpentry, local wages matter.</p>",
+       "open": true
+      },
+      {
+       "title": "Older homes take more fitting.",
+       "html": "<p>About 1 in 4 homes in Portland (25.9%) was built before 1940, compared with about 1 in 9 nationally (11.5%), according to the Census Bureau’s 2024 American Community Survey (<a href=\"https://censusreporter.org/data/table/?table=B25034&amp;geo_ids=16000US4159000,01000US\" rel=\"nofollow noopener\" target=\"_blank\">Census Reporter</a>). HomeGuide notes that older homes may have warped or crooked walls, and that trim on crooked walls takes longer and costs more.</p>",
+       "open": false
+      },
+      {
+       "title": "Matching the house’s style.",
+       "html": "<p>Our guide to<a href=\"https://willamettecarpentry.com/window-and-baseboard-trim-styles-popular-in-portland-homes-perfecting-the-details/\"> window and baseboard trim styles in Portland homes</a> notes that classic Craftsman homes usually look best with wider flat-stock window casings, defined head trim and tall baseboards with simple caps. It also points out that Portland’s rain and seasonal humidity swings make choosing the trim material as important as choosing the profile.</p>",
+       "open": false
+      },
+      {
+       "title": "Original fir trim may be worth keeping.",
+       "html": "<p>Our Portland trim styles guide notes that many older homes still have original solid fir or other wood trim, which holds up well if it’s kept painted and caulked. Our guide to<a href=\"https://willamettecarpentry.com/seamless-baseboard-designs-that-elevate-every-room-in-pacific-northwest-houses/\"> baseboard designs for Pacific Northwest houses</a> adds that many Craftsman baseboards run about 5¼ to 7¼ inches tall with simple, straight profiles, and that in a house with original trim worth saving, the goal may be restoring it and keeping it consistent rather than replacing it.</p>",
+       "open": false
+      },
+      {
+       "title": "Matching an old profile.",
+       "html": "<p>When a piece has to match trim you can’t buy anymore, contractor Tom Silva of<a href=\"https://www.thisoldhouse.com/molding/how-to-replicate-molding-profiles\" rel=\"nofollow noopener\" target=\"_blank\"> This Old House</a> describes three routes: router bits, molding cutter heads on a table saw, or a shop that makes custom knives from a tracing of the old molding. A millwork maker on the same page says a set of knives is affordable, especially for more than a couple hundred feet. Portland also has architectural salvage suppliers such as the<a href=\"https://www.rebuildingcenter.org/\" rel=\"nofollow noopener\" target=\"_blank\"> ReBuilding Center</a>, which our Portland trim guide lists for reclaimed millwork.</p>",
+       "open": false
+      },
+      {
+       "title": "Craftsman casing.",
+       "html": "<p>Fine Homebuilding’s<a href=\"https://www.finehomebuilding.com/project-guides/finish-trim-carpentry/craftsman-style-casing\" rel=\"nofollow noopener\" target=\"_blank\"> guide to Craftsman-style casing</a> (2008), by finish carpenter Tucker Windover, uses flat boards with square edges and butt joints, a three-piece head built on the bench, and a stool and apron below. For stain grade, he uses vertical-grain Douglas fir or quartersawn oak.</p>",
+       "open": false
+      },
+      {
+       "title": "Painted trim in older homes.",
+       "html": "<p>Anyone paid to do work that disturbs painted surfaces in a home built before 1978 must be certified in lead-safe work practices, according to the<a href=\"https://www.epa.gov/lead/lead-renovation-repair-and-painting-program\" rel=\"nofollow noopener\" target=\"_blank\"> EPA</a>. Oregon runs its own program: contractors need a Lead-Based Paint Renovation license from the CCB (<a href=\"https://www.oregon.gov/oha/PH/HealthyEnvironments/HealthyNeighborhoods/LeadPoisoning/Pages/rrp.aspx\" rel=\"nofollow noopener\" target=\"_blank\">Oregon Health Authority</a>). The EPA says about three-quarters of U.S. homes built before 1978 still contain some lead-based paint. Pulling off old painted baseboard and casing disturbs paint, so ask any contractor how they’ll handle it.</p>",
+       "open": false
+      },
+      {
+       "title": "How a Willamette trim project works.",
+       "html": "<p>Our<a href=\"https://willamettecarpentry.com/interior-trim-installation-in-portland-or/\"> Portland interior trim page</a> describes the process: an in-home consultation about which rooms need new trim, detailed measurements of walls, windows and doors (when uneven surfaces show up), then removing old trim if needed, preparing surfaces and fitting new trim room by room. The work can be phased, high-priority rooms first, to fit a schedule and budget. Our Portland trim styles guide suggests where to save and where to spend: stock profiles and MDF in secondary bedrooms and closets, and taller baseboards and upgraded materials in entries, living rooms and kitchens.</p>",
+       "open": false
+      },
+      {
+       "title": "How Willamette prices projects.",
+       "html": "<p>Willamette’s projects typically start at $10,000. A basic paint-grade swap in a small house can cost less than that. Larger homes, stain-grade wood, taller or built-up profiles, and older homes where new trim has to match the old are closer to that size. We do everything from design to fabrication and installation, and every project begins with a free consultation.</p>",
+       "open": false
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "con": "770d0e2",
+     "box": [
+      1008,
+      10910,
+      832,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2026/06/ceiling-coffered.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2026/06/ceiling-coffered.jpg",
+     "alt": "",
+     "nat": [
+      1919,
+      1280
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      1008,
+      10910,
+      832,
+      600
+     ]
+    }
+   ]
+  },
+  {
+   "id": "08dd4f1",
+   "box": [
+    0,
+    11715,
+    1920,
+    880
+   ],
+   "bg": null,
+   "color": "rgb(0, 0, 0)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "0e6f4a2",
+     "parent": "08dd4f1",
+     "box": [
+      80,
+      11854,
+      832,
+      600
+     ],
+     "grid": "832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "809e8da",
+     "parent": "08dd4f1",
+     "box": [
+      1008,
+      11815,
+      832,
+      680
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "image",
+     "con": "0e6f4a2",
+     "box": [
+      80,
+      11854,
+      832,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2025/04/97_DSC02569.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/97_DSC02569.jpg",
+     "alt": "",
+     "nat": [
+      1919,
+      1280
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      80,
+      11854,
+      832,
+      600
+     ]
+    },
+    {
+     "type": "heading",
+     "con": "809e8da",
+     "box": [
+      1008,
+      11815,
+      832,
+      134
+     ],
+     "anim": "fadeInLeft",
+     "tag": "h2",
+     "html": "How to Read a Whole-House Trim Quote",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "809e8da",
+     "box": [
+      1008,
+      11965,
+      700,
+      530
+     ],
+     "anim": "",
+     "html": "<p>Two whole-house trim quotes can differ by thousands of dollars because they include different work. Line them up item by item before you compare totals.</p><p>Ask each contractor:</p><ol><li><b>How many linear feet</b> of baseboard, door casing and window casing are in the price?</li><li><b>Are doors cased on one side or both?</b> Is each closet included?</li><li><b>What profile, height and material?</b> MDF, finger-joint pine, poplar or a stain-grade wood?</li><li><b>Do windows get a stool and apron,</b> or casing on four sides?</li><li><b>Is removal and disposal of the old trim included?</b></li><li><b>Who repairs the wall</b> behind the old trim, and who paints?</li><li><b>Is shoe molding or quarter round included</b> along the floor?</li><li><b>Are you licensed and insured?</b> You can check any contractor with the<a href=\"https://search.ccb.state.or.us/search/\" rel=\"nofollow noopener\" target=\"_blank\"> Oregon CCB</a> or<a href=\"https://secure.lni.wa.gov/verify/\" rel=\"nofollow noopener\" target=\"_blank\"> Washington L&amp;I</a>.</li></ol><p>&nbsp;</p><p>For more help comparing bids, see our guide on<a href=\"https://willamettecarpentry.com/compare-custom-woodwork-quotes/\"> how to compare custom woodwork quotes</a>. Our post on<a href=\"https://willamettecarpentry.com/what-to-expect-during-a-trim-installation-project/\"> what to expect during a trim installation project</a> walks through the job itself, from planning to finishing.</p>",
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "id": "315b8da",
+   "box": [
+    0,
+    12594,
+    1920,
+    800
+   ],
+   "bg": null,
+   "color": "rgb(0, 0, 0)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "0bc0b17",
+     "parent": "315b8da",
+     "box": [
+      80,
+      12766,
+      832,
+      457
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "ec53620",
+     "parent": "315b8da",
+     "box": [
+      1008,
+      12694,
+      832,
+      600
+     ],
+     "grid": "832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "0bc0b17",
+     "box": [
+      80,
+      12766,
+      832,
+      134
+     ],
+     "anim": "fadeInLeft",
+     "tag": "h2",
+     "html": "Why Hire a Licensed Finish Carpenter?",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "0bc0b17",
+     "box": [
+      80,
+      12916,
+      700,
+      307
+     ],
+     "anim": "",
+     "html": "<p>Trim frames every room. Our<a href=\"https://willamettecarpentry.com/best-practices-for-interior-trim-installation/\"> trim installation guide</a> puts it down to precise measuring, clean miter cuts and secure fastening.</p><p>Willamette Carpentry is licensed in Oregon (<a href=\"https://search.ccb.state.or.us/search/\" rel=\"nofollow noopener\" target=\"_blank\">CCB #206958</a>, active to June 2027) and Washington (<a href=\"https://secure.lni.wa.gov/verify/\" rel=\"nofollow noopener\" target=\"_blank\">L&amp;I WILLACI855CP</a>, active to March 2027). It is bonded and carries $1,000,000 in general liability insurance. Many of its reviews come from custom home builders and design-build firms. Brian Kashas of Kashas Design Build put it this way: “They strive to get every detail right!” Tim Walker of Dreambuilder Custom Homes wrote that “the quality of their finish work consistently exceeds expectations.” And Paul and Dani Wessinger of Riddle Construction say they have used Willamette “on multiple luxury custom homes” and that it is their “preferred partner” (<a href=\"https://willamettecarpentry.com/testimonials/\">Testimonials</a>).</p>",
+     "align": "start"
+    },
+    {
+     "type": "image",
+     "con": "ec53620",
+     "box": [
+      1008,
+      12694,
+      832,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-wall-paneling-or-crown-services.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-wall-paneling-or-crown-services.jpg",
+     "alt": "",
+     "nat": [
+      1920,
+      1377
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      1008,
+      12694,
+      832,
+      600
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f14e12e",
+   "box": [
+    0,
+    13394,
+    1920,
+    800
+   ],
+   "bg": null,
+   "color": "rgb(0, 0, 0)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "35cba28",
+     "parent": "f14e12e",
+     "box": [
+      80,
+      13494,
+      832,
+      600
+     ],
+     "grid": "832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "da754fd",
+     "parent": "f14e12e",
+     "box": [
+      1008,
+      13593,
+      832,
+      402
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "image",
+     "con": "35cba28",
+     "box": [
+      80,
+      13494,
+      832,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2025/04/21-web-or-mls-_DSC7638.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2025/04/21-web-or-mls-_DSC7638.jpg",
+     "alt": "",
+     "nat": [
+      1025,
+      1536
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      80,
+      13494,
+      832,
+      600
+     ]
+    },
+    {
+     "type": "heading",
+     "con": "da754fd",
+     "box": [
+      1008,
+      13593,
+      832,
+      134
+     ],
+     "anim": "fadeInLeft",
+     "tag": "h2",
+     "html": "Plan a Whole-House Trim Replacement That Fits Your Home",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "da754fd",
+     "box": [
+      1008,
+      13743,
+      700,
+      252
+     ],
+     "anim": "",
+     "html": "<p>Replacing the trim in a whole house can cost a few thousand dollars for paint-grade baseboard or $10,000 and more for baseboard, casing, removal and a stain-grade finish. Your house’s linear feet, the number of doors and windows, and the material you choose set the price.</p><p>If you’re planning trim replacement in the Portland or Vancouver, WA area, Willamette Carpentry designs and installs custom window and baseboard trim. See our<a href=\"https://willamettecarpentry.com/portland_services/window-baseboard-trim/\"> Portland window and baseboard trim page</a> or the<a href=\"https://willamettecarpentry.com/services/window-baseboard-trim/\"> Vancouver, WA window and baseboard trim page</a>, then<a href=\"https://willamettecarpentry.com/contact-us/\"> schedule a free estimate</a>.</p>",
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "id": "17fd4dc7",
+   "box": [
+    0,
+    14294,
+    1920,
+    690
+   ],
+   "bg": null,
+   "color": "rgb(0, 0, 0)",
+   "bgcolor": "rgb(0, 0, 0)",
+   "cons": [
+    {
+     "id": "62f200eb",
+     "parent": "17fd4dc7",
+     "box": [
+      80,
+      14394,
+      832,
+      490
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "38a82939",
+     "parent": "17fd4dc7",
+     "box": [
+      1008,
+      14394,
+      832,
+      490
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "38a82939",
+     "box": [
+      1008,
+      14394,
+      832,
+      67
+     ],
+     "anim": "fadeInLeft",
+     "tag": "h2",
+     "html": "FAQs",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "nested-accordion",
+     "con": "38a82939",
+     "box": [
+      1008,
+      14477,
+      832,
+      407
+     ],
+     "anim": "",
+     "items": [
+      {
+       "title": "How much does it cost to trim out a 2,000 sq ft house?",
+       "html": "<p>A Cape Cod finish carpentry company puts baseboard and casing for a 2,000 sq ft home at 4,000–9,000 (Suman Custom Carpentry, 2026). Our sample house, with 400 feet of base, 12 doors cased on both sides and 10 windows, adds up to about 5,240–9,280 installed, or 8,080–12,380 with removal and disposal. Painting and stain-grade wood cost more.</p>",
+       "open": false
+      },
+      {
+       "title": "How much baseboard does a 2,000 sq ft house need?",
+       "html": "<p>It depends on the floor plan, so measure each room’s perimeter and subtract the door openings. A 12×12 bedroom needs about 45 feet. For a larger 2,500 sq ft home, a Minnesota trim company plans on 300–400 feet of baseboard (<a href=\"https://dfcarpentry.us/how-to-budget-for-a-whole-home-trim-without-losing-your-mind\" rel=\"nofollow noopener\" target=\"_blank\">DF Carpentry</a>, Jan 2026). Add 10–15% for waste if you’re buying the material yourself.</p>",
+       "open": false
+      },
+      {
+       "title": "How much does it cost to replace a door casing?",
+       "html": "<p>About 150–250 per door, with an average of $175, according to Fixr (Jan 2025). Simple flat stock can cost as little as $90 and custom Windsor-style trim up to $400. Check whether the price covers one side of the door or both.</p>",
+       "open": false
+      },
+      {
+       "title": "How much do carpenters charge per linear foot for trim?",
+       "html": "<p>HomeGuide reports 6–9 per foot for baseboard and 5–10 for door casing, installed. Homewyse’s 2026 figures, which include removing the old trim, run 8.96–13.71 for baseboard and 7.92–12.14 for casing. Carpenters charge 30–100 an hour, per HomeGuide.</p>",
+       "open": false
+      },
+      {
+       "title": "What is the 7% rule for baseboards?",
+       "html": "<p>It’s a design rule of thumb, not a code. HomeGuide says to multiply your ceiling height by 7% and pick the baseboard size closest to the result. For an 8-foot (96-inch) ceiling, that’s about 6¾ inches. For a 9-foot ceiling, it’s about 7½ inches.</p>",
+       "open": false
+      },
+      {
+       "title": "Is it cheaper to replace only the baseboards?",
+       "html": "<p>Yes. Baseboard alone for 200 feet costs about 800–2,000 (HomeGuide), while adding casing on every door and window can more than double the total. HomeGuide also suggests painting existing baseboards instead of replacing them, if you mainly want to save money.</p>",
+       "open": false
+      },
+      {
+       "title": "Should I replace baseboards before or after new carpet?",
+       "html": "<p>HomeGuide says carpet is slightly easier to install without baseboards in place, so you may want to do the carpet first. If the baseboards go in first, paint or stain them and let them dry before the carpet goes down.</p>",
+       "open": false
+      },
+      {
+       "title": "Can I replace trim myself to save money?",
+       "html": "<p>You can save the labor, which makes up 50–70% of a trim job’s cost, according to Suman Custom Carpentry. Precise measuring, clean miter and coping cuts, and secure fastening are what make trim look right, as our<a href=\"https://willamettecarpentry.com/best-practices-for-interior-trim-installation/\"> interior trim installation guide</a> explains. Crooked walls take longer to trim (HomeGuide), so older houses are harder to DIY. The EPA’s lead-safe rule generally doesn’t apply to homeowners working on their own homes, but lead dust is still a hazard, so read the EPA’s guidance before removing painted trim in a pre-1978 house.</p>",
+       "open": false
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

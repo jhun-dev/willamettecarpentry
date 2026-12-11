@@ -1,0 +1,115 @@
+{
+  "_comment": "Live: https://willamettecarpentry.com/portfolio-page/glenn-project/ (portfolio-page post, Elementor single template 2251)",
+  "slug": "glenn",
+  "liveSlug": "glenn-project",
+  "file": "project-glenn.html",
+  "astroHref": "/portfolio-page/glenn-project/",
+  "title": "Glenn Project | Willamette Carpentry",
+  "description": "Glenn Project showcases innovative designs and creative solutions. Explore a dynamic portfolio featuring unique projects, expert craftsmanship, and vision.",
+  "heading": "Glenn Project",
+  "date": "April 7, 2025",
+  "category": [
+    "Residential"
+  ],
+  "hero": {
+    "image": "Web assets/Images/Projects/glenn/hero.jpg",
+    "pos": "50% 100%"
+  },
+  "gallery": {
+    "visible": 9,
+    "images": [
+      {
+        "src": "Web assets/Images/Projects/glenn/glenn-01.jpg",
+        "alt": "what’s the most difficult part of finish and trim carpentry"
+      },
+      {
+        "src": "Web assets/Images/Projects/glenn/glenn-02.jpg",
+        "alt": "How Much Does It Cost for Finish Carpenter"
+      },
+      {
+        "src": "Web assets/Images/Projects/glenn/glenn-03.jpg",
+        "alt": ""
+      },
+      {
+        "src": "Web assets/Images/Projects/glenn/glenn-04.jpg",
+        "alt": "Trim Carpenter"
+      },
+      {
+        "src": "Web assets/Images/Projects/glenn/glenn-05.jpg",
+        "alt": "Best Hammer for Carpentry"
+      },
+      {
+        "src": "Web assets/Images/Projects/glenn/glenn-06.jpg",
+        "alt": ""
+      },
+      {
+        "src": "Web assets/Images/Projects/glenn/glenn-07.jpg",
+        "alt": "Custom Woodwork & Remodeling"
+      },
+      {
+        "src": "Web assets/Images/Projects/glenn/glenn-08.jpg",
+        "alt": "does finish carpenter need a contractors license"
+      },
+      {
+        "src": "Web assets/Images/Projects/glenn/glenn-09.jpg",
+        "alt": ""
+      },
+      {
+        "src": "Web assets/Images/Projects/glenn/glenn-10.jpg",
+        "alt": ""
+      },
+      {
+        "src": "Web assets/Images/Projects/glenn/glenn-11.jpg",
+        "alt": "Master Finish Carpentry Efficient Techniques for Custom Interiors"
+      },
+      {
+        "src": "Web assets/Images/Projects/glenn/glenn-12.jpg",
+        "alt": "Wall Paneling Portland, OR"
+      },
+      {
+        "src": "Web assets/Images/Projects/glenn/glenn-13.jpg",
+        "alt": ""
+      },
+      {
+        "src": "Web assets/Images/Projects/glenn/glenn-14.jpg",
+        "alt": "Custom Woodwork vs. Pre-Fabricated Furniture"
+      },
+      {
+        "src": "Web assets/Images/Projects/glenn/glenn-15.jpg",
+        "alt": ""
+      },
+      {
+        "src": "Web assets/Images/Projects/glenn/glenn-16.jpg",
+        "alt": ""
+      },
+      {
+        "src": "Web assets/Images/Projects/glenn/glenn-17.jpg",
+        "alt": ""
+      },
+      {
+        "src": "Web assets/Images/Projects/glenn/glenn-18.jpg",
+        "alt": ""
+      },
+      {
+        "src": "Web assets/Images/Projects/glenn/glenn-19.jpg",
+        "alt": ""
+      },
+      {
+        "src": "Web assets/Images/Projects/glenn/glenn-20.jpg",
+        "alt": ""
+      }
+    ]
+  },
+  "related": {
+    "title": "Related Portfolio",
+    "html": "<p>Curious about the work we’ve done? Take a glimpse into our portfolio to see examples of our past projects. From elegant trim work to intricate cabinetry, our portfolio showcases the craftsmanship and attention to detail that sets Willamette Carpentry apart.</p>",
+    "button": {
+      "text": "View Portfolio",
+      "href": "portfolio.html"
+    },
+    "projects": [
+      "modern-mediterranean-project",
+      "the-loftline-project"
+    ]
+  }
+}

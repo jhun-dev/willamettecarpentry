@@ -1,0 +1,48 @@
+/* WhoWeAre — becomes the <style> of src/components/WhoWeAre.astro */
+
+.who {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 100vh;
+  padding-block: var(--space-section);
+  background: var(--color-black);
+  filter: grayscale(1);
+}
+
+.who .bg__img {
+  object-position: 50% 0%;
+}
+
+.who::before {
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, var(--color-black) 100%);
+  opacity: 1;
+}
+
+.who__content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-s);
+  max-width: 44.175rem;
+  margin-inline-start: clamp(0rem, 13.542vw, 16.25rem);
+}
+
+.who__content .text-btn {
+  margin-block-start: var(--space-btn);
+}
+
+@media (max-width: 1024px) {
+  .who {
+    min-height: 0;
+    padding-block: 36.25rem var(--space-section);
+  }
+  .who__content {
+    margin-inline-start: 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .who {
+    padding-block: 18.75rem 3.125rem;
+  }
+}

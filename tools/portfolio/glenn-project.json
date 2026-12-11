@@ -1,0 +1,243 @@
+{
+ "title": "Glenn Project | Willamette Carpentry",
+ "desc": "Glenn Project showcases innovative designs and creative solutions. Explore a dynamic portfolio featuring unique projects, expert craftsmanship, and vision.",
+ "h": 4413,
+ "heading": "Glenn Project",
+ "tag": "H1",
+ "date": "April 7, 2025",
+ "cat": [
+  "Residential"
+ ],
+ "hero": {
+  "src": "https://willamettecarpentry.com/wp-content/uploads/2024/11/20240620_TheMorrisons_JHL_Zavad_Gault_501-Edit.jpg",
+  "pos": "50% 100%"
+ },
+ "secH": [
+  1080,
+  1451,
+  932
+ ],
+ "galH": 1175,
+ "gallery": {
+  "settings": {
+   "columns": 3,
+   "gap": {
+    "unit": "px",
+    "size": 3,
+    "sizes": []
+   },
+   "gap_laptop": {
+    "unit": "px",
+    "size": 3,
+    "sizes": []
+   },
+   "gap_tablet": {
+    "unit": "px",
+    "size": 3,
+    "sizes": []
+   },
+   "gap_mobile": {
+    "unit": "px",
+    "size": 3,
+    "sizes": []
+   },
+   "lazyload": "yes",
+   "gallery_layout": "grid",
+   "columns_tablet": 2,
+   "columns_mobile": 1,
+   "link_to": "file",
+   "aspect_ratio": "3:2",
+   "overlay_background": "yes",
+   "content_hover_animation": "fade-in"
+  },
+  "items": [
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-crown-or-wall-paneling-services.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-crown-or-wall-paneling-services.jpg",
+    "w": 1920,
+    "h": 1280,
+    "alt": "what’s the most difficult part of finish and trim carpentry",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-crown-services1.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-crown-services1.jpg",
+    "w": 1920,
+    "h": 1280,
+    "alt": "How Much Does It Cost for Finish Carpenter",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-crown-services2.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-crown-services2.jpg",
+    "w": 1920,
+    "h": 1280,
+    "alt": "",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-crown-services3.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-crown-services3.jpg",
+    "w": 1920,
+    "h": 1280,
+    "alt": "Trim Carpenter",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-crown-services4.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-crown-services4.jpg",
+    "w": 1610,
+    "h": 2415,
+    "alt": "Best Hammer for Carpentry",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-crown-services5.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-crown-services5.jpg",
+    "w": 1920,
+    "h": 1300,
+    "alt": "",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-crown-services.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-crown-services.jpg",
+    "w": 1610,
+    "h": 2415,
+    "alt": "Custom Woodwork & Remodeling",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-mantel-fireplace-or-crown-services.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-mantel-fireplace-or-crown-services.jpg",
+    "w": 1610,
+    "h": 2415,
+    "alt": "does finish carpenter need a contractors license",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-mantle-fireplace-services.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-mantle-fireplace-services.jpg",
+    "w": 852,
+    "h": 2048,
+    "alt": "",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-wall-paneling-or-crown-services1.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-wall-paneling-or-crown-services1.jpg",
+    "w": 1610,
+    "h": 2415,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-wall-paneling-or-crown-services2.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-wall-paneling-or-crown-services2.jpg",
+    "w": 1610,
+    "h": 2415,
+    "alt": "Master Finish Carpentry Efficient Techniques for Custom Interiors",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-wall-paneling-or-crown-services3.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-wall-paneling-or-crown-services3.jpg",
+    "w": 1610,
+    "h": 2415,
+    "alt": "Wall Paneling Portland, OR",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-wall-paneling-or-crown-services.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-wall-paneling-or-crown-services.jpg",
+    "w": 1920,
+    "h": 1377,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-wall-paneling-services1.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-wall-paneling-services1.jpg",
+    "w": 1920,
+    "h": 1280,
+    "alt": "Custom Woodwork vs. Pre-Fabricated Furniture",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-wall-paneling-services2.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-wall-paneling-services2.jpg",
+    "w": 1920,
+    "h": 1280,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-wall-paneling-services.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-wall-paneling-services.jpg",
+    "w": 967,
+    "h": 2048,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-window-framing-or-crown-services1.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-window-framing-or-crown-services1.jpg",
+    "w": 1920,
+    "h": 1280,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-window-framing-or-crown-services2.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-window-framing-or-crown-services2.jpg",
+    "w": 1610,
+    "h": 2485,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-window-framing-or-crown-services.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-window-framing-or-crown-services.jpg",
+    "w": 1610,
+    "h": 2042,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-window-framing-services.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-window-framing-services.jpg",
+    "w": 1920,
+    "h": 1280,
+    "alt": "",
+    "hidden": true
+   }
+  ],
+  "classes": "elementor-element elementor-element-e363338 wc-gallery elementor-widget elementor-widget-gallery",
+  "more": true
+ },
+ "related": {
+  "title": "Related Portfolio",
+  "text": "<div class=\"elementor-widget-container\"> <p><span style=\"font-weight: 400;\">Curious about the work we’ve done? Take a glimpse into our portfolio to see examples of our past projects. From elegant trim work to intricate cabinetry, our portfolio showcases the craftsmanship and attention to detail that sets Willamette Carpentry apart.</span></p> </div>",
+  "button": "VIEW PORTFOLIO",
+  "cards": [
+   {
+    "href": "https://willamettecarpentry.com/portfolio-page/modern-mediterranean-project/",
+    "img": "https://willamettecarpentry.com/wp-content/uploads/2025/04/kirkland-hero.jpg",
+    "pos": "50% 50%",
+    "text": [],
+    "html": 854
+   },
+   {
+    "href": "https://willamettecarpentry.com/portfolio-page/the-loftline-project/",
+    "img": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC05236.jpg",
+    "pos": "50% 50%",
+    "text": [],
+    "html": 838
+   }
+  ]
+ },
+ "postContentExtra": [
+  "gallery.default",
+  "button.default"
+ ]
+}

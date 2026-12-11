@@ -1,0 +1,514 @@
+{
+  "slug": "curved-stair-railing",
+  "liveSlug": "curved-stair-railing",
+  "file": "blog-curved-stair-railing.html",
+  "astroHref": "/curved-stair-railing/",
+  "title": "Curved Stair Railing: Wood vs. Metal & How It's Built",
+  "description": "Curved stair railing guide: wood vs. metal vs. glass, how bending rail is laminated on site, fittings, code rules, and when to hire a carpenter.",
+  "date": "December 9, 2026",
+  "hero": {
+    "image": "Web assets/Images/Blog/curved-stair-railing/hero.webp",
+    "pos": "50% 50%",
+    "title": "Curved Stair Railing: Wood vs. Metal vs. Glass, and How a Curved Handrail Is Built (Portland Guide)",
+    "excerpt": "Curved stair railing guide: wood vs. metal vs. glass, how bending rail is laminated on site, fittings, code rules, and when to hire a carpenter."
+  },
+  "sections": [
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Curved Stair Railing: Wood vs. Metal vs. Glass, and How a Curved Handrail Is Built (Portland Guide)",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in",
+      "mediaFirst": true,
+      "layout": "pair",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Blog/curved-stair-railing/curved-stair-railing-01.jpg",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 600
+        },
+        {
+          "src": "Web assets/Images/Blog/curved-stair-railing/curved-stair-railing-02.jpg",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>A curved stair railing is a handrail and balustrade that follows a staircase as it curves. A wood curved stair railing is usually made from bending rail: a handrail sliced into thin strips, then glued and clamped around a form at the stair. Metal and glass railings are made in a shop to exact measurements. Because the rail curves sideways while it climbs, it also twists, and that’s what makes the job hard.</p><p>Most pages that rank for this search sell railing parts. This guide is written from the carpenter’s side. It covers how to choose a material, how a curved handrail is built, the fittings at each end, the code rules, what to settle before anything is ordered, and when to hire a pro.</p>"
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Key Takeaways",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in-left",
+      "mediaFirst": false,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Blog/curved-stair-railing/curved-stair-railing-03.jpg",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<ul><li><b>Three ways to get a curve:</b> wood bending rail laminated on site, a custom wood rail glued up from strips, or metal or glass made in a shop to measurements.</li><li><b>Bending rail is a handrail in strips.</b> A Woodweb stair builder says US makers usually use 5 to 7 laminations. More strips make each layer thinner and the rail easier to bend.</li><li><b>The stair is the template.</b> Pros bend the rail on forms set on the stair itself, so the rail fits the stair that was actually built.</li><li><b>The rail fights back.</b> Laminated rails spring back when the clamps come off, so pros bend them a little past the final shape.</li><li><b>A curved rail also twists.</b> Stairbuilder Bruce Abernathy writes that for every 180 degrees a rail turns, it “must twist more than 90 degrees.”</li><li><b>Code still applies.</b> The handrail sits 34–38 inches above the nosings, and balusters can’t let a 4 3/8-inch sphere through on a stair’s open side.</li></ul>"
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "What Is a Curved Stair Railing?",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in-left",
+      "mediaFirst": true,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Blog/curved-stair-railing/curved-stair-railing-04.jpg",
+          "alt": "",
+          "pos": "50% 0%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>A curved stair railing is any handrail and guard that bends to follow a stair that curves in plan (seen from above). The curve can run the full flight, as on a sweeping entry stair, or only at the bottom, where the rail ends in a curled fitting.</p><p>People use a few names for these stairs. Willamette’s<a href=\"https://willamettecarpentry.com/how-much-does-it-cost-to-build-a-staircase/\"> staircase building guide</a> describes curved or helical staircases as “elegant, sweeping arcs,” and spiral staircases as compact stairs with steps “winding around a central pole.” The difference matters for the railing:</p><ul><li><b>Curved (helical or circular) stair:</b> a wide arc around an open center, with pie-shaped treads that are narrow on the inside and wide on the outside.</li><li><b>Spiral stair:</b> a tight circle around a center pole, often used in tight spaces.</li><li><b>Stair with winders:</b> a stair that turns a corner with pie-shaped steps. The code lets the rail stop at a newel post at that turn instead of curving around it.</li></ul><p>Builder Gary Striegler explains why a curved stair is harder to lay out: “The inside stringer has a tighter radius and thus a shorter run,” while the outside stringer has a larger one (<a href=\"https://www.jlconline.com/how-to/interiors/building-a-curved-stairway_o/\">JLC</a>, Apr 2008). The rail has to follow both. This guide is about the first kind: curved stairs with a custom rail.</p>"
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Wood vs. Metal vs. Glass: Which Curved Railing Fits Your Stair?",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in-left",
+      "mediaFirst": false,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Blog/curved-stair-railing/curved-stair-railing-05.jpg",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Wood is the classic choice for an indoor curved stair, metal suits modern and outdoor stairs, and glass gives the most open look. Many curved stairs mix them, such as a wood handrail on metal balusters.</p><table><tbody><tr><td><p><b>Material</b></p></td><td><p><b>How the curve is made</b></p></td><td><p><b>Best for</b></p></td><td><p><b>Watch out for</b></p></td></tr><tr><td><p>Wood handrail</p></td><td><p>Bending rail or custom strips glued on forms at the stair</p></td><td><p>Indoor curved stairs, traditional and transitional homes</p></td><td><p>Springback, twist, long glue and clamp times</p></td></tr><tr><td><p>Wood rail on metal balusters</p></td><td><p>Wood rail laminated on site; balusters set to the curve</p></td><td><p>A warm rail with a modern edge</p></td><td><p>Baluster layout on the curve</p></td></tr><tr><td><p>Metal (iron or steel)</p></td><td><p>Shaped off site by a fabricator to the stair’s measurements</p></td><td><p>Modern stairs; outdoor steps</p></td><td><p>The stair must be final before parts are made</p></td></tr><tr><td><p>Glass</p></td><td><p>Custom-made panels cut and tempered in a shop</p></td><td><p>Open, light-filled stairs</p></td><td><p>No trimming on site; careful handling and cleaning</p></td></tr></tbody></table>"
+        },
+        {
+          "type": "accordion",
+          "openFirst": true,
+          "items": [
+            {
+              "title": "Wood",
+              "html": "<p>Willamette’s<a href=\"https://willamettecarpentry.com/how-to-make-a-staircase-railing-that-shines-7-pro-steps/\"> staircase railing guide</a> calls wood “traditional, versatile, and relatively easy to work with.” On a curved stair, wood has one more advantage: the rail can be formed right on the stair. We work with alder, oak, red fir, hemlock, poplar, maple, walnut and any species a client wants (<a href=\"about.html\">About Willamette</a>). Douglas fir works too. Carpenter Jeffrey Janssen laminated the newel posts for a curved balustrade from four clear vertical-grain Douglas-fir 2x6s (<a href=\"https://www.finehomebuilding.com/?p=12646\">Fine Homebuilding</a>, May 1994). “Nothing called for in the drawings was stock,” he wrote.</p>"
+            },
+            {
+              "title": "Wood and metal together",
+              "html": "<p>A wood handrail with metal balusters “can lean traditional or modern depending on the baluster style,” according to our guide to<a href=\"https://willamettecarpentry.com/7-bold-ways-of-mixing-metal-and-wood/\"> mixing metal and wood on modern staircases</a>. Its design rule works well on a curved stair: “pick one hero (either the wood grain or the metal shape), then make the other part quieter and simpler.”</p>"
+            },
+            {
+              "title": "Metal",
+              "html": "<p>Metal parts are made off site, not on the stair. The same guide gives a practical tip: bring the stair’s key measurements to your builder or fabricator early, before any metal parts are made. Our railing guide notes that metal is often favored for outdoor stairs because it stands up to weather.</p>"
+            },
+            {
+              "title": "Glass",
+              "html": "<p>Glass panels can’t be adjusted once they arrive. Railing maker Viewrail explains that its panels are custom-fabricated, “there’s no trimming to fit on-site,” and each panel is precision-cut before it’s tempered or laminated (<a href=\"https://resources.viewrail.com/guides/install/how-do-i-install-a-glass-railing-system\">Viewrail</a>). Our railing guide adds that glass panels “require careful handling and cleaning.”</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Bending Rail vs. a Custom-Laminated Rail",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in-left",
+      "mediaFirst": true,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Blog/curved-stair-railing/curved-stair-railing-06.jpg",
+          "alt": "Staircases Portland, OR",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Bending rail is a stock handrail profile that’s been cut into thin, matching strips so it can be bent and glued back together on site. A custom-laminated rail is glued up from strips sized for one stair, then shaped to the profile afterward.</p>"
+        },
+        {
+          "type": "accordion",
+          "openFirst": true,
+          "items": [
+            {
+              "title": "What bending rail is",
+              "html": "<p>“Imagine a standard handrail ripped into thin, flexible strips,” wrote carpenter John Griffin in<a href=\"https://www.finehomebuilding.com/2000/03/01/making-a-curved-handrail\"> Fine Homebuilding</a> (Mar 2000). Each strip has a bead on one edge and a groove on the other, so the layers line up during glue-up. A contributor on<a href=\"https://woodweb.com/knowledge_base/Stair_Rail_Bending_Methods.html\"> Woodweb’s stair rail thread</a> (Feb 2010) notes that the major US rail makers all make bending rail, usually with 5 to 7 laminations. Some have more: the rail finish carpenter Chas Bridge used had nine strips.</p>"
+            },
+            {
+              "title": "More strips, tighter curve",
+              "html": "<p>“The more laminations, the thinner and more flexible each layer is,” Griffin explains. On his stair, with a 5-foot radius, he used a 2 1/4-inch-wide rail made of six laminations. For radii down to 30 inches, he wrote, seven laminations will get that rail around the bend.</p>"
+            },
+            {
+              "title": "What to know before ordering stock bending rail",
+              "html": "<p><a href=\"https://www.stairwarehouse.com/6084-bending-handrail\">Stair Warehouse’s 6084 bending handrail</a> comes in 6- to 16-foot lengths and a dozen wood species, is sold unfinished, and has a 3–4 week production lead time. Rails over 7 feet can ship in two pieces and be rejoined with a handrail fastener. Plan the length and the lead time before the stair is ready for the rail, and plan time to finish the bare wood.</p>"
+            },
+            {
+              "title": "Custom strips",
+              "html": "<p>Some suppliers sell matching strips instead of a finished bending rail.<a href=\"https://distinctivewood.com/stairs-railings/curved-railings/\"> Distinctive Wood Designs</a> supplies strips about 1/4 inch thick that “are bent and glued together on site by the customer or railing installer,” then shapes and sands the glued blank to the chosen profile.</p>"
+            },
+            {
+              "title": "Why not steam bending or cutting from wide boards?",
+              "html": "<p><a href=\"https://www.americanporch.com/curved-porch-railing/\">American Porch</a>, which makes curved exterior railing, uses only bent lamination. It calls steam bending “impractical,” and notes that cutting a curve from wide boards means splicing several pieces together and leaving end grain exposed.</p><p>Not every stair builder likes bending rail. One Woodweb contributor said he “used official bending rail once in a 30 year career of making curved stair work.” Another prefers to cut solid rail, because changes in the stair’s pitch “usually translate into kinks in the rail.”</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "How a Curved Wood Handrail Is Built",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in-left",
+      "mediaFirst": false,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Blog/curved-stair-railing/curved-stair-railing-07.jpg",
+          "alt": "Staircase Vancouver, WA",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>A curved wood handrail is built in five steps: set up forms on the stair, glue and clamp the strips, overbend for springback, let the glue cure, then fit the rail, fittings and balusters. This is an overview of how pros do it, not a DIY how-to.</p>"
+        },
+        {
+          "type": "accordion",
+          "openFirst": true,
+          "items": [
+            {
+              "title": "1. Set up forms that follow the stair",
+              "html": "<p>The strips need something rigid to bend against, and the stair itself sets the shape. “Think of the framed stairway as your template,” writes Nebraska trim carpenter Jason Mollak in<a href=\"https://www.finehomebuilding.com/?p=173969\"> Fine Homebuilding</a> (Dec 2016/Jan 2017). He sets rigid brackets the same distance from the end of each tread and braces them at the top and bottom, because the supports tend to roll under clamp pressure.</p><p>Others build the forms differently:</p><ul><li>Chas Bridge, a finish carpenter in Sequim, Washington, screwed L-shaped plywood bending guides to each tread (<a href=\"https://www.jlconline.com/how-to/interiors/using-bending-rail_o/\">JLC</a>, Dec 2008).</li><li>Striegler frames curved stud walls under the treads and forms the rail “right on the stringers.”</li><li>Bruce Abernathy, a stairbuilder in Florida, prefers a solid poplar bending mold, because finger-jointed molds can break (<a href=\"https://www.jlconline.com/how-to/interiors/building-a-curved-handrail_o/\">JLC</a>, Jul 2011).</li></ul>"
+            },
+            {
+              "title": "2. Glue and clamp, a lot",
+              "html": "<p>Every layer gets glue, and the strips are clamped to the forms one section at a time. The clamp count is high:</p><ul><li>Abernathy uses “at least one clamp per riser and two per tread.”</li><li>Bridge used one clamp per guide and two smaller clamps between guides. Clamping too far ahead, he warns, can trap a wrinkle and leave a gap between layers.</li><li>A DIY account in<a href=\"https://extremehowto.com/handrail-with-a-twist/\"> Extreme How-To</a> (Jan 2026) clamped the rail “about every 6 inches from top to bottom.”</li><li>Striegler says the job “usually takes about all the clamps I own.”</li></ul><p>Glue choice varies by pro. Abernathy uses only Titebond II Extend, Bridge used regular Titebond, and the Extreme How-To crew used a plastic resin glue. A Woodweb contributor who makes his own bending rail recommends a two-part glue. Whatever the glue, follow its maker’s open time and clamp time.</p>"
+            },
+            {
+              "title": "3. Overbend for springback",
+              "html": "<p>A laminated rail springs back a little when the clamps come off. Pros bend it slightly past the final shape to make up for it:</p><ul><li>Striegler overbends the middle “by about 1/2 inch.”</li><li>Abernathy clamps a 1/2-inch wedge at each end.</li><li>Bridge pushed his guides out 1/16 inch per step, for about 3/8 inch of overbend at each end, and the rail “sprang back a little more than expected.”</li></ul><p>There’s no exact formula. On a<a href=\"https://www.finehomebuilding.com/forum/curved-handrail-springback\"> Fine Homebuilding forum thread about springback</a> (Jan 2001), pros shared rules of thumb, and one doubted that any formula is accurate.</p>"
+            },
+            {
+              "title": "4. Let the glue cure",
+              "html": "<p>Cure times in these jobs ranged from 12 hours to three days. Striegler says rails “need to stay clamped for at least 12 hours.” The Extreme How-To crew let theirs dry 24 hours. Abernathy “waited 72 hours before removing each bent handrail section from its form.” The safe answer is the glue maker’s full cure time.</p>"
+            },
+            {
+              "title": "5. Fit the twist, the fittings and the balusters",
+              "html": "<p>This is where most of the skill goes. Abernathy writes that bending rail makes forming curved sections “not that difficult,” but cutting the fittings and putting it all together “can be tricky.”</p><ul><li><b>The twist.</b> A rail that curves and climbs at the same time has to twist. Striegler tweaks the ends “a bit beyond square” with pipe clamps, because bending rail tends to twist at the ends.</li><li><b>Extra length.</b> Bridge notes that a bent lamination tends to flatten out between the last two clamps, so he ran the rail long and cut it later. Stair carpenter Ken Reis gives the same advice for fitting rail pieces: “it’s better to measure strong and have to trim a little off” (<a href=\"https://www.jlconline.com/how-to/interiors/installing-over-the-post-handrailing_o/\">JLC</a>, Jun 2003).</li><li><b>Balusters on a curve.</b> Striegler sets two balusters per tread along the inside radius and three per tread along the outside radius. Griffin laid out his at half the tread depth on center.</li></ul><p>Willamette’s Instagram puts the standard in one line: “Every cut, join, and alignment is measured twice so the final fit feels effortless.”</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Easings, Volutes and Other Curved Rail Fittings",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in-left",
+      "mediaFirst": true,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Blog/curved-stair-railing/curved-stair-railing-08.jpg",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Fittings are the short, pre-shaped pieces where a rail starts, ends or changes direction. Most curved stairs use at least one at the top or bottom. Ken Reis’s<a href=\"https://www.jlconline.com/how-to/interiors/installing-over-the-post-handrailing_o/\"> JLC guide to over-the-post handrails</a> defines the common ones:</p><ul><li><b>Volute:</b> “a starting rail fitting that scrolls left or right,” set over the starting step. Reis notes that a starting volute comes with a paper template for locating the newel.</li><li><b>Turnout:</b> “a curved starting-rail fitting,” used in place of a volute.</li><li><b>Easing:</b> the upturn that connects a starting fitting to the main rail.</li><li><b>Gooseneck:</b> a fitting that “commonly transitions over the newel post” where a stair rail meets a higher landing or balcony rail.</li></ul><p>Tucker Windover, writing in<a href=\"https://www.finehomebuilding.com/2007/11/01/a-sweeping-handrail-for-a-centerpiece-stair\"> Fine Homebuilding</a> (Nov 2007), says there are only two types of curves to worry about: level-to-rake and rake-to-plumb. He calls an over-the-post rail built from stock parts “one of the more difficult railings to assemble and install.” Reis finds the right angle for each fitting with a pitch block, a simple wood gauge he makes “for every stair I build,” and he says “the best gauge for determining the segment length is the staircase itself.”</p><p>On Abernathy’s stair, the fittings included a starting volute, a lower volute and an up-easing cut to the angle of the stair. The rail then rose to meet a level balcony rail at 42 inches. Turns and landings need care even on non-curved stairs. Minnesota finish carpenter Brian Campbell notes that where risers stack at a landing, the lower rail “has to ease up into a gooseneck” to hold its height, and that detail takes at least three separate handrail pieces (<a href=\"https://www.jlconline.com/how-to/interiors/unstacking-risers-for-an-elegant-handrail/\">JLC</a>, Jul 2026).</p><p>The code makes room for fittings. A volute, turnout or starting easing is allowed over the lowest tread, and the rail height at fittings or bendings may go above 38 inches where they make a smooth transition (<a href=\"https://codes.iccsafe.org/content/IRC2021P2/chapter-3-building-planning\">IRC R311.7.8.1</a>).</p>"
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Code Rules for a Curved Stair Railing",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in-left",
+      "mediaFirst": false,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Blog/curved-stair-railing/curved-stair-railing-09.jpg",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>A curved stair railing follows the same code as a straight one, but the curve makes some rules harder to hit. These are the key numbers from the<a href=\"https://codes.iccsafe.org/content/IRC2021P2/chapter-3-building-planning\"> 2021 International Residential Code</a>:</p><table><tbody><tr><td><p><b>Rule</b></p></td><td><p><b>Requirement</b></p></td><td><p><b>Section</b></p></td></tr><tr><td><p>When a handrail is needed</p></td><td><p>At least one side of every flight with 4 or more risers</p></td><td><p>R311.7.8</p></td></tr><tr><td><p>Handrail height</p></td><td><p>34–38 inches, measured from the sloped line of the tread nosings</p></td><td><p>R311.7.8.1</p></td></tr><tr><td><p>Fittings exception</p></td><td><p>Volute, turnout or starting easing allowed over the lowest tread; height may exceed 38 inches at fittings and bendings</p></td><td><p>R311.7.8.1</p></td></tr><tr><td><p>Continuity</p></td><td><p>Continuous from above the top riser to above the lowest riser; a newel may interrupt it at a winder turn, a landing or the lowest tread</p></td><td><p>R311.7.8.4</p></td></tr><tr><td><p>Grip size (round rail)</p></td><td><p>1 1/4 to 2 inches across; non-round rails have a 4 to 6 1/4-inch perimeter</p></td><td><p>R311.7.8.5</p></td></tr><tr><td><p>Wall clearance</p></td><td><p>At least 1 1/2 inches between a handrail and the wall</p></td><td><p>R311.7.8.3</p></td></tr><tr><td><p>Guard height</p></td><td><p>36 inches; 34 inches on the open side of a stair</p></td><td><p>R312.1.2</p></td></tr><tr><td><p>Baluster spacing</p></td><td><p>No 4-inch sphere can pass; 4 3/8 inches on a stair’s open side</p></td><td><p>R312.1.3</p></td></tr><tr><td><p>Triangle under the bottom rail</p></td><td><p>No 6-inch sphere can pass</p></td><td><p>R312.1.3</p></td></tr><tr><td><p>Winder treads</p></td><td><p>10 inches deep at the walkline, 12 inches from the inside of the turn; at least 6 inches at any point</p></td><td><p>R311.7.4, R311.7.5.2.1</p></td></tr></tbody></table>"
+        },
+        {
+          "type": "accordion",
+          "openFirst": true,
+          "items": [
+            {
+              "title": "Why the curve makes it harder",
+              "html": "<p>The inside of a curved stair has a shorter run than the outside, as Striegler explains, so the rail climbs more steeply on the inside than on the outside. Abernathy kept his rail “within the code-mandated 34 to 38 inches the entire way,” and Striegler sets more balusters per tread on the wider outside of the curve. A wide rail profile can also miss the grip-size rule, so check the profile before you order.</p>"
+            },
+            {
+              "title": "Where this applies locally",
+              "html": "<p>Washington adopts the 2021 IRC with state changes (<a href=\"https://app.leg.wa.gov/wac/default.aspx?cite=51-51-003\">WAC 51-51-003</a>). Oregon’s residential code is the Oregon Residential Specialty Code, and its 2026 edition is based on the 2024 IRC (<a href=\"https://www.oregon.gov/bcd/codes-stand/pages/residential-structures.aspx\">Oregon Building Codes Division</a>). Section numbers can differ between editions, so check with your building department. Our mixed-materials guide notes that Portland’s guidance requires a building permit and inspections to build a new stairway. Willamette’s<a href=\"services-staircase.html\"> staircase service page</a> states that its staircase components comply with local building codes and regulations.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "What to Settle Before the Railing Is Ordered",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in-left",
+      "mediaFirst": true,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Blog/curved-stair-railing/curved-stair-railing-10.webp",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>The railing comes last, but it has to be planned first. Settle these five things before any rail, fitting or panel is ordered:</p><ol><li><b>The stair’s final shape.</b> Wood rail is bent on the finished stair, and metal and glass are made to its measurements. Changes after that are slow and hard to undo.</li><li><b>Where the rail starts and ends.</b> Pick the starting fitting (volute, turnout or newel) and how the rail meets the landing or balcony. These choices set the fittings list.</li><li><b>Room for the rail.</b> Willamette’s<a href=\"https://willamettecarpentry.com/how-to-measure-for-a-staircase-accurately/\"> stair measuring guide</a> advises thinking about railing placement early so there’s enough space for it. Our<a href=\"https://willamettecarpentry.com/how-wide-does-a-staircase-need-to-be/\"> stair width guide</a> adds that wall rails need at least 1 1/2 inches of clearance and that curved stairs need extra attention to overhead obstructions.</li><li><b>Material and finish.</b> Wood species, stain or paint, metal finish, and who does the finishing. Stock bending rail arrives unfinished.</li><li><b>Lead times.</b> Stock bending rail can take weeks to produce, and custom metal and glass wait on final measurements.</li></ol>"
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "How Long Does a Curved Railing Take?",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in-left",
+      "mediaFirst": false,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Blog/curved-stair-railing/curved-stair-railing-11.jpg",
+          "alt": "Staircase Vancouver, WA",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>A curved railing takes much longer than a straight one, because every piece is fitted to one stair: the forms, the glue-up, the wait for the glue, the fittings and the balusters. Here’s how the pros describe it:</p><ul><li>Striegler says building a curved staircase takes his crew “about 40 hours longer than building a comparable straight one.”</li><li>Abernathy logged “about 46 man-hours to bend the rails and assemble the balustrade,” not counting the hours the glue sat in clamps.</li><li>Bridge put laminating a curved rail “near the top of my list of most demanding tasks.”</li></ul><p>Add the lead time for parts and the time to finish bare wood, since stock bending rail arrives unfinished.</p>"
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Indoor vs. Outdoor Curved Railings",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in-left",
+      "mediaFirst": true,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Blog/curved-stair-railing/curved-stair-railing-12.jpg",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Indoors, a laminated wood rail is the classic curved railing. Outdoors, choose metal or a rail made for exterior use, and confirm the rail and glue are rated for the weather.</p><p>American Porch’s curved exterior wood railing has an exterior wood epoxy applied to every strip before it goes on the form. For its curved stair rails, it uses a polyurethane rail line instead of wood. Finish carpenter Gary Katz built curved porch rails from composite and polyurethane trim on a Victorian porch (<a href=\"https://www.jlconline.com/how-to/exteriors/making-curved-railings_o/\">JLC</a>, Jun 2002). He made adjustable templates between the columns first. “Because we had used templates, each section fit perfectly the first time,” he wrote. Before you use a stock bending rail outside, confirm with its maker that the rail and glue are rated for exterior use.</p><p>Willamette’s<a href=\"https://willamettecarpentry.com/portlands-custom-staircases/\"> Portland staircase guide</a> adds a local point for indoor stairs too: “Material choice also affects durability in Portland’s damp climate, particularly when stairs connect to entries where shoes track in moisture.”</p>"
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Curved Stair Railing Design Ideas",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in-left",
+      "mediaFirst": false,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Blog/curved-stair-railing/curved-stair-railing-13.webp",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>The best curved railings keep the design simple and let the curve do the work. These are the directions Willamette’s own staircase guides point to:</p><ul><li><b>Wood rail on black metal balusters.</b> Our mixed-materials guide calls matte black metal “a go-to modern finish” and points to an oak handrail with black steel balusters as a current pairing.</li><li><b>Glass or thin metal for light.</b> Our Portland staircase guide suggests glass or thin metal railings “to open sightlines and spread light between floors.”</li><li><b>Craftsman warmth.</b> The same guide notes that many Portland homeowners “still lean toward warm, craftsman-style wooden banisters.”</li><li><b>Lighting in the rail.</b> The mixed-materials guide also points to integrated LED lighting in handrails or under treads as “a practical night-safety upgrade.”</li><li><b>Matching wood.</b> “Using the same species for treads, handrails, and newel posts helps tie the design together,” says our guide to<a href=\"https://willamettecarpentry.com/choosing-the-right-wood-species-for-stair-treads-expert-tips-for-2026/\"> choosing wood species for stair treads</a>.</li><li><b>A curve that flows.</b> Brian Campbell describes French landings, where the treads and landing curve toward the rail so the handrail “eases back down in a subtle S-curve” (<a href=\"https://www.jlconline.com/how-to/interiors/french-landings-an-evolution-in-building-elegant-stairs/\">JLC</a>, Sep 2026).</li></ul><p>For more ideas, see<a href=\"https://willamettecarpentry.com/floating-staircases-design-trends-for-modern-homes/\"> floating staircase design trends</a>.</p>"
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "DIY or Hire a Pro?",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in-left",
+      "mediaFirst": true,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Blog/curved-stair-railing/curved-stair-railing-14.jpg",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>A skilled woodworker can laminate a curved handrail, but most homeowners should hire a stair builder or finish carpenter. Even pros are careful with these. “I don’t recommend that your first set of stairs be curved,” writes Mollak. Striegler, who builds them, calls himself “not a math whiz or a full-time custom stair builder” and lays out his curves from the inside radius only.</p><p>The pros are honest about both sides. A Woodweb contributor with 30 years in curved stairs said “It is certainly not rocket science,” but listed what it takes: “Several pairs of hands and glue rollers and more clamps than you need.” Another contributor described a solo glue-up that “sent me flying over the balcony edge (literally).” Abernathy warns that any layers not pressed tight against the blocking “will need to be reglued and reclamped.”</p><p>Hire a pro if:</p><ul><li>The stair curves for most of the flight, or the rail has to meet a balcony.</li><li>The rail needs a volute, easing or gooseneck.</li><li>The stair is new and must pass a permit inspection.</li><li>The stair is already finished and the walls, treads and floors have to be protected.</li></ul><p>Builders who hire Willamette say the same thing about hard work. “When I want a team that will get it done correctly the first time, regardless of complexity, this is who I choose again and again,” wrote Michael Spatzek of Green Hammer on Willamette’s<a href=\"testimonials.html\"> testimonials page</a>.</p>"
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Planning a Curved Staircase?",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in-left",
+      "mediaFirst": false,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Blog/curved-stair-railing/curved-stair-railing-15.jpg",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>A curved stair railing only looks right when the stair, the rail and the fittings are planned together. That’s finish carpentry work. Willamette Carpentry designs and builds<a href=\"services-staircase.html\"> custom staircases</a> and custom woodwork across the Portland Metro area and Clark County, WA, including<a href=\"https://willamettecarpentry.com/portland_services/staircase/\"> staircases in Portland</a>. Willamette Carpentry Inc. is licensed in Oregon (CCB #206958) and Washington (WILLACI855CP), bonded and insured.</p><p>Builders notice the detail work. “They strive to get every detail right!” wrote Brian Kashas of Kashas Design Build.</p><p>If you’re planning a curved stair or a new railing,<a href=\"contact.html\"> request a free estimate</a>. You can read more<a href=\"about.html\"> about our team</a> first.</p>"
+        }
+      ]
+    },
+    {
+      "type": "textBlock",
+      "title": "Curved Stair Railing FAQs",
+      "dark": true,
+      "center": false,
+      "blocks": [
+        {
+          "type": "accordion",
+          "openFirst": false,
+          "items": [
+            {
+              "title": "How do you make a curved handrail?",
+              "html": "<p>Most curved wood handrails are made from bending rail: thin strips glued together and clamped to forms set on the stair, then left to cure. The rail is bent slightly past its final shape to allow for springback.</p>"
+            },
+            {
+              "title": "What is a bending handrail?",
+              "html": "<p>It’s a standard handrail profile cut into thin, matching strips so it can bend around a curve. The strips are glued back together on site and clamped until the glue cures.</p>"
+            },
+            {
+              "title": "What is a curved staircase called?",
+              "html": "<p>A curved staircase is also called a helical or circular stair. A spiral staircase is a tighter version that winds around a center pole.</p>"
+            },
+            {
+              "title": "What are the current trends in stair railings?",
+              "html": "<p>Wood handrails on matte black metal balusters, glass or thin metal for an open look, and LED lighting built into the rail or under treads. Richly stained wood and craftsman details are a counter-trend.</p>"
+            },
+            {
+              "title": "Can bending rail be used outside?",
+              "html": "<p>Only if the maker says the rail and its glue are rated for exterior use. One maker of curved exterior railing epoxies every wood strip and uses polyurethane rail for stair curves.</p>"
+            },
+            {
+              "title": "How high should a curved stair handrail be?",
+              "html": "<p>Between 34 and 38 inches, measured from the sloped line of the tread nosings. The code allows extra height at fittings, and a volute or starting easing over the lowest tread.</p>"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "other": {
+    "title": "Other Blog",
+    "button": {
+      "text": "View Blog",
+      "href": "blog.html"
+    },
+    "posts": [
+      "finish-carpentry-bid-checklist",
+      "exterior-trim-rot-prevention",
+      "pivot-door-cost",
+      "invisible-hinges-for-interior-doors",
+      "whole-house-trim-replacement-cost",
+      "staircase-remodel-cost"
+    ]
+  }
+}

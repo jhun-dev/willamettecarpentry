@@ -1,0 +1,60 @@
+/* FormSplit — becomes the <style> of src/components/FormSplit.astro
+   Two equal columns (672px @1920 inside a 1440px row, 5vw gap): Careers "Join Our Team!" and
+   Contact map + "Start Your Project Today". The form column has 50px start padding. */
+
+.form-split {
+  padding-block: var(--space-section);
+}
+
+.form-split--spaced {
+  margin-block-end: var(--space-section);
+}
+
+.form-split__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 5vw;
+  width: min(90rem, calc(100% - var(--container-gutter)));
+  margin-inline: auto;
+}
+
+.form-split__grid--top {
+  align-items: start;
+}
+
+.form-split__intro {
+  display: grid;
+  gap: var(--space-m);
+}
+
+.form-split__intro .t-body {
+  max-width: none;
+}
+
+.form-split__form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: var(--space-xs);
+  padding-inline-start: 3.125rem;
+}
+
+.form-split__map {
+  display: block;
+  width: 100%;
+  height: 31.25rem;      /* 500px */
+  border: 0;
+}
+
+@media (max-width: 1024px) {
+  .form-split__grid {
+    grid-template-columns: 1fr;
+  }
+  .form-split__form {
+    padding-inline-start: 0;
+  }
+  .form-split__map {
+    height: 25rem;       /* 400px */
+  }
+}

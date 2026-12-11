@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Willamette Carpentry – Contact</title>
+  <meta name="description" content="Get in touch with Willamette Carpentry for expert finish carpentry services. Contact us today to discuss your project and request a consultation.">
+  <link rel="icon" type="image/png" sizes="32x32" href="Web%20assets/Favicon/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="Web%20assets/Favicon/favicon-192.png">
+  <link rel="apple-touch-icon" href="Web%20assets/Favicon/apple-touch-icon.png">
+  <!-- Lato + Roboto are the site's Google fonts. Times Now is self-hosted (css/global.css @font-face). -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400&family=Roboto:wght@400&display=swap">
+  <!-- Layout: src/layouts/BaseLayout.astro imports global.css; each component imports its own CSS -->
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/components/SiteHeader.css">
+  <link rel="stylesheet" href="css/components/PageHero.css">
+  <link rel="stylesheet" href="css/components/ContactIntro.css">
+  <link rel="stylesheet" href="css/components/FormSplit.css">
+  <link rel="stylesheet" href="css/components/LightForm.css">
+  <link rel="stylesheet" href="css/components/SiteFooter.css">
+  <link rel="stylesheet" href="css/components/MobileMenu.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <!-- ===== Component: SiteHeader (src/components/SiteHeader.astro) ===== -->
+  <!-- Header A: transparent over the hero -->
+  <header class="site-header site-header--a">
+    <div class="container site-header__inner">
+      <div class="site-header__top">
+        <a class="site-header__phone t-label" href="tel:971-500-0996">971-500-0996</a>
+        <a class="site-header__logo" href="index.html" aria-label="Willamette Carpentry home">
+          <img src="Web%20assets/Logos/willamette-logo-white.png" width="1024" height="326" alt="">
+        </a>
+        <a class="site-header__email t-label" href="mailto:office@willamettecarpentry.com">office@willamettecarpentry.com</a>
+      </div>
+      <div class="site-header__bar">
+        <button class="site-header__toggle" type="button" aria-controls="site-menu" aria-expanded="false" aria-label="Open menu" data-menu-open>
+          <img class="icon" src="Web%20assets/Icons/icon-menu.svg" width="448" height="512" alt="">
+        </button>
+        <nav class="nav" aria-label="Primary">
+          <ul class="nav__list">
+            <li class="nav__item"><a class="nav__link" href="index.html">Home</a></li>
+            <li class="nav__item"><a class="nav__link" href="about.html">About</a></li>
+            <li class="nav__item"><a class="nav__link" href="portfolio.html">Portfolio</a></li>
+            <li class="nav__item nav__item--has-sub">
+              <a class="nav__link" href="#" aria-haspopup="true">Services <img class="icon" src="Web%20assets/Icons/icon-caret-down.svg" width="320" height="512" alt=""></a>
+              <ul class="nav__sub">
+                  <li><a href="services-staircase.html">Staircase</a></li>
+                  <li><a href="services-crown.html">Crown</a></li>
+                  <li><a href="services-barn-doors.html">Barn Doors</a></li>
+                  <li><a href="services-door-install.html">Door Install</a></li>
+                  <li><a href="services-benches-built-ins.html">Benches &amp; Built-ins</a></li>
+                  <li><a href="services-closet-shelving.html">Closet Shelving</a></li>
+                  <li><a href="services-custom-woodwork.html">Custom Woodwork</a></li>
+                  <li><a href="services-wall-paneling.html">Wall Paneling</a></li>
+                  <li><a href="services-pivot-doors.html">Pivot Doors</a></li>
+                  <li><a href="services-mantels-fireplace.html">Mantels &amp; Fireplace</a></li>
+                  <li><a href="services-secret-doors.html">Secret Doors</a></li>
+                  <li><a href="services-beams-ceilings.html">Beams &amp; Ceilings</a></li>
+                  <li><a href="services-custom-sauna.html">Custom Sauna</a></li>
+              </ul>
+            </li>
+            <li class="nav__item"><a class="nav__link" href="testimonials.html">Testimonials</a></li>
+            <li class="nav__item"><a class="nav__link" href="careers.html">Careers</a></li>
+            <li class="nav__item"><a class="nav__link" href="contact.html" aria-current="page">Contact</a></li>
+          </ul>
+        </nav>
+        <a class="site-header__bar-logo" href="index.html" aria-label="Willamette Carpentry home">
+          <img src="Web%20assets/Logos/willamette-logo-white.png" width="1024" height="326" alt="">
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Header B: scrolled-state copy, fixed behind the hero (visual duplicate; follows the section theme) -->
+  <header class="site-header site-header--b" aria-hidden="true">
+    <div class="container site-header__inner">
+      <div class="site-header__bar">
+        <button class="site-header__toggle" type="button" tabindex="-1" aria-controls="site-menu" aria-expanded="false" aria-label="Open menu" data-menu-open>
+          <img class="icon" src="Web%20assets/Icons/icon-menu.svg" width="448" height="512" alt="">
+        </button>
+        <nav class="nav">
+          <ul class="nav__list">
+            <li class="nav__item"><a class="nav__link" href="index.html" tabindex="-1">Home</a></li>
+            <li class="nav__item"><a class="nav__link" href="about.html" tabindex="-1">About</a></li>
+            <li class="nav__item"><a class="nav__link" href="portfolio.html" tabindex="-1">Portfolio</a></li>
+            <li class="nav__item nav__item--has-sub">
+              <a class="nav__link" href="#" tabindex="-1">Services <img class="icon" src="Web%20assets/Icons/icon-caret-down.svg" width="320" height="512" alt=""></a>
+              <ul class="nav__sub">
+                  <li><a href="services-staircase.html" tabindex="-1">Staircase</a></li>
+                  <li><a href="services-crown.html" tabindex="-1">Crown</a></li>
+                  <li><a href="services-barn-doors.html" tabindex="-1">Barn Doors</a></li>
+                  <li><a href="services-door-install.html" tabindex="-1">Door Install</a></li>
+                  <li><a href="services-benches-built-ins.html" tabindex="-1">Benches &amp; Built-ins</a></li>
+                  <li><a href="services-closet-shelving.html" tabindex="-1">Closet Shelving</a></li>
+                  <li><a href="services-custom-woodwork.html" tabindex="-1">Custom Woodwork</a></li>
+                  <li><a href="services-wall-paneling.html" tabindex="-1">Wall Paneling</a></li>
+                  <li><a href="services-pivot-doors.html" tabindex="-1">Pivot Doors</a></li>
+                  <li><a href="services-mantels-fireplace.html" tabindex="-1">Mantels &amp; Fireplace</a></li>
+                  <li><a href="services-secret-doors.html" tabindex="-1">Secret Doors</a></li>
+                  <li><a href="services-beams-ceilings.html" tabindex="-1">Beams &amp; Ceilings</a></li>
+                  <li><a href="services-custom-sauna.html" tabindex="-1">Custom Sauna</a></li>
+              </ul>
+            </li>
+            <li class="nav__item"><a class="nav__link" href="testimonials.html" tabindex="-1">Testimonials</a></li>
+            <li class="nav__item"><a class="nav__link" href="careers.html" tabindex="-1">Careers</a></li>
+            <li class="nav__item"><a class="nav__link" href="contact.html" tabindex="-1" aria-current="page">Contact</a></li>
+          </ul>
+        </nav>
+        <a class="site-header__bar-logo" href="index.html" tabindex="-1">
+          <img src="Web%20assets/Logos/willamette-logo-white.png" width="1024" height="326" alt="">
+        </a>
+      </div>
+    </div>
+  </header>
+  <!-- ===== /Component: SiteHeader ===== -->
+
+  <main id="content">
+    <!-- ===== Component: PageHero (src/components/PageHero.astro) ===== -->
+    <section class="page-hero page-hero--narrow" style="--hero-pos: 50% 0%" aria-labelledby="page-title" data-theme="dark">
+      <img class="page-hero__bg" src="Web%20assets/Images/Contact/contact-hero.jpg" width="1920" height="1281" alt="">
+      <div class="page-hero__inner">
+        <div class="page-hero__content page-hero__content--lg">
+          <h1 class="t-display" id="page-title">Contact</h1>
+          <p class="t-body page-hero__text">We Work in These Major Cities: Portland, OR | Vancouver, WA | Lake Oswego, OR | Camas, WA | Beaverton, OR | Wilsonville, OR | Oregon City, OR | Tigard, OR</p>
+        </div>
+      </div>
+    </section>
+    <!-- ===== /Component: PageHero ===== -->
+
+    <!-- ===== Component: ContactIntro (src/components/ContactIntro.astro) ===== -->
+    <section class="surface-light contact-intro" aria-labelledby="chat-title" data-theme="light">
+      <div class="contact-intro__inner">
+        <div class="contact-intro__main">
+          <h2 class="t-h2" id="chat-title" data-anim="fade-in-left">Let’s Chat</h2>
+          <div class="contact-intro__lists">
+            <ul class="icon-list t-label">
+              <li><img class="icon" src="Web%20assets/Icons/icon-phone.svg" width="512" height="512" alt=""><a href="tel:971-500-0996">971-500-0996</a></li>
+              <li><img class="icon" src="Web%20assets/Icons/icon-envelope.svg" width="512" height="512" alt=""><a href="mailto:office@willamettecarpentry.com">office@willamettecarpentry.com</a></li>
+            </ul>
+            <ul class="icon-list t-label">
+              <li><img class="icon" src="Web%20assets/Icons/icon-calendar.svg" width="448" height="512" alt=""><span>Monday-Friday</span></li>
+              <li><img class="icon" src="Web%20assets/Icons/icon-clock.svg" width="512" height="512" alt=""><span>8:30am to 4:00pm</span></li>
+            </ul>
+          </div>
+        </div>
+        <p class="t-body contact-intro__text">Ready to transform your space with Willamette finish carpentry? Don’t wait any longer –<a href="#project-title"> contact us today</a> to schedule a consultation with our team. Let us bring your vision to life with precision, passion, and unparalleled expertise. Experience the Willamette Carpentry difference for yourself!</p>
+      </div>
+    </section>
+    <!-- ===== /Component: ContactIntro ===== -->
+
+    <!-- ===== Component: FormSplit (src/components/FormSplit.astro) ===== -->
+    <section class="surface-light form-split form-split--spaced" aria-labelledby="project-title" data-theme="light" data-anim="fade-in">
+      <div class="form-split__grid form-split__grid--top">
+        <iframe class="form-split__map" src="https://maps.google.com/maps?q=Willamette%20Carpentry%20INC%2C%201411%20Broadway%20St%2C%20Vancouver%2C%20WA%2098663%2C%20United%20States&amp;t=m&amp;z=10&amp;output=embed&amp;iwloc=near" title="Willamette Carpentry INC, 1411 Broadway St, Vancouver, WA 98663" loading="lazy"></iframe>
+        <div class="form-split__form">
+          <h2 class="t-h2" id="project-title">Start Your Project Today</h2>
+          <!-- ===== Component: LightForm (src/components/LightForm.astro) ===== -->
+          <!-- Form submission is NOT connected (live site posts to Elementor Pro + reCAPTCHA v3). -->
+          <form class="light-form light-form--soft" action="#" method="post">
+            <div class="light-form__field light-form__field--full">
+              <label class="visually-hidden" for="contact-fullname">Full Name</label>
+              <input class="light-form__input" type="text" id="contact-fullname" name="fullname" placeholder="Full Name" required>
+            </div>
+            <div class="light-form__field">
+              <label class="visually-hidden" for="contact-email">Email</label>
+              <input class="light-form__input" type="email" id="contact-email" name="email" placeholder="Email" required>
+            </div>
+            <div class="light-form__field">
+              <label class="visually-hidden" for="contact-phone">Phone</label>
+              <input class="light-form__input" type="tel" id="contact-phone" name="phone" placeholder="Phone" required pattern="[0-9()#&amp;+*\-=.]+" title="Only numbers and phone characters (#, -, *, etc) are accepted.">
+            </div>
+            <div class="light-form__field light-form__field--full">
+              <label class="visually-hidden" for="contact-budget">Estimated Budget</label>
+              <div class="light-form__select">
+                <select class="light-form__input" id="contact-budget" name="estimated_budget">
+                  <option value="">Estimated Budget</option>
+                  <option>Under $10,000</option>
+                  <option>$10,000 – $50,000</option>
+                  <option>$50,000 – $100,000</option>
+                  <option>$100,000 – $250,000</option>
+                  <option>Over $250,000</option>
+                </select>
+              </div>
+            </div>
+            <fieldset class="light-form__field light-form__field--full light-form__checks">
+              <legend class="light-form__legend">Type Of Project</legend>
+                <label class="light-form__check"><input type="checkbox" name="project_type[]" value="Staircase"> Staircase</label>
+                <label class="light-form__check"><input type="checkbox" name="project_type[]" value="Barn Doors"> Barn Doors</label>
+                <label class="light-form__check"><input type="checkbox" name="project_type[]" value="Benches &amp; Built-ins"> Benches &amp; Built-ins</label>
+                <label class="light-form__check"><input type="checkbox" name="project_type[]" value="Custom Woodwork"> Custom Woodwork</label>
+                <label class="light-form__check"><input type="checkbox" name="project_type[]" value="Pivot Doors"> Pivot Doors</label>
+                <label class="light-form__check"><input type="checkbox" name="project_type[]" value="Secret Doors"> Secret Doors</label>
+                <label class="light-form__check"><input type="checkbox" name="project_type[]" value="Crown"> Crown</label>
+                <label class="light-form__check"><input type="checkbox" name="project_type[]" value="Door Install"> Door Install</label>
+                <label class="light-form__check"><input type="checkbox" name="project_type[]" value="Closet Shelving"> Closet Shelving</label>
+                <label class="light-form__check"><input type="checkbox" name="project_type[]" value="Wall Paneling"> Wall Paneling</label>
+                <label class="light-form__check"><input type="checkbox" name="project_type[]" value="Mantels &amp; Fireplace"> Mantels &amp; Fireplace</label>
+                <label class="light-form__check"><input type="checkbox" name="project_type[]" value="Beams &amp; Ceilings"> Beams &amp; Ceilings</label>
+            </fieldset>
+            <div class="light-form__field light-form__field--full">
+              <label class="visually-hidden" for="contact-start">Estimated Project Start Date</label>
+              <input class="light-form__input" type="text" id="contact-start" name="start_date" placeholder="Estimated Project Start Date">
+            </div>
+            <div class="light-form__field light-form__field--full">
+              <label class="visually-hidden" for="contact-hear">How Did You Hear About Us?</label>
+              <div class="light-form__select">
+                <select class="light-form__input" id="contact-hear" name="hear_about_us">
+                  <option value="">How Did You Hear About Us?</option>
+                  <option>Google</option>
+                  <option>Instagram</option>
+                  <option>Facebook</option>
+                  <option>Pinterest</option>
+                  <option>Houzz</option>
+                  <option>Friend/Family</option>
+                  <option>Saw Your Work</option>
+                  <option>Truck/Job Site Sign</option>
+                  <option>Home Show/Event</option>
+                  <option>Other</option>
+                </select>
+              </div>
+            </div>
+            <div class="light-form__field light-form__field--full">
+              <label class="visually-hidden" for="contact-message">Tell us a bit more about your project.</label>
+              <textarea class="light-form__input" id="contact-message" name="message" rows="4" placeholder="Tell us a bit more about your project."></textarea>
+            </div>
+            <div class="light-form__field light-form__field--full">
+              <label class="light-form__check light-form__check--note"><input type="checkbox" name="consent" value="yes"> By submitting this form, you agree to be contacted by our team. Your information will be handled with care in accordance with our privacy standards &amp; data policies.</label>
+            </div>
+            <button class="light-form__submit light-form__submit--spaced t-label" type="submit"><img class="icon" src="Web%20assets/Icons/icon-paper-plane.svg" width="512" height="512" alt=""><span>Send</span></button>
+          </form>
+          <!-- ===== /Component: LightForm ===== -->
+        </div>
+      </div>
+    </section>
+    <!-- ===== /Component: FormSplit ===== -->
+  </main>
+
+  <!-- ===== Component: SiteFooter (src/components/SiteFooter.astro) ===== -->
+  <footer class="site-footer" data-theme="light">
+    <div class="container site-footer__main">
+      <div class="site-footer__cta">
+        <h2 class="t-h2 site-footer__heading">INSPIRATION, DELIVERED.</h2>
+        <p class="t-label">Discover our products, places, services and spaces.</p>
+        <a class="site-footer__button t-label" href="contact.html">Schedule a free Estimate</a>
+      </div>
+
+      <div class="site-footer__grid">
+        <nav class="footer-col" aria-labelledby="footer-resources">
+          <h2 class="t-label" id="footer-resources">RESOURCES</h2>
+          <ul class="footer-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="blog.html">Community</a></li>
+            <li><a href="careers.html">Careers</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-labelledby="footer-legal">
+          <h2 class="t-label" id="footer-legal">Legal</h2>
+          <ul class="footer-list">
+            <li><a href="https://willamettecarpentry.com/">Terms</a></li>
+            <li><a href="https://willamettecarpentry.com/">Privacy Policy</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="careers.html">Careers</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-labelledby="footer-services">
+          <h2 class="t-label" id="footer-services">Services</h2>
+          <div class="footer-col__lists">
+            <ul class="footer-list">
+              <li><a href="services-window-baseboard-trim.html">Window &amp; Baseboard Trim</a></li>
+              <li><a href="services-crown.html">Crown molding</a></li>
+              <li><a href="services-door-install.html">Door Install</a></li>
+              <li><a href="services-closet-shelving.html">Closet Shelving</a></li>
+              <li><a href="services-wall-paneling.html">Wall Paneling</a></li>
+              <li><a href="services-mantels-fireplace.html">Mantels &amp; Fireplace</a></li>
+              <li><a href="services-beams-ceilings.html">Beams &amp; Ceilings</a></li>
+            </ul>
+            <ul class="footer-list">
+              <li><a href="services-staircase.html">Staircase</a></li>
+              <li><a href="services-barn-doors.html">Barn Doors</a></li>
+              <li><a href="services-benches-built-ins.html">Benches &amp; Built-Ins</a></li>
+              <li><a href="services-custom-woodwork.html">Custom Woodwork</a></li>
+              <li><a href="services-pivot-doors.html">Pivot Doors</a></li>
+              <li><a href="services-secret-doors.html">Secret Doors</a></li>
+              <li><a href="services-custom-sauna.html">Custom Sauna</a></li>
+            </ul>
+          </div>
+        </nav>
+        <nav class="footer-col" aria-labelledby="footer-areas">
+          <h2 class="t-label" id="footer-areas">Service Areas</h2>
+          <div class="footer-col__lists">
+            <ul class="footer-list">
+              <li><a href="area-felida-wa.html">Felida, WA</a></li>
+              <li><a href="area-salmon-creek-wa.html">Salmon Creek, WA</a></li>
+              <li><a href="area-ridgefield-wa.html">Ridgefield, WA</a></li>
+              <li><a href="area-la-center-wa.html">La Center, WA</a></li>
+              <li><a href="area-battleground-wa.html">Battleground, WA</a></li>
+              <li><a href="area-camas-wa.html">Camas, WA</a></li>
+              <li><a href="area-washougal-wa.html">Washougal, WA</a></li>
+            </ul>
+            <ul class="footer-list">
+              <li><a href="area-tigard-or.html">Tigard, OR</a></li>
+              <li><a href="area-beaverton-or.html">Beaverton, OR</a></li>
+              <li><a href="area-lake-oswego-or.html">Lake Oswego, OR</a></li>
+              <li><a href="area-west-linn-or.html">West Linn, OR</a></li>
+              <li><a href="area-happy-valley-or.html">Happy Valley, OR</a></li>
+              <li><a href="area-hillsboro-or.html">Hillsboro, OR</a></li>
+              <li><a href="area-clackamas-or.html">Clackamas, OR</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+
+      <div class="site-footer__social">
+        <a href="https://www.instagram.com/willamette_carpentry/?hl=en" aria-label="Instagram"><img class="icon" src="Web%20assets/Icons/icon-instagram.svg" width="448" height="512" alt=""></a>
+        <a href="https://www.linkedin.com/company/willamette-carpentry-inc/" aria-label="LinkedIn"><img class="icon" src="Web%20assets/Icons/icon-linkedin.svg" width="448" height="512" alt=""></a>
+      </div>
+    </div>
+
+    <div class="container site-footer__legal">
+      <p class="site-footer__copy">© 2024 WILLAMETTE CARPENTRY INC.</p>
+      <ul class="site-footer__licenses t-label">
+        <li>OR CCB License Number: 206958</li>
+        <li>WA License No: WILLACI855CP</li>
+      </ul>
+    </div>
+  </footer>
+  <!-- ===== /Component: SiteFooter ===== -->
+
+  <!-- ===== Component: MobileMenu (src/components/MobileMenu.astro) ===== -->
+  <!-- Menu overlay (tablet/mobile hamburger) -->
+  <div class="menu" id="site-menu" hidden>
+    <div class="menu__panel" role="dialog" aria-modal="true" aria-label="Menu">
+      <img class="menu__logo" src="Web%20assets/Logos/willamette-logo-white.png" width="1024" height="326" alt="Willamette Carpentry">
+      <button class="menu__close" type="button" aria-label="Close menu" data-menu-close></button>
+      <nav class="menu__nav" aria-label="Main">
+        <ul>
+          <li><a class="menu__link" href="index.html">Home</a></li>
+          <li><a class="menu__link" href="about.html">About</a></li>
+          <li><a class="menu__link" href="portfolio.html">Portfolio</a></li>
+          <li>
+            <button class="menu__sub-toggle" type="button" aria-expanded="false" aria-controls="menu-services" data-menu-sub>Services <img class="icon" src="Web%20assets/Icons/icon-caret-down.svg" width="320" height="512" alt=""></button>
+            <!-- Placeholder styling: the live expanded submenu could not be read -->
+            <ul class="menu__sub" id="menu-services" hidden>
+              <li><a href="services-staircase.html">Staircase</a></li>
+              <li><a href="services-crown.html">Crown</a></li>
+              <li><a href="services-barn-doors.html">Barn Doors</a></li>
+              <li><a href="services-door-install.html">Door Install</a></li>
+              <li><a href="services-benches-built-ins.html">Benches &amp; Built-ins</a></li>
+              <li><a href="services-closet-shelving.html">Closet Shelving</a></li>
+              <li><a href="services-custom-woodwork.html">Custom Woodwork</a></li>
+              <li><a href="services-wall-paneling.html">Wall Paneling</a></li>
+              <li><a href="services-pivot-doors.html">Pivot Doors</a></li>
+              <li><a href="services-mantels-fireplace.html">Mantels &amp; Fireplace</a></li>
+              <li><a href="services-secret-doors.html">Secret Doors</a></li>
+              <li><a href="services-beams-ceilings.html">Beams &amp; Ceilings</a></li>
+              <li><a href="services-custom-sauna.html">Custom Sauna</a></li>
+            </ul>
+          </li>
+          <li><a class="menu__link" href="testimonials.html">Testimonials</a></li>
+          <li><a class="menu__link" href="careers.html">Careers</a></li>
+          <li><a class="menu__link" href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+      <hr class="menu__rule">
+      <div class="menu__social">
+        <a href="https://www.instagram.com/willamette_carpentry/?hl=en" aria-label="Instagram"><img class="icon" src="Web%20assets/Icons/icon-instagram.svg" width="448" height="512" alt=""></a>
+        <a href="https://www.linkedin.com/company/willamette-carpentry-inc/" aria-label="LinkedIn"><img class="icon" src="Web%20assets/Icons/icon-linkedin.svg" width="448" height="512" alt=""></a>
+      </div>
+    </div>
+  </div>
+  <!-- ===== /Component: MobileMenu ===== -->
+
+  <!-- Scripts: component <script> blocks in Astro (menu.js → MobileMenu, theme.js + reveal.js → BaseLayout) -->
+  <script src="js/menu.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/reveal.js"></script>
+</body>
+</html>

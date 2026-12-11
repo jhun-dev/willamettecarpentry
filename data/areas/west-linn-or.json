@@ -1,0 +1,251 @@
+{
+  "slug": "west-linn-or",
+  "liveSlug": "west-linn-or",
+  "file": "area-west-linn-or.html",
+  "astroHref": "/west-linn-or/",
+  "title": "Finish Carpentry Services in West Linn, OR",
+  "description": "Professional finish carpentry services in West Linn, OR. Custom woodwork, trim installation, and quality craftsmanship tailored yo your needs.",
+  "sections": [
+    {
+      "type": "hero",
+      "tag": "h2",
+      "title": "Finish Carpentry Services<br> in West Linn, OR",
+      "text": "Expert finish carpentry in West Linn, OR. Custom trim, built-ins, and more. Enhance your space with superior craftsmanship. Contact us today!",
+      "image": "Web assets/Images/Areas/335692607-2407377912749033-6210559473772777839-n.jpg",
+      "pos": "50% 0%",
+      "width": "lg"
+    },
+    {
+      "type": "mediaText",
+      "tag": "h1",
+      "title": "Expert Finish Carpentry Services in West Linn, OR",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in",
+      "mediaFirst": true,
+      "layout": "pair",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/dsc01829.webp",
+          "alt": "Finish Carpentry Services in West Linn, OR",
+          "pos": "50% 50%",
+          "h": 600
+        },
+        {
+          "src": "Web assets/Images/Areas/dsc01748.webp",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>At <a href=\"index.html\">Willamette Carpentry</a>, we bring precision craftsmanship and a passion for detail to every project in West Linn, Oregon. Our expert finish carpentry services are designed to enhance both the beauty and functionality of your home or business. We provide custom solutions tailored to meet your unique needs and preferences. By focusing on high-quality materials and meticulous workmanship, we ensure results that genuinely reflect your personal style and elevate your space.</p>"
+        }
+      ]
+    },
+    {
+      "type": "workCarousel",
+      "order": [
+        "modern-mediterranean-project",
+        "the-loftline-project",
+        "contemporary-craftsman-project",
+        "glenn-project",
+        "echo-project",
+        "hudson-project",
+        "luv-wood-cabin-project",
+        "hillside-remodel-project",
+        "the-summit-project",
+        "sunset-ridge-project"
+      ]
+    },
+    {
+      "type": "otherServices",
+      "title": "Our Services"
+    },
+    {
+      "type": "features",
+      "title": "Why Choose Us?",
+      "cols": 3,
+      "items": [
+        {
+          "icon": "icon-carpenter.svg",
+          "title": "Local Expertise",
+          "html": "As local carpenters familiar with West Linn's unique style and community standards, we ensure that every project complements its surroundings while meeting all local building codes."
+        },
+        {
+          "icon": "icon-tools.svg",
+          "title": "Quality Craftsmanship",
+          "html": "With years of experience, our team uses only the finest materials and the latest techniques to deliver exceptional quality."
+        },
+        {
+          "icon": "icon-hand-care.svg",
+          "title": "Custom Solutions",
+          "html": "From design to execution, we work closely with you to create custom carpentry that perfectly fits your space and preferences."
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Our Process",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in-right",
+      "mediaFirst": false,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/dsc01866.webp",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 500
+        }
+      ],
+      "blocks": [
+        {
+          "type": "accordion",
+          "openFirst": true,
+          "items": [
+            {
+              "title": "Consultation",
+              "html": "<p>Engage in a thorough <a href=\"https://www.merriam-webster.com/dictionary/consultation\">consultation</a> where we will explore your vision in depth, ensuring that every aspect of your project is clearly understood. During this session, we’ll discuss your goals, preferences, and any specific requirements you have, enabling us to tailor our approach to meet your needs precisely. By the end of the consultation, we’ll have a comprehensive understanding of your expectations, laying a strong foundation for successful collaboration.</p>"
+            },
+            {
+              "title": "Design",
+              "html": "<p>Receive a custom design that not only reflects your unique aesthetic preferences but also caters to your specific functional requirements. Our team carefully considers every detail to ensure the design harmonizes with your style and enhances usability in your space. By working closely with you, we deliver a tailored solution that seamlessly integrates beauty and practicality into your environment.</p>"
+            },
+            {
+              "title": "Construction",
+              "html": "<p>Our team of skilled carpenters transforms your ideas into reality, ensuring every aspect of your project is crafted with precision. They combine their expertise with a passion for quality, focusing on even the smallest details to achieve a flawless finish. From concept to completion, they work closely with you, ensuring the final result not only meets but exceeds your expectations.</p>"
+            },
+            {
+              "title": "Final Walkthrough",
+              "html": "<p>During the final walkthrough of a completed project, it’s essential to meticulously inspect every aspect, ensuring that all work meets the agreed-upon specifications and quality standards. This involves checking for any overlooked details, such as minor defects, cleanliness, and system functionality, to guarantee everything is in flawless condition. Addressing these issues before project handover is crucial to client satisfaction and preventing potential future disputes or repairs.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Portfolio of Success",
+      "narrow": false,
+      "narrowTitle": true,
+      "anim": "fade-in-right",
+      "mediaFirst": true,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/dsc01858.webp",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 500
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>We take immense pride in our ability to transform spaces by harnessing the natural beauty of wood, creating environments that are both warm and timeless. Our extensive <a href=\"portfolio.html\">portfolio</a> is a testament to our unwavering commitment to excellence, featuring a diverse array of projects that consistently meet and exceed our clients’ expectations. Whether it’s the intricate craftsmanship required for restoring historic homes or the sleek, modern designs of contemporary commercial spaces, our work exemplifies the perfect blend of skill, artistry, and dedication.</p>"
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Our Commitment to West Linn",
+      "narrow": false,
+      "narrowTitle": true,
+      "anim": "fade-in-right",
+      "mediaFirst": false,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/dsc01779-scaled.webp",
+          "alt": "Pivot Doors Vancouver, WA",
+          "pos": "50% 50%",
+          "h": 500
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>We are dedicated to serving the West Linn community with unwavering integrity and a commitment to professionalism. Our goal is not only to fulfill your carpentry needs but also to contribute positively to the community by applying our expertise in skilled craftsmanship and promoting sustainable practices. We understand that our work goes beyond just creating beautiful spaces; it’s about building lasting relationships with our clients and the community we serve. By prioritizing both quality and environmental responsibility, we strive to make a meaningful impact on West Linn, enhancing the lives of those who live here.</p>"
+        }
+      ]
+    },
+    {
+      "type": "textBlock",
+      "title": "Community Involvement",
+      "dark": false,
+      "center": false,
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>At Willamette Carpentry, we are deeply rooted in the West Linn community, where we not only provide top-quality carpentry services but also take pride in giving back to the place we call home. We engage in local events, sponsor various initiatives, and collaborate on community projects, all aimed at enhancing the quality of life for our neighbors. Our dedication goes beyond the craftsmanship we offer—it’s about fostering a stronger, more vibrant community that reflects the support and trust we’ve received over the years.</p>"
+        }
+      ],
+      "wordStrip": {
+        "word": "COMMUNITY INVOLVEMENT",
+        "count": 5,
+        "top": 140
+      }
+    },
+    {
+      "type": "textBlock",
+      "title": "Let's Build Something Beautiful Together",
+      "dark": true,
+      "center": false,
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>At Willamette Carpentry, your vision is our blueprint. With a deep respect for the craft and a commitment to our clients, we are ready to bring your ideas to life with exceptional attention to detail and a personalized approach. Contact us today to start your project, and let’s create something extraordinary in your home or business.</p><p>Ready to enhance your space with top-tier carpentry? Contact Willamette Carpentry today, and let us help you make a lasting impression with every detail.</p>"
+        }
+      ]
+    },
+    {
+      "type": "textBlock",
+      "title": "FAQs",
+      "dark": false,
+      "center": true,
+      "blocks": [
+        {
+          "type": "accordion",
+          "openFirst": false,
+          "items": [
+            {
+              "title": "What is finished carpentry?",
+              "html": "<p>Finish carpentry refers to the final touches that are added to a construction project, which include the installation of trim, molding, windows, doors, and carpentry. It’s all about the details that give your space a complete and polished look.</p>"
+            },
+            {
+              "title": "How long does a typical project take?",
+              "html": "<p>The duration of a project depends on its complexity and scope. During your consultation, we’ll provide a timeline based on your specific needs. Our team works efficiently to meet deadlines without compromising on quality.</p>"
+            },
+            {
+              "title": "Do you provide warranties on your work?",
+              "html": "<p>Yes, we stand behind our work with a satisfaction guarantee. Specific warranty details will be provided at the start of each project, ensuring you peace of mind with our services.</p>"
+            },
+            {
+              "title": "How do I get a quote for my project?",
+              "html": "<p>You can contact us directly via phone or email or fill out the contact form on our website to start the consultation process and receive a detailed quote.</p>"
+            },
+            {
+              "title": "Do you provide services for both residential and commercial properties?",
+              "html": "<p>Yes, we provide finish carpentry services for residential and commercial spaces, tailoring our expertise to meet each client’s specific needs.</p>"
+            },
+            {
+              "title": "What materials do you use for your projects?",
+              "html": "<p>We use a variety of high-quality materials, including hardwoods, softwoods, and engineered products, sourced responsibly to ensure durability and aesthetic appeal.</p>"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

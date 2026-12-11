@@ -1,0 +1,187 @@
+{
+ "title": "Hudson Project | Willamette Carpentry",
+ "desc": "Explore the Hudson Project portfolio page, showcasing innovative designs, creative solutions, and expert craftsmanship. Elevate your vision with us today!",
+ "h": 4413,
+ "heading": "Hudson Project",
+ "tag": "H1",
+ "date": "April 7, 2025",
+ "cat": [
+  "Residential"
+ ],
+ "hero": {
+  "src": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-6-scaled.webp",
+  "pos": "50% 100%"
+ },
+ "secH": [
+  1080,
+  1451,
+  932
+ ],
+ "galH": 1175,
+ "gallery": {
+  "settings": {
+   "columns": 3,
+   "gap": {
+    "unit": "px",
+    "size": 3,
+    "sizes": []
+   },
+   "gap_laptop": {
+    "unit": "px",
+    "size": 3,
+    "sizes": []
+   },
+   "gap_tablet": {
+    "unit": "px",
+    "size": 3,
+    "sizes": []
+   },
+   "gap_mobile": {
+    "unit": "px",
+    "size": 3,
+    "sizes": []
+   },
+   "lazyload": "yes",
+   "gallery_layout": "grid",
+   "columns_tablet": 2,
+   "columns_mobile": 1,
+   "link_to": "file",
+   "aspect_ratio": "3:2",
+   "overlay_background": "yes",
+   "content_hover_animation": "fade-in"
+  },
+  "items": [
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-2-scaled.webp",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-2-scaled.webp",
+    "w": 1703,
+    "h": 2560,
+    "alt": "",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-6-scaled.webp",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-6-scaled.webp",
+    "w": 2560,
+    "h": 1703,
+    "alt": "",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-7-scaled.webp",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-7-scaled.webp",
+    "w": 1703,
+    "h": 2560,
+    "alt": "",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-9-scaled.webp",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-9-scaled.webp",
+    "w": 1703,
+    "h": 2560,
+    "alt": "Finish Carpentry Services in Salmon Creek",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-11-scaled.webp",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-11-scaled.webp",
+    "w": 1703,
+    "h": 2560,
+    "alt": "Finish Carpentry Services in Salmon Creek",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-15-scaled.webp",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-15-scaled.webp",
+    "w": 1703,
+    "h": 2560,
+    "alt": "",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-17-scaled.webp",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-17-scaled.webp",
+    "w": 2560,
+    "h": 1703,
+    "alt": "",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-29-scaled.webp",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-29-scaled.webp",
+    "w": 1703,
+    "h": 2560,
+    "alt": "",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-31-scaled.webp",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-31-scaled.webp",
+    "w": 1703,
+    "h": 2560,
+    "alt": "",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-43-scaled.webp",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-43-scaled.webp",
+    "w": 1703,
+    "h": 2560,
+    "alt": "Finish Carpentry Services in Tigard, OR",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-49-scaled.webp",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-49-scaled.webp",
+    "w": 2560,
+    "h": 1703,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-54-scaled.webp",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-54-scaled.webp",
+    "w": 1703,
+    "h": 2560,
+    "alt": "",
+    "hidden": true
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-85-scaled.webp",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-85-scaled.webp",
+    "w": 1703,
+    "h": 2560,
+    "alt": "",
+    "hidden": true
+   }
+  ],
+  "classes": "elementor-element elementor-element-a1c85e8 wc-gallery elementor-widget elementor-widget-gallery",
+  "more": true
+ },
+ "related": {
+  "title": "Related Portfolio",
+  "text": "<div class=\"elementor-widget-container\"> <p><span style=\"font-weight: 400;\">Curious about the work we’ve done? Take a glimpse into our portfolio to see examples of our past projects. From elegant trim work to intricate cabinetry, our portfolio showcases the craftsmanship and attention to detail that sets Willamette Carpentry apart.</span></p> </div>",
+  "button": "VIEW PORTFOLIO",
+  "cards": [
+   {
+    "href": "https://willamettecarpentry.com/portfolio-page/modern-mediterranean-project/",
+    "img": "https://willamettecarpentry.com/wp-content/uploads/2025/04/kirkland-hero.jpg",
+    "pos": "50% 50%",
+    "text": [],
+    "html": 854
+   },
+   {
+    "href": "https://willamettecarpentry.com/portfolio-page/the-loftline-project/",
+    "img": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC05236.jpg",
+    "pos": "50% 50%",
+    "text": [],
+    "html": 838
+   }
+  ]
+ },
+ "postContentExtra": [
+  "gallery.default",
+  "button.default"
+ ]
+}

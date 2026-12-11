@@ -1,0 +1,57 @@
+/* CounterStrip — becomes the <style> of src/components/CounterStrip.astro
+   About stats row. Live: 350px counters, 40px gap, number (display h2) above a label.
+   The live row scrolls as a marquee; here it is a static, centred row. */
+
+.counter-strip {
+  overflow: hidden;
+  padding-block: 0 8.75rem;
+}
+
+.counter-strip__row {
+  display: flex;
+  justify-content: center;
+  gap: 2.5rem;
+  padding-inline: 1.25rem;
+}
+
+.counter {
+  display: flex;
+  flex: 0 0 21.875rem;   /* 350px */
+  flex-direction: column;
+  text-align: center;
+}
+
+.counter__value {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+}
+
+.counter__prefix {
+  text-align: end;
+}
+
+.counter__suffix {
+  text-align: start;
+}
+
+@media (max-width: 1440px) {
+  .counter-strip {
+    padding-block: 6.25rem;
+  }
+}
+
+@media (max-width: 1024px) {
+  .counter-strip__row {
+    justify-content: flex-start;
+    overflow-x: auto;
+  }
+}
+
+@media (max-width: 767px) {
+  .counter-strip {
+    padding-block: 3.125rem;
+  }
+  .counter {
+    flex-basis: 30vw;
+  }
+}

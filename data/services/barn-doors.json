@@ -1,0 +1,274 @@
+{
+  "slug": "barn-doors",
+  "liveSlug": "barn-doors",
+  "file": "services-barn-doors.html",
+  "astroHref": "/services/barn-doors/",
+  "title": "Barn Doors Vancouver, WA | Willamette Carpentry",
+  "description": "Discover premium barn doors Vancouver, WA. Add rustic charm and functionality to your space with custom designs and expert installation services.",
+  "sections": [
+    {
+      "type": "hero",
+      "tag": "h1",
+      "title": "Custom Barn Doors in Vancouver, WA",
+      "text": "Barn Doors Vancouver, WA – Willamette Carpentry specializes in creating custom barn doors that perfectly combine rustic charm with modern style, making them an ideal enhancement for any room. Whether you want to add character, maximize space, or elevate your home’s look, our doors are skillfully designed to be both stylish and durable. Based in Vancouver, WA, we are dedicated to exceptional craftsmanship and personalized service, turning your vision into reality. For top-quality custom barn door installation in Vancouver, WA, trust Willamette Carpentry for unmatched craftsmanship and meticulous attention to detail.",
+      "image": "Web assets/Images/Services/barn-doors/hero.jpg",
+      "pos": "50% 50%",
+      "width": "md"
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Why Choose Willamette Carpentry For Barn Doors?",
+      "narrow": false,
+      "narrowTitle": true,
+      "anim": "fade-in-left",
+      "mediaFirst": true,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Services/barn-doors/barn-doors-01.webp",
+          "alt": "barn doors Vancouver",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Willamette Carpentry is proud to offer exceptional craftsmanship in custom barn doors in Vancouver, WA. Combining traditional woodworking with modern techniques, our skilled carpenters design barn doors that are not only stunning but also built to last. We take the time to understand your unique style and functional needs to create a door that seamlessly fits your space. Using only the highest quality materials, from solid hardwoods to premium finishes, our barn doors are durable, beautiful, and made to withstand daily use. At Willamette Carpentry, customer satisfaction is our top priority, ensuring a smooth and professional process from start to finish. With a reputation for excellence and meticulous attention to detail, we are dedicated to making your vision a reality. If you’re searching for custom barn doors Vancouver, WA, we’re here to bring your project to life with unmatched quality.</p>"
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Our Barn Door Services In Vancouver, WA",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in-right",
+      "mediaFirst": false,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Services/barn-doors/barn-doors-02.jpg",
+          "alt": "",
+          "pos": "0% 0%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "accordion",
+          "openFirst": true,
+          "items": [
+            {
+              "title": "Design Consultation",
+              "html": "<p>Our process begins with a comprehensive design consultation. We work closely with you to understand your vision, style preferences, and functional requirements. Whether you’re looking for a classic barn door or a more contemporary design, our experts will guide you through the options to find the perfect match for your space.</p>"
+            },
+            {
+              "title": "Custom Fabrication",
+              "html": "<p>Each barn door we create is a unique piece of art, crafted from the finest materials. We offer a wide range of wood types, finishes, and hardware options to ensure your barn door complements your home’s décor. Our attention to detail and commitment to quality ensures that your barn door will be both beautiful and durable.</p>"
+            },
+            {
+              "title": "Professional Installation",
+              "html": "<p>Our team provides professional installation services to ensure your barn door is fitted perfectly and operates smoothly. We take care of every detail, from measuring and prepping the installation site to securing the door and adjusting the hardware for optimal performance.</p>"
+            },
+            {
+              "title": "Sliding Barn Doors",
+              "html": "<p>Sliding barn doors are a popular choice for their space-saving benefits and stylish appeal. Ideal for areas where traditional swing doors are impractical, our sliding barn doors add a touch of elegance to any room. We offer various track systems and handle designs to complete the look.</p>"
+            },
+            {
+              "title": "Interior and Exterior Barn Doors",
+              "html": "<p>Whether you need a barn door for an interior room or an exterior entrance, we have you covered. Our interior barn doors are perfect for bedrooms, bathrooms, closets, and more, while our exterior barn doors provide a charming and functional solution for sheds, barns, and outdoor structures.</p>"
+            },
+            {
+              "title": "Repairs and Maintenance",
+              "html": "<p>In addition to new installations, we also offer repair and maintenance services for existing barn doors. From adjusting tracks to fixing hardware, our team ensures your barn door remains in top condition for years to come.</p>"
+            }
+          ]
+        }
+      ],
+      "mobileTextFirst": true
+    },
+    {
+      "type": "cards",
+      "title": "Additional Features and Custom Options",
+      "cols": 3,
+      "narrow": false,
+      "items": [
+        {
+          "title": "Rustic and Modern Designs",
+          "blocks": [
+            {
+              "type": "html",
+              "html": "<p>At Willamette Carpentry, we understand that every home has its unique style. That’s why we offer a wide range of barn door designs, from rustic, reclaimed wood finishes to sleek, modern styles. Whether you want a door that blends seamlessly with your farmhouse décor or one that stands out as a contemporary focal point, we can make it happen.</p>"
+            }
+          ]
+        },
+        {
+          "title": "Hardware Selection",
+          "blocks": [
+            {
+              "type": "html",
+              "html": "<p>The right hardware can make all the difference in the look and functionality of your barn door. We offer a variety of hardware options, including classic black steel, brushed nickel, and antique bronze finishes. Choose from different handle styles, track systems, and rollers to customize your door to your exact specifications.</p>"
+            }
+          ]
+        },
+        {
+          "title": "Glass Inserts",
+          "blocks": [
+            {
+              "type": "html",
+              "html": "<p>For those who want to combine the rustic charm of a barn door with the elegance of glass, we offer custom glass inserts. From clear and frosted glass to decorative patterns, our glass options add a touch of sophistication and allow light to flow between rooms while maintaining privacy.</p>"
+            }
+          ]
+        },
+        {
+          "title": "Double Barn Doors",
+          "blocks": [
+            {
+              "type": "html",
+              "html": "<p>If you have a larger opening or want to make a bold statement, consider double barn doors. Perfect for wide entrances, dining rooms, or as a dramatic feature in your living space, they offer a grand and functional solution.</p>"
+            }
+          ]
+        },
+        {
+          "title": "Soft-Close Mechanism",
+          "blocks": [
+            {
+              "type": "html",
+              "html": "<p>Enhance the functionality of your barn door with our soft-close mechanism. This feature ensures that your barn door closes gently and quietly, preventing slamming and adding a touch of luxury to your door’s operation.</p>"
+            }
+          ]
+        },
+        {
+          "title": "Custom Finishes",
+          "blocks": [
+            {
+              "type": "html",
+              "html": "<p>Personalize your barn door with our range of custom finishes. From natural stains that highlight the wood’s grain to painted finishes in any color, we can create a look that perfectly matches your home’s aesthetic. Our finishing process ensures a durable and beautiful result that stands the test of time.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "stickyCards",
+      "title": "Our Process",
+      "reverse": true,
+      "centerTitle": false,
+      "items": [
+        {
+          "title": "1. Initial Consultation",
+          "blocks": [
+            {
+              "type": "html",
+              "html": "<ul><li>Discuss your vision, needs, and preferences</li><li>Explore design options and materials</li><li>Measure the space for accurate fit</li></ul>"
+            }
+          ]
+        },
+        {
+          "title": "2. Design and Approval",
+          "blocks": [
+            {
+              "type": "html",
+              "html": "<ul><li>Create a custom design tailored to your specifications</li><li>Review and approve the design and material selections</li><li>Provide a detailed quote and timeline</li></ul>"
+            }
+          ]
+        },
+        {
+          "title": "3. Fabrication",
+          "blocks": [
+            {
+              "type": "html",
+              "html": "<ul><li>Handcraft your barn door using the highest quality materials</li><li>Incorporate custom features and finishes</li><li>Conduct quality checks to ensure perfection</li></ul>"
+            }
+          ]
+        },
+        {
+          "title": "4. Installation",
+          "blocks": [
+            {
+              "type": "html",
+              "html": "<ul><li>Schedule a convenient installation date</li><li>Professionally install your barn door with precision</li><li>Adjust and test for smooth operation</li></ul>"
+            }
+          ]
+        },
+        {
+          "title": "5.Final Inspection",
+          "blocks": [
+            {
+              "type": "html",
+              "html": "<ul><li>Conduct a thorough inspection to ensure your satisfaction</li><li>Provide maintenance tips and care instructions</li><li>Address any final adjustments if needed</li></ul>"
+            }
+          ]
+        }
+      ],
+      "after": []
+    },
+    {
+      "type": "gallery",
+      "title": "Barn Doors Portfolio",
+      "groups": [
+        13
+      ],
+      "images": [
+        {
+          "src": "Web assets/Images/Services/barn-doors/Gallery/barn-doors-01.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/barn-doors/Gallery/barn-doors-02.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/barn-doors/Gallery/barn-doors-03.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/barn-doors/Gallery/barn-doors-04.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/barn-doors/Gallery/barn-doors-05.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/barn-doors/Gallery/barn-doors-06.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/barn-doors/Gallery/barn-doors-07.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/barn-doors/Gallery/barn-doors-08.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/barn-doors/Gallery/barn-doors-09.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/barn-doors/Gallery/barn-doors-10.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/barn-doors/Gallery/barn-doors-11.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/barn-doors/Gallery/barn-doors-12.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/barn-doors/Gallery/barn-doors-13.jpg"
+        }
+      ]
+    },
+    {
+      "type": "otherServices"
+    },
+    {
+      "type": "cta",
+      "title": "<strong> Contact Us </strong>",
+      "html": "<p>At Willamette Carpentry, we are passionate about helping you transform your home with beautiful, functional barn doors. Our dedication to quality craftsmanship and customer satisfaction ensures you’ll receive a product that exceeds your expectations. Ready to get started? Contact us today to schedule your design consultation and discover the endless possibilities with custom barn doors from Willamette Carpentry.</p><p> Enhance your home’s character and functionality with a custom barn door that’s uniquely yours. Choose Willamette Carpentry for a seamless, professional experience and a stunning result.</p>",
+      "button": {
+        "text": "CONTACT US TODAY",
+        "href": "contact.html"
+      },
+      "image": "Web assets/Images/Services/barn-doors/cta.jpg",
+      "pos": "bottom center"
+    }
+  ]
+}

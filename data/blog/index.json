@@ -1,0 +1,1242 @@
+{
+  "_comment": "Live /blog/ (page 921). The index lists the newest 100 of the 294 posts (live loop grid limit). Only the posts in data/blog/posts/ are built locally; the other cards link to live.",
+  "file": "blog.html",
+  "astroHref": "/blog/",
+  "title": "Blog | Willamette Carpentry",
+  "description": "Explore expert insights, tips, and trends in woodworking and carpentry on the Willamette Carpentry blog. Stay informed with our latest articles and projects.",
+  "hero": {
+    "title": "Blogs",
+    "image": "Web assets/Images/Blog/blog-hero.jpg"
+  },
+  "intro": {
+    "title": "Explore Our Blogs",
+    "html": "<p>Dive into Willamette Carpentry’s blog for expert insights and tips on carpentry and home improvement. Our articles cover a range of topics, from DIY projects to professional techniques, aimed at helping you enhance your skills. Stay updated with our latest posts to inspire your next project!</p>",
+    "searchPlaceholder": "Search Blogs..."
+  },
+  "posts": [
+    {
+      "slug": "curved-stair-railing",
+      "href": "https://willamettecarpentry.com/curved-stair-railing/",
+      "title": "Curved Stair Railing: Wood vs. Metal vs. Glass, and How a Curved Handrail Is Built (Portland Guide)",
+      "excerpt": "Curved stair railing guide: wood vs. metal vs. glass, how bending rail is laminated on site, fittings, code rules, and when to hire a carpenter.",
+      "date": "December 9, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "staircase"
+      ],
+      "image": "Web assets/Images/Blog/cards/curved-stair-railing.webp"
+    },
+    {
+      "slug": "invisible-hinges-for-interior-doors",
+      "href": "https://willamettecarpentry.com/invisible-hinges-for-interior-doors/",
+      "title": "Invisible Hinges for Interior Doors: Types, Pros & Cons (and When to Skip Them)",
+      "excerpt": "Invisible hinges for interior doors: the 3 types, how they work, what your door and frame need, the pros and cons, and when to skip them.",
+      "date": "December 7, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "door-install"
+      ],
+      "image": "Web assets/Images/Blog/cards/invisible-hinges-for-interior-doors.jpg"
+    },
+    {
+      "slug": "whole-house-trim-replacement-cost",
+      "href": "https://willamettecarpentry.com/whole-house-trim-replacement-cost/",
+      "title": "Whole-House Trim Replacement Cost (2026): Baseboard & Casing, with a Portland Example",
+      "excerpt": "Whole-house trim replacement cost in 2026: baseboard and door/window casing per foot and per door, a 2,000 sq ft example, hidden costs, and Portland labor.",
+      "date": "December 4, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "crown-molding"
+      ],
+      "image": "Web assets/Images/Blog/cards/whole-house-trim-replacement-cost.jpg"
+    },
+    {
+      "slug": "staircase-remodel-cost",
+      "href": "https://willamettecarpentry.com/staircase-remodel-cost/",
+      "title": "Staircase Remodel Cost in 2026: Treads, Balusters & Railings (Portland Guide)",
+      "excerpt": "Staircase remodel cost in 2026: treads, balusters and railings, per step and per foot, real project totals, code rules, and Portland labor costs.",
+      "date": "December 2, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "staircase"
+      ],
+      "image": "Web assets/Images/Blog/cards/staircase-remodel-cost.jpg"
+    },
+    {
+      "slug": "finish-carpentry-bid-checklist",
+      "href": "https://willamettecarpentry.com/finish-carpentry-bid-checklist/",
+      "title": "Trim & Finish Carpentry Bid Checklist: Hiring a Finish Carpentry Subcontractor, from Prequal to Punch List",
+      "excerpt": "A finish carpentry bid checklist for builders: what to send a sub, what to verify in Oregon and Washington, how to compare bids, and what to settle first.",
+      "date": "November 30, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "finish-carpenters"
+      ],
+      "image": "Web assets/Images/Blog/cards/finish-carpentry-bid-checklist.jpg"
+    },
+    {
+      "slug": "exterior-trim-rot-prevention",
+      "href": "https://willamettecarpentry.com/exterior-trim-rot-prevention/",
+      "title": "Exterior Trim Rot Prevention: A PNW Maintenance Checklist for Portland-Area Homes",
+      "excerpt": "Exterior trim rot prevention for rainy Portland-area homes: where trim rots first, a season-by-season checklist, and the install details that keep it dry.",
+      "date": "November 27, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-carpentry"
+      ],
+      "image": "Web assets/Images/Blog/cards/exterior-trim-rot-prevention.webp"
+    },
+    {
+      "slug": "pivot-door-cost",
+      "href": "https://willamettecarpentry.com/pivot-door-cost/",
+      "title": "Pivot Door Cost in 2026: Door, Hardware & Installation (Portland Guide)",
+      "excerpt": "Pivot door cost in 2026: what the door, the hardware, and the installation each cost, why labor quotes vary, and what custom work costs in Portland.",
+      "date": "November 25, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "door-install"
+      ],
+      "image": "Web assets/Images/Blog/cards/pivot-door-cost.webp"
+    },
+    {
+      "slug": "custom-built-in-bookshelves-cost-per-linear-foot",
+      "href": "https://willamettecarpentry.com/custom-built-in-bookshelves-cost-per-linear-foot/",
+      "title": "Custom Built-In Bookshelves Cost per Linear Foot in Portland: 2026 Prices from a Local Finish Carpenter",
+      "excerpt": "What custom built-in bookshelves cost per linear foot in Portland, with real wall examples, what raises the price, custom vs. IKEA, and how to get a quote",
+      "date": "November 23, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-carpentry"
+      ],
+      "image": "Web assets/Images/Blog/cards/custom-built-in-bookshelves-cost-per-linear-foot.jpg"
+    },
+    {
+      "slug": "coffered-ceiling-cost-focus-keyword-coffered-ceiling-cost",
+      "href": "https://willamettecarpentry.com/coffered-ceiling-cost-focus-keyword-coffered-ceiling-cost/",
+      "title": "Coffered Ceiling Cost in 2026: What Drives the Price (Portland Guide)",
+      "excerpt": "Coffered ceiling cost in 2026: national averages, cost per square foot, what drives the price, and what custom work costs in Portland and Vancouver, WA.",
+      "date": "November 20, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "beams-and-ceilings"
+      ],
+      "image": "Web assets/Images/Blog/cards/coffered-ceiling-cost-focus-keyword-coffered-ceiling-cost.jpg"
+    },
+    {
+      "slug": "crown-molding-installation-cost-portland",
+      "href": "https://willamettecarpentry.com/crown-molding-installation-cost-portland/",
+      "title": "Crown Molding Installation Cost in Portland (2026): Per Linear Foot, Per Room, and Why Quotes Vary",
+      "excerpt": "Crown molding installation runs about 4–23 per linear foot. See Portland per-room prices, a 60-ft example, and why local quotes often run higher.",
+      "date": "November 18, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "crown-molding"
+      ],
+      "image": "Web assets/Images/Blog/cards/crown-molding-installation-cost-portland.webp"
+    },
+    {
+      "slug": "historic-wood-rot-repair-cost",
+      "href": "https://willamettecarpentry.com/historic-wood-rot-repair-cost/",
+      "title": "How Much Does Historic Timber Rot Repair Cost? A Finish Carpenter’s 2026 Guide for Portland & Vancouver Homes",
+      "excerpt": "Most wood rot repairs run 500–2,352; structural work tops $6,500. See why historic homes cost more, repair vs. replace, and Portland rules.",
+      "date": "November 16, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-carpentry"
+      ],
+      "image": "Web assets/Images/Blog/cards/historic-wood-rot-repair-cost.jpg"
+    },
+    {
+      "slug": "custom-garage-slatwall-storage-vancouver",
+      "href": "https://willamettecarpentry.com/custom-garage-slatwall-storage-vancouver/",
+      "title": "Ultimate Guide to Custom Garage Slatwall Storage in Vancouver",
+      "excerpt": "Discover expert tips on custom slatwall garage storage in Vancouver. Learn about installation, pricing, and layout solutions to optimize space.",
+      "date": "November 13, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-carpentry"
+      ],
+      "image": "Web assets/Images/Blog/cards/custom-garage-slatwall-storage-vancouver.jpg"
+    },
+    {
+      "slug": "lvl-vs-steel-i-beams-open-concepts",
+      "href": "https://willamettecarpentry.com/lvl-vs-steel-i-beams-open-concepts/",
+      "title": "LVL Beams vs. Steel I-Beams: Structural Options for Open Concepts",
+      "excerpt": "Compare LVL and Steel I-Beams for your open concept remodeling. Discover which offers superior strength, aesthetics, and cost efficiency.",
+      "date": "November 11, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "beams-and-ceilings"
+      ],
+      "image": "Web assets/Images/Blog/cards/lvl-vs-steel-i-beams-open-concepts.webp"
+    },
+    {
+      "slug": "custom-floating-desk-cost-space-guide",
+      "href": "https://willamettecarpentry.com/custom-floating-desk-cost-space-guide/",
+      "title": "Custom Built-In Floating Desk with Drawers: A Comprehensive Cost & Space Guide",
+      "excerpt": "Discover the costs and space-saving tips for custom built-in floating desks with drawers from Willamette Carpentry. Design your perfect home office.",
+      "date": "November 9, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-carpentry"
+      ],
+      "image": "Web assets/Images/Blog/cards/custom-floating-desk-cost-space-guide.webp"
+    },
+    {
+      "slug": "custom-window-apron-sill-trim-cost-guide",
+      "href": "https://willamettecarpentry.com/custom-window-apron-sill-trim-cost-guide/",
+      "title": "Custom Window Apron and Sill Trim: Pricing Insights Per Linear Foot",
+      "excerpt": "Explore expert insights on costs per linear foot for custom window apron and sill trim, tailored for homeowners and builders seeking high-end finishes.",
+      "date": "November 6, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-carpentry"
+      ],
+      "image": "Web assets/Images/Blog/cards/custom-window-apron-sill-trim-cost-guide.jpg"
+    },
+    {
+      "slug": "wainscoting-chair-rail-installation-cost",
+      "href": "https://willamettecarpentry.com/wainscoting-chair-rail-installation-cost/",
+      "title": "How Much Does Wainscoting Cap Rail & Chair Rail Installation Cost?",
+      "excerpt": "Discover detailed insights on wainscoting and chair rail installation costs. Learn expert tips on budgeting for your premium carpentry project.",
+      "date": "November 4, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "crown-molding"
+      ],
+      "image": "Web assets/Images/Blog/cards/wainscoting-chair-rail-installation-cost.jpg"
+    },
+    {
+      "slug": "custom-french-door-casing-cost-guide",
+      "href": "https://willamettecarpentry.com/custom-french-door-casing-cost-guide/",
+      "title": "Custom French Door Casing Cost: Interior Trim & Framing Guide",
+      "excerpt": "Discover custom French door casing costs and expert installation tips for high-end interior trim in Vancouver, WA. Make informed renovation decisions.",
+      "date": "November 2, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "door-install"
+      ],
+      "image": "Web assets/Images/Blog/cards/custom-french-door-casing-cost-guide.jpg"
+    },
+    {
+      "slug": "faux-wood-beam-installation-costs",
+      "href": "https://willamettecarpentry.com/faux-wood-beam-installation-costs/",
+      "title": "Understanding Custom Faux Wood Beam Installation Costs: Materials vs. Labor",
+      "excerpt": "Discover the true costs of faux wood beam installations, comparing materials and labor to make informed choices with Willamette Carpentry.",
+      "date": "October 30, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "beams-and-ceilings"
+      ],
+      "image": "Web assets/Images/Blog/cards/faux-wood-beam-installation-costs.jpg"
+    },
+    {
+      "slug": "historic-baseboard-trim-matching-guide",
+      "href": "https://willamettecarpentry.com/historic-baseboard-trim-matching-guide/",
+      "title": "How Finish Carpenters Expertly Custom Match Historic Baseboard Trim",
+      "excerpt": "Discover expert tips and techniques for custom matching historic baseboard trim in your home to achieve authentic restoration and precise craftsmanship.",
+      "date": "October 28, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-carpentry"
+      ],
+      "image": "Web assets/Images/Blog/cards/historic-baseboard-trim-matching-guide.jpg"
+    },
+    {
+      "slug": "custom-walk-in-closet-island-cost-options",
+      "href": "https://willamettecarpentry.com/custom-walk-in-closet-island-cost-options/",
+      "title": "Custom Walk-In Closet Island Cost: Understanding Options and Pricing",
+      "excerpt": "Discover the cost of custom walk-in closet islands, including drawer and countertop options. Make informed decisions for your premium closet upgrade with Willamette Carpentry.",
+      "date": "October 26, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "uncategorized"
+      ],
+      "image": "Web assets/Images/Blog/cards/custom-walk-in-closet-island-cost-options.jpg"
+    },
+    {
+      "slug": "custom-fireplace-media-wall-cost",
+      "href": "https://willamettecarpentry.com/custom-fireplace-media-wall-cost/",
+      "title": "Understanding the Costs of a Custom Fireplace Media Wall",
+      "excerpt": "Discover detailed cost breakdowns and expert tips for building a high-end custom fireplace media wall, including TV framing and storage solutions.",
+      "date": "October 23, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "fireplace"
+      ],
+      "image": "Web assets/Images/Blog/cards/custom-fireplace-media-wall-cost.jpg"
+    },
+    {
+      "slug": "custom-laundry-room-cabinets-cost-design-guide",
+      "href": "https://willamettecarpentry.com/custom-laundry-room-cabinets-cost-design-guide/",
+      "title": "Custom Laundry Room Built-In Cabinetry: Costs & Design Ideas",
+      "excerpt": "Discover costs, design ideas, and expert tips for custom laundry room cabinetry tailored for PNW homeowners and builders. Transform your space today!",
+      "date": "October 21, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-carpentry"
+      ],
+      "image": "Web assets/Images/Blog/cards/custom-laundry-room-cabinets-cost-design-guide.jpg"
+    },
+    {
+      "slug": "expert-custom-pantry-shelving-guide",
+      "href": "https://willamettecarpentry.com/expert-custom-pantry-shelving-guide/",
+      "title": "Expert Guide to Custom Pantry Shelving Systems",
+      "excerpt": "Discover expert tips on custom pantry shelving systems and professional installation for luxury home remodels with Willamette Carpentry.",
+      "date": "October 19, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-carpentry"
+      ],
+      "image": "Web assets/Images/Blog/cards/expert-custom-pantry-shelving-guide.jpg"
+    },
+    {
+      "slug": "custom-fireplace-built-in-cabinets-mantel",
+      "href": "https://willamettecarpentry.com/custom-fireplace-built-in-cabinets-mantel/",
+      "title": "Transform Your Space with Custom Fireplace Built-In Cabinets and Mantel",
+      "excerpt": "Discover how to design luxurious custom fireplace built-in cabinets with a mantel, elevate your home’s aesthetic, and explore key design considerations.",
+      "date": "October 16, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-carpentry"
+      ],
+      "image": "Web assets/Images/Blog/cards/custom-fireplace-built-in-cabinets-mantel.jpg"
+    },
+    {
+      "slug": "custom-millwork-ideas-small-spaces",
+      "href": "https://willamettecarpentry.com/custom-millwork-ideas-small-spaces/",
+      "title": "What Custom Millwork Ideas Work Best for Small Spaces?",
+      "excerpt": "Explore top custom millwork ideas from Willamette Carpentry to maximize small spaces with stylish and functional solutions.",
+      "date": "October 14, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-millwork"
+      ],
+      "image": "Web assets/Images/Blog/cards/custom-millwork-ideas-small-spaces.jpg"
+    },
+    {
+      "slug": "custom-millwork-vs-built-in-furniture-guide",
+      "href": "https://willamettecarpentry.com/custom-millwork-vs-built-in-furniture-guide/",
+      "title": "Custom Millwork vs. Built-In Furniture: Which Should You Choose?",
+      "excerpt": "Discover the differences, costs, and benefits of custom millwork vs. built-in furniture with expert insights from Willamette Carpentry.",
+      "date": "October 12, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-millwork"
+      ],
+      "image": "Web assets/Images/Blog/cards/custom-millwork-vs-built-in-furniture-guide.jpg"
+    },
+    {
+      "slug": "custom-wood-ceiling-beams-millwork-guide",
+      "href": "https://willamettecarpentry.com/custom-wood-ceiling-beams-millwork-guide/",
+      "title": "Your Expert Guide to Custom Wood Ceiling Beams and Millwork",
+      "excerpt": "Discover expert tips on selecting and installing custom wood ceiling beams and millwork for luxurious home interiors. Elevate your design with Willamette Carpentry.",
+      "date": "October 9, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-millwork"
+      ],
+      "image": "Web assets/Images/Blog/cards/custom-wood-ceiling-beams-millwork-guide.jpg"
+    },
+    {
+      "slug": "custom-home-library-built-in-shelving",
+      "href": "https://willamettecarpentry.com/custom-home-library-built-in-shelving/",
+      "title": "Mastering Custom Home Library Built-in Shelving",
+      "excerpt": "Discover expert insights for creating luxurious custom home library shelving with top design tips and how-tos from Willamette Carpentry.",
+      "date": "October 7, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-carpentry"
+      ],
+      "image": "Web assets/Images/Blog/cards/custom-home-library-built-in-shelving.jpg"
+    },
+    {
+      "slug": "under-stairs-custom-storage-solutions",
+      "href": "https://willamettecarpentry.com/under-stairs-custom-storage-solutions/",
+      "title": "Innovative Custom Storage Solutions for Under-Stairs Spaces",
+      "excerpt": "Explore expert tips for designing elegant custom storage under stairs with Willamette Carpentry. Maximize space with bespoke high-end solutions today.",
+      "date": "October 5, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "staircase"
+      ],
+      "image": "Web assets/Images/Blog/cards/under-stairs-custom-storage-solutions.jpg"
+    },
+    {
+      "slug": "smart-home-sauna-controller-upgrade-guide",
+      "href": "https://willamettecarpentry.com/smart-home-sauna-controller-upgrade-guide/",
+      "title": "How to Upgrade Your Sauna with a Smart Home Controller",
+      "excerpt": "Discover the benefits & process of upgrading to a smart sauna controller. Elevate your home spa experience with expert insights from Willamette Carpentry.",
+      "date": "October 2, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-sauna-installers"
+      ],
+      "image": "Web assets/Images/Blog/cards/smart-home-sauna-controller-upgrade-guide.jpg"
+    },
+    {
+      "slug": "how-to-season-custom-sauna-wood",
+      "href": "https://willamettecarpentry.com/how-to-season-custom-sauna-wood/",
+      "title": "How to Season Your Custom Sauna Wood: Expert Guide",
+      "excerpt": "Learn expert tips on seasoning new custom sauna wood to extend its life and enhance your sauna experience. Step-by-step guide included.",
+      "date": "September 30, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-sauna-installers"
+      ],
+      "image": "Web assets/Images/Blog/cards/how-to-season-custom-sauna-wood.jpg"
+    },
+    {
+      "slug": "custom-sauna-temperature-troubleshooting",
+      "href": "https://willamettecarpentry.com/custom-sauna-temperature-troubleshooting/",
+      "title": "Why Won’t My Sauna Heat Up? Diagnostic Steps for Custom Sauna Temperature Issues",
+      "excerpt": "Discover why your custom sauna isn’t reaching temperature with our expert guide. Learn diagnostic steps and fixes to try before calling a pro.",
+      "date": "September 28, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-sauna-installers"
+      ],
+      "image": "Web assets/Images/Blog/cards/custom-sauna-temperature-troubleshooting.jpg"
+    },
+    {
+      "slug": "custom-saunas-tax-deductible-guide",
+      "href": "https://willamettecarpentry.com/custom-saunas-tax-deductible-guide/",
+      "title": "Are Custom Saunas Tax Deductible? Understanding IRS Rules and Prescriptions",
+      "excerpt": "Discover how custom saunas can be tax-deductible under IRS rules. Learn about medical expense deductions and necessary documentation.",
+      "date": "September 23, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-sauna-installers"
+      ],
+      "image": "Web assets/Images/Blog/cards/custom-saunas-tax-deductible-guide.jpg"
+    },
+    {
+      "slug": "custom-millwork-kitchen-transformation",
+      "href": "https://willamettecarpentry.com/custom-millwork-kitchen-transformation/",
+      "title": "How Custom Millwork Can Transform Your Kitchen Design",
+      "excerpt": "Discover how custom millwork transforms kitchen design with insights into varnish vs. paint options for a durable, unique aesthetic.",
+      "date": "September 21, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-millwork"
+      ],
+      "image": "Web assets/Images/Blog/cards/custom-millwork-kitchen-transformation.jpg"
+    },
+    {
+      "slug": "barrel-sauna-installation-cost-breakdown",
+      "href": "https://willamettecarpentry.com/barrel-sauna-installation-cost-breakdown/",
+      "title": "Barrel Sauna Installation Cost: A Complete Breakdown",
+      "excerpt": "Discover the full cost breakdown of installing a barrel sauna in your home, including materials, labor, and custom options. Make informed decisions today.",
+      "date": "September 18, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-sauna-installers"
+      ],
+      "image": "Web assets/Images/Blog/cards/barrel-sauna-installation-cost-breakdown.jpg"
+    },
+    {
+      "slug": "best-wood-types-custom-millwork",
+      "href": "https://willamettecarpentry.com/best-wood-types-custom-millwork/",
+      "title": "What Types of Wood Are Best for Custom Millwork?",
+      "excerpt": "Discover the best wood types for custom millwork, featuring expert tips from Willamette Carpentry. Learn about durability, aesthetics, and usage.",
+      "date": "September 16, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-millwork"
+      ],
+      "image": "Web assets/Images/Blog/cards/best-wood-types-custom-millwork.jpg"
+    },
+    {
+      "slug": "do-custom-woodworkers-require-a-deposit",
+      "href": "https://willamettecarpentry.com/do-custom-woodworkers-require-a-deposit/",
+      "title": "Do Custom Woodworkers Require a Deposit? What to Expect Upfront",
+      "excerpt": "Learn about deposit policies for custom woodworkers. Discover what clients should expect upfront to ensure smooth projects with Willamette Carpentry.",
+      "date": "September 14, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-carpentry"
+      ],
+      "image": "Web assets/Images/Blog/cards/do-custom-woodworkers-require-a-deposit.jpg"
+    },
+    {
+      "slug": "board-batten-installation-cost-guide-2026",
+      "href": "https://willamettecarpentry.com/board-batten-installation-cost-guide-2026/",
+      "title": "How Much Does Board and Batten Installation Cost? A 2026 Price Guide",
+      "excerpt": "Discover the 2026 costs for board and batten installation in Washington. Get expert pricing insights from Willamette Carpentry tailored for homeowners.",
+      "date": "September 11, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "wall-paneling"
+      ],
+      "image": "Web assets/Images/Blog/cards/board-batten-installation-cost-guide-2026.jpg"
+    },
+    {
+      "slug": "custom-sauna-construction-timeline",
+      "href": "https://willamettecarpentry.com/custom-sauna-construction-timeline/",
+      "title": "Understanding the Custom Sauna Construction Timeline: From Design to First Heat-Up",
+      "excerpt": "Discover every step of the custom sauna construction process, from framing to your first heat-up, with expert insights from Willamette Carpentry.",
+      "date": "September 9, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-sauna-installers"
+      ],
+      "image": "Web assets/Images/Blog/cards/custom-sauna-construction-timeline.jpg"
+    },
+    {
+      "slug": "questions-to-ask-millwork-company",
+      "href": "https://willamettecarpentry.com/questions-to-ask-millwork-company/",
+      "title": "Top Questions to Ask a Millwork Company Before Hiring Them",
+      "excerpt": "Discover the key questions to ask when hiring a millwork company for luxury home projects. Ensure quality, reliability, and skilled craftsmanship.",
+      "date": "September 7, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-millwork"
+      ],
+      "image": "Web assets/Images/Blog/cards/questions-to-ask-millwork-company.jpg"
+    },
+    {
+      "slug": "maximum-impact-custom-millwork-home",
+      "href": "https://willamettecarpentry.com/maximum-impact-custom-millwork-home/",
+      "title": "Where to Use Custom Millwork for Maximum Home Impact?",
+      "excerpt": "Discover how custom millwork can enhance your luxury home’s style and value. Tips on high-impact areas from Willamette Carpentry.",
+      "date": "September 4, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-millwork"
+      ],
+      "image": "Web assets/Images/Blog/cards/maximum-impact-custom-millwork-home.jpg"
+    },
+    {
+      "slug": "sauna-wood-comparison-cedar-hemlock-thermowood",
+      "href": "https://willamettecarpentry.com/sauna-wood-comparison-cedar-hemlock-thermowood/",
+      "title": "Cedar vs. Hemlock vs. Thermowood: Which is Best for Your Sauna?",
+      "excerpt": "Compare Cedar, Hemlock & Thermowood for premium saunas. Find the right wood for your custom build based on durability, thermal comfort & off-gassing.",
+      "date": "September 2, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-sauna-installers"
+      ],
+      "image": "Web assets/Images/Blog/cards/sauna-wood-comparison-cedar-hemlock-thermowood.jpg"
+    },
+    {
+      "slug": "sauna-heater-comparison",
+      "href": "https://willamettecarpentry.com/sauna-heater-comparison/",
+      "title": "Gas vs. Electric vs. Wood-Fired Sauna Heaters: Installation & Utility Specs",
+      "excerpt": "Discover the pros and cons of gas, electric, and wood-fired sauna heaters. Expert guide by Willamette Carpentry for custom sauna installations.",
+      "date": "August 31, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-sauna-installers"
+      ],
+      "image": "Web assets/Images/Blog/cards/sauna-heater-comparison.jpg"
+    },
+    {
+      "slug": "custom-millwork-vs-stock-guide",
+      "href": "https://willamettecarpentry.com/custom-millwork-vs-stock-guide/",
+      "title": "Custom Millwork vs. Stock Millwork: The Luxury Homeowner’s Guide",
+      "excerpt": "Custom vs. stock millwork: Compare quality, cost, and design for your luxury remodel. Find the perfect premium finish for your high-end home.",
+      "date": "August 28, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-millwork"
+      ],
+      "image": "Web assets/Images/Blog/cards/custom-millwork-vs-stock-guide.jpg"
+    },
+    {
+      "slug": "custom-outdoor-saunas-framing-insulation",
+      "href": "https://willamettecarpentry.com/custom-outdoor-saunas-framing-insulation/",
+      "title": "Designing Custom Outdoor Saunas with Changing Rooms",
+      "excerpt": "Learn expert tips on designing custom outdoor saunas with changing rooms, focusing on framing layouts and anteroom insulation for a high-end, efficient build.",
+      "date": "August 26, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-sauna-installers"
+      ],
+      "image": "Web assets/Images/Blog/cards/custom-outdoor-saunas-framing-insulation.jpg"
+    },
+    {
+      "slug": "frameless-glass-wall-saunas-thermal-structural-cost",
+      "href": "https://willamettecarpentry.com/frameless-glass-wall-saunas-thermal-structural-cost/",
+      "title": "A Complete Guide to Frameless Glass Wall Saunas: Thermal Load, Structural Support & Cost Specifications",
+      "excerpt": "Thinking about a frameless glass wall sauna? This expert guide covers thermal load, structural requirements, real cost breakdowns, and design options for luxury custom installations.",
+      "date": "August 24, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-sauna-installers"
+      ],
+      "image": "Web assets/Images/Blog/cards/frameless-glass-wall-saunas-thermal-structural-cost.jpg"
+    },
+    {
+      "slug": "pvc-trim-vs-wood-millwork-exterior-projects",
+      "href": "https://willamettecarpentry.com/pvc-trim-vs-wood-millwork-exterior-projects/",
+      "title": "Is PVC Trim Better Than Wood Millwork for Exterior Projects?",
+      "excerpt": "Discover whether PVC trim or wood millwork is best for luxury exterior projects. Learn about durability, aesthetics, and cost-efficiency to make the right call for your home.",
+      "date": "August 21, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-millwork"
+      ],
+      "image": "Web assets/Images/Blog/cards/pvc-trim-vs-wood-millwork-exterior-projects.jpg"
+    },
+    {
+      "slug": "basement-garage-sauna-conversion-guide",
+      "href": "https://willamettecarpentry.com/basement-garage-sauna-conversion-guide/",
+      "title": "Expert Guide to Basement and Garage Sauna Conversions",
+      "excerpt": "Discover expert tips for converting basements & garages into luxury saunas. Focus on framing, vapor, and drainage for a high-end, code-compliant renovation.",
+      "date": "August 19, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-sauna-installers"
+      ],
+      "image": "Web assets/Images/Blog/cards/basement-garage-sauna-conversion-guide.jpg"
+    },
+    {
+      "slug": "custom-sauna-warranty-coverage",
+      "href": "https://willamettecarpentry.com/custom-sauna-warranty-coverage/",
+      "title": "What Does a Custom Sauna Warranty Actually Cover? Structural vs. Heater Terms",
+      "excerpt": "Explore what custom sauna warranties cover, focusing on structural and heater terms. Learn how to read the fine print and protect your premium sauna investment.",
+      "date": "August 17, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-sauna-installers"
+      ],
+      "image": "Web assets/Images/Blog/cards/custom-sauna-warranty-coverage.jpg"
+    },
+    {
+      "slug": "difference-millwork-trim",
+      "href": "https://willamettecarpentry.com/difference-millwork-trim/",
+      "title": "Understanding the Key Differences Between Millwork and Trim",
+      "excerpt": "Discover the key differences between millwork and trim and how each enhances luxury remodeling projects. Learn how to choose the right materials and designs for your home.",
+      "date": "August 14, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-carpentry"
+      ],
+      "image": "Web assets/Images/Blog/cards/difference-millwork-trim.jpg"
+    },
+    {
+      "slug": "audit-custom-sauna-quote",
+      "href": "https://willamettecarpentry.com/audit-custom-sauna-quote/",
+      "title": "How to Audit a Custom Sauna Quote: Line Items, Red Flags & Labor Fees",
+      "excerpt": "Learn to decode custom sauna quotes by understanding line items, spotting red flags, and evaluating labor fees. Empower your decision-making with this expert guide.",
+      "date": "August 12, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-sauna-installers"
+      ],
+      "image": "Web assets/Images/Blog/cards/audit-custom-sauna-quote.jpg"
+    },
+    {
+      "slug": "specialist-vs-general-sauna-contractor",
+      "href": "https://willamettecarpentry.com/specialist-vs-general-sauna-contractor/",
+      "title": "Specialist Sauna Contractor vs. General Contractor: Who Should Frame Your Sauna?",
+      "excerpt": "Discover the real difference between hiring a specialist sauna contractor and a general contractor — and why the right choice matters for your custom sauna’s quality, longevity, and finish.",
+      "date": "August 10, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-sauna-installers"
+      ],
+      "image": "Web assets/Images/Blog/cards/specialist-vs-general-sauna-contractor.jpg"
+    },
+    {
+      "slug": "sauna-heater-clearance-standards-nfpa",
+      "href": "https://willamettecarpentry.com/sauna-heater-clearance-standards-nfpa/",
+      "title": "Understanding Sauna Heater Clearance Standards: NFPA Safety Codes & Wall Spacing Rules",
+      "excerpt": "Learn crucial NFPA sauna heater clearance and wall spacing rules to design safely. Custom plans for builders, contractors, and homeowners in WA & OR.",
+      "date": "August 7, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-sauna-installers"
+      ],
+      "image": "Web assets/Images/Blog/cards/sauna-heater-clearance-standards-nfpa.jpg"
+    },
+    {
+      "slug": "does-custom-millwork-add-value",
+      "href": "https://willamettecarpentry.com/does-custom-millwork-add-value/",
+      "title": "Does Custom Millwork Add Value to Your Home?",
+      "excerpt": "Explore how custom millwork can boost your home’s value and style. Discover expert insights and practical tips on upgrading interiors with fine finish carpentry.",
+      "date": "August 5, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-millwork"
+      ],
+      "image": "Web assets/Images/Blog/cards/does-custom-millwork-add-value.jpg"
+    },
+    {
+      "slug": "is-custom-millwork-worth-the-money",
+      "href": "https://willamettecarpentry.com/is-custom-millwork-worth-the-money/",
+      "title": "Is Custom Millwork Worth the Money? An Expert Evaluation",
+      "excerpt": "Explore the benefits and costs of custom millwork to see if it’s worth the investment for luxury homes. Expert insights on high-end carpentry from Willamette Carpentry.",
+      "date": "August 3, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-carpentry"
+      ],
+      "image": "Web assets/Images/Blog/cards/is-custom-millwork-worth-the-money.jpg"
+    },
+    {
+      "slug": "custom-sauna-electrical-requirements",
+      "href": "https://willamettecarpentry.com/custom-sauna-electrical-requirements/",
+      "title": "Custom Sauna Electrical Requirements: Comprehensive Guide",
+      "excerpt": "Discover essential electrical specs for custom saunas, including voltage, amps, and subpanel needs. Ensure safe and compliant sauna installations.",
+      "date": "July 31, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-sauna-installers"
+      ],
+      "image": "Web assets/Images/Blog/cards/custom-sauna-electrical-requirements.jpg"
+    },
+    {
+      "slug": "diy-custom-woodwork-vs-hiring-pro",
+      "href": "https://willamettecarpentry.com/diy-custom-woodwork-vs-hiring-pro/",
+      "title": "DIY Custom Woodwork vs. Hiring a Pro: A Cost and Quality Breakdown",
+      "excerpt": "Compare the real cost and quality of DIY custom woodwork vs. hiring a pro in Vancouver, WA. Discover which option fits your timeline, budget, and standards before your next project.",
+      "date": "July 29, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-carpentry"
+      ],
+      "image": "Web assets/Images/Blog/cards/diy-custom-woodwork-vs-hiring-pro.jpg"
+    },
+    {
+      "slug": "costly-custom-woodwork-mistakes",
+      "href": "https://willamettecarpentry.com/costly-custom-woodwork-mistakes/",
+      "title": "7 Costly Custom Woodwork Mistakes Homeowners Make (And How to Avoid Them)",
+      "excerpt": "Discover 7 common custom woodwork mistakes homeowners make and learn expert tips from Willamette Carpentry to avoid them and save money on your next luxury remodel.",
+      "date": "July 27, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-carpentry"
+      ],
+      "image": "Web assets/Images/Blog/cards/costly-custom-woodwork-mistakes.jpg"
+    },
+    {
+      "slug": "custom-semi-custom-stock-cabinets-comparison",
+      "href": "https://willamettecarpentry.com/custom-semi-custom-stock-cabinets-comparison/",
+      "title": "Custom Cabinets vs. Semi-Custom vs. Stock: The Ultimate Homeowner’s Comparison",
+      "excerpt": "Compare custom, semi-custom, and stock cabinets to discover the perfect fit for your luxury home build or remodel in Vancouver, WA, and the Portland metro area. Learn how to make the best choice for your budget and design goals.",
+      "date": "July 24, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-carpentry"
+      ],
+      "image": "Web assets/Images/Blog/cards/custom-semi-custom-stock-cabinets-comparison.jpg"
+    },
+    {
+      "slug": "reputable-custom-woodworkers-vancouver-wa",
+      "href": "https://willamettecarpentry.com/reputable-custom-woodworkers-vancouver-wa/",
+      "title": "Where to Find Reputable Custom Woodworkers Online in Vancouver, WA",
+      "excerpt": "Discover the top platforms and insider tips for finding reputable custom woodworkers in Vancouver, WA. Learn how to verify credentials, read reviews, and hire the right craftsman for your luxury home project.",
+      "date": "July 22, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-carpentry"
+      ],
+      "image": "Web assets/Images/Blog/cards/reputable-custom-woodworkers-vancouver-wa.jpg"
+    },
+    {
+      "slug": "describe-needs-custom-woodworker-consultation",
+      "href": "https://willamettecarpentry.com/describe-needs-custom-woodworker-consultation/",
+      "title": "How to Describe What You Want to a Custom Woodworker",
+      "excerpt": "Learn how to effectively articulate your needs to a custom woodworker. Ensure clarity and success for luxury remodels and custom carpentry projects.",
+      "date": "July 20, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-carpentry"
+      ],
+      "image": "Web assets/Images/Blog/cards/describe-needs-custom-woodworker-consultation.jpg"
+    },
+    {
+      "slug": "compare-custom-woodwork-quotes",
+      "href": "https://willamettecarpentry.com/compare-custom-woodwork-quotes/",
+      "title": "How to Accurately Compare Custom Woodwork Quotes for Your Project",
+      "excerpt": "Discover why multiple woodwork quotes matter and learn how to compare bids for high-end carpentry in Vancouver, WA—a guide for homeowners, builders, and developers who want quality they can trust.",
+      "date": "July 17, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-carpentry"
+      ],
+      "image": "Web assets/Images/Blog/cards/compare-custom-woodwork-quotes.jpg"
+    },
+    {
+      "slug": "custom-woodwork-contract-essentials",
+      "href": "https://willamettecarpentry.com/custom-woodwork-contract-essentials/",
+      "title": "Essential Inclusions in a Custom Woodwork Contract Before Signing",
+      "excerpt": "Discover the essential elements every custom woodwork contract should include to ensure a clear project scope and legal protection in Vancouver, WA.",
+      "date": "July 15, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-carpentry"
+      ],
+      "image": "Web assets/Images/Blog/cards/custom-woodwork-contract-essentials.jpg"
+    },
+    {
+      "slug": "custom-woodwork-deposit-expectations",
+      "href": "https://willamettecarpentry.com/custom-woodwork-deposit-expectations/",
+      "title": "Do Custom Woodworkers Require a Deposit? Understanding Upfront Costs",
+      "excerpt": "Discover the reasons behind deposit requirements for custom woodwork projects, what these costs cover, and how to protect your investment when hiring a skilled craftsman.",
+      "date": "July 13, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "carpenters-work"
+      ],
+      "image": "Web assets/Images/Blog/cards/custom-woodwork-deposit-expectations.jpg"
+    },
+    {
+      "slug": "custom-commercial-millwork-vancouver-retail",
+      "href": "https://willamettecarpentry.com/custom-commercial-millwork-vancouver-retail/",
+      "title": "Why Custom Commercial Millwork Matters for Retail and Boutique Spaces",
+      "excerpt": "Learn how custom commercial millwork can elevate your retail and boutique spaces in Vancouver, WA, with tips from Willamette Carpentry.",
+      "date": "July 10, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-carpentry"
+      ],
+      "image": "Web assets/Images/Blog/cards/custom-commercial-millwork-vancouver-retail.jpg"
+    },
+    {
+      "slug": "custom-built-in-desk-ideas-home-office",
+      "href": "https://willamettecarpentry.com/custom-built-in-desk-ideas-home-office/",
+      "title": "Innovative Custom Built-In Desk Ideas for an Elegant and Efficient Home Office",
+      "excerpt": "Discover custom-built-in desk ideas for creating a productive and stylish home office in Vancouver, WA. Elevate your workspace with expert tips from Willamette Carpentry.",
+      "date": "July 8, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-carpentry"
+      ],
+      "image": "Web assets/Images/Blog/cards/custom-built-in-desk-ideas-home-office.jpg"
+    },
+    {
+      "slug": "box-beam-ceilings-vs-solid-wood-beams-which-is-right-for-your-home",
+      "href": "https://willamettecarpentry.com/box-beam-ceilings-vs-solid-wood-beams-which-is-right-for-your-home/",
+      "title": "Box Beam Ceilings vs. Solid Wood Beams: Which Is Right for Your Home?",
+      "excerpt": "Compare box beam ceilings and solid wood beams for luxury homes in Vancouver, WA. Decide the best fit for your style, budget, and climate with expert guidance from Willamette Carpentry.",
+      "date": "July 6, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "beams-and-ceilings"
+      ],
+      "image": "Web assets/Images/Blog/cards/box-beam-ceilings-vs-solid-wood-beams-which-is-right-for-your-home.jpg"
+    },
+    {
+      "slug": "wood-plank-ceiling-installation-guide-pacific-nw",
+      "href": "https://willamettecarpentry.com/wood-plank-ceiling-installation-guide-pacific-nw/",
+      "title": "Warm Up Your Space: A Guide to Wood Plank Ceiling Installation",
+      "excerpt": "Elevate your interior with pro tips on wood plank ceiling installation. Upgrade your Vancouver, WA home with durable, stylish ceilings built for the Pacific Northwest climate.",
+      "date": "July 3, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-carpentry"
+      ],
+      "image": "Web assets/Images/Blog/cards/wood-plank-ceiling-installation-guide-pacific-nw.jpg"
+    },
+    {
+      "slug": "built-in-bathroom-linen-cabinets-smart-storage-solutions-for-tight-spaces",
+      "href": "https://willamettecarpentry.com/built-in-bathroom-linen-cabinets-smart-storage-solutions-for-tight-spaces/",
+      "title": "Built-In Bathroom Linen Cabinets: Smart Storage Solutions for Tight Spaces",
+      "excerpt": "Discover custom-built-in bathroom linen cabinets that maximize space in small bathrooms. High-end storage solutions for Vancouver, WA homes by Willamette Carpentry.",
+      "date": "July 1, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "finish-carpenters"
+      ],
+      "image": "Web assets/Images/Blog/cards/built-in-bathroom-linen-cabinets-smart-storage-solutions-for-tight-spaces.jpg"
+    },
+    {
+      "slug": "floating-wood-vanities-pnw-bathrooms",
+      "href": "https://willamettecarpentry.com/floating-wood-vanities-pnw-bathrooms/",
+      "title": "The Modern Appeal of a Custom Floating Wood Vanity in Bathroom Design",
+      "excerpt": "Discover the modern appeal of custom floating wood vanities in luxury bathroom designs, tailored for PNW homeowners by Willamette Carpentry.",
+      "date": "June 29, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-carpentry"
+      ],
+      "image": "Web assets/Images/Blog/cards/floating-wood-vanities-pnw-bathrooms.webp"
+    },
+    {
+      "slug": "how-custom-basement-bar-cabinetry-elevates-your-entertainment-space",
+      "href": "https://willamettecarpentry.com/how-custom-basement-bar-cabinetry-elevates-your-entertainment-space/",
+      "title": "How Custom Basement Bar Cabinetry Elevates Your Entertainment Space",
+      "excerpt": "Discover how custom bar cabinetry can upgrade your entertainment space. Learn about luxury millwork solutions in Vancouver, WA, and why bespoke design outperforms off-the-shelf every time.",
+      "date": "June 26, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "finish-carpenters"
+      ],
+      "image": "Web assets/Images/Blog/cards/how-custom-basement-bar-cabinetry-elevates-your-entertainment-space.jpg"
+    },
+    {
+      "slug": "expert-under-stair-wine-storage-ideas",
+      "href": "https://willamettecarpentry.com/expert-under-stair-wine-storage-ideas/",
+      "title": "Maximizing Dead Space: Expert Under-Stair Wine Storage Ideas",
+      "excerpt": "Discover expert custom under-stair wine storage ideas to optimize dead space in your Vancouver, WA home. Enhance luxury living today.",
+      "date": "June 24, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "finish-carpenters"
+      ],
+      "image": "Web assets/Images/Blog/cards/expert-under-stair-wine-storage-ideas.jpg"
+    },
+    {
+      "slug": "choosing-the-best-wood-for-a-custom-sauna-cedar-vs-alternatives",
+      "href": "https://willamettecarpentry.com/choosing-the-best-wood-for-a-custom-sauna-cedar-vs-alternatives/",
+      "title": "Choosing the Best Wood for a Custom Sauna: Cedar vs. Alternatives",
+      "excerpt": "Explore the best wood options for custom saunas, comparing cedar with alternatives like hemlock, basswood, and poplar — tailored for luxury homes in Vancouver, WA, and the broader Pacific Northwest.",
+      "date": "June 22, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-sauna-installers"
+      ],
+      "image": "Web assets/Images/Blog/cards/choosing-the-best-wood-for-a-custom-sauna-cedar-vs-alternatives.jpg"
+    },
+    {
+      "slug": "the-ultimate-guide-to-custom-coffered-ceiling-design-and-installation",
+      "href": "https://willamettecarpentry.com/the-ultimate-guide-to-custom-coffered-ceiling-design-and-installation/",
+      "title": "The Ultimate Guide to Custom Coffered Ceiling Design and Installation",
+      "excerpt": "Transform your home with our expert guide on custom coffered ceiling design. Learn design tips, installation steps, and benefits tailored for Vancouver, WA.",
+      "date": "June 19, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "beams-and-ceilings"
+      ],
+      "image": "Web assets/Images/Blog/cards/the-ultimate-guide-to-custom-coffered-ceiling-design-and-installation.jpg"
+    },
+    {
+      "slug": "designing-space-saving-luxury-custom-built-in-bunk-beds-for-kids-and-cabins",
+      "href": "https://willamettecarpentry.com/designing-space-saving-luxury-custom-built-in-bunk-beds-for-kids-and-cabins/",
+      "title": "Designing Space-Saving Luxury: Custom Built-In Bunk Beds for Kids and Cabins",
+      "excerpt": "Discover how custom-built-in bunk beds can transform cramped kids’ rooms and cozy cabins into luxury spaces. Expert guidance from Willamette Carpentry in Vancouver, WA.",
+      "date": "June 17, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-carpentry"
+      ],
+      "image": "Web assets/Images/Blog/cards/designing-space-saving-luxury-custom-built-in-bunk-beds-for-kids-and-cabins.jpg"
+    },
+    {
+      "slug": "creating-a-cozy-built-in-window-seat-with-storage",
+      "href": "https://willamettecarpentry.com/creating-a-cozy-built-in-window-seat-with-storage/",
+      "title": "Creating a Cozy Built-In Window Seat with Storage: A Guide for Pacific Northwest Homes",
+      "excerpt": "Learn to design a chic, built-in window seat with storage, tailored for Pacific Northwest homes. Expert tips from Willamette Carpentry.",
+      "date": "June 15, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-carpentry"
+      ],
+      "image": "Web assets/Images/Blog/cards/creating-a-cozy-built-in-window-seat-with-storage.jpg"
+    },
+    {
+      "slug": "designing-custom-built-in-bookcases-expert-tips-for-luxury-homes",
+      "href": "https://willamettecarpentry.com/designing-custom-built-in-bookcases-expert-tips-for-luxury-homes/",
+      "title": "Designing Custom Built-In Bookcases: Expert Tips for Luxury Homes",
+      "excerpt": "Discover how to design stunning custom built-in bookcases with expert tips for luxury homes in Vancouver, WA. Learn about materials, styles, and finishes from Willamette Carpentry.",
+      "date": "June 12, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-carpentry"
+      ],
+      "image": "Web assets/Images/Blog/cards/designing-custom-built-in-bookcases-expert-tips-for-luxury-homes.jpg"
+    },
+    {
+      "slug": "expert-ideas-for-modern-built-in-entertainment-centers-in-your-living-room",
+      "href": "https://willamettecarpentry.com/expert-ideas-for-modern-built-in-entertainment-centers-in-your-living-room/",
+      "title": "Expert Ideas for Modern Built-In Entertainment Centers in Your Living Room",
+      "excerpt": "Explore expert modern built-in entertainment center ideas. Elevate your Vancouver, WA living room with custom designs from Willamette Carpentry.",
+      "date": "June 10, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-carpentry"
+      ],
+      "image": "Web assets/Images/Blog/cards/expert-ideas-for-modern-built-in-entertainment-centers-in-your-living-room.jpg"
+    },
+    {
+      "slug": "creative-kitchen-island-paneling-ideas-to-add-custom-character-to-your-home",
+      "href": "https://willamettecarpentry.com/creative-kitchen-island-paneling-ideas-to-add-custom-character-to-your-home/",
+      "title": "5 Creative Kitchen Island Paneling Ideas to Add Custom Character to Your Home",
+      "excerpt": "Discover 5 creative kitchen island paneling ideas to add luxury and custom character to your Vancouver home. Perfect for remodels and new custom builds. Explore now!",
+      "date": "June 8, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "wall-paneling"
+      ],
+      "image": "Web assets/Images/Blog/cards/creative-kitchen-island-paneling-ideas-to-add-custom-character-to-your-home.jpg"
+    },
+    {
+      "slug": "the-ultimate-guide-to-custom-kitchen-banquette-seating",
+      "href": "https://willamettecarpentry.com/the-ultimate-guide-to-custom-kitchen-banquette-seating/",
+      "title": "Maximizing Space: The Ultimate Guide to Custom Kitchen Banquette Seating",
+      "excerpt": "Discover how custom kitchen banquettes maximize space and style. Learn about design, installation, and benefits with Willamette Carpentry’s guide to Vancouver, WA.",
+      "date": "June 3, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-millwork"
+      ],
+      "image": "Web assets/Images/Blog/cards/the-ultimate-guide-to-custom-kitchen-banquette-seating.jpg"
+    },
+    {
+      "slug": "the-ultimate-guide-to-custom-wood-range-hoods",
+      "href": "https://willamettecarpentry.com/the-ultimate-guide-to-custom-wood-range-hoods/",
+      "title": "The Ultimate Guide to Custom Wood Range Hoods",
+      "excerpt": "Discover how custom wood range hoods enhance luxury kitchens. Design tips, installation insights, and expert advice for high-end home remodels.",
+      "date": "June 1, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-carpentry"
+      ],
+      "image": "Web assets/Images/Blog/cards/the-ultimate-guide-to-custom-wood-range-hoods.jpg"
+    },
+    {
+      "slug": "what-is-mdf-wall-paneling",
+      "href": "https://willamettecarpentry.com/what-is-mdf-wall-paneling/",
+      "title": "What Is MDF Wall Paneling? 7 Key Facts Vancouver, WA Homeowners Should Know",
+      "excerpt": "MDF wall paneling is an affordable, stylish way to upgrade homes in Vancouver, WA. Learn what it is, how it’s made, where to use it, costs in 2026, and local options for buying and installation.",
+      "date": "May 29, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "wall-paneling"
+      ],
+      "image": "Web assets/Images/Blog/cards/what-is-mdf-wall-paneling.jpg"
+    },
+    {
+      "slug": "how-to-remove-shower-wall-panels-without-damaging",
+      "href": "https://willamettecarpentry.com/how-to-remove-shower-wall-panels-without-damaging/",
+      "title": "How to Remove Shower Wall Panels Without Damaging Anything (2026 DIY Guide – Portland, OR)",
+      "excerpt": "Learn how to remove shower wall panels without damaging the walls, studs, or tub in your Portland, OR home. This 2026 DIY guide covers tools, safety, local codes, and step‑by‑step methods.",
+      "date": "May 27, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "wall-paneling"
+      ],
+      "image": "Web assets/Images/Blog/cards/how-to-remove-shower-wall-panels-without-damaging.jpg"
+    },
+    {
+      "slug": "how-to-match-decorative-wall-panels-with-ceiling-finishes-in-vancouver-wa-2026-style-guide",
+      "href": "https://willamettecarpentry.com/how-to-match-decorative-wall-panels-with-ceiling-finishes-in-vancouver-wa-2026-style-guide/",
+      "title": "How to Match Decorative Wall Panels with Ceiling Finishes in Vancouver, WA (2026 Style Guide)",
+      "excerpt": "Learn how to match decorative wall panels with ceiling finishes in Vancouver, WA homes in 2026 using smart color, texture, and lighting choices that fit Pacific Northwest light, climate, and building rules.",
+      "date": "May 25, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "wall-paneling"
+      ],
+      "image": "Web assets/Images/Blog/cards/how-to-match-decorative-wall-panels-with-ceiling-finishes-in-vancouver-wa-2026-style-guide.jpg"
+    },
+    {
+      "slug": "what-are-the-benefits-of-reusable-wall-panels",
+      "href": "https://willamettecarpentry.com/what-are-the-benefits-of-reusable-wall-panels/",
+      "title": "7 Powerful Benefits of Reusable Wall Panels in 2026",
+      "excerpt": "Discover the key benefits of reusable wall panels in 2026 for homes and businesses in Portland, from lower costs and faster installs to greener, more flexible spaces that can easily adapt as you grow.",
+      "date": "May 21, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "wall-paneling"
+      ],
+      "image": "Web assets/Images/Blog/cards/what-are-the-benefits-of-reusable-wall-panels.webp"
+    },
+    {
+      "slug": "smart-steps-to-remove-wall-paneling-without-wrecking-drywall",
+      "href": "https://willamettecarpentry.com/smart-steps-to-remove-wall-paneling-without-wrecking-drywall/",
+      "title": "Smart Steps to Remove Wall Paneling Without Wrecking Drywall",
+      "excerpt": "Learn how to remove paneling from walls the smart way in 2026 with step-by-step methods for nailed and glued panels, updated safety tips, and wall repair advice.",
+      "date": "May 19, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "wall-paneling"
+      ],
+      "image": "Web assets/Images/Blog/cards/smart-steps-to-remove-wall-paneling-without-wrecking-drywall.jpg"
+    },
+    {
+      "slug": "how-to-install-shower-wall-panels",
+      "href": "https://willamettecarpentry.com/how-to-install-shower-wall-panels/",
+      "title": "How to Install Shower Wall Panels: 7‑Step 2026 Guide (Vancouver, WA)",
+      "excerpt": "Learn how to install shower wall panels step by step in 2026, from prep to sealing, so your Vancouver, Washington bathroom gets a durable, low‑maintenance, waterproof shower upgrade that looks great and lasts.",
+      "date": "May 14, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "wall-paneling"
+      ],
+      "image": "Web assets/Images/Blog/cards/how-to-install-shower-wall-panels.jpg"
+    },
+    {
+      "slug": "how-much-does-it-cost-to-install-a-sauna-in-vancouver",
+      "href": "https://willamettecarpentry.com/how-much-does-it-cost-to-install-a-sauna-in-vancouver/",
+      "title": "How Much Does It Cost to Install a Sauna in Vancouver, Washington, in 2026?",
+      "excerpt": "How much does it cost to install a sauna in Vancouver, WA, in 2026? See real price ranges, local cost factors, and smart ways to plan your project.",
+      "date": "May 11, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-sauna-installers"
+      ],
+      "image": "Web assets/Images/Blog/cards/how-much-does-it-cost-to-install-a-sauna-in-vancouver.jpg"
+    },
+    {
+      "slug": "7-custom-sauna-cost-secrets-for-2026-what-homeowners-really-pay",
+      "href": "https://willamettecarpentry.com/7-custom-sauna-cost-secrets-for-2026-what-homeowners-really-pay/",
+      "title": "7 Custom Sauna Cost Secrets for 2026: What Homeowners Really Pay",
+      "excerpt": "Learn the real custom sauna cost in 2026, what actually drives the price, and how to plan a custom sauna that fits your space, budget, and wellness goals.",
+      "date": "May 6, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-sauna-installers"
+      ],
+      "image": "Web assets/Images/Blog/cards/7-custom-sauna-cost-secrets-for-2026-what-homeowners-really-pay.jpg"
+    },
+    {
+      "slug": "integrate-custom-millwork-into-your-renovation-plan",
+      "href": "https://willamettecarpentry.com/integrate-custom-millwork-into-your-renovation-plan/",
+      "title": "Smart Ways to Integrate Custom Millwork Into Your Renovation Plan",
+      "excerpt": "Learn how to integrate custom millwork into a renovation plan the smart way—set goals, budget, and timeline so your cabinets, built‑ins, and trim look great and work hard in any home.",
+      "date": "May 4, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-carpentry"
+      ],
+      "image": "Web assets/Images/Blog/cards/integrate-custom-millwork-into-your-renovation-plan.jpg"
+    },
+    {
+      "slug": "12-crucial-insights-on-custom-millwork-cost-per-foot-in-2026",
+      "href": "https://willamettecarpentry.com/12-crucial-insights-on-custom-millwork-cost-per-foot-in-2026/",
+      "title": "12 Crucial Insights on Custom Millwork Cost Per Foot in 2026",
+      "excerpt": "Custom millwork cost in Portland, Oregon, typically ranges from $500–$1,200 per linear foot in 2026. Learn average project totals, local price factors, and smart ways to budget for bespoke cabinetry and trim.",
+      "date": "May 1, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-carpentry"
+      ],
+      "image": "Web assets/Images/Blog/cards/12-crucial-insights-on-custom-millwork-cost-per-foot-in-2026.jpg"
+    },
+    {
+      "slug": "blending-function-and-fun-custom-carpentry-for-hidden-rooms-in-the-pacific-northwest",
+      "href": "https://willamettecarpentry.com/blending-function-and-fun-custom-carpentry-for-hidden-rooms-in-the-pacific-northwest/",
+      "title": "Hidden Rooms in the Pacific Northwest: Custom Carpentry That Wows",
+      "excerpt": "Hidden rooms in the Pacific Northwest can be cozy, secure, and downright fun—if they’re built with smart carpentry, safe egress habits, and moisture-aware materials for PNW homes.",
+      "date": "April 29, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-carpentry"
+      ],
+      "image": "Web assets/Images/Blog/cards/blending-function-and-fun-custom-carpentry-for-hidden-rooms-in-the-pacific-northwest.jpg"
+    },
+    {
+      "slug": "powerful-custom-woodwork-projects-that-elevate-homes-in-portland-and-vancouver",
+      "href": "https://willamettecarpentry.com/powerful-custom-woodwork-projects-that-elevate-homes-in-portland-and-vancouver/",
+      "title": "Powerful Custom Woodwork Projects That Elevate Homes in Portland and Vancouver",
+      "excerpt": "Discover custom woodwork projects that take homes from “nice” to truly built-in—plus planning tips, materials, timelines, and local permit and safety notes for Portland and Vancouver.",
+      "date": "April 27, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-carpentry"
+      ],
+      "image": "Web assets/Images/Blog/cards/powerful-custom-woodwork-projects-that-elevate-homes-in-portland-and-vancouver.jpg"
+    },
+    {
+      "slug": "worthy-creative-secret-door-ideas-vancouver-homeowners-are-loving-2026",
+      "href": "https://willamettecarpentry.com/worthy-creative-secret-door-ideas-vancouver-homeowners-are-loving-2026/",
+      "title": "Worthy Creative Secret Door Ideas Vancouver Homeowners Are Loving (2026)",
+      "excerpt": "Discover Creative Secret Door Ideas Vancouver Homeowners Are Loving—smart, stylish ways to hide storage, add privacy, and create “wow” moments, plus Vancouver permit and safety tips.",
+      "date": "April 22, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "door-install"
+      ],
+      "image": "Web assets/Images/Blog/cards/worthy-creative-secret-door-ideas-vancouver-homeowners-are-loving-2026.jpg"
+    },
+    {
+      "slug": "vancouvers-new-obsession-sleek-pivot-door-designs-for-modern-living-in-2026",
+      "href": "https://willamettecarpentry.com/vancouvers-new-obsession-sleek-pivot-door-designs-for-modern-living-in-2026/",
+      "title": "Vancouver’s New Obsession: Sleek Pivot Door Designs for Modern Living in 2026",
+      "excerpt": "Discover why sleek pivot door designs for modern living are taking over Vancouver homes in 2026. Explore styles, materials, costs, and FAQs to inspire your next home upgrade.",
+      "date": "April 22, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "custom-carpentry"
+      ],
+      "image": "Web assets/Images/Blog/cards/vancouvers-new-obsession-sleek-pivot-door-designs-for-modern-living-in-2026.jpg"
+    },
+    {
+      "slug": "smart-ways-vancouver-carpenters-build-functional-built-ins-for-small-spaces-in-2026",
+      "href": "https://willamettecarpentry.com/smart-ways-vancouver-carpenters-build-functional-built-ins-for-small-spaces-in-2026/",
+      "title": "Smart Ways Vancouver Carpenters Build Functional Built-Ins for Small Spaces in 2026",
+      "excerpt": "Discover how Vancouver carpenters design functional built-ins for small spaces with smart storage, vertical shelving, and multi-purpose furniture that makes every square inch work harder.",
+      "date": "April 20, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "carpenters-work"
+      ],
+      "image": "Web assets/Images/Blog/cards/smart-ways-vancouver-carpenters-build-functional-built-ins-for-small-spaces-in-2026.jpg"
+    },
+    {
+      "slug": "hidden-charm-how-to-add-secret-doors-to-your-portland-home-design",
+      "href": "https://willamettecarpentry.com/hidden-charm-how-to-add-secret-doors-to-your-portland-home-design/",
+      "title": "Hidden Charm: How to Add Secret Doors to Your Portland Home Design",
+      "excerpt": "Discover how to add hidden charm and practical function with secret doors in your Portland home design, from code‑safe layouts to 2025 design trends and smart hardware choices.",
+      "date": "April 17, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "door-install"
+      ],
+      "image": "Web assets/Images/Blog/cards/hidden-charm-how-to-add-secret-doors-to-your-portland-home-design.jpg"
+    },
+    {
+      "slug": "7-stunning-reasons-pivot-doors-are-portlands-hottest-luxury-entry-upgrade",
+      "href": "https://willamettecarpentry.com/7-stunning-reasons-pivot-doors-are-portlands-hottest-luxury-entry-upgrade/",
+      "title": "7 Stunning Reasons Pivot Doors Are Portland’s Hottest Luxury Entry Upgrade",
+      "excerpt": "Discover why pivot doors are becoming Portland’s go-to luxury entry upgrade—styles, costs, weather tips, and how to choose the right builder for a flawless, modern front door.",
+      "date": "April 15, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "door-install"
+      ],
+      "image": "Web assets/Images/Blog/cards/7-stunning-reasons-pivot-doors-are-portlands-hottest-luxury-entry-upgrade.jpg"
+    },
+    {
+      "slug": "top-barn-door-designs-in-vancouver-wa-for-2026",
+      "href": "https://willamettecarpentry.com/top-barn-door-designs-in-vancouver-wa-for-2026/",
+      "title": "Sliding into Style: Top Barn Door Designs in Vancouver, WA for 2026",
+      "excerpt": "Discover the top barn door designs in Vancouver, WA for 2026, from rustic reclaimed wood to sleek black modern sliders. Get ideas, local tips, and style inspiration before you install.",
+      "date": "April 13, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "barn-doors"
+      ],
+      "image": "Web assets/Images/Blog/cards/top-barn-door-designs-in-vancouver-wa-for-2026.jpg"
+    },
+    {
+      "slug": "7-bold-ways-of-mixing-metal-and-wood",
+      "href": "https://willamettecarpentry.com/7-bold-ways-of-mixing-metal-and-wood/",
+      "title": "7 Bold Ways of Mixing Metal and Wood: Modern Staircase Ideas for Oregon Home",
+      "excerpt": "Discover Mixing Metal and Wood: Modern Staircase Ideas for Oregon Home—styles, safety basics, 2026 trends, and Oregon-ready tips for a warm, modern look.",
+      "date": "April 10, 2026",
+      "comments": "No Comments",
+      "categories": [
+        "staircase"
+      ],
+      "image": "Web assets/Images/Blog/cards/7-bold-ways-of-mixing-metal-and-wood.jpg"
+    }
+  ],
+  "featured": {
+    "title": "As Featured In",
+    "text": "Willamette Company’s exceptional finished carpentry has been proudly featured in renowned publications, showcasing our dedication to craftsmanship and design excellence.",
+    "logos": [
+      {
+        "image": "Web assets/Images/Featured/luxe.png",
+        "alt": "Luxe Interiors + Design",
+        "mod": "luxe",
+        "href": "https://luxesource.com/article/oregon-coast-home-one-surroundings"
+      },
+      {
+        "image": "Web assets/Images/Featured/st-jude-full-color.webp",
+        "alt": "St. Jude Dream Home",
+        "mod": "stjude-color",
+        "href": "https://marnellahomes.com/stjude/"
+      },
+      {
+        "image": "Web assets/Images/Featured/portrait.png",
+        "alt": "Portrait magazine",
+        "mod": "portrait",
+        "href": "https://www.portraitmagazine.com/56-northwest-hilltop"
+      }
+    ]
+  }
+}

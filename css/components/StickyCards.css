@@ -1,0 +1,77 @@
+/* StickyCards — becomes the <style> of src/components/StickyCards.astro
+   Services › "Finalizing Your … Project". Live 486882e: 1440px row, 64px gap,
+   sticky heading (top 100px, desktop + laptop), stacked cards (24px padding, 2px radius, 0 0 2px shadow). */
+
+.sticky-cards {
+  padding-block: var(--space-section);
+}
+
+.sticky-cards__inner {
+  display: flex;
+  align-items: flex-start;
+  gap: 4rem;
+  width: min(90rem, calc(100% - var(--container-gutter)));
+  margin-inline: auto;
+}
+
+.sticky-cards__aside {
+  flex: 0 0 34.4375rem;  /* 551px */
+  padding-inline-start: 3.125rem;
+}
+
+.sticky-cards__title {
+  position: sticky;
+  top: 6.25rem;
+}
+
+.sticky-cards__list {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  gap: var(--space-xs);
+  padding-inline-end: 3.125rem;
+}
+
+.sticky-cards--reverse .sticky-cards__inner {
+  flex-direction: row-reverse;  /* heading on the right (Our Process, Types of Pivot Doors…) */
+}
+
+.sticky-cards--reverse .sticky-cards__aside {
+  padding-inline: 0 3.125rem;
+}
+
+.sticky-cards--reverse .sticky-cards__list {
+  padding-inline: 3.125rem 0;
+}
+
+.sticky-cards__title--center {
+  text-align: center;
+}
+
+.info-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  padding: 1.5rem;
+  border-radius: 2px;
+  box-shadow: 0 0 2px 0 var(--color-black-50);
+}
+
+.info-card .t-body {
+  max-width: none;
+}
+
+@media (max-width: 1024px) {
+  .sticky-cards__inner,
+  .sticky-cards--reverse .sticky-cards__inner {
+    flex-direction: column;
+  }
+  .sticky-cards__aside,
+  .sticky-cards__list {
+    flex-basis: auto;
+    padding-inline: 0;
+  }
+  .sticky-cards__title {
+    position: static;
+  }
+}

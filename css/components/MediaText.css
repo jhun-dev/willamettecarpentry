@@ -1,0 +1,156 @@
+/* MediaText — becomes the <style> of src/components/MediaText.astro
+   Two-column section: text column + one or two fixed-height images.
+   Live: grid repeat(2, 1fr), gap 5vw, padding 100px 0, align-items center.
+   Slots: body (heading, text, accordion…) and media (images). Order follows the markup. */
+
+.media-text {
+  padding-block: var(--space-section);
+}
+
+.media-text__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 5vw;
+}
+
+.media-text--narrow .media-text__grid {
+  max-width: 81.25rem;  /* 1300px row (area pages, 650px columns) */
+}
+
+/* One live section rendered as several MediaText rows (Secret Doors, Happy Valley, Hillsboro) */
+.media-text--join-next {
+  padding-block-end: 0;
+}
+
+.media-text--joined {
+  padding-block-start: var(--join-gap, var(--space-section));
+}
+
+.media-text__body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  min-width: 0;
+}
+
+.media-text__body--inset-start {
+  padding-inline-start: 3.125rem;
+}
+
+.media-text__body--inset-end {
+  padding-inline-end: 3.125rem;
+}
+
+.media-text__title--narrow {
+  max-width: 31.25rem;  /* 500px heading box */
+}
+
+.media-text__text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9em;           /* live p margin-bottom 14.4px */
+  margin-block-end: var(--space-m);
+}
+
+.media-text__text--last {
+  margin-block-end: 0;
+}
+
+.media-text__text--owner {
+  margin-block-end: 2.5rem;
+}
+
+.media-text__media {
+  display: grid;
+  grid-template-columns: repeat(var(--media-cols, 1), minmax(0, 1fr));
+  gap: var(--space-m);
+}
+
+.media-text__media--pair {
+  --media-cols: 2;
+}
+
+.media-text__media--collage {
+  --media-cols: 2;      /* sauna: two tall images over smaller landscape ones */
+}
+
+.media-text__media--collage .media-text__img:nth-child(n+3) {
+  --img-h: 16.6875rem;  /* 267px */
+}
+
+.media-text__img {
+  width: 100%;
+  height: var(--img-h, 37.5rem);
+  object-fit: cover;
+  object-position: var(--img-pos, 50% 50%);
+}
+
+.media-text__img--tall {
+  --img-h: 53.75rem;    /* 860px owner portrait */
+  --img-pos: 50% 0%;
+}
+
+.media-text__img--h700 {
+  --img-h: 43.75rem;    /* 700px */
+}
+
+.media-text__img--bottom {
+  --img-pos: 50% 100%;
+}
+
+@media (max-width: 1024px) {
+  .media-text__grid {
+    grid-template-columns: 1fr;
+  }
+  .media-text__body--inset-start,
+  .media-text__body--inset-end {
+    padding-inline: 0;
+  }
+  /* Live stacks the image above the text on most pages (not About) */
+  .media-text--media-top .media-text__media {
+    order: -1;
+  }
+}
+
+@media (max-width: 767px) {
+  .media-text__media--pair {
+    gap: var(--space-2xs);
+  }
+  .media-text__img {
+    --img-h: 21.875rem;  /* 350px */
+  }
+  .media-text__img--tall,
+  .media-text__img--h700 {
+    --img-h: 22.5rem;    /* 360px */
+  }
+  .media-text__media--collage .media-text__img:nth-child(n+3) {
+    --img-h: 10rem;
+  }
+  .media-text__img--short-mobile {
+    --img-h: 12.5rem;    /* 200px */
+  }
+}
+
+/* Blog post body rows (live post content): 60px side padding on tablet, 40px on phones,
+   and image pairs stack (12px gap) on phones */
+@media (max-width: 1024px) {
+  .media-text--post .media-text__grid {
+    width: calc(100% - 7.5rem);
+  }
+}
+
+@media (max-width: 767px) {
+  .media-text--post .media-text__grid {
+    width: calc(100% - 5rem);
+  }
+  .media-text--post .media-text__media--pair {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Live post text editors: every paragraph keeps the theme's 0.9rem bottom margin (incl. the last) */
+.media-text--post .prose {
+  gap: 0.9rem;
+  padding-block-end: 0.9rem;
+}

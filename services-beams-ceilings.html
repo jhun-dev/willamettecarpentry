@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beams Vancouver, WA | Willamette Carpentry</title>
+  <meta name="description" content="Discover top-quality custom beams Vancouver with Willamette Carpentry. Expert craftsmanship for durable, stylish beams to enhance your space.">
+  <link rel="icon" type="image/png" sizes="32x32" href="Web%20assets/Favicon/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="Web%20assets/Favicon/favicon-192.png">
+  <link rel="apple-touch-icon" href="Web%20assets/Favicon/apple-touch-icon.png">
+  <!-- Lato + Roboto are the site's Google fonts. Times Now is self-hosted (css/global.css @font-face). -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400&family=Roboto:wght@400&display=swap">
+  <!-- Layout: src/layouts/BaseLayout.astro imports global.css; each component imports its own CSS -->
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/components/SiteHeader.css">
+  <link rel="stylesheet" href="css/components/PageHero.css">
+  <link rel="stylesheet" href="css/components/MediaText.css">
+  <link rel="stylesheet" href="css/components/Accordion.css">
+  <link rel="stylesheet" href="css/components/ImageCards.css">
+  <link rel="stylesheet" href="css/components/TextBlock.css">
+  <link rel="stylesheet" href="css/components/StickyCards.css">
+  <link rel="stylesheet" href="css/components/Gallery.css">
+  <link rel="stylesheet" href="css/components/ServiceCards.css">
+  <link rel="stylesheet" href="css/components/CtaPanel.css">
+  <link rel="stylesheet" href="css/components/SiteFooter.css">
+  <link rel="stylesheet" href="css/components/MobileMenu.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <!-- ===== Component: SiteHeader (src/components/SiteHeader.astro) ===== -->
+  <!-- Header A: transparent over the hero -->
+  <header class="site-header site-header--a">
+    <div class="container site-header__inner">
+      <div class="site-header__top">
+        <a class="site-header__phone t-label" href="tel:971-500-0996">971-500-0996</a>
+        <a class="site-header__logo" href="index.html" aria-label="Willamette Carpentry home">
+          <img src="Web%20assets/Logos/willamette-logo-white.png" width="1024" height="326" alt="">
+        </a>
+        <a class="site-header__email t-label" href="mailto:office@willamettecarpentry.com">office@willamettecarpentry.com</a>
+      </div>
+      <div class="site-header__bar">
+        <button class="site-header__toggle" type="button" aria-controls="site-menu" aria-expanded="false" aria-label="Open menu" data-menu-open>
+          <img class="icon" src="Web%20assets/Icons/icon-menu.svg" width="448" height="512" alt="">
+        </button>
+        <nav class="nav" aria-label="Primary">
+          <ul class="nav__list">
+            <li class="nav__item"><a class="nav__link" href="index.html">Home</a></li>
+            <li class="nav__item"><a class="nav__link" href="about.html">About</a></li>
+            <li class="nav__item"><a class="nav__link" href="portfolio.html">Portfolio</a></li>
+            <li class="nav__item nav__item--has-sub">
+              <a class="nav__link" href="#" aria-haspopup="true">Services <img class="icon" src="Web%20assets/Icons/icon-caret-down.svg" width="320" height="512" alt=""></a>
+              <ul class="nav__sub">
+                  <li><a href="services-staircase.html">Staircase</a></li>
+                  <li><a href="services-crown.html">Crown</a></li>
+                  <li><a href="services-barn-doors.html">Barn Doors</a></li>
+                  <li><a href="services-door-install.html">Door Install</a></li>
+                  <li><a href="services-benches-built-ins.html">Benches &amp; Built-ins</a></li>
+                  <li><a href="services-closet-shelving.html">Closet Shelving</a></li>
+                  <li><a href="services-custom-woodwork.html">Custom Woodwork</a></li>
+                  <li><a href="services-wall-paneling.html">Wall Paneling</a></li>
+                  <li><a href="services-pivot-doors.html">Pivot Doors</a></li>
+                  <li><a href="services-mantels-fireplace.html">Mantels &amp; Fireplace</a></li>
+                  <li><a href="services-secret-doors.html">Secret Doors</a></li>
+                  <li><a href="services-beams-ceilings.html" aria-current="page">Beams &amp; Ceilings</a></li>
+                  <li><a href="services-custom-sauna.html">Custom Sauna</a></li>
+              </ul>
+            </li>
+            <li class="nav__item"><a class="nav__link" href="testimonials.html">Testimonials</a></li>
+            <li class="nav__item"><a class="nav__link" href="careers.html">Careers</a></li>
+            <li class="nav__item"><a class="nav__link" href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <a class="site-header__bar-logo" href="index.html" aria-label="Willamette Carpentry home">
+          <img src="Web%20assets/Logos/willamette-logo-white.png" width="1024" height="326" alt="">
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Header B: scrolled-state copy, fixed behind the hero (visual duplicate; follows the section theme) -->
+  <header class="site-header site-header--b" aria-hidden="true">
+    <div class="container site-header__inner">
+      <div class="site-header__bar">
+        <button class="site-header__toggle" type="button" tabindex="-1" aria-controls="site-menu" aria-expanded="false" aria-label="Open menu" data-menu-open>
+          <img class="icon" src="Web%20assets/Icons/icon-menu.svg" width="448" height="512" alt="">
+        </button>
+        <nav class="nav">
+          <ul class="nav__list">
+            <li class="nav__item"><a class="nav__link" href="index.html" tabindex="-1">Home</a></li>
+            <li class="nav__item"><a class="nav__link" href="about.html" tabindex="-1">About</a></li>
+            <li class="nav__item"><a class="nav__link" href="portfolio.html" tabindex="-1">Portfolio</a></li>
+            <li class="nav__item nav__item--has-sub">
+              <a class="nav__link" href="#" tabindex="-1">Services <img class="icon" src="Web%20assets/Icons/icon-caret-down.svg" width="320" height="512" alt=""></a>
+              <ul class="nav__sub">
+                  <li><a href="services-staircase.html" tabindex="-1">Staircase</a></li>
+                  <li><a href="services-crown.html" tabindex="-1">Crown</a></li>
+                  <li><a href="services-barn-doors.html" tabindex="-1">Barn Doors</a></li>
+                  <li><a href="services-door-install.html" tabindex="-1">Door Install</a></li>
+                  <li><a href="services-benches-built-ins.html" tabindex="-1">Benches &amp; Built-ins</a></li>
+                  <li><a href="services-closet-shelving.html" tabindex="-1">Closet Shelving</a></li>
+                  <li><a href="services-custom-woodwork.html" tabindex="-1">Custom Woodwork</a></li>
+                  <li><a href="services-wall-paneling.html" tabindex="-1">Wall Paneling</a></li>
+                  <li><a href="services-pivot-doors.html" tabindex="-1">Pivot Doors</a></li>
+                  <li><a href="services-mantels-fireplace.html" tabindex="-1">Mantels &amp; Fireplace</a></li>
+                  <li><a href="services-secret-doors.html" tabindex="-1">Secret Doors</a></li>
+                  <li><a href="services-beams-ceilings.html" tabindex="-1" aria-current="page">Beams &amp; Ceilings</a></li>
+                  <li><a href="services-custom-sauna.html" tabindex="-1">Custom Sauna</a></li>
+              </ul>
+            </li>
+            <li class="nav__item"><a class="nav__link" href="testimonials.html" tabindex="-1">Testimonials</a></li>
+            <li class="nav__item"><a class="nav__link" href="careers.html" tabindex="-1">Careers</a></li>
+            <li class="nav__item"><a class="nav__link" href="contact.html" tabindex="-1">Contact</a></li>
+          </ul>
+        </nav>
+        <a class="site-header__bar-logo" href="index.html" tabindex="-1">
+          <img src="Web%20assets/Logos/willamette-logo-white.png" width="1024" height="326" alt="">
+        </a>
+      </div>
+    </div>
+  </header>
+  <!-- ===== /Component: SiteHeader ===== -->
+
+  <main id="content">
+    <!-- ===== Component: PageHero (src/components/PageHero.astro) ===== -->
+    <section class="page-hero" aria-labelledby="page-title" data-theme="dark">
+      <img class="page-hero__bg" src="Web%20assets/Images/Services/beams-ceilings/hero.jpg" width="1535" height="1025" alt="">
+      <div class="page-hero__inner">
+        <div class="page-hero__content">
+          <h1 class="t-display" id="page-title">Beams Installation &amp; Restoration in Vancouver, WA</h1>
+          <p class="t-body page-hero__text">Beams Vancouver, WA – At Willamette Carpentry, we specialize in top-quality beam installation and restoration services, serving Vancouver, WA, and throughout Oregon and Washington. Our expertly crafted beams are designed to enhance both structural integrity and aesthetic appeal, making them a vital feature in any space. Whether you’re constructing a modern building or preserving historical architecture, our team delivers meticulous craftsmanship and uses premium materials to ensure durable, visually striking results. We work closely with clients to tailor solutions to their unique architectural needs, seamlessly blending functionality with beauty to exceed expectations.</p>
+        </div>
+      </div>
+    </section>
+    <!-- ===== /Component: PageHero ===== -->
+
+    <!-- ===== Component: MediaText (src/components/MediaText.astro) ===== -->
+    <section class="surface-light media-text media-text--media-top" aria-labelledby="s1-title" data-theme="light" data-anim="fade-in">
+      <div class="container media-text__grid">
+        <div class="media-text__body">
+          <h2 class="t-h2 media-text__title--narrow" id="s1-title" data-anim="fade-in-left">Excellence in Beam Craftsmanship</h2>
+          <div class="prose t-body">
+            <p>At <a href="index.html">Willamette Carpentry</a>, we focus on delivering premium beam installation and restoration services that combine structural integrity with timeless design. Our team of experts ensures each project is completed with precision, using the highest-quality materials to meet the demands of both modern and traditional architecture. With over 20 years of experience serving the Vancouver area, we have built a reputation for reliability, attention to detail, and craftsmanship that stands the test of time. Whether you need beams for structural support or decorative enhancement, we tailor our services to align with your project goals. Let us elevate your space with expertly crafted beam solutions designed to last.</p>
+          </div>
+        </div>
+        <div class="media-text__media">
+          <img class="media-text__img" src="Web%20assets/Images/Services/beams-ceilings/beams-ceilings-01.jpg" width="1600" height="1068" alt="" loading="lazy" style="--img-pos: 50% 100%">
+        </div>
+      </div>
+    </section>
+    <!-- ===== /Component: MediaText ===== -->
+
+    <!-- ===== Component: MediaText (src/components/MediaText.astro) ===== -->
+    <section class="surface-light media-text media-text--media-top" aria-labelledby="s2-title" data-theme="light" data-anim="fade-in">
+      <div class="container media-text__grid">
+        <div class="media-text__media">
+          <img class="media-text__img" src="Web%20assets/Images/Services/beams-ceilings/beams-ceilings-02.jpg" width="1600" height="1200" alt="" loading="lazy">
+        </div>
+        <div class="media-text__body">
+          <h2 class="t-h2 media-text__title--narrow" id="s2-title" data-anim="fade-in-left">Ceilings</h2>
+          <div class="prose t-body">
+            <p>At Willamette Carpentry, we also specialize in custom ceilings that transform any room into a striking architectural feature. From timeless wood ceilings that add warmth and character to sleek modern ceiling beams and elegant decorative ceilings, we offer a range of styles to match your design vision. Each ceiling is crafted with precision and tailored to complement your space, ensuring both beauty and durability. Our team works closely with you to create ceiling solutions that seamlessly blend style, function, and craftsmanship.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ===== /Component: MediaText ===== -->
+
+    <!-- ===== Component: ImageCards (src/components/ImageCards.astro) ===== -->
+    <section class="surface-light image-cards" aria-labelledby="s3-title" data-theme="light">
+      <div class="container image-cards__inner">
+        <h2 class="t-h2 image-cards__title" id="s3-title">Types of Beams</h2>
+        <!-- Live: hovering a card slides in the description panel (kept, CSS only; also opens on keyboard focus) -->
+        <div class="image-cards__grid">
+          <article class="image-card" tabindex="0" style="--pos: 50% 50%">
+            <img class="image-card__img" src="Web%20assets/Images/Services/beams-ceilings/beams-ceilings-03.jpg" width="1200" height="800" alt="" loading="lazy">
+            <p class="t-h4 image-card__label" aria-hidden="true">Structural Beams</p>
+            <div class="image-card__panel">
+              <h3 class="t-h4">Structural Beams</h3>
+              <div class="prose t-body">
+                <p>Our structural beams are designed to combine strength and visual appeal. Whether you’re building a new home or renovating an existing space, these beams are crafted to support open layouts or complex architectural designs. Each beam is precision-engineered to ensure durability and a seamless fit within your project, making them both functional and visually striking.</p>
+              </div>
+            </div>
+          </article>
+          <article class="image-card" tabindex="0" style="--pos: 50% 50%">
+            <img class="image-card__img" src="Web%20assets/Images/Services/beams-ceilings/beams-ceilings-04.jpg" width="1200" height="800" alt="" loading="lazy">
+            <p class="t-h4 image-card__label" aria-hidden="true">Decorative Beams</p>
+            <div class="image-card__panel">
+              <h3 class="t-h4">Decorative Beams</h3>
+              <div class="prose t-body">
+                <p>Decorative beams enhance the look and feel of any space. Perfect for adding charm and style, these beams can match a variety of interior designs, from sleek and modern to rustic and traditional. Our team will work with you to select the right materials and finishes, creating a focal point that adds personality to your home or office.</p>
+              </div>
+            </div>
+          </article>
+          <article class="image-card" tabindex="0" style="--pos: 50% 50%">
+            <img class="image-card__img" src="Web%20assets/Images/Services/beams-ceilings/beams-ceilings-05.jpg" width="1200" height="900" alt="" loading="lazy">
+            <p class="t-h4 image-card__label" aria-hidden="true">Reclaimed Beams</p>
+            <div class="image-card__panel">
+              <h3 class="t-h4">Reclaimed Beams</h3>
+              <div class="prose t-body">
+                <p>Reclaimed beams bring a unique story and timeless character to your project. Sourced from historical structures, these beams are carefully restored to maintain their original charm while meeting modern structural standards. They’re an eco-friendly option that adds warmth, texture, and a sense of history to your space.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- ===== /Component: ImageCards ===== -->
+
+    <!-- ===== Component: MediaText (src/components/MediaText.astro) ===== -->
+    <section class="surface-light media-text media-text--media-top" aria-labelledby="s4-title" data-theme="light" data-anim="fade-in">
+      <div class="container media-text__grid">
+        <div class="media-text__media media-text__media--pair">
+          <img class="media-text__img" src="Web%20assets/Images/Services/beams-ceilings/beams-ceilings-06.jpg" width="1600" height="1066" alt="Beams Vancouver" loading="lazy">
+          <img class="media-text__img" src="Web%20assets/Images/Services/beams-ceilings/beams-ceilings-07.jpg" width="1600" height="1067" alt="Beams Vancouver" loading="lazy">
+        </div>
+        <div class="media-text__body">
+          <h2 class="t-h2" id="s4-title" data-anim="fade-in-right">Factors to Consider When Crafting Beams</h2>
+          <!-- ===== Component: Accordion (src/components/Accordion.astro) ===== -->
+          <div class="accordion">
+            <details class="accordion__item" name="s4-acc1" open>
+              <summary class="accordion__title">
+                <span>Material Quality</span>
+                <img class="icon accordion__icon accordion__icon--plus" src="Web%20assets/Icons/icon-plus.svg" width="448" height="512" alt="">
+                <img class="icon accordion__icon accordion__icon--minus" src="Web%20assets/Icons/icon-minus.svg" width="448" height="512" alt="">
+              </summary>
+              <div class="accordion__content t-body">
+                <p>The quality of materials used in crafting beams in Vancouver, WA significantly impacts their performance and durability. High-grade materials ensure that these beams can bear loads effectively and resist various environmental stresses, providing long-lasting support for structures.</p>
+              </div>
+            </details>
+            <details class="accordion__item" name="s4-acc1">
+              <summary class="accordion__title">
+                <span>Design Specifications</span>
+                <img class="icon accordion__icon accordion__icon--plus" src="Web%20assets/Icons/icon-plus.svg" width="448" height="512" alt="">
+                <img class="icon accordion__icon accordion__icon--minus" src="Web%20assets/Icons/icon-minus.svg" width="448" height="512" alt="">
+              </summary>
+              <div class="accordion__content t-body">
+                <p>Design specifications must be carefully considered to ensure that beams fit perfectly within the overall structural framework. This includes dimensions, load-bearing capacity, and aesthetic considerations.</p>
+              </div>
+            </details>
+            <details class="accordion__item" name="s4-acc1">
+              <summary class="accordion__title">
+                <span>Load-Bearing Capacity</span>
+                <img class="icon accordion__icon accordion__icon--plus" src="Web%20assets/Icons/icon-plus.svg" width="448" height="512" alt="">
+                <img class="icon accordion__icon accordion__icon--minus" src="Web%20assets/Icons/icon-minus.svg" width="448" height="512" alt="">
+              </summary>
+              <div class="accordion__content t-body">
+                <p>Understanding the load-bearing capacity of beams is essential for ensuring they can support the intended loads. This involves calculating the forces that will act on the beams and selecting materials and designs that can handle these forces.</p>
+              </div>
+            </details>
+          </div>
+          <!-- ===== /Component: Accordion ===== -->
+        </div>
+      </div>
+    </section>
+    <!-- ===== /Component: MediaText ===== -->
+
+    <!-- ===== Component: TextBlock (src/components/TextBlock.astro) ===== -->
+    <section class="text-block text-block--dark" aria-labelledby="s5-title" data-theme="light" data-anim="fade-in">
+      <div class="container text-block__inner">
+        <h2 class="t-h2" id="s5-title">Enhance Your Space with <br>Our Beam Expertise</h2>
+        <!-- ===== Component: Accordion (src/components/Accordion.astro) ===== -->
+        <div class="accordion">
+          <details class="accordion__item" name="s5-acc1">
+            <summary class="accordion__title">
+              <span>Customization at Its Best</span>
+              <img class="icon accordion__icon accordion__icon--plus" src="Web%20assets/Icons/icon-plus.svg" width="448" height="512" alt="">
+              <img class="icon accordion__icon accordion__icon--minus" src="Web%20assets/Icons/icon-minus.svg" width="448" height="512" alt="">
+            </summary>
+            <div class="accordion__content t-body">
+              <p>At Willamette Carpentry, we specialize in tailoring beam installations and restorations to align with your distinctive style preferences while ensuring structural integrity. Our expertise spans from incorporating reclaimed wood for a timeless rustic ambiance to utilizing engineered beams for a sleek, contemporary appeal, ensuring that every project meets both aesthetic and functional requirements seamlessly. Let us transform your space with craftsmanship that reflects your vision and enhances the character of your property.</p>
+            </div>
+          </details>
+          <details class="accordion__item" name="s5-acc1">
+            <summary class="accordion__title">
+              <span>Seamless Integration with Existing Structures</span>
+              <img class="icon accordion__icon accordion__icon--plus" src="Web%20assets/Icons/icon-plus.svg" width="448" height="512" alt="">
+              <img class="icon accordion__icon accordion__icon--minus" src="Web%20assets/Icons/icon-minus.svg" width="448" height="512" alt="">
+            </summary>
+            <div class="accordion__content t-body">
+              <p>Our expertise extends beyond mere beam installation; it focuses on seamlessly integrating new elements with your building’s existing architecture. By carefully blending new installations with your structure’s aesthetics, we ensure a cohesive and visually pleasing outcome while enhancing structural stability. This approach guarantees that our work not only improves the appearance but also contributes to the long-term durability of your property.</p>
+            </div>
+          </details>
+          <details class="accordion__item" name="s5-acc1">
+            <summary class="accordion__title">
+              <span>Eco-Friendly Options</span>
+              <img class="icon accordion__icon accordion__icon--plus" src="Web%20assets/Icons/icon-plus.svg" width="448" height="512" alt="">
+              <img class="icon accordion__icon accordion__icon--minus" src="Web%20assets/Icons/icon-minus.svg" width="448" height="512" alt="">
+            </summary>
+            <div class="accordion__content t-body">
+              <p>We prioritize sustainability in every aspect of our operations. Our eco-friendly beam options feature wood sourced from sustainable forests, ensuring minimal environmental impact. We employ treatments that further enhance durability while adhering to strict environmental standards, enabling you to construct responsibly and in line with your green initiatives.</p>
+            </div>
+          </details>
+          <details class="accordion__item" name="s5-acc1">
+            <summary class="accordion__title">
+              <span>Consultation and Support</span>
+              <img class="icon accordion__icon accordion__icon--plus" src="Web%20assets/Icons/icon-plus.svg" width="448" height="512" alt="">
+              <img class="icon accordion__icon accordion__icon--minus" src="Web%20assets/Icons/icon-minus.svg" width="448" height="512" alt="">
+            </summary>
+            <div class="accordion__content t-body">
+              <p>At Willamette Carpentry, each project commences with a thorough consultation aimed at grasping your unique needs and aspirations. We are committed to providing ongoing support post-project, ensuring your complete satisfaction and the enduring quality of your beams. Our dedication extends to ensuring that your vision is realized with craftsmanship that withstands the test of time.</p>
+            </div>
+          </details>
+        </div>
+        <!-- ===== /Component: Accordion ===== -->
+      </div>
+    </section>
+    <!-- ===== /Component: TextBlock ===== -->
+
+    <!-- ===== Component: StickyCards (src/components/StickyCards.astro) ===== -->
+    <section class="surface-light sticky-cards sticky-cards--reverse" aria-labelledby="s6-title" data-theme="light" data-anim="fade-in">
+      <div class="sticky-cards__inner">
+        <div class="sticky-cards__aside">
+          <h2 class="t-h2 sticky-cards__title" id="s6-title">Exceptional Service, Unmatched Results</h2>
+        </div>
+        <div class="sticky-cards__list">
+          <article class="info-card">
+            <h3 class="t-h3">Tailored Support for Architects and Designers</h3>
+            <div class="prose t-body">
+              <p>Willamette Carpentry works in close partnership with architects and designers, offering specialized knowledge in selecting and applying beams. This ensures that every structural component not only meets but enhances the design vision and technical requirements of each project. Their collaborative approach aims to integrate craftsmanship seamlessly into architectural plans, ensuring both aesthetic appeal and structural integrity.</p>
+            </div>
+          </article>
+          <article class="info-card">
+            <h3 class="t-h3">Educational Workshops and Seminars</h3>
+            <div class="prose t-body">
+              <p>We are dedicated to fostering knowledge and self-reliance through tailored educational experiences. Our workshops and seminars cater specifically to homeowners, contractors, and design professionals, equipping them with comprehensive insights into beam installation techniques, essential maintenance practices, and cutting-edge trends in carpentry. By empowering participants with this expertise, we aim to enhance their confidence and capabilities in handling beam-related projects effectively.</p>
+            </div>
+          </article>
+          <article class="info-card">
+            <h3 class="t-h3">Commitment to Community and Sustainability</h3>
+            <div class="prose t-body">
+              <p>Our commitment extends beyond our core services to encompass active participation in community-building projects. By promoting sustainable practices within our industry, we strive to foster a healthier environment and contribute to the strength of our community. This dedication underscores our holistic approach to making a positive impact both locally and environmentally.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- ===== /Component: StickyCards ===== -->
+
+    <!-- ===== Component: Gallery (src/components/Gallery.astro) ===== -->
+    <section class="surface-light gallery" aria-labelledby="s7-title" data-theme="light">
+      <div class="container gallery__inner">
+        <h2 class="t-h2" id="s7-title" data-anim="fade-in-left">Beams &amp; Ceilings Portfolio</h2>
+        <!-- Live tiles open an Elementor lightbox (not converted); here they link to the full image. -->
+        <div class="gallery__grid">
+          <a class="gallery__item" href="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-01.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-01.jpg" width="1200" height="801" alt="Beams &amp; Ceilings project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-02.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-02.jpg" width="800" height="1200" alt="Beams &amp; Ceilings project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-03.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-03.jpg" width="800" height="1200" alt="Beams &amp; Ceilings project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-04.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-04.jpg" width="800" height="1200" alt="Beams &amp; Ceilings project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-05.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-05.jpg" width="1200" height="800" alt="Beams &amp; Ceilings project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-06.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-06.jpg" width="1200" height="800" alt="Beams &amp; Ceilings project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-07.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-07.jpg" width="1200" height="800" alt="Beams &amp; Ceilings project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-08.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-08.jpg" width="1200" height="802" alt="Beams &amp; Ceilings project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-09.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-09.jpg" width="1200" height="800" alt="Beams &amp; Ceilings project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-10.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-10.jpg" width="1200" height="800" alt="Beams &amp; Ceilings project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-11.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-11.jpg" width="1200" height="800" alt="Beams &amp; Ceilings project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-12.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-12.jpg" width="1200" height="800" alt="Beams &amp; Ceilings project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-13.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-13.jpg" width="1200" height="800" alt="Beams &amp; Ceilings project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-14.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-14.jpg" width="1200" height="800" alt="Beams &amp; Ceilings project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-15.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-15.jpg" width="1200" height="900" alt="Beams &amp; Ceilings project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-16.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-16.jpg" width="900" height="1200" alt="Beams &amp; Ceilings project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-17.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-17.jpg" width="900" height="1200" alt="Beams &amp; Ceilings project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-18.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-18.jpg" width="900" height="1200" alt="Beams &amp; Ceilings project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-19.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-19.jpg" width="900" height="1200" alt="Beams &amp; Ceilings project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-20.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-20.jpg" width="1200" height="900" alt="Beams &amp; Ceilings project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-21.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-21.jpg" width="900" height="1200" alt="Beams &amp; Ceilings project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-22.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-22.jpg" width="900" height="1200" alt="Beams &amp; Ceilings project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-23.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-23.jpg" width="1200" height="798" alt="Beams &amp; Ceilings project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-24.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-24.jpg" width="1200" height="798" alt="Beams &amp; Ceilings project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-25.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-25.jpg" width="798" height="1200" alt="Beams &amp; Ceilings project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-26.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-26.jpg" width="1200" height="798" alt="Beams &amp; Ceilings project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-27.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-27.jpg" width="798" height="1200" alt="Beams &amp; Ceilings project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-28.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-28.jpg" width="1200" height="800" alt="Beams &amp; Ceilings project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-29.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-29.jpg" width="1200" height="800" alt="Beams &amp; Ceilings project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-30.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-30.jpg" width="800" height="1200" alt="Beams &amp; Ceilings project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-31.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-31.jpg" width="1200" height="800" alt="Beams &amp; Ceilings project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-32.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-32.jpg" width="1200" height="800" alt="Beams &amp; Ceilings project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-33.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-33.jpg" width="1200" height="801" alt="Beams &amp; Ceilings project by Willamette Carpentry" loading="lazy"></a>
+          <a class="gallery__item" href="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-34.jpg"><img class="gallery__img" src="Web%20assets/Images/Services/beams-ceilings/Gallery/beams-ceilings-34.jpg" width="1200" height="800" alt="Beams &amp; Ceilings project by Willamette Carpentry" loading="lazy"></a>
+        </div>
+      </div>
+    </section>
+    <!-- ===== /Component: Gallery ===== -->
+
+    <!-- ===== Component: ServiceCards (src/components/ServiceCards.astro) ===== -->
+    <section class="surface-light service-cards" aria-labelledby="other-services-title" data-theme="light">
+      <div class="container service-cards__inner">
+        <h2 class="t-h2" id="other-services-title">Other Services We Offered</h2>
+        <div class="service-cards__grid">
+          <a class="service-card" href="services-door-install.html" style="--pos: bottom center">
+            <img class="service-card__img" src="Web%20assets/Images/Services/Cards/door-install.jpg" width="798" height="1200" alt="" loading="lazy">
+            <div class="service-card__body">
+              <h3 class="t-h3">Door Installation</h3>
+              <p class="t-body">Our expert team guarantees precise door installation, tailoring each project to enhance both function and style. We focus on delivering seamless results that integrate seamlessly with your home’s design and architecture.</p>
+            </div>
+          </a>
+          <a class="service-card" href="services-benches-built-ins.html">
+            <img class="service-card__img" src="Web%20assets/Images/Services/Cards/benches-built-ins.jpg" width="1200" height="1200" alt="" loading="lazy">
+            <div class="service-card__body">
+              <h3 class="t-h3">Benches / Built-Ins</h3>
+              <p class="t-body">Transform your home with our custom-built benches and built-ins, designed to combine charm with functionality. These unique pieces not only optimize your space but also elevate your comfort, creating a stylish and practical living environment.</p>
+            </div>
+          </a>
+          <a class="service-card" href="services-barn-doors.html" style="--pos: bottom center">
+            <img class="service-card__img" src="Web%20assets/Images/Services/Cards/barn-doors.jpg" width="1200" height="1200" alt="" loading="lazy">
+            <div class="service-card__body">
+              <h3 class="t-h3">Barn Doors</h3>
+              <p class="t-body">Our custom-designed barn doors combine functionality with charm, adding a rustic touch to your interiors. They are ideal for saving space while providing a stylish, timeless look that enhances any room.</p>
+            </div>
+          </a>
+          <a class="service-card" href="services-secret-doors.html">
+            <img class="service-card__img" src="Web%20assets/Images/Services/Cards/secret-doors.webp" width="1709" height="2560" alt="" loading="lazy">
+            <div class="service-card__body">
+              <h3 class="t-h3">Secret Doors</h3>
+              <p class="t-body">Transform your home into a realm of hidden wonders with our expertly crafted secret doors. Designed to integrate flawlessly with your wall paneling or bookcases, these doors add an element of mystery and elegance while maintaining a sophisticated, unobtrusive appearance.</p>
+            </div>
+          </a>
+          <a class="service-card" href="services-pivot-doors.html">
+            <img class="service-card__img" src="Web%20assets/Images/Services/Cards/pivot-doors.jpg" width="1200" height="1200" alt="" loading="lazy">
+            <div class="service-card__body">
+              <h3 class="t-h3">Pivot Doors</h3>
+              <p class="t-body">Our pivot doors combine a contemporary, streamlined design with an advanced swinging mechanism, ensuring effortless operation and striking visual appeal. Their minimalist aesthetic enhances the overall look of your space and provides a distinctive focal point at any entrance.</p>
+            </div>
+          </a>
+          <a class="service-card" href="services-mantels-fireplace.html" style="--pos: bottom center">
+            <img class="service-card__img" src="Web%20assets/Images/Services/Cards/mantels-fireplace.jpg" width="1200" height="1200" alt="" loading="lazy">
+            <div class="service-card__body">
+              <h3 class="t-h3">Mantels / Fireplaces</h3>
+              <p class="t-body">We design and craft exquisite, custom mantels and fireplace surrounds that enhance the aesthetic appeal of your home and serve as a captivating centerpiece for any room. Our creations are tailored to reflect your personal style while elevating the overall ambiance of your living space.</p>
+            </div>
+          </a>
+          <a class="service-card" href="services-beams-ceilings.html">
+            <img class="service-card__img" src="Web%20assets/Images/Services/Cards/beams.jpg" width="821" height="1200" alt="" loading="lazy">
+            <div class="service-card__body">
+              <h3 class="t-h3">Beams</h3>
+              <p class="t-body">From enhancing structural integrity to serving as stylish focal points, our custom beams offer essential support and aesthetic appeal. Tailored to complement your home’s unique design, they bring a distinctive charm to any space.</p>
+            </div>
+          </a>
+          <a class="service-card" href="services-wall-paneling.html" style="--pos: center left">
+            <img class="service-card__img" src="Web%20assets/Images/Services/Cards/wall-paneling.jpg" width="1200" height="1200" alt="" loading="lazy">
+            <div class="service-card__body">
+              <h3 class="t-h3">Wall Paneling</h3>
+              <p class="t-body">Elevate your interior design with our versatile wall paneling options, which offer a range of styles to complement any aesthetic. These panels not only add texture and dimension but also enhance the overall ambiance of your rooms, creating a sophisticated and polished look.</p>
+            </div>
+          </a>
+          <a class="service-card" href="services-crown.html" style="--pos: bottom center">
+            <img class="service-card__img" src="Web%20assets/Images/Services/Cards/crown.jpg" width="1200" height="800" alt="" loading="lazy">
+            <div class="service-card__body">
+              <h3 class="t-h3">Crown Molding</h3>
+              <p class="t-body">Our crown molding services offer a refined and elegant touch to any space, seamlessly blending traditional craftsmanship with modern design. This enhancement elevates a room’s visual appeal and adds a touch of sophistication and character.</p>
+            </div>
+          </a>
+          <a class="service-card" href="services-staircase.html">
+            <img class="service-card__img" src="Web%20assets/Images/Services/Cards/staircase.webp" width="2560" height="1710" alt="" loading="lazy">
+            <div class="service-card__body">
+              <h3 class="t-h3">Staircases</h3>
+              <p class="t-body">We specialize in designing and installing bespoke staircases, meticulously crafting each one to perfectly complement the unique space and aesthetic of your home. Our attention to detail ensures a seamless integration with your interior, enhancing both functionality and style.</p>
+            </div>
+          </a>
+          <a class="service-card" href="services-closet-shelving.html" style="--pos: bottom center">
+            <img class="service-card__img" src="Web%20assets/Images/Services/Cards/closet-shelving.webp" width="1703" height="2560" alt="" loading="lazy">
+            <div class="service-card__body">
+              <h3 class="t-h3">Closet Shelving</h3>
+              <p class="t-body">Transform your space with our tailor-made closet shelving solutions that optimize every inch to meet your unique storage needs. Designed with precision to fit your specific dimensions, our shelves ensure efficient organization and maximum usability.</p>
+            </div>
+          </a>
+          <a class="service-card" href="services-custom-woodwork.html" style="--pos: bottom center">
+            <img class="service-card__img" src="Web%20assets/Images/Services/Cards/custom-woodwork.jpg" width="1200" height="1200" alt="" loading="lazy">
+            <div class="service-card__body">
+              <h3 class="t-h3">Custom Woodwork</h3>
+              <p class="t-body">Our skilled craftsmen specialize in creating one-of-a-kind, custom woodwork pieces tailored to your specific needs and design preferences. Each piece is meticulously crafted to ensure a perfect fit and enhance the overall aesthetic of your space.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- ===== /Component: ServiceCards ===== -->
+
+    <!-- ===== Component: CtaPanel (src/components/CtaPanel.astro) ===== -->
+    <section class="surface-light cta-panel" aria-labelledby="s9-title" data-theme="light">
+      <div class="container">
+        <div class="cta-panel__box">
+          <img class="cta-panel__img" src="Web%20assets/Images/Services/beams-ceilings/cta.jpg" width="1920" height="1281" alt="" loading="lazy">
+          <h2 class="t-h2" id="s9-title" data-anim="fade-in-up"><strong> Start Your Project with Confidence </strong></h2>
+          <div class="t-body prose cta-panel__text">
+            <p>Willamette Carpentry specializes in providing expert beam solutions tailored for both historic renovations and new commercial constructions. With a commitment to quality craftsmanship and extensive industry experience, our team ensures that each project receives personalized attention and precision. Whether you’re preserving the authenticity of a historic property or seeking durable, aesthetic beams for a modern space, Willamette Carpentry delivers reliable expertise and a collaborative approach. Contact us today to schedule your consultation and start transforming your project with our trusted craftsmanship and dedicated service.</p>
+          </div>
+          <a class="cta-panel__button t-label" href="contact.html">CONTACT US TODAY</a>
+        </div>
+      </div>
+    </section>
+    <!-- ===== /Component: CtaPanel ===== -->
+  </main>
+
+  <!-- ===== Component: SiteFooter (src/components/SiteFooter.astro) ===== -->
+  <footer class="site-footer" data-theme="light">
+    <div class="container site-footer__main">
+      <div class="site-footer__cta">
+        <h2 class="t-h2 site-footer__heading">INSPIRATION, DELIVERED.</h2>
+        <p class="t-label">Discover our products, places, services and spaces.</p>
+        <a class="site-footer__button t-label" href="contact.html">Schedule a free Estimate</a>
+      </div>
+
+      <div class="site-footer__grid">
+        <nav class="footer-col" aria-labelledby="footer-resources">
+          <h2 class="t-label" id="footer-resources">RESOURCES</h2>
+          <ul class="footer-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="blog.html">Community</a></li>
+            <li><a href="careers.html">Careers</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-labelledby="footer-legal">
+          <h2 class="t-label" id="footer-legal">Legal</h2>
+          <ul class="footer-list">
+            <li><a href="https://willamettecarpentry.com/">Terms</a></li>
+            <li><a href="https://willamettecarpentry.com/">Privacy Policy</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="careers.html">Careers</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-labelledby="footer-services">
+          <h2 class="t-label" id="footer-services">Services</h2>
+          <div class="footer-col__lists">
+            <ul class="footer-list">
+              <li><a href="services-window-baseboard-trim.html">Window &amp; Baseboard Trim</a></li>
+              <li><a href="services-crown.html">Crown molding</a></li>
+              <li><a href="services-door-install.html">Door Install</a></li>
+              <li><a href="services-closet-shelving.html">Closet Shelving</a></li>
+              <li><a href="services-wall-paneling.html">Wall Paneling</a></li>
+              <li><a href="services-mantels-fireplace.html">Mantels &amp; Fireplace</a></li>
+              <li><a href="services-beams-ceilings.html">Beams &amp; Ceilings</a></li>
+            </ul>
+            <ul class="footer-list">
+              <li><a href="services-staircase.html">Staircase</a></li>
+              <li><a href="services-barn-doors.html">Barn Doors</a></li>
+              <li><a href="services-benches-built-ins.html">Benches &amp; Built-Ins</a></li>
+              <li><a href="services-custom-woodwork.html">Custom Woodwork</a></li>
+              <li><a href="services-pivot-doors.html">Pivot Doors</a></li>
+              <li><a href="services-secret-doors.html">Secret Doors</a></li>
+              <li><a href="services-custom-sauna.html">Custom Sauna</a></li>
+            </ul>
+          </div>
+        </nav>
+        <nav class="footer-col" aria-labelledby="footer-areas">
+          <h2 class="t-label" id="footer-areas">Service Areas</h2>
+          <div class="footer-col__lists">
+            <ul class="footer-list">
+              <li><a href="area-felida-wa.html">Felida, WA</a></li>
+              <li><a href="area-salmon-creek-wa.html">Salmon Creek, WA</a></li>
+              <li><a href="area-ridgefield-wa.html">Ridgefield, WA</a></li>
+              <li><a href="area-la-center-wa.html">La Center, WA</a></li>
+              <li><a href="area-battleground-wa.html">Battleground, WA</a></li>
+              <li><a href="area-camas-wa.html">Camas, WA</a></li>
+              <li><a href="area-washougal-wa.html">Washougal, WA</a></li>
+            </ul>
+            <ul class="footer-list">
+              <li><a href="area-tigard-or.html">Tigard, OR</a></li>
+              <li><a href="area-beaverton-or.html">Beaverton, OR</a></li>
+              <li><a href="area-lake-oswego-or.html">Lake Oswego, OR</a></li>
+              <li><a href="area-west-linn-or.html">West Linn, OR</a></li>
+              <li><a href="area-happy-valley-or.html">Happy Valley, OR</a></li>
+              <li><a href="area-hillsboro-or.html">Hillsboro, OR</a></li>
+              <li><a href="area-clackamas-or.html">Clackamas, OR</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+
+      <div class="site-footer__social">
+        <a href="https://www.instagram.com/willamette_carpentry/?hl=en" aria-label="Instagram"><img class="icon" src="Web%20assets/Icons/icon-instagram.svg" width="448" height="512" alt=""></a>
+        <a href="https://www.linkedin.com/company/willamette-carpentry-inc/" aria-label="LinkedIn"><img class="icon" src="Web%20assets/Icons/icon-linkedin.svg" width="448" height="512" alt=""></a>
+      </div>
+    </div>
+
+    <div class="container site-footer__legal">
+      <p class="site-footer__copy">© 2024 WILLAMETTE CARPENTRY INC.</p>
+      <ul class="site-footer__licenses t-label">
+        <li>OR CCB License Number: 206958</li>
+        <li>WA License No: WILLACI855CP</li>
+      </ul>
+    </div>
+  </footer>
+  <!-- ===== /Component: SiteFooter ===== -->
+
+  <!-- ===== Component: MobileMenu (src/components/MobileMenu.astro) ===== -->
+  <!-- Menu overlay (tablet/mobile hamburger) -->
+  <div class="menu" id="site-menu" hidden>
+    <div class="menu__panel" role="dialog" aria-modal="true" aria-label="Menu">
+      <img class="menu__logo" src="Web%20assets/Logos/willamette-logo-white.png" width="1024" height="326" alt="Willamette Carpentry">
+      <button class="menu__close" type="button" aria-label="Close menu" data-menu-close></button>
+      <nav class="menu__nav" aria-label="Main">
+        <ul>
+          <li><a class="menu__link" href="index.html">Home</a></li>
+          <li><a class="menu__link" href="about.html">About</a></li>
+          <li><a class="menu__link" href="portfolio.html">Portfolio</a></li>
+          <li>
+            <button class="menu__sub-toggle" type="button" aria-expanded="false" aria-controls="menu-services" data-menu-sub>Services <img class="icon" src="Web%20assets/Icons/icon-caret-down.svg" width="320" height="512" alt=""></button>
+            <!-- Placeholder styling: the live expanded submenu could not be read -->
+            <ul class="menu__sub" id="menu-services" hidden>
+              <li><a href="services-staircase.html">Staircase</a></li>
+              <li><a href="services-crown.html">Crown</a></li>
+              <li><a href="services-barn-doors.html">Barn Doors</a></li>
+              <li><a href="services-door-install.html">Door Install</a></li>
+              <li><a href="services-benches-built-ins.html">Benches &amp; Built-ins</a></li>
+              <li><a href="services-closet-shelving.html">Closet Shelving</a></li>
+              <li><a href="services-custom-woodwork.html">Custom Woodwork</a></li>
+              <li><a href="services-wall-paneling.html">Wall Paneling</a></li>
+              <li><a href="services-pivot-doors.html">Pivot Doors</a></li>
+              <li><a href="services-mantels-fireplace.html">Mantels &amp; Fireplace</a></li>
+              <li><a href="services-secret-doors.html">Secret Doors</a></li>
+              <li><a href="services-beams-ceilings.html">Beams &amp; Ceilings</a></li>
+              <li><a href="services-custom-sauna.html">Custom Sauna</a></li>
+            </ul>
+          </li>
+          <li><a class="menu__link" href="testimonials.html">Testimonials</a></li>
+          <li><a class="menu__link" href="careers.html">Careers</a></li>
+          <li><a class="menu__link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <hr class="menu__rule">
+      <div class="menu__social">
+        <a href="https://www.instagram.com/willamette_carpentry/?hl=en" aria-label="Instagram"><img class="icon" src="Web%20assets/Icons/icon-instagram.svg" width="448" height="512" alt=""></a>
+        <a href="https://www.linkedin.com/company/willamette-carpentry-inc/" aria-label="LinkedIn"><img class="icon" src="Web%20assets/Icons/icon-linkedin.svg" width="448" height="512" alt=""></a>
+      </div>
+    </div>
+  </div>
+  <!-- ===== /Component: MobileMenu ===== -->
+
+  <!-- Scripts: component <script> blocks in Astro (menu.js → MobileMenu, theme.js + reveal.js → BaseLayout) -->
+  <script src="js/menu.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/reveal.js"></script>
+</body>
+</html>

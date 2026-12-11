@@ -1,0 +1,43 @@
+/* Stats — becomes the <style> of src/components/Stats.astro */
+
+.highlights {
+  padding-block: var(--space-section);
+}
+
+.highlights__inner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-m);
+}
+
+.highlights__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-m);
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  padding-block: var(--space-m);
+  border-top: 1px solid var(--color-charcoal);
+}
+
+.stat__value {
+  font-family: var(--font-body);
+  font-size: var(--fs-h2);
+  line-height: var(--lh-tight);
+}
+
+@media (max-width: 1024px) {
+  .highlights__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .highlights__grid {
+    grid-template-columns: 1fr;
+  }
+}

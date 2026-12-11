@@ -1,0 +1,90 @@
+/* ImageCards — becomes the <style> of src/components/ImageCards.astro
+   Beams › "Types of Beams". Live: 3 image cards (500px, 400px on tablet/mobile), white label
+   (12px 24px, 32px from the bottom-left corner); hover slides in a white panel with the title + text. */
+
+.image-cards {
+  padding-block: var(--space-section);
+}
+
+.image-cards__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 3.75rem;
+}
+
+.image-cards__title {
+  text-align: center;
+}
+
+.image-cards__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-m);
+}
+
+.image-card {
+  position: relative;
+  isolation: isolate;
+  min-height: 31.25rem;  /* 500px */
+  overflow: hidden;
+}
+
+.image-card__img {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: var(--pos, 50% 50%);
+}
+
+.image-card__label {
+  position: absolute;
+  bottom: var(--space-m);
+  left: var(--space-m);
+  padding: var(--space-2xs) 1.5rem;
+  background: var(--color-white);
+  color: var(--color-black);
+}
+
+.image-card__panel {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: var(--space-m);
+  padding: var(--space-m);
+  background: var(--color-white);
+  color: var(--color-black);
+  opacity: 0;
+  transform: translateX(-100%);
+  transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+.image-card__panel .t-body {
+  max-width: none;
+}
+
+.image-card:hover .image-card__panel,
+.image-card:focus-within .image-card__panel,
+.image-card:focus .image-card__panel {
+  opacity: 1;
+  transform: none;
+}
+
+@media (max-width: 1024px) {
+  .image-cards__grid {
+    grid-template-columns: 1fr;
+  }
+  .image-card {
+    min-height: 25rem;  /* 400px */
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .image-card__panel {
+    transition: none;
+  }
+}

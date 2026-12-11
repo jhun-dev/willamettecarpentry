@@ -1,0 +1,47 @@
+/* RelatedProjects — becomes the <style> of src/components/RelatedProjects.astro
+   Live single-post template 2251, section 50dcc26: 100px padding, two 872px columns
+   (heading + View Portfolio | text), then 2 ProjectCards (12px gap). */
+
+.related-projects {
+  padding-block: var(--space-section);
+}
+
+.related-projects__inner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-m);           /* 32px head → cards */
+}
+
+.related-projects__head {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.related-projects__intro {
+  display: grid;
+  grid-template-rows: auto 3.5rem;  /* live button widget: 56px box, link at its bottom */
+  justify-items: start;
+}
+
+.related-projects__intro .text-btn {
+  align-self: end;
+  margin-block-end: 1px;
+}
+
+.related-projects__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-2xs);
+}
+
+@media (max-width: 767px) {
+  .related-projects__head,
+  .related-projects__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.related-projects__head .prose {
+  max-width: none;   /* live text fills its 872px column */
+}

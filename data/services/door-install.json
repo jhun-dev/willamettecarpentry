@@ -1,0 +1,230 @@
+{
+  "slug": "door-install",
+  "liveSlug": "door-install",
+  "file": "services-door-install.html",
+  "astroHref": "/services/door-install/",
+  "title": "Door Installation Vancouver, WA | Willamette Carpentry",
+  "description": "Professional door installation Vancouver, WA by Willamette Carpentry. Reliable, high-quality service for residential and commercial doors.",
+  "sections": [
+    {
+      "type": "hero",
+      "tag": "h1",
+      "title": "Door Installation Services in Vancouver, WA",
+      "text": "Door Installation Vancouver, WA – At Willamette Carpentry, we offer expert door installation services designed to enhance the character, security, and functionality of your home. Whether you’re renovating an existing space or building a new one, our skilled team delivers precision craftsmanship and professional results tailored to meet your specific needs.",
+      "image": "Web assets/Images/Services/door-install/hero.jpg",
+      "pos": "50% 0%",
+      "width": "md"
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Professional Door Installation Vancouver, WA",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in-right",
+      "mediaFirst": true,
+      "layout": "pair",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Services/door-install/door-install-01.jpg",
+          "alt": "Door Installation Vancouver, WA",
+          "pos": "50% 50%",
+          "h": 600
+        },
+        {
+          "src": "Web assets/Images/Services/door-install/door-install-02.jpg",
+          "alt": "Door Installation Vancouver, WA",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>At Willamette Carpentry, we specialize in providing top-quality door installation services designed to enhance the beauty, security, and functionality of your home. From interior doors that complement your décor to exterior doors that protect your property, our experienced team ensures every installation is seamless and durable. Whether you’re upgrading your space or starting fresh, we deliver custom solutions tailored to your needs, using premium materials and precise techniques to guarantee satisfaction.</p>"
+        }
+      ]
+    },
+    {
+      "type": "stickyCards",
+      "title": "Interior and Exterior Door Installation",
+      "reverse": false,
+      "centerTitle": true,
+      "items": [
+        {
+          "title": "Interior Doors",
+          "blocks": [
+            {
+              "type": "html",
+              "html": "<p>Interior doors are crafted to enhance privacy and define spaces within your home or business. Made from materials like wood, MDF, or composite, they are lightweight and versatile, offering a range of design options. These doors seamlessly blend with your interior decor, creating a cohesive and functional living environment.</p>"
+            }
+          ]
+        },
+        {
+          "title": "Exterior Doors",
+          "blocks": [
+            {
+              "type": "html",
+              "html": "<p>Exterior doors are designed to provide security, weather resistance, and an attractive entry point for your property. Constructed with durable materials such as steel, fiberglass, or solid wood, they are built to withstand harsh environmental conditions. With energy-efficient features and customizable designs, exterior doors not only protect your space but also elevate its curb appeal.</p>"
+            }
+          ]
+        }
+      ],
+      "after": []
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Door Options We Offer at Willamette Carpentry",
+      "narrow": false,
+      "narrowTitle": true,
+      "anim": "fade-in-left",
+      "mediaFirst": false,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Services/door-install/door-install-03.webp",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p><strong>Panel Doors</strong><br>Our custom panel doors are a timeless choice for residential properties. Constructed with high-quality wood and precision framing, they offer a classic appearance and can be designed with multiple panel configurations to suit your aesthetic preferences.</p><p><strong>Flush Doors</strong><br>Flush doors are perfect for those seeking a minimalist look. These doors feature a smooth, unembellished surface, making them an ideal fit for modern interiors. Durable and sleek, they’re also a popular option for commercial spaces.</p><p><strong>Dutch Doors</strong><br>For a unique and practical touch, our Dutch doors are horizontally divided, allowing the top and bottom sections to operate independently. Ideal for homes with pets or where ventilation is needed, they bring charm and functionality to your entryways.</p><p><strong>Louver Doors</strong><br>Combining ventilation with privacy, our louver doors feature expertly angled slats. These are great for closets or utility spaces, offering a stylish way to promote airflow while maintaining visual appeal.</p><p><strong>Roller Doors</strong><br>Commonly used for garages or storage spaces, our roller doors are designed for smooth operation and maximum space efficiency. Built with robust materials, they ensure security and durability for both residential and commercial properties.</p>"
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "title": "Choose Willamette Carpentry for Door Installation in Vancouver.",
+      "cols": 4,
+      "narrow": false,
+      "items": [
+        {
+          "title": "Expertise",
+          "blocks": [
+            {
+              "type": "html",
+              "html": "<p>With over 20 years of experience in custom carpentry and door installation, our skilled craftsmen bring unmatched expertise to every project. From residential to commercial installations, we utilize advanced techniques and tools to ensure flawless results that meet the highest industry standards.</p>"
+            }
+          ]
+        },
+        {
+          "title": "Customization",
+          "blocks": [
+            {
+              "type": "html",
+              "html": "<p>We offer a wide selection of doors, including interior, exterior, sliding, and bespoke designs, to match your specific needs. Our collaborative approach ensures that every door we create complements your aesthetic vision while providing the functionality you need.</p>"
+            }
+          ]
+        },
+        {
+          "title": "Quality Materials",
+          "blocks": [
+            {
+              "type": "html",
+              "html": "<p>At Willamette Carpentry, we source only the finest materials from trusted manufacturers. Whether you prefer wood, fiberglass, or metal doors, our products are selected for their durability, security, and ability to enhance the beauty of your space.</p>"
+            }
+          ]
+        },
+        {
+          "title": "Professional Installation",
+          "blocks": [
+            {
+              "type": "html",
+              "html": "<p>Our team prioritizes efficiency and precision during the installation process. Every door is carefully aligned, properly sealed, and installed with minimal disruption to your daily life. After completion, we leave your space spotless and ready to impress.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Door Installation Process in Vancouver, WA",
+      "narrow": false,
+      "narrowTitle": true,
+      "anim": "fade-in-right",
+      "mediaFirst": true,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Services/door-install/door-install-04.jpg",
+          "alt": "Door Installation Vancouver, WA",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<ul><li><p><strong>Personalized Consultation</strong><br>Our process starts with a free consultation to understand your specific requirements and preferences. Our experts provide professional guidance to help you select the perfect door design for your home or business.</p></li><li><p><strong>Accurate Measurements and Detailed Estimates</strong><br>We visit your property to take precise measurements, ensuring a perfect fit. Our team then provides a transparent and detailed quote, leaving no room for surprises.</p></li><li><p><strong>Efficient Installation</strong><br>Our skilled installers work with precision and care to seamlessly install your new doors. We focus on efficiency to minimize any disruptions to your daily routine.</p></li><li><p><strong>Final Inspection and Clean-Up</strong><br>After the installation, we conduct a thorough inspection to ensure every detail meets our high-quality standards. We leave your space spotless, removing all debris for a clean, polished finish.</p></li></ul>"
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "title": "Door Install Portfolio",
+      "groups": [
+        12
+      ],
+      "images": [
+        {
+          "src": "Web assets/Images/Services/door-install/Gallery/door-install-01.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/door-install/Gallery/door-install-02.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/door-install/Gallery/door-install-03.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/door-install/Gallery/door-install-04.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/door-install/Gallery/door-install-05.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/door-install/Gallery/door-install-06.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/door-install/Gallery/door-install-07.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/door-install/Gallery/door-install-08.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/door-install/Gallery/door-install-09.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/door-install/Gallery/door-install-10.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/door-install/Gallery/door-install-11.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/door-install/Gallery/door-install-12.webp"
+        }
+      ]
+    },
+    {
+      "type": "otherServices"
+    },
+    {
+      "type": "cta",
+      "title": "<strong> Contact Us </strong>",
+      "html": "<p>Ready to upgrade your doors? Contact Willamette Carpentry today. You can also fill out our online form to request a quote or schedule a consultation. We look forward to enhancing your home or business with our professional door installation services!</p>",
+      "button": {
+        "text": "CONTACT US TODAY",
+        "href": "contact.html"
+      },
+      "image": "Web assets/Images/Services/door-install/cta.jpg",
+      "pos": "bottom center"
+    }
+  ]
+}

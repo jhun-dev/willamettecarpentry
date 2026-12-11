@@ -1,0 +1,239 @@
+{
+  "slug": "tigard-or",
+  "liveSlug": "tigard-or",
+  "file": "area-tigard-or.html",
+  "astroHref": "/tigard-or/",
+  "title": "Finish Carpentry Services in Tigard, OR | Willamette Carpentry",
+  "description": "Professional finish carpentry services in Tigard, OR. Custom woodwork, trim installation, and quality craftsmanship tailored yo your needs.",
+  "sections": [
+    {
+      "type": "hero",
+      "tag": "h1",
+      "title": "Finish Carpentry Services<br> in Tigard, OR",
+      "text": "Explore top-tier finish carpentry services in Tigard, OR with Willamette Carpentry. Custom designs, expert craftsmanship—transform your home today!",
+      "image": "Web assets/Images/Areas/dsc00832-scaled.webp",
+      "pos": "50% 0%",
+      "width": "lg"
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Expert Finish Carpentry in Tigard, OR",
+      "narrow": false,
+      "narrowTitle": true,
+      "anim": "fade-in",
+      "mediaFirst": true,
+      "layout": "pair",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/willamette-carpentry-32.webp",
+          "alt": "Finish Carpentry Services in Tigard, OR",
+          "pos": "50% 50%",
+          "h": 600
+        },
+        {
+          "src": "Web assets/Images/Areas/willamette-carpentry-43.webp",
+          "alt": "Finish Carpentry Services in Tigard, OR",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Welcome to <a href=\"index.html\">Willamette Carpentry</a>, your trusted partner for exquisite finish carpentry services in Tigard, Oregon. Our team of skilled carpenters is dedicated to transforming your living spaces with precision, craftsmanship, and an eye for detail. From custom cabinetry to elegant trim work, we bring your vision to life with meticulous attention to every aspect. At Willamette Carpentry, we believe that the right finish can make all the difference in your home, and we are here to deliver just that, ensuring a lasting impression and enhanced aesthetic appeal.</p>"
+        }
+      ]
+    },
+    {
+      "type": "workCarousel",
+      "order": [
+        "modern-mediterranean-project",
+        "the-loftline-project",
+        "contemporary-craftsman-project",
+        "glenn-project",
+        "echo-project",
+        "hudson-project",
+        "luv-wood-cabin-project",
+        "hillside-remodel-project",
+        "the-summit-project",
+        "sunset-ridge-project"
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Importance of Finish Carpentry in Home Improvement",
+      "narrow": false,
+      "narrowTitle": true,
+      "anim": "fade-in",
+      "mediaFirst": false,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/willamette-carpentry-119-scaled.webp",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 500
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>The role of finish carpentry in home improvement must be balanced. It significantly impacts the overall aesthetics, adding a refined and cohesive look that elevates the entire space. Furthermore, finish carpentry enhances the functionality of your living areas by providing custom solutions such as built-in shelves, cabinets, and trim work that maximizes space and utility. Well-done finish carpentry can transform a <a href=\"https://www.merriam-webster.com/dictionary/mundane\">mundane room</a> into a stylish and polished space, reflecting the homeowner’s personal taste and attention to detail, thereby increasing the property’s value and appeal.</p>"
+        }
+      ]
+    },
+    {
+      "type": "otherServices",
+      "title": "Services We Offered"
+    },
+    {
+      "type": "features",
+      "title": "Why Choose Willamette Carpentry?",
+      "cols": 4,
+      "items": [
+        {
+          "icon": "icon-carpenter.svg",
+          "title": "Local Expertise",
+          "html": "As a local business in Tigard, we are deeply familiar with the architectural styles and preferences of the community. We bring this expertise to every project, ensuring results that resonate with our clients' expectations."
+        },
+        {
+          "icon": "icon-tools.svg",
+          "title": "Quality Craftsmanship",
+          "html": "Our carpenters are not just workers; they are artisans who pride themselves on the quality of their craft. Every cut, join, and finish is executed with precision and care."
+        },
+        {
+          "icon": "icon-hand-care.svg",
+          "title": "Custom Solutions",
+          "html": "We understand that every home is unique. That's why we offer customized solutions that are specifically designed to meet the needs of your space and lifestyle."
+        },
+        {
+          "icon": "icon-house-user.svg",
+          "title": "Sustainable Practices",
+          "html": "We are committed to sustainability, using eco-friendly materials and methods wherever possible. This commitment extends to ensuring that our work not only looks good but is also good for the environment."
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Our Process",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in-right",
+      "mediaFirst": false,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/willamette-carpentry-15-scaled.webp",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 500
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>At Willamette Carpentry, we believe in a transparent and collaborative process to ensure the best results for our clients. Here’s how we work:</p>"
+        },
+        {
+          "type": "accordion",
+          "openFirst": true,
+          "items": [
+            {
+              "title": "Consultation",
+              "html": "<p>Our process begins with a detailed consultation to understand your vision and requirements. During this stage, we discuss your ideas, preferences, and the functionality you need.</p>"
+            },
+            {
+              "title": "Design",
+              "html": "<p>Based on your inputs, we create custom designs that blend aesthetics with practicality. Our design phase includes detailed drawings and material selections, ensuring everything aligns with your expectations.</p>"
+            },
+            {
+              "title": "Craftsmanship",
+              "html": "<p>With designs approved, our skilled carpenters get to work. We use only the highest quality materials and the latest techniques to ensure superior craftsmanship that lasts.</p>"
+            },
+            {
+              "title": "Installation",
+              "html": "<p>Our team ensures a smooth and clean installation process with minimal disruption to your daily life. We respect your space and leave it cleaner than we found it.</p>"
+            },
+            {
+              "title": "Final Walk-through",
+              "html": "<p>After installation, we conduct a thorough walk-through to ensure every detail is perfected and you are delighted with the outcome.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Let's Build Something Beautiful Together",
+      "narrow": true,
+      "narrowTitle": false,
+      "anim": "fade-in",
+      "mediaFirst": true,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/willamette-carpentry-29.webp",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 500
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>At Willamette Carpentry, we’re more than just carpenters; we are creators of cozy, beautiful, and functional living spaces. Our dedication to craftsmanship and client satisfaction makes us a leader in finish carpentry in Tigard, OR, where every project is a testament to our skill and attention to detail. Whether it’s enhancing a single room or transforming your entire home, we promise a seamless and satisfying carpentry experience from start to finish, ensuring that every aspect of your vision is brought to life. With a commitment to using high-quality materials and innovative techniques, we strive to exceed your expectations and make your living space truly special.</p>"
+        }
+      ]
+    },
+    {
+      "type": "textBlock",
+      "title": "Get Started Today",
+      "dark": true,
+      "center": false,
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Ready to enhance your home with professional finish carpentry? Contact us today to schedule a consultation or to learn more about our services. We look forward to helping you create the home of your dreams right here in Tigard, OR.</p><p>Visit our website at<a href=\"index.html\"> Willamette Carpentry</a> for more information and to view our portfolio of completed projects.</p>"
+        }
+      ]
+    },
+    {
+      "type": "textBlock",
+      "title": "Frequently Asked Questions (FAQs)",
+      "dark": false,
+      "center": true,
+      "blocks": [
+        {
+          "type": "accordion",
+          "openFirst": false,
+          "items": [
+            {
+              "title": "What is the lead time for starting a carpentry project?",
+              "html": "<p>Typically, our projects can start within 2-4 weeks from the initial consultation. However, this timeline can vary based on the scope of the project and our current schedule. We recommend contacting us as soon as possible to secure your spot.</p>"
+            },
+            {
+              "title": "Do you offer warranties on your carpentry work?",
+              "html": "<p>Yes, we stand behind the quality of our work. All carpentry projects come with a one-year warranty covering labor and materials. For specific details or additional warranty options, please discuss them with us during your consultation.</p>"
+            },
+            {
+              "title": "Can you match the existing woodwork in my home?",
+              "html": "<p>Absolutely! Our skilled carpenters are experts at color matching and replicating existing woodwork styles. We aim to ensure that any new installations blend seamlessly with your current interiors.</p>"
+            },
+            {
+              "title": "What kind of materials do you use?",
+              "html": "<p>We use a range of high-quality materials, including sustainable and locally sourced wood, to ensure the best finish and durability for your carpentry projects. During our initial consultation, we can discuss material options that best suit your needs and preferences.</p>"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

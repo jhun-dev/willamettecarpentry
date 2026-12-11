@@ -1,0 +1,1955 @@
+{
+ "title": "Mantels & Fireplaces Vancouver, WA | Willamette Carpentry",
+ "desc": "Find expertly crafted mantels & fireplaces Vancouver, WA. Willamette Carpentry offers custom designs to enhance your home. Contact us today!",
+ "h": 11865,
+ "secs": [
+  {
+   "id": "fd37130",
+   "box": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "bg": {
+    "src": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC01849-1-e1730687107399.jpg",
+    "pos": "100% 100%",
+    "size": "cover"
+   },
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "d6a91ee",
+     "parent": "fd37130",
+     "box": [
+      80,
+      500,
+      707,
+      480
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "706.8px"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "d6a91ee",
+     "box": [
+      80,
+      500,
+      707,
+      234
+     ],
+     "anim": "",
+     "tag": "h1",
+     "html": "Custom Mantels &amp; Fireplaces in Vancouver, WA",
+     "align": "start",
+     "fs": "77.952px"
+    },
+    {
+     "type": "text-editor",
+     "con": "d6a91ee",
+     "box": [
+      80,
+      754,
+      707,
+      226
+     ],
+     "anim": "",
+     "html": "<p><strong>Mantels &amp; Fireplaces Vancouver, WA</strong> – At Willamette Carpentry, we know that a fireplace is more than just a feature; it’s the heart of your home. Our custom mantels and fireplace built-ins are expertly crafted to merge style and functionality, creating a striking focal point for your living space. Whether you envision a timeless classic design or a sleek, modern aesthetic, our skilled team delivers personalized solutions that reflect your unique taste while adding warmth and charm to your home. Let us transform your fireplace into a captivating statement piece with our unmatched craftsmanship.</p>",
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "id": "12523eb",
+   "box": [
+    0,
+    1080,
+    1920,
+    800
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "b7d27fd",
+     "parent": "12523eb",
+     "box": [
+      0,
+      1080,
+      1920,
+      800
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "e6d287b",
+     "parent": "b7d27fd",
+     "box": [
+      0,
+      1080,
+      1920,
+      800
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "9763038",
+     "parent": "e6d287b",
+     "box": [
+      0,
+      1080,
+      1920,
+      800
+     ],
+     "grid": "832px 832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "100px 80px",
+     "ipad": "100px 80px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "18bea0d",
+     "parent": "9763038",
+     "box": [
+      80,
+      1294,
+      832,
+      372
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "aa98840",
+     "parent": "9763038",
+     "box": [
+      1008,
+      1180,
+      832,
+      600
+     ],
+     "grid": "832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "18bea0d",
+     "box": [
+      80,
+      1294,
+      500,
+      201
+     ],
+     "anim": "fadeInLeft",
+     "tag": "h2",
+     "html": "Custom Mantel Design in Vancouver, WA",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "18bea0d",
+     "box": [
+      80,
+      1511,
+      680,
+      154
+     ],
+     "anim": "",
+     "html": "<p>Our custom mantels are designed to be the centerpiece of any room, adding style and warmth to your Vancouver, WA home. We work with you to choose the right materials, finishes, and details that match your home’s look. Whether you prefer a modern mantel or a classic design, we make sure it fits your style and brings out the best in your space. Let us help you create a mantel that feels like home.</p>",
+     "align": "start"
+    },
+    {
+     "type": "image",
+     "con": "aa98840",
+     "box": [
+      1008,
+      1180,
+      832,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_0399.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_0399.jpg",
+     "alt": "Mantels & Fireplaces Vancouver, WA",
+     "nat": [
+      1365,
+      2048
+     ],
+     "pos": "50% 100%",
+     "ibox": [
+      1008,
+      1180,
+      832,
+      600
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2400eae",
+   "box": [
+    0,
+    1880,
+    1920,
+    800
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "fb91083",
+     "parent": "2400eae",
+     "box": [
+      0,
+      1880,
+      1920,
+      800
+     ],
+     "grid": "832px 832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "100px 80px",
+     "ipad": "100px 80px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "c1a8923",
+     "parent": "fb91083",
+     "box": [
+      80,
+      1980,
+      832,
+      600
+     ],
+     "grid": "832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "a0a8321",
+     "parent": "fb91083",
+     "box": [
+      1008,
+      2116,
+      832,
+      328
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "image",
+     "con": "c1a8923",
+     "box": [
+      80,
+      1980,
+      832,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-98-scaled.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-98-scaled.jpg",
+     "alt": "Mantels & Fireplaces Vancouver, WA",
+     "nat": [
+      1703,
+      2560
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      80,
+      1980,
+      832,
+      600
+     ]
+    },
+    {
+     "type": "heading",
+     "con": "a0a8321",
+     "box": [
+      1008,
+      2116,
+      500,
+      201
+     ],
+     "anim": "fadeInRight",
+     "tag": "h2",
+     "html": "Custom Fireplace Built-Ins for Your Vancouver Home",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "a0a8321",
+     "box": [
+      1008,
+      2333,
+      832,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Transform your living room with custom fireplace built-ins from <a href=\"https://willamettecarpentry.com/\">Willamette Carpentry</a>. Our designs combine style and function, offering shelves, hidden storage, or decorative trim tailored to your needs. Showcase books, photos, or keepsakes while adding warmth and charm to your fireplace area. Let us help you create a cozy and inviting centerpiece for your home in Vancouver, WA.</p>",
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "id": "467e27d",
+   "box": [
+    0,
+    2680,
+    1920,
+    800
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "d688a8f",
+     "parent": "467e27d",
+     "box": [
+      0,
+      2680,
+      1920,
+      800
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "5da9d19",
+     "parent": "d688a8f",
+     "box": [
+      0,
+      2680,
+      1920,
+      800
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "3f34f56",
+     "parent": "5da9d19",
+     "box": [
+      0,
+      2680,
+      1920,
+      800
+     ],
+     "grid": "832px 832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "100px 80px",
+     "ipad": "100px 80px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "2896f89",
+     "parent": "3f34f56",
+     "box": [
+      80,
+      2886,
+      832,
+      387
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "77830fb",
+     "parent": "3f34f56",
+     "box": [
+      1008,
+      2780,
+      832,
+      600
+     ],
+     "grid": "832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "2896f89",
+     "box": [
+      80,
+      2886,
+      500,
+      134
+     ],
+     "anim": "fadeInLeft",
+     "tag": "h2",
+     "html": "Tailored to Your Preferences",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "2896f89",
+     "box": [
+      80,
+      3036,
+      680,
+      237
+     ],
+     "anim": "",
+     "html": "<p>Every project at Willamette Carpentry begins with a comprehensive consultation to ensure that every aspect of the design aligns with your unique vision and requirements. Our team carefully considers the size of your space, your lifestyle preferences, and your budget constraints to deliver solutions that are not only aesthetically pleasing but also practical for everyday use. We believe in collaborating closely with you throughout the process, ensuring that your ideas and feedback are integral to the design. Ultimately, our goal is to create a space that perfectly reflects your style while meeting all functional needs.</p>",
+     "align": "start"
+    },
+    {
+     "type": "image",
+     "con": "77830fb",
+     "box": [
+      1008,
+      2780,
+      832,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_0734.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_0734.jpg",
+     "alt": "Mantels & Fireplaces Portland, OR",
+     "nat": [
+      1920,
+      1635
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      1008,
+      2780,
+      832,
+      600
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eb2ee1e",
+   "box": [
+    0,
+    3480,
+    1920,
+    800
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "d8021bf",
+     "parent": "eb2ee1e",
+     "box": [
+      0,
+      3480,
+      1920,
+      800
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "c24f6be",
+     "parent": "d8021bf",
+     "box": [
+      0,
+      3480,
+      1920,
+      800
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "33c99e5",
+     "parent": "c24f6be",
+     "box": [
+      0,
+      3480,
+      1920,
+      800
+     ],
+     "grid": "832px 832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "100px 80px",
+     "ipad": "100px 80px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "2d77f9a",
+     "parent": "33c99e5",
+     "box": [
+      80,
+      3580,
+      832,
+      600
+     ],
+     "grid": "832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "e55d8a2",
+     "parent": "33c99e5",
+     "box": [
+      1008,
+      3728,
+      832,
+      304
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "image",
+     "con": "2d77f9a",
+     "box": [
+      80,
+      3580,
+      832,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_4445.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_4445.jpg",
+     "alt": "",
+     "nat": [
+      1710,
+      2280
+     ],
+     "pos": "50% 100%",
+     "ibox": [
+      80,
+      3580,
+      832,
+      600
+     ]
+    },
+    {
+     "type": "heading",
+     "con": "e55d8a2",
+     "box": [
+      1008,
+      3728,
+      500,
+      134
+     ],
+     "anim": "fadeInLeft",
+     "tag": "h2",
+     "html": "Personalized Designs for Every Home",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "e55d8a2",
+     "box": [
+      1008,
+      3878,
+      680,
+      154
+     ],
+     "anim": "",
+     "html": "<p>At Willamette Carpentry, we take the time to understand your unique needs and preferences. Our team works closely with you to design solutions that fit your space, lifestyle, and budget. Whether you’re looking for custom carpentry that’s stylish or practical, our goal is to create a space that matches your vision and works perfectly for your everyday life.</p>",
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "id": "7a61b0d",
+   "box": [
+    0,
+    4280,
+    1920,
+    800
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "dc5eead",
+     "parent": "7a61b0d",
+     "box": [
+      0,
+      4280,
+      1920,
+      800
+     ],
+     "grid": "832px 832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "100px 80px",
+     "ipad": "100px 80px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "f5e3d53",
+     "parent": "dc5eead",
+     "box": [
+      80,
+      4405,
+      832,
+      549
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "c48bbec",
+     "parent": "dc5eead",
+     "box": [
+      1008,
+      4380,
+      832,
+      600
+     ],
+     "grid": "832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "f5e3d53",
+     "box": [
+      80,
+      4405,
+      500,
+      201
+     ],
+     "anim": "fadeInRight",
+     "tag": "h2",
+     "html": "Why Choose Willamette Carpentry?",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "f5e3d53",
+     "box": [
+      80,
+      4623,
+      832,
+      332
+     ],
+     "anim": "",
+     "html": "<ul><li><strong>Craftsmanship: </strong>Our artisans bring years of experience to their craft, honing their skills to create exceptional pieces. Their passion for woodworking is evident in every detail, ensuring each project reflects their dedication and artistry.</li><li><strong>Customization:</strong>&nbsp;We offer fully customizable designs tailored to address the unique preferences and requirements of each client. Our approach ensures that every project reflects the client’s vision while maintaining high quality and functionality.</li><li><strong>Quality:</strong> We prioritize using only the highest quality materials, which not only enhances the durability of our products but also contributes to their overall aesthetic appeal. This commitment ensures that our offerings stand the test of time while maintaining an elegant look.</li><li><strong>Customer Satisfaction:</strong> At Willamette Carpentry, your satisfaction is our top priority, and it drives everything we do. We collaborate closely with you at every stage of the project to ensure your vision is not only met but perfectly realized.</li></ul>",
+     "align": "start"
+    },
+    {
+     "type": "image",
+     "con": "c48bbec",
+     "box": [
+      1008,
+      4380,
+      832,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_1878.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_1878.jpg",
+     "alt": "",
+     "nat": [
+      1710,
+      2280
+     ],
+     "pos": "50% 100%",
+     "ibox": [
+      1008,
+      4380,
+      832,
+      600
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b1763d9",
+   "box": [
+    0,
+    5080,
+    1920,
+    410
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "fb2526a",
+     "parent": "b1763d9",
+     "box": [
+      260,
+      5307,
+      1400,
+      83
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "3c4c69b",
+     "parent": "fb2526a",
+     "box": [
+      260,
+      5307,
+      1400,
+      83
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "b1763d9",
+     "box": [
+      260,
+      5180,
+      1400,
+      67
+     ],
+     "anim": "",
+     "tag": "h2",
+     "html": "Your Vision, Our Expertise",
+     "align": "center",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "3c4c69b",
+     "box": [
+      260,
+      5307,
+      1400,
+      83
+     ],
+     "anim": "",
+     "html": "<p>At Willamette Carpentry, we understand the importance of a well-designed fireplace as both a functional and visual centerpiece in your home. Our team is dedicated to delivering high-quality mantels and fireplaces that combine precision craftsmanship with timeless design, tailored to meet your unique requirements. Let us create a solution that enhances your living space with sophistication and practicality.</p>",
+     "align": "center"
+    }
+   ]
+  },
+  {
+   "id": "de5ff01",
+   "box": [
+    0,
+    5490,
+    1920,
+    2671
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgb(255, 255, 255)",
+   "cons": [
+    {
+     "id": "f5edd69",
+     "parent": "de5ff01",
+     "box": [
+      80,
+      5590,
+      1760,
+      67
+     ],
+     "grid": "872px 872px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "min(100%, 1920px)"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "f5edd69",
+     "box": [
+      80,
+      5590,
+      872,
+      67
+     ],
+     "anim": "fadeInLeft",
+     "tag": "h2",
+     "html": "Mantels &amp; Fireplace Portfolio",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "loop-grid",
+     "con": "de5ff01",
+     "box": [
+      80,
+      5707,
+      1760,
+      2354
+     ],
+     "anim": "",
+     "title": "Mantels & Fireplace Portfolio",
+     "gallery": [
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC05236.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC05236.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05228.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05228.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05230.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05230.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05232-scaled.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05232-scaled.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05234.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05234.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05219.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05219.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC01248.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC01248.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_0734.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_0734.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_1878.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_1878.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_3503.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_3503.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_4445.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_4445.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Wallamette-3.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Wallamette-3.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-1.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-1.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-3-scaled.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-3-scaled.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-98-scaled.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-98-scaled.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/YES-8.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/YES-8.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-mantel-fireplace-or-crown-services.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-mantel-fireplace-or-crown-services.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-mantle-fireplace-services.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-mantle-fireplace-services.jpg"
+      }
+     ],
+     "cards": []
+    }
+   ]
+  },
+  {
+   "id": "4600337",
+   "box": [
+    0,
+    8161,
+    1920,
+    1863
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "4283260",
+     "parent": "4600337",
+     "box": [
+      80,
+      8388,
+      1760,
+      1536
+     ],
+     "grid": "565.328px 565.328px 565.328px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "68bf0de",
+     "parent": "4283260",
+     "box": [
+      80,
+      8388,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "ec4f3f8",
+     "parent": "68bf0de",
+     "box": [
+      112,
+      8557,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "2dfd4ea",
+     "parent": "4283260",
+     "box": [
+      677,
+      8388,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "1a2ed2c",
+     "parent": "2dfd4ea",
+     "box": [
+      709,
+      8557,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "e361844",
+     "parent": "4283260",
+     "box": [
+      1275,
+      8388,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "37a1d82",
+     "parent": "e361844",
+     "box": [
+      1307,
+      8557,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "e2c029a",
+     "parent": "4283260",
+     "box": [
+      80,
+      8780,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "b16be53",
+     "parent": "e2c029a",
+     "box": [
+      112,
+      8922,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "3b04a5f",
+     "parent": "4283260",
+     "box": [
+      677,
+      8780,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "f71fafa",
+     "parent": "3b04a5f",
+     "box": [
+      709,
+      8922,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "6b819a0",
+     "parent": "4283260",
+     "box": [
+      1275,
+      8780,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "fa13b95",
+     "parent": "6b819a0",
+     "box": [
+      1307,
+      8922,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "56e8aaf",
+     "parent": "4283260",
+     "box": [
+      80,
+      9172,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "c87d859",
+     "parent": "56e8aaf",
+     "box": [
+      112,
+      9341,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "9adea59",
+     "parent": "4283260",
+     "box": [
+      677,
+      9172,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "b91cd85",
+     "parent": "9adea59",
+     "box": [
+      709,
+      9314,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "2e2b6e6",
+     "parent": "4283260",
+     "box": [
+      1275,
+      9172,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "d6ae154",
+     "parent": "2e2b6e6",
+     "box": [
+      1307,
+      9341,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "8a908bb",
+     "parent": "4283260",
+     "box": [
+      80,
+      9564,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "944f388",
+     "parent": "8a908bb",
+     "box": [
+      112,
+      9706,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "132cb56",
+     "parent": "4283260",
+     "box": [
+      677,
+      9564,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "2e0fe6e",
+     "parent": "132cb56",
+     "box": [
+      709,
+      9733,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "ba21b84",
+     "parent": "4283260",
+     "box": [
+      1275,
+      9564,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "19a488c",
+     "parent": "ba21b84",
+     "box": [
+      1307,
+      9733,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "4600337",
+     "box": [
+      80,
+      8261,
+      1760,
+      67
+     ],
+     "anim": "",
+     "tag": "h2",
+     "html": "Other Services We Offered",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "heading",
+     "con": "ec4f3f8",
+     "box": [
+      112,
+      8557,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Door Installation",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "ec4f3f8",
+     "box": [
+      112,
+      8605,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Our expert team guarantees precise door installation, tailoring each project to enhance both function and style. We focus on delivering seamless results that integrate seamlessly with your home’s design and architecture.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "1a2ed2c",
+     "box": [
+      709,
+      8557,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Benches / Built-Ins",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "1a2ed2c",
+     "box": [
+      709,
+      8605,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Transform your home with our custom-built benches and built-ins, designed to combine charm with functionality. These unique pieces not only optimize your space but also elevate your comfort, creating a stylish and practical living environment.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "37a1d82",
+     "box": [
+      1307,
+      8557,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Barn Doors",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "37a1d82",
+     "box": [
+      1307,
+      8605,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Our custom-designed barn doors combine functionality with charm, adding a rustic touch to your interiors. They are ideal for saving space while providing a stylish, timeless look that enhances any room.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "b16be53",
+     "box": [
+      112,
+      8922,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Secret Doors",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "b16be53",
+     "box": [
+      112,
+      8969,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>Transform your home into a realm of hidden wonders with our expertly crafted secret doors. Designed to integrate flawlessly with your wall paneling or bookcases, these doors add an element of mystery and elegance while maintaining a sophisticated, unobtrusive appearance.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "f71fafa",
+     "box": [
+      709,
+      8922,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Pivot Doors",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "f71fafa",
+     "box": [
+      709,
+      8969,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>Our pivot doors combine a contemporary, streamlined design with an advanced swinging mechanism, ensuring effortless operation and striking visual appeal. Their minimalist aesthetic enhances the overall look of your space and provides a distinctive focal point at any entrance.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "fa13b95",
+     "box": [
+      1307,
+      8922,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Mantels / Fireplaces",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "fa13b95",
+     "box": [
+      1307,
+      8969,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>We design and craft exquisite, custom mantels and fireplace surrounds that enhance the aesthetic appeal of your home and serve as a captivating centerpiece for any room. Our creations are tailored to reflect your personal style while elevating the overall ambiance of your living space.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "c87d859",
+     "box": [
+      112,
+      9341,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Beams",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "c87d859",
+     "box": [
+      112,
+      9389,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>From enhancing structural integrity to serving as stylish focal points, our custom beams offer essential support and aesthetic appeal. Tailored to complement your home’s unique design, they bring a distinctive charm to any space.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "b91cd85",
+     "box": [
+      709,
+      9314,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Wall Paneling",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "b91cd85",
+     "box": [
+      709,
+      9361,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>Elevate your interior design with our versatile wall paneling options, which offer a range of styles to complement any aesthetic. These panels not only add texture and dimension but also enhance the overall ambiance of your rooms, creating a sophisticated and polished look.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "d6ae154",
+     "box": [
+      1307,
+      9341,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Crown Molding",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "d6ae154",
+     "box": [
+      1307,
+      9389,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Our crown molding services offer a refined and elegant touch to any space, seamlessly blending traditional craftsmanship with modern design. This enhancement elevates a room’s visual appeal and adds a touch of sophistication and character.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "944f388",
+     "box": [
+      112,
+      9706,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Staircases",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "944f388",
+     "box": [
+      112,
+      9753,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>We specialize in designing and installing bespoke staircases, meticulously crafting each one to perfectly complement the unique space and aesthetic of your home. Our attention to detail ensures a seamless integration with your interior, enhancing both functionality and style.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "2e0fe6e",
+     "box": [
+      709,
+      9733,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Closet Shelving",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "2e0fe6e",
+     "box": [
+      709,
+      9781,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Transform your space with our tailor-made closet shelving solutions that optimize every inch to meet your unique storage needs. Designed with precision to fit your specific dimensions, our shelves ensure efficient organization and maximum usability.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "19a488c",
+     "box": [
+      1307,
+      9733,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Custom Woodwork",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "19a488c",
+     "box": [
+      1307,
+      9781,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Our skilled craftsmen specialize in creating one-of-a-kind, custom woodwork pieces tailored to your specific needs and design preferences. Each piece is meticulously crafted to ensure a perfect fit and enhance the overall aesthetic of your space.</p>",
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "id": "becbee1",
+   "box": [
+    0,
+    10024,
+    1920,
+    891
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "3d69aee",
+     "parent": "becbee1",
+     "box": [
+      80,
+      10124,
+      1760,
+      691
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "50px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "100px 50px 150px",
+     "ipad": "100px 50px 150px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "3d69aee",
+     "box": [
+      461,
+      10250,
+      998,
+      67
+     ],
+     "anim": "fadeInUp",
+     "tag": "h2",
+     "html": "<strong> Get Started on Your Dream Fireplace Today! </strong>",
+     "align": "center",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "3d69aee",
+     "box": [
+      500,
+      10377,
+      920,
+      153
+     ],
+     "anim": "",
+     "html": "<p>Are you ready to transform your home with a custom-designed mantel or fireplace built-in? Contact Willamette Carpentry today to discuss your project. Visit us online or call us to arrange a consultation. Let us help you create a warm, inviting focal point in your home that you and your family will enjoy for years to come.</p><p>To begin your journey with Willamette Carpentry, explore our website<a href=\"https://willamettecarpentry.com/\"> here</a> for more information and to view our gallery of past projects. We look forward to crafting something extraordinary for you!</p>",
+     "align": "center"
+    },
+    {
+     "type": "button",
+     "con": "3d69aee",
+     "box": [
+      780,
+      10589,
+      360,
+      50
+     ],
+     "anim": "",
+     "text": "CONTACT US TODAY",
+     "href": "https://willamettecarpentry.com/contact/"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+/* ContactSection — becomes the <style> of src/components/ContactSection.astro */
+
+.contact {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.contact .bg__img {
+  object-position: 50% 100%;
+}
+
+.contact__panel {
+  grid-column: 2;
+  display: flex;
+  justify-content: center;
+  padding-block: var(--space-section);
+}
+
+.contact__content {
+  width: min(46.25rem, 100% - var(--container-gutter));
+  color: var(--color-white);
+}
+
+@media (max-width: 1024px) {
+  .contact {
+    grid-template-columns: 1fr;
+  }
+  .contact__panel {
+    grid-column: 1;
+    padding-block-end: 0;
+  }
+  .contact__content {
+    padding-block-end: var(--space-section);
+  }
+}
+
+@media (max-width: 767px) {
+  .contact {
+    gap: 1.875rem;
+  }
+}

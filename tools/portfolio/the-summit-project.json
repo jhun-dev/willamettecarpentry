@@ -1,0 +1,145 @@
+{
+ "title": "The Summit Project | Willamette Carpentry",
+ "desc": "Glenn Project showcases innovative designs and creative solutions. Explore a dynamic portfolio featuring unique projects, expert craftsmanship, and vision.",
+ "h": 4337,
+ "heading": "The Summit Project",
+ "tag": "H1",
+ "date": "February 12, 2025",
+ "cat": [],
+ "hero": {
+  "src": "https://willamettecarpentry.com/wp-content/uploads/2026/06/2.jpg",
+  "pos": "50% 100%"
+ },
+ "secH": [
+  1080,
+  1375,
+  932
+ ],
+ "galH": 1175,
+ "gallery": {
+  "settings": {
+   "columns": 3,
+   "gap": {
+    "unit": "px",
+    "size": 3,
+    "sizes": []
+   },
+   "gap_laptop": {
+    "unit": "px",
+    "size": 3,
+    "sizes": []
+   },
+   "gap_tablet": {
+    "unit": "px",
+    "size": 3,
+    "sizes": []
+   },
+   "gap_mobile": {
+    "unit": "px",
+    "size": 3,
+    "sizes": []
+   },
+   "lazyload": "yes",
+   "gallery_layout": "grid",
+   "columns_tablet": 2,
+   "columns_mobile": 1,
+   "link_to": "file",
+   "aspect_ratio": "3:2",
+   "overlay_background": "yes",
+   "content_hover_animation": "fade-in"
+  },
+  "items": [
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2026/06/2.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2026/06/2.jpg",
+    "w": 2048,
+    "h": 1365,
+    "alt": "",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2026/06/2F4A9750.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2026/06/2F4A9750.jpg",
+    "w": 2048,
+    "h": 1365,
+    "alt": "",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2026/06/2F4A9763.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2026/06/2F4A9763.jpg",
+    "w": 2048,
+    "h": 1365,
+    "alt": "",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2026/06/2F4A9791.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2026/06/2F4A9791.jpg",
+    "w": 2048,
+    "h": 1365,
+    "alt": "",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2026/06/2F4A9764.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2026/06/2F4A9764.jpg",
+    "w": 2048,
+    "h": 1365,
+    "alt": "",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2026/06/2F4A9753.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2026/06/2F4A9753.jpg",
+    "w": 2048,
+    "h": 1365,
+    "alt": "",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2026/06/2F4A9759.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2026/06/2F4A9759.jpg",
+    "w": 2048,
+    "h": 1365,
+    "alt": "",
+    "hidden": false
+   },
+   {
+    "full": "https://willamettecarpentry.com/wp-content/uploads/2026/06/2F4A9778.jpg",
+    "thumb": "https://willamettecarpentry.com/wp-content/uploads/2026/06/2F4A9778.jpg",
+    "w": 2048,
+    "h": 1365,
+    "alt": "",
+    "hidden": false
+   }
+  ],
+  "classes": "elementor-element elementor-element-e363338 wc-gallery elementor-widget elementor-widget-gallery",
+  "more": true
+ },
+ "related": {
+  "title": "Related Portfolio",
+  "text": "<div class=\"elementor-widget-container\"> <p><span style=\"font-weight: 400;\">Curious about the work we’ve done? Take a glimpse into our portfolio to see examples of our past projects. From elegant trim work to intricate cabinetry, our portfolio showcases the craftsmanship and attention to detail that sets Willamette Carpentry apart.</span></p> </div>",
+  "button": "VIEW PORTFOLIO",
+  "cards": [
+   {
+    "href": "https://willamettecarpentry.com/portfolio-page/modern-mediterranean-project/",
+    "img": "https://willamettecarpentry.com/wp-content/uploads/2025/04/kirkland-hero.jpg",
+    "pos": "50% 50%",
+    "text": [],
+    "html": 854
+   },
+   {
+    "href": "https://willamettecarpentry.com/portfolio-page/the-loftline-project/",
+    "img": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC05236.jpg",
+    "pos": "50% 50%",
+    "text": [],
+    "html": 838
+   }
+  ]
+ },
+ "postContentExtra": [
+  "gallery.default",
+  "button.default"
+ ]
+}

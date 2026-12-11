@@ -1,0 +1,1250 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Custom Finish Carpentry Vancouver, WA | Willamette Carpentry</title>
+  <meta name="description" content="Professional finish carpentry Vancouver, WA. Custom woodwork, trim installation, and quality craftsmanship for your home or business.">
+  <link rel="icon" type="image/png" sizes="32x32" href="Web%20assets/Favicon/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="Web%20assets/Favicon/favicon-192.png">
+  <link rel="apple-touch-icon" href="Web%20assets/Favicon/apple-touch-icon.png">
+  <!-- Lato + Roboto are the site's Google fonts. Times Now is self-hosted (see @font-face). -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400&family=Roboto:wght@400&display=swap">
+  <style>
+    /* ==========================================================================
+       Fonts — Times Now (licensed, local files in "Web assets/Fonts/")
+       Weight "normal" as declared in the site's Elementor Custom Fonts.
+       ========================================================================== */
+    @font-face {
+      font-family: "Times Now Semi Light";
+      src: url("Web%20assets/Fonts/TimesNowSemiLight.woff2") format("woff2"),
+           url("Web%20assets/Fonts/TimesNowSemiLight.woff") format("woff"),
+           url("Web%20assets/Fonts/TimesNowSemiLight.ttf") format("truetype");
+      font-weight: 400; font-style: normal; font-display: swap;
+    }
+    @font-face {
+      font-family: "Times Now Extra Light";
+      src: url("Web%20assets/Fonts/TimesNowExtraLight.woff2") format("woff2"),
+           url("Web%20assets/Fonts/TimesNowExtraLight.woff") format("woff"),
+           url("Web%20assets/Fonts/TimesNowExtraLight.ttf") format("truetype");
+      font-weight: 400; font-style: normal; font-display: swap;
+    }
+
+    /* ==========================================================================
+       Design tokens
+       Breakpoints (site values, from elementorFrontendConfig):
+       laptop ≤1440px (NOT the 1366px default), tablet ≤1024px, mobile ≤767px.
+       ========================================================================== */
+    :root {
+      /* Colours */
+      --color-black: #000000;      /* --e-global-color-primary / text / accent / 1fd7f92 */
+      --color-white: #ffffff;      /* --e-global-color-secondary / ffe2bcc */
+      --color-charcoal: #383838;   /* --e-global-color-c0f6964 (footer + highlights rules) */
+      --color-white-38: rgba(255, 255, 255, 0.376);  /* #FFFFFF60: form field lines, social icon borders, slider arrows */
+      --color-black-25: rgba(0, 0, 0, 0.25);         /* carousel progress track */
+      --color-black-13: rgba(0, 0, 0, 0.125);        /* #00000020: services dropdown column rule */
+      --color-overlay: rgba(0, 0, 0, 0.8);           /* menu popup overlay */
+      --overlay-40: 0.4;
+      --overlay-20: 0.2;
+
+      /* Font families */
+      --font-display: "Times Now Extra Light", "Times New Roman", serif;
+      --font-heading: "Times Now Semi Light", "Times New Roman", serif;
+      --font-body: "Lato", sans-serif;
+      --font-alt: "Roboto", sans-serif;
+      --font-system: "Helvetica", sans-serif; /* services dropdown (site setting) */
+
+      /* Font weights */
+      --fw-light: 300;
+      --fw-regular: 400;
+      --fw-bold: 700; /* rendered weight of the display style (synthesised on Times Now Extra Light) */
+
+      /* Font sizes (site Kit clamps, converted to rem; identical rendering at every width) */
+      --fs-display: clamp(1.75rem, 4.06vw, 4.875rem);   /* a23f7db → 77.95px @1920 */
+      --fs-h2: clamp(1.5rem, 2.91vw, 3.5rem);           /* e963607 → 55.87px @1920 */
+      --fs-h3: clamp(1.375rem, 1.66vw, 2rem);           /* e67a4df → 31.87px @1920 */
+      --fs-h4: clamp(1.25rem, 1.45vw, 1.75rem);         /* a1d8bae → 27.84px @1920 */
+      --fs-label: clamp(1rem, 0.93vw, 1.125rem);        /* 0e908a6 → 17.86px @1920 */
+      --fs-body: clamp(0.875rem, 0.93vw, 1.125rem);     /* text  → 17.86px @1920 */
+      --fs-quote: clamp(1rem, 1.14vw, 1.368rem);        /* 21.89px @1920 */
+      --fs-small: clamp(0.875rem, 0.833vw, 1rem);       /* ca2db06 Roboto 16px */
+      --fs-email: 0.8125rem;                            /* 13px */
+      --fs-footer-link: 0.75rem;                        /* 12px uppercase */
+      --fs-dropdown: 0.875rem;                          /* 14px */
+      --fs-marquee: clamp(7.5rem, 10.417vw, 12.5rem);   /* 200px */
+
+      --lh-tight: 1;
+      --lh-heading: 1.2;
+      --lh-body: 1.55;
+      --ls-display: 1px;
+      --ls-h2: 0.5px;
+      --ls-h4: 0.2px;
+
+      /* Spacing */
+      --space-3xs: 0.375rem;  /* 6px */
+      --space-2xs: 0.75rem;   /* 12px */
+      --space-xs: 1rem;       /* 16px */
+      --space-s: 1.25rem;     /* 20px */
+      --space-m: 2rem;        /* 32px */
+      --space-btn: 2.3125rem; /* 37px gap above text buttons */
+      --space-block: clamp(2rem, 2.604vw, 3.125rem);      /* 50px */
+      --space-section: clamp(3.75rem, 5.208vw, 6.25rem);  /* 100px */
+      --space-section-lg: clamp(3.75rem, 8.333vw, 10rem); /* 160px */
+      --space-footer-grid: clamp(2rem, 4.167vw, 5rem);    /* 80px */
+
+      /* Container */
+      --container-max: 110rem;    /* 1760px content width @1920 */
+      --container-narrow: 90.5625rem; /* 1449px inner block (Featured / Satisfaction) */
+      --container-gutter: clamp(2.5rem, 8.333vw, 10rem); /* 2 × 80px side spacing @1920 */
+      --measure: 43.75rem;        /* 700px text-editor width */
+
+      /* Misc */
+      --radius-circle: 50%;
+      --shadow-menu: 2px 8px 23px 3px rgba(0, 0, 0, 0.2);
+      --header-transition: 0.6s ease-in-out;
+      --link-transition: 0.4s;
+      --underline-transition: 0.6s ease-out;
+      --nav-underline-transition: 0.4s ease-out;
+      --anim-duration: 1.25s;
+      --menu-duration: 1.2s; /* popup entrance_animation_duration */
+      --menu-ease: ease;
+      --preloader-hide-delay: 3s;      /* site: setTimeout(hidePreloader, 3000) */
+      --preloader-fade: 0.3s ease-in-out;
+      --preloader-grow-delay: 2.2s;    /* site: growAnimate 1s ease-out 2.2s forwards */
+      --preloader-grow: 1s ease-out;
+
+      /* z-index layers */
+      --z-menu: 1000;
+      --z-preloader: 999;
+      --z-social: 101;
+      --z-header: 100;
+      --z-hero: 99;
+      --z-header-fixed: 98;
+    }
+
+    /* ==========================================================================
+       Base
+       ========================================================================== */
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    html.is-menu-open { overflow: hidden; }
+    body {
+      margin: 0;
+      overflow-x: clip;
+      background-color: var(--color-white);
+      color: var(--color-black);
+      font-family: var(--font-body);
+      font-size: var(--fs-body);
+      font-weight: var(--fw-regular);
+      line-height: var(--lh-body);
+    }
+    img, video, svg { display: block; max-width: 100%; }
+    main { overflow-x: clip; }
+    img { height: auto; }
+    h1, h2, h3, h4, p, ul, figure, blockquote { margin: 0; }
+    ul { padding: 0; list-style: none; }
+    a { color: inherit; text-decoration: none; }
+    button, input, textarea { font: inherit; color: inherit; }
+    button { background: none; border: 0; padding: 0; cursor: pointer; }
+    :focus-visible { outline: 1px solid currentColor; outline-offset: 4px; }
+
+    .visually-hidden {
+      position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;
+      overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+    }
+    .skip-link { position: absolute; left: var(--space-xs); top: -100vh; z-index: var(--z-menu); background: var(--color-white); padding: var(--space-2xs); }
+    .skip-link:focus { top: var(--space-xs); }
+
+    .container {
+      width: min(var(--container-max), calc(100% - var(--container-gutter)));
+      margin-inline: auto;
+    }
+    .container--narrow { width: min(var(--container-narrow), calc(100% - var(--container-gutter))); }
+
+    /* Type styles */
+    .t-display { font-family: var(--font-display); font-size: var(--fs-display); font-weight: var(--fw-bold); line-height: var(--lh-tight); letter-spacing: var(--ls-display); }
+    .t-h2 { font-family: var(--font-display); font-size: var(--fs-h2); font-weight: var(--fw-regular); line-height: var(--lh-heading); letter-spacing: var(--ls-h2); }
+    .t-h3 { font-family: var(--font-heading); font-size: var(--fs-h3); font-weight: var(--fw-regular); line-height: var(--lh-tight); }
+    .t-h4 { font-family: var(--font-heading); font-size: var(--fs-h4); font-weight: var(--fw-regular); line-height: var(--lh-tight); letter-spacing: var(--ls-h4); }
+    .t-label { font-family: var(--font-heading); font-size: var(--fs-label); font-weight: var(--fw-regular); line-height: var(--lh-tight); text-transform: uppercase; }
+    .t-body { font-family: var(--font-body); font-size: var(--fs-body); line-height: var(--lh-body); max-width: var(--measure); }
+    .t-light { color: var(--color-white); }
+
+    /* Icons: supplied black SVGs; white variants via invert (same technique the live site uses for its logo) */
+    .icon { display: inline-block; flex: none; width: 1em; height: 1em; object-fit: contain; }
+    .icon--light, .menu .icon, .contact-form__submit .icon { filter: invert(1); }
+    .site-header--a .icon { filter: invert(1); transition: filter var(--link-transition); }
+    .site-header--a:hover .icon, .site-header--a:focus-within .icon { filter: none; }
+
+    /* Animated underline text button (site .animated-btn) */
+    .text-btn {
+      position: relative;
+      display: inline-flex;
+      align-self: flex-start;
+      font-family: var(--font-heading);
+      font-size: var(--fs-label);
+      line-height: var(--lh-tight);
+      text-transform: uppercase;
+      color: var(--color-black);
+    }
+    .text-btn::before, .text-btn::after {
+      content: ""; position: absolute; top: 100%; left: 0; width: 100%; height: 1px; background: currentColor;
+    }
+    .text-btn::before { opacity: var(--overlay-40); }
+    .text-btn::after { transform: scaleX(0); transform-origin: right; transition: transform var(--underline-transition); }
+    .text-btn:hover::after, .text-btn:focus-visible::after { transform: scaleX(1); transform-origin: left; }
+    .text-btn:focus-visible { outline: none; }
+    .text-btn--light { color: var(--color-white); }
+    .text-btn--center { align-self: center; }
+
+    /* Background photo + overlay (Elementor background + background overlay) */
+    .bg { position: relative; isolation: isolate; }
+    .bg__img { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; }
+    .bg::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--color-black); opacity: var(--overlay-40); }
+
+    /* ==========================================================================
+       Headers (A = in front of hero, B = fixed copy behind hero)
+       ========================================================================== */
+    .site-header {
+      top: 0; left: 0; width: 100%;
+      color: var(--color-white);
+      transition: background-color var(--header-transition);
+    }
+    .site-header--a { position: absolute; z-index: var(--z-header); }
+    .site-header--a:hover, .site-header--a:focus-within { background-color: var(--color-white); color: var(--color-black); }
+    .site-header--b { position: fixed; z-index: var(--z-header-fixed); background-color: var(--color-white); color: var(--color-black); }
+
+    .site-header__inner { display: flex; flex-direction: column; gap: var(--space-s); }
+
+    .site-header__top {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      padding-block-start: var(--space-s);
+    }
+    .site-header__phone { justify-self: start; font-size: var(--fs-label); }
+    .site-header__email { justify-self: end; font-size: var(--fs-email); }
+    .site-header__phone, .site-header__email { transition: color 0.3s; }
+    .site-header__logo { width: 12.5rem; }
+    .site-header__logo img { width: 100%; transition: filter var(--header-transition); }
+    .site-header--a:hover .site-header__logo img,
+    .site-header--a:focus-within .site-header__logo img,
+    .site-header--b .site-header__logo img { filter: invert(1); }
+
+    .site-header__bar { display: flex; align-items: center; justify-content: center; padding-block: var(--space-s); }
+    .site-header__toggle, .site-header__bar-logo { display: none; }
+    .site-header__toggle { font-size: 2rem; line-height: 0; padding-block: 0.1875rem; }
+
+    /* Desktop nav */
+    .nav { width: 100%; }
+    .nav__list { display: flex; }
+    .nav__item { position: relative; display: flex; flex: 1 1 auto; justify-content: center; padding: var(--space-2xs); }
+    .nav__item:first-child { padding-inline-start: 0; }
+    .nav__item:last-child { padding-inline-end: 0; }
+    .nav__link {
+      position: relative; display: flex; align-items: center; gap: var(--space-2xs);
+      font-family: var(--font-heading); font-size: var(--fs-label); line-height: var(--lh-tight); text-transform: uppercase;
+      transition: color var(--link-transition);
+    }
+    .nav__link::after {
+      content: ""; position: absolute; left: 0; bottom: -0.3125rem; width: 100%; height: 1px; background: var(--color-black);
+      transform: scaleX(0); transform-origin: right; transition: transform var(--nav-underline-transition);
+    }
+    .nav__link:hover::after, .nav__link:focus-visible::after, .nav__link[aria-current="page"]::after,
+    .nav__item--has-sub:hover > .nav__link::after, .nav__item--has-sub:focus-within > .nav__link::after { transform: scaleX(1); transform-origin: left; }
+    .nav__link:focus-visible { outline: none; }
+    .nav__link .icon { font-size: var(--fs-label); }
+    .nav__sub {
+      position: absolute; top: 100%; left: 0; z-index: -1;
+      display: grid; grid-template-columns: repeat(2, 1fr); width: 28.125rem; padding-block: var(--space-m);
+      background: var(--color-white); color: var(--color-black);
+      opacity: 0; pointer-events: none; transition: opacity 0.4s ease-out;
+    }
+    .nav__item--has-sub:hover .nav__sub, .nav__item--has-sub:focus-within .nav__sub { opacity: 1; pointer-events: auto; z-index: 1; }
+    .nav__sub li { padding: var(--space-2xs) var(--space-2xs) var(--space-2xs) 1.5rem; }
+    .nav__sub li:nth-child(odd) { border-right: 1px solid var(--color-black-13); padding-inline-end: 0; }
+    .nav__sub a { font-family: var(--font-system); font-size: var(--fs-dropdown); line-height: 1.4286; text-transform: capitalize; }
+
+    /* ==========================================================================
+       Hero
+       ========================================================================== */
+    .hero {
+      position: relative; z-index: var(--z-hero); isolation: isolate;
+      display: flex; flex-direction: column; justify-content: flex-end;
+      min-height: 100vh; min-height: 100svh;
+      padding-block: 3.125rem;
+      background-color: var(--color-white);
+      overflow: hidden;
+    }
+    .hero__video { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; }
+    .hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--color-black); opacity: var(--overlay-40); }
+    .hero__content { display: flex; flex-direction: column; align-items: center; gap: var(--space-2xs); text-align: center; color: var(--color-white); }
+    .hero__eyebrow { font-family: var(--font-heading); font-size: var(--fs-h3); line-height: var(--lh-tight); }
+    .hero__cta { margin-block-start: 0.5625rem; }
+
+    /* Fixed social icons */
+    .social-float {
+      position: fixed; top: 50%; right: 1.875rem; z-index: var(--z-social); transform: translateY(-50%);
+      display: flex; flex-direction: column; gap: var(--space-2xs);
+    }
+    .social-float__link {
+      display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: var(--radius-circle);
+      border: 1px solid var(--color-white-38); background: var(--color-white); color: var(--color-black); font-size: 1.375rem;
+    }
+
+    /* ==========================================================================
+       Welcome
+       ========================================================================== */
+    .welcome { position: relative; overflow: hidden; padding-block: var(--space-section); }
+    .welcome__marquee {
+      position: absolute; top: 8.75rem; left: 50%; display: flex; gap: var(--space-xs);
+      transform: translateX(-50%); opacity: var(--overlay-20); pointer-events: none;
+      font-family: var(--font-display); font-size: var(--fs-marquee); font-weight: var(--fw-bold); line-height: var(--lh-tight);
+      letter-spacing: var(--ls-display); white-space: nowrap;
+    }
+    .welcome__grid { position: relative; display: grid; grid-template-columns: repeat(2, 1fr); align-items: center; gap: 5vw; }
+    .welcome__img { width: 100%; height: 37.5rem; object-fit: cover; }
+    .welcome__text { display: flex; flex-direction: column; gap: var(--space-xs); padding-inline-start: 3.125rem; }
+    .welcome__text .t-h2 { text-wrap: balance; }
+    .welcome__text .text-btn { margin-block-start: 3.375rem; }
+
+    /* ==========================================================================
+       Our Work
+       ========================================================================== */
+    .work { padding-block: var(--space-section) var(--space-section-lg); }
+    .work__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4rem; }
+    .work__intro { display: flex; flex-direction: column; gap: var(--space-3xs); }
+    .work__intro .text-btn { margin-block-start: var(--space-btn); }
+    .work__carousel { --slide-gap: 0.625rem; --slide-offset: 12.5rem; grid-column: span 2; position: relative; min-width: 0; timeline-scope: --work-track; }
+    .work__track {
+      display: grid; grid-auto-flow: column;
+      grid-auto-columns: calc((100% - var(--slide-offset) - var(--slide-gap)) / 2);
+      gap: var(--slide-gap);
+      overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
+      scroll-timeline: --work-track x;
+    }
+    .work__track::-webkit-scrollbar { display: none; }
+    .work-card {
+      position: relative; isolation: isolate; display: flex; align-items: flex-end;
+      min-height: clamp(20rem, 30vw, 36rem); padding: var(--space-m); scroll-snap-align: start;
+      color: var(--color-white);
+    }
+    .work-card__img { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; }
+    .work-card::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--color-black); opacity: var(--overlay-20); transition: background 0.3s, opacity 0.3s; }
+    .work__progress { position: absolute; top: calc(100% + 3.625rem); left: 0; right: 0; height: 2px; background: var(--color-black-25); }
+    .work__progress-fill { position: absolute; inset: 0 auto 0 0; width: 40%; background: var(--color-black); }
+    @supports (animation-timeline: scroll()) {
+      .work__progress-fill { width: 100%; transform-origin: left; animation: work-progress linear both; animation-timeline: --work-track; }
+      @keyframes work-progress { from { transform: scaleX(0.4); } to { transform: scaleX(1); } }
+    }
+
+    /* ==========================================================================
+       As Featured In
+       ========================================================================== */
+    .featured { padding-block: var(--space-section); }
+    .featured__inner { display: flex; flex-direction: column; gap: var(--space-block); }
+    .featured__head { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-xs); align-items: start; }
+    .featured__logos { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-xs); align-items: center; justify-items: center; }
+    .featured__logos a { display: block; }
+    .featured__head .t-body, .testimonials-section__head .t-body { max-width: none; }
+    .featured__logo--luxe { width: 21.875rem; }
+    .featured__logo--stjude { width: 17.0625rem; }
+    .featured__logo--portrait { width: 17.5rem; }
+    .featured__logo--mhb { width: 10.625rem; }
+
+    /* ==========================================================================
+       Split photo sections (Custom Carpentry / Experience)
+       ========================================================================== */
+    .split { display: flex; align-items: center; min-height: 70vh; padding-block: var(--space-section); }
+    .split__inner { display: flex; }
+    .split--end .split__inner { justify-content: flex-end; }
+    .split__content { display: flex; flex-direction: column; gap: var(--space-xs); width: 50%; }
+    .split__content .text-btn { margin-block-start: var(--space-btn); }
+    .split .bg__img--bottom { object-position: 50% 100%; }
+
+    /* ==========================================================================
+       Why Choose Us
+       ========================================================================== */
+    .features { padding-block: var(--space-section); }
+    .features__inner { display: flex; flex-direction: column; align-items: center; gap: var(--space-block); }
+    .features__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-m); width: 100%; }
+    .feature { display: flex; flex-direction: column; align-items: center; text-align: center; }
+    .feature__icon { width: 5rem; height: 5rem; margin-block-end: 1.4375rem; }
+    .feature__title { margin-block-end: var(--space-xs); }
+    .feature__text { font-family: var(--font-alt); font-size: var(--fs-small); line-height: var(--lh-heading); }
+
+    /* ==========================================================================
+       Who We Are
+       ========================================================================== */
+    .who { display: flex; flex-direction: column; justify-content: flex-end; min-height: 100vh; padding-block: var(--space-section); background: var(--color-black); filter: grayscale(1); }
+    .who .bg__img { object-position: 50% 0%; }
+    .who::before { background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, var(--color-black) 100%); opacity: 1; }
+    .who__content { display: flex; flex-direction: column; gap: var(--space-s); max-width: 44.175rem; margin-inline-start: clamp(0rem, 13.542vw, 16.25rem); }
+    .who__content .text-btn { margin-block-start: var(--space-btn); }
+
+    /* ==========================================================================
+       Highlights
+       ========================================================================== */
+    .highlights { padding-block: var(--space-section); }
+    .highlights__inner { display: flex; flex-direction: column; gap: var(--space-m); }
+    .highlights__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-m); }
+    .stat { display: flex; flex-direction: column; gap: var(--space-xs); padding-block: var(--space-m); border-top: 1px solid var(--color-charcoal); }
+    .stat__value { font-family: var(--font-body); font-size: var(--fs-h2); line-height: var(--lh-tight); }
+
+    /* ==========================================================================
+       Customer Satisfaction + testimonials
+       ========================================================================== */
+    .testimonials-section { padding-block: var(--space-section); }
+    .testimonials-section__inner { display: flex; flex-direction: column; gap: var(--space-block); }
+    .testimonials-section__head { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-xs); align-items: start; }
+    .testimonials-section__review { margin-block-start: 1.375rem; }
+    .testimonials-section__more { margin-block-start: 1.3125rem; }
+
+    .quotes { position: relative; display: flex; flex-direction: column; align-items: center; gap: var(--space-m); }
+    .quotes__viewport { width: 100%; overflow: hidden; }
+    .quotes__track { display: flex; }
+    .quotes__track.is-animating { transition: transform 0.5s ease; }
+    .quote {
+      flex: 0 0 100%; display: flex; flex-direction: column; align-items: center; gap: var(--space-m);
+      padding-inline: calc((100% - 56.4375rem) / 2); text-align: center;
+    }
+    .quote__avatar {
+      display: grid; place-items: center; width: 4.375rem; height: 4.375rem; border-radius: var(--radius-circle);
+      border: 1px solid var(--color-white); background: var(--color-black); color: var(--color-white);
+      font-family: var(--font-display); font-size: var(--fs-h2); line-height: var(--lh-tight);
+    }
+    .quote__text { font-family: var(--font-alt); font-size: var(--fs-quote); line-height: var(--lh-body); }
+    .quote__author { display: flex; flex-direction: column; align-items: center; gap: var(--space-3xs); font-style: normal; }
+    .quote__name { font-style: italic; }
+    .quote__company { font-style: italic; }
+    .quotes__arrow { position: absolute; top: calc(50% - 1.4375rem); font-size: 1.25rem; line-height: 0; transform: translateY(-50%); }
+    .quotes__arrow--prev { left: 0; }
+    .quotes__arrow--next { right: 0; }
+    .quotes__dots { display: flex; gap: var(--space-2xs); }
+    .quotes__dot { width: 0.875rem; height: 0.875rem; border-radius: var(--radius-circle); background: var(--color-black); opacity: 0.2; }
+    .quotes__dot[aria-current="true"] { opacity: 1; }
+    .quotes:not(.is-ready) .quotes__arrow, .quotes:not(.is-ready) .quotes__dots { display: none; }
+
+    /* ==========================================================================
+       Contact
+       ========================================================================== */
+    .contact { display: grid; grid-template-columns: repeat(2, 1fr); }
+    .contact .bg__img { object-position: 50% 100%; }
+    .contact__panel { grid-column: 2; display: flex; justify-content: center; padding-block: var(--space-section); }
+    .contact__content { width: min(46.25rem, 100% - var(--container-gutter)); color: var(--color-white); }
+    .contact-form { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-s) var(--space-m); padding-block-start: var(--space-m); }
+    .contact-form__field { position: relative; }
+    .contact-form__field--full { grid-column: 1 / -1; }
+    .contact-form__field::after {
+      content: ""; position: absolute; left: 0; bottom: 0; width: 100%; height: 1px; background: var(--color-white);
+      transform: scaleX(0); transform-origin: left; transition: transform 0.3s ease-out;
+    }
+    .contact-form__field:hover::after, .contact-form__field:focus-within::after { transform: scaleX(1); }
+    .contact-form__input {
+      width: 100%; min-height: 2.9375rem; padding: var(--space-3xs) var(--space-xs) var(--space-3xs) 0;
+      border: 0; border-bottom: 1px solid var(--color-white-38); border-radius: 0; background: transparent;
+      color: var(--color-white); font-family: var(--font-body); font-size: var(--fs-body); line-height: var(--lh-body);
+      transition: all 0.3s ease-out;
+    }
+    .contact-form__input::placeholder { color: var(--color-white); opacity: 0.6; }
+    .contact-form__input:focus { outline: none; box-shadow: none; }
+    textarea.contact-form__input { display: block; resize: vertical; }
+    .contact-form__submit {
+      position: relative; grid-column: 1 / -1; justify-self: start; display: inline-flex; align-items: center; gap: 1.1875rem;
+      padding: var(--space-m) 0 var(--space-2xs); color: var(--color-white);
+    }
+    .contact-form__submit .icon { font-size: var(--fs-label); }
+    .contact-form__submit-text { position: relative; }
+    .contact-form__submit::before, .contact-form__submit::after { content: ""; position: absolute; bottom: var(--space-2xs); left: 0; width: 100%; height: 1px; background: var(--color-white); }
+    .contact-form__submit::before { opacity: var(--overlay-40); }
+    .contact-form__submit::after { transform: scaleX(0); transform-origin: right; transition: transform var(--underline-transition); }
+    .contact-form__submit:hover::after, .contact-form__submit:focus-visible::after { transform: scaleX(1); transform-origin: left; }
+
+    /* ==========================================================================
+       Footer
+       ========================================================================== */
+    .site-footer { border-top: 1px solid var(--color-black); }
+    .site-footer__main { padding-block: var(--space-section) var(--space-footer-grid); }
+    .site-footer__cta { display: flex; flex-direction: column; align-items: center; text-align: center; }
+    .site-footer__heading { font-weight: var(--fw-light); padding-block-end: 0.5rem; }
+    .site-footer__button {
+      display: inline-flex; align-items: center; justify-content: center; min-width: min(22.5rem, 100%); min-height: 2.9375rem;
+      margin-block-start: var(--space-m); padding: 0.9375rem; border: 1px solid var(--color-black);
+      color: var(--color-black); background: transparent; transition: background-color 0.3s, color 0.3s;
+    }
+    .site-footer__button:hover, .site-footer__button:focus-visible { background: var(--color-black); color: var(--color-white); }
+    .site-footer__grid { display: grid; grid-template-columns: repeat(4, 1fr); margin-block-start: var(--space-footer-grid); }
+    .footer-col { display: flex; flex-direction: column; gap: var(--space-xs); }
+    .footer-col__lists { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-xs); }
+    .footer-list li:not(:last-child) { padding-block-end: 0.34375rem; }
+    .footer-list li:not(:first-child) { margin-block-start: 0.34375rem; } /* Elementor icon-list space 11px split top/bottom */
+    .footer-list a { display: block; font-family: var(--font-body); font-size: var(--fs-footer-link); font-weight: var(--fw-light); line-height: var(--lh-body); text-transform: uppercase; transition: color 0.3s; }
+    .site-footer__social { display: flex; gap: var(--space-3xs); margin-block-start: 3.75rem; padding-block-end: 3.75rem; border-bottom: 1px solid var(--color-charcoal); }
+    .site-footer__social a { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: var(--radius-circle); border: 1px solid var(--color-white-38); font-size: 1.375rem; }
+    .site-footer__legal { display: flex; flex-direction: column; align-items: center; padding-block-end: var(--space-xs); text-align: center; }
+    .site-footer__copy { font-size: var(--fs-footer-link); font-weight: var(--fw-light); line-height: 1px; text-transform: uppercase; }
+    .site-footer__licenses { margin-block-start: 3.75rem; }
+    .site-footer__licenses li:not(:last-child) { padding-block-end: 0.1875rem; }
+
+    /* ==========================================================================
+       Menu overlay (Elementor popup 488: slideInLeft, 1.2s, overlay rgba(0,0,0,.8))
+       ========================================================================== */
+    .menu { position: fixed; inset: 0; z-index: var(--z-menu); background: var(--color-overlay); }
+    .menu[hidden] { display: none; }
+    .menu__panel {
+      position: relative; display: flex; flex-direction: column; gap: var(--space-s);
+      width: min(40rem, 100%); height: 100%; overflow-y: auto; padding: 1.5rem 1.5rem 3.125rem;
+      background: var(--color-black); color: var(--color-white); box-shadow: var(--shadow-menu);
+      transform: translateX(-100%); transition: transform var(--menu-duration) var(--menu-ease);
+    }
+    .menu.is-open .menu__panel { transform: none; }
+    .menu__logo { width: 9.25rem; }
+    .menu__close { position: absolute; top: var(--space-m); right: 1.5rem; width: 1.5rem; height: 1.5rem; }
+    .menu__close::before, .menu__close::after { content: ""; position: absolute; top: 50%; left: 0; width: 100%; height: 2px; background: currentColor; }
+    .menu__close::before { transform: rotate(45deg); }
+    .menu__close::after { transform: rotate(-45deg); }
+    .menu__nav { margin-block-start: 0.625rem; }
+    .menu__link, .menu__sub-toggle {
+      display: inline-block; padding-block: 0.625rem; font-family: var(--font-heading); font-size: var(--fs-label); line-height: 1.25rem; text-transform: uppercase;
+    }
+    .menu__link[aria-current="page"] { box-shadow: inset 0 -1px 0 currentColor; }
+    .menu__sub-toggle { display: flex; align-items: center; justify-content: space-between; width: 100%; text-align: start; }
+    .menu__sub-toggle[aria-expanded="true"] .icon { transform: rotate(180deg); }
+    .menu__sub { padding-inline-start: var(--space-xs); }
+    .menu__sub a { display: inline-block; padding-block: var(--space-3xs); font-family: var(--font-system); font-size: var(--fs-dropdown); text-transform: capitalize; }
+    .menu__rule { width: 100%; height: 0; margin: var(--space-s) 0 0; border: 0; border-top: 1px solid var(--color-white); }
+    .menu__social { display: flex; gap: var(--space-s); }
+    .menu__social a { font-size: 1.5625rem; line-height: 0; }
+
+    /* ==========================================================================
+       Preloader (#loading-screen): CSS-only timing, so it also clears with JS off
+       ========================================================================== */
+    html.is-preloading { overflow: hidden; }
+    .preloader {
+      position: fixed; inset: 0; z-index: var(--z-preloader); isolation: isolate;
+      display: flex; align-items: center; justify-content: center; min-height: 100vh;
+      animation: preloader-hide var(--preloader-fade) var(--preloader-hide-delay) forwards;
+    }
+    .preloader__bg { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; }
+    .preloader::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--color-black); opacity: var(--overlay-20); }
+    .preloader__logo { width: min(18.75rem, 100% - 2.5rem); animation: preloader-grow var(--preloader-grow) var(--preloader-grow-delay) forwards; }
+    @keyframes preloader-hide { to { opacity: 0; visibility: hidden; pointer-events: none; } }
+    @keyframes preloader-grow { from { transform: scale(1); opacity: 1; } to { transform: scale(2); opacity: 0.1; } }
+
+    /* ==========================================================================
+       Entrance animations (site keyframes, 1.25s ease)
+       ========================================================================== */
+    @keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes fade-in-up { from { opacity: 0; transform: translate3d(0, 30%, 0); } to { opacity: 1; transform: none; } }
+    @keyframes fade-in-left { from { opacity: 0; transform: translate3d(-30%, 0, 0); } to { opacity: 1; transform: none; } }
+    @keyframes fade-in-right { from { opacity: 0; transform: translate3d(30%, 0, 0); } to { opacity: 1; transform: none; } }
+    @media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+      [data-anim]:not(.is-visible) { opacity: 0; }
+      [data-anim].is-visible { animation: var(--anim-name) var(--anim-duration) ease both; }
+      [data-anim="fade-in"] { --anim-name: fade-in; }
+      [data-anim="fade-in-up"] { --anim-name: fade-in-up; }
+      [data-anim="fade-in-left"] { --anim-name: fade-in-left; }
+      [data-anim="fade-in-right"] { --anim-name: fade-in-right; }
+    }
+
+    /* ==========================================================================
+       Laptop ≤1440px — layout unchanged (type/spacing are fluid)
+       Tablet ≤1024px
+       ========================================================================== */
+    @media (max-width: 1024px) {
+      .site-header__top, .site-header .nav { display: none; }
+      .site-header__inner { gap: 0; padding-block-start: 1.125rem; }
+      .site-header--b .site-header__inner { padding-block-start: 0; }
+      .site-header__bar { justify-content: space-between; }
+      .site-header__toggle, .site-header__bar-logo { display: block; }
+      .site-header__bar-logo { width: 9.375rem; }
+      .site-header__bar-logo img { width: 100%; transition: filter var(--header-transition); }
+      .site-header--a:hover .site-header__bar-logo img,
+      .site-header--a:focus-within .site-header__bar-logo img,
+      .site-header--b .site-header__bar-logo img { filter: invert(1); }
+
+      .hero { min-height: 0; padding-block: 28.125rem 1.875rem; }
+      .hero::before { opacity: 0; }
+      .social-float { right: 0.625rem; }
+
+      .welcome { margin-block-start: 3.75rem; }
+      .welcome__grid { grid-template-columns: 1fr; }
+      .welcome__text { padding-inline-start: 0; }
+
+      .work__grid { grid-template-columns: 1fr; }
+      .work__carousel { grid-column: auto; }
+
+      .featured__logos { grid-template-columns: repeat(2, 1fr); }
+      .features__grid { grid-template-columns: repeat(2, 1fr); }
+      .highlights__grid { grid-template-columns: repeat(2, 1fr); }
+
+      .who { min-height: 0; padding-block: 36.25rem var(--space-section); }
+      .who__content { margin-inline-start: 0; }
+
+      .contact { grid-template-columns: 1fr; }
+      .contact__panel { grid-column: 1; padding-block-end: 0; }
+      .contact__content { padding-block-end: var(--space-section); }
+
+      .site-footer__grid { grid-template-columns: repeat(2, 1fr); gap: var(--space-m); }
+      .site-footer__social { margin-block-start: var(--space-m); padding-block-end: var(--space-m); }
+    }
+
+    /* Mobile ≤767px */
+    @media (max-width: 767px) {
+      .site-header__inner { padding-block-start: 0; }
+      .site-header__bar { padding-block: var(--space-2xs); }
+      .site-header__toggle { font-size: 1.625rem; }
+      .site-header__bar-logo img { width: 8.4375rem; margin-inline-start: auto; }
+
+      .hero { padding-block: 22.5rem 1.25rem; }
+
+      .welcome { margin-block-start: 0; }
+      .work__carousel { --slide-offset: 0rem; }
+
+      .social-float { display: none; }
+      .featured__head, .featured__logos, .features__grid, .highlights__grid, .testimonials-section__head { grid-template-columns: 1fr; }
+      .featured__logos, .testimonials-section__inner { gap: var(--space-m); }
+
+      .split__content { width: 100%; }
+      .who { padding-block: 18.75rem 3.125rem; }
+
+      .contact { gap: 1.875rem; }
+      .contact-form { grid-template-columns: 1fr; }
+
+      .footer-col__lists { grid-template-columns: 1fr; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .menu__panel, .quotes__track.is-animating { transition: none; }
+      .preloader__logo { animation: none; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Preloader -->
+  <div class="preloader" aria-hidden="true">
+    <img class="preloader__bg" src="Web%20assets/Images/Home/preloader-bg.jpeg" width="1024" height="684" alt="">
+    <img class="preloader__logo" src="Web%20assets/Logos/willamette-logo-white.png" width="1024" height="326" alt="">
+  </div>
+
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <!-- Header A: transparent over the hero -->
+  <header class="site-header site-header--a">
+    <div class="container site-header__inner">
+      <div class="site-header__top">
+        <a class="site-header__phone t-label" href="tel:971-500-0996">971-500-0996</a>
+        <a class="site-header__logo" href="/" aria-label="Willamette Carpentry home">
+          <img src="Web%20assets/Logos/willamette-logo-white.png" width="1024" height="326" alt="">
+        </a>
+        <a class="site-header__email t-label" href="mailto:office@willamettecarpentry.com">office@willamettecarpentry.com</a>
+      </div>
+      <div class="site-header__bar">
+        <button class="site-header__toggle" type="button" aria-controls="site-menu" aria-expanded="false" aria-label="Open menu" data-menu-open>
+          <img class="icon" src="Web%20assets/Icons/icon-menu.svg" width="448" height="512" alt="">
+        </button>
+        <nav class="nav" aria-label="Primary">
+          <ul class="nav__list">
+            <li class="nav__item"><a class="nav__link" href="https://willamettecarpentry.com/" aria-current="page">Home</a></li>
+            <li class="nav__item"><a class="nav__link" href="https://willamettecarpentry.com/about/">About</a></li>
+            <li class="nav__item"><a class="nav__link" href="/portfolio-services">Portfolio</a></li>
+            <li class="nav__item nav__item--has-sub">
+              <a class="nav__link" href="#" aria-haspopup="true">Services <img class="icon" src="Web%20assets/Icons/icon-caret-down.svg" width="320" height="512" alt=""></a>
+              <ul class="nav__sub">
+                <li><a href="https://willamettecarpentry.com/services/staircase-components/">Staircase</a></li>
+                <li><a href="https://willamettecarpentry.com/services/crown/">Crown</a></li>
+                <li><a href="https://willamettecarpentry.com/services/barn-doors/">Barn Doors</a></li>
+                <li><a href="https://willamettecarpentry.com/services/door-install/">Door Install</a></li>
+                <li><a href="https://willamettecarpentry.com/services/benches-built-ins/">Benches &amp; Built-ins</a></li>
+                <li><a href="https://willamettecarpentry.com/services/closet-shelving/">Closet Shelving</a></li>
+                <li><a href="https://willamettecarpentry.com/services/custom-woodwork/">Custom Woodwork</a></li>
+                <li><a href="https://willamettecarpentry.com/services/wall-paneling/">Wall Paneling</a></li>
+                <li><a href="https://willamettecarpentry.com/services/pivot-doors/">Pivot Doors</a></li>
+                <li><a href="https://willamettecarpentry.com/services/mantels-fireplace/">Mantels &amp; Fireplace</a></li>
+                <li><a href="https://willamettecarpentry.com/services/secrete-doors/">Secret Doors</a></li>
+                <li><a href="https://willamettecarpentry.com/services/beams-ceilings/">Beams &amp; Ceilings</a></li>
+                <li><a href="https://willamettecarpentry.com/services/custom-sauna/">Custom Sauna</a></li>
+              </ul>
+            </li>
+            <li class="nav__item"><a class="nav__link" href="https://willamettecarpentry.com/testimonials/">Testimonials</a></li>
+            <li class="nav__item"><a class="nav__link" href="https://willamettecarpentry.com/career/">Careers</a></li>
+            <li class="nav__item"><a class="nav__link" href="https://willamettecarpentry.com/contact-us/">Contact</a></li>
+          </ul>
+        </nav>
+        <a class="site-header__bar-logo" href="/" aria-label="Willamette Carpentry home">
+          <img src="Web%20assets/Logos/willamette-logo-white.png" width="1024" height="326" alt="">
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Header B: scrolled-state copy, fixed behind the hero (visual duplicate) -->
+  <header class="site-header site-header--b" aria-hidden="true">
+    <div class="container site-header__inner">
+      <div class="site-header__bar">
+        <button class="site-header__toggle" type="button" tabindex="-1" aria-controls="site-menu" aria-expanded="false" aria-label="Open menu" data-menu-open>
+          <img class="icon" src="Web%20assets/Icons/icon-menu.svg" width="448" height="512" alt="">
+        </button>
+        <nav class="nav">
+          <ul class="nav__list">
+            <li class="nav__item"><a class="nav__link" href="https://willamettecarpentry.com/" tabindex="-1" aria-current="page">Home</a></li>
+            <li class="nav__item"><a class="nav__link" href="https://willamettecarpentry.com/about/" tabindex="-1">About</a></li>
+            <li class="nav__item"><a class="nav__link" href="/portfolio-services" tabindex="-1">Portfolio</a></li>
+            <li class="nav__item nav__item--has-sub">
+              <a class="nav__link" href="#" tabindex="-1">Services <img class="icon" src="Web%20assets/Icons/icon-caret-down.svg" width="320" height="512" alt=""></a>
+              <ul class="nav__sub">
+                <li><a href="https://willamettecarpentry.com/services/staircase-components/" tabindex="-1">Staircase</a></li>
+                <li><a href="https://willamettecarpentry.com/services/crown/" tabindex="-1">Crown</a></li>
+                <li><a href="https://willamettecarpentry.com/services/barn-doors/" tabindex="-1">Barn Doors</a></li>
+                <li><a href="https://willamettecarpentry.com/services/door-install/" tabindex="-1">Door Install</a></li>
+                <li><a href="https://willamettecarpentry.com/services/benches-built-ins/" tabindex="-1">Benches &amp; Built-ins</a></li>
+                <li><a href="https://willamettecarpentry.com/services/closet-shelving/" tabindex="-1">Closet Shelving</a></li>
+                <li><a href="https://willamettecarpentry.com/services/custom-woodwork/" tabindex="-1">Custom Woodwork</a></li>
+                <li><a href="https://willamettecarpentry.com/services/wall-paneling/" tabindex="-1">Wall Paneling</a></li>
+                <li><a href="https://willamettecarpentry.com/services/pivot-doors/" tabindex="-1">Pivot Doors</a></li>
+                <li><a href="https://willamettecarpentry.com/services/mantels-fireplace/" tabindex="-1">Mantels &amp; Fireplace</a></li>
+                <li><a href="https://willamettecarpentry.com/services/secrete-doors/" tabindex="-1">Secret Doors</a></li>
+                <li><a href="https://willamettecarpentry.com/services/beams-ceilings/" tabindex="-1">Beams &amp; Ceilings</a></li>
+                <li><a href="https://willamettecarpentry.com/services/custom-sauna/" tabindex="-1">Custom Sauna</a></li>
+              </ul>
+            </li>
+            <li class="nav__item"><a class="nav__link" href="https://willamettecarpentry.com/testimonials/" tabindex="-1">Testimonials</a></li>
+            <li class="nav__item"><a class="nav__link" href="https://willamettecarpentry.com/career/" tabindex="-1">Careers</a></li>
+            <li class="nav__item"><a class="nav__link" href="https://willamettecarpentry.com/contact-us/" tabindex="-1">Contact</a></li>
+          </ul>
+        </nav>
+        <a class="site-header__bar-logo" href="/" tabindex="-1">
+          <img src="Web%20assets/Logos/willamette-logo-white.png" width="1024" height="326" alt="">
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Fixed social icons -->
+  <aside class="social-float" aria-label="Social media">
+    <a class="social-float__link" href="https://www.instagram.com/willamette_carpentry/?hl=en" aria-label="Instagram"><img class="icon" src="Web%20assets/Icons/icon-instagram.svg" width="448" height="512" alt=""></a>
+    <a class="social-float__link" href="https://www.linkedin.com/company/willamette-carpentry-inc/" aria-label="LinkedIn"><img class="icon" src="Web%20assets/Icons/icon-linkedin.svg" width="448" height="512" alt=""></a>
+  </aside>
+
+  <main id="content">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <video class="hero__video" autoplay muted loop playsinline preload="metadata" poster="Web%20assets/Video/willamette-hero-poster.jpg" aria-hidden="true">
+        <source src="Web%20assets/Video/willamette-hero.mp4" type="video/mp4">
+      </video>
+      <div class="container hero__content" data-anim="fade-in-up">
+        <p class="hero__eyebrow">WILLAMETTE FINISH CARPENTRY</p>
+        <h1 class="t-display" id="hero-title">FINISH CARPENTER IN <br> VANCOUVER WASHINGTON</h1>
+        <!-- Live link opens Elementor popup 8868 (multi-step "Start Your Project" form), which is not converted. Pointed at the on-page contact form instead. -->
+        <a class="text-btn text-btn--light text-btn--center hero__cta" href="#contact-section">Start Your Project</a>
+      </div>
+    </section>
+
+    <!-- Welcome -->
+    <section class="welcome" aria-labelledby="welcome-title" data-anim="fade-in">
+      <div class="welcome__marquee" aria-hidden="true">
+        <span>WILLAMETTE CARPENTRY</span><span>WILLAMETTE CARPENTRY</span><span>WILLAMETTE CARPENTRY</span><span>WILLAMETTE CARPENTRY</span>
+      </div>
+      <div class="container welcome__grid">
+        <img class="welcome__img" src="Web%20assets/Images/Home/welcome-great-room.jpg" width="1024" height="683" alt="Open-concept great room with floating staircase and stone fireplace by Willamette Carpentry, Vancouver WA" loading="lazy">
+        <div class="welcome__text">
+          <h2 class="t-h2" id="welcome-title" data-anim="fade-in-right">Welcome to Willamette Carpentry</h2>
+          <p class="t-h3">Your Trusted Partner for Premium<br> Finish Carpentry Services in Vancouver, WA</p>
+          <p class="t-body">Willamette Carpentry is your trusted partner for Finish Carpentry Vancouver, WA, providing top-quality solutions tailored to elevate your home’s style and value. From custom home builds to luxury remodels, our skilled professionals deliver exceptional craftsmanship and meticulous attention to detail. Transform your interiors with expertly installed trim, moldings, and woodwork that enhance both aesthetics and functionality.</p>
+          <a class="text-btn" href="#contact-section">Schedule And Estimate</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Work -->
+    <section class="work" aria-labelledby="work-title">
+      <div class="container work__grid">
+        <div class="work__intro">
+          <h2 class="t-h2" id="work-title" data-anim="fade-in-left">Our Work</h2>
+          <p class="t-body">Take a look at the projects we’ve been trusted to build. From custom built-ins to detailed trim work, everything you see here was done with care, intention, and pride. We believe great carpentry speaks for itself — and we’re proud to let our work do the talking.</p>
+          <a class="text-btn" href="/portfolio-services">VIEW ALL PORTFOLIO</a>
+        </div>
+        <div class="work__carousel" data-anim="fade-in-up">
+          <div class="work__track" tabindex="0" role="region" aria-label="Portfolio projects">
+            <a class="work-card" href="https://willamettecarpentry.com/portfolio-page/hillside-remodel-project/"><img class="work-card__img" src="Web%20assets/Images/Portfolio/hillside-remodel.jpg" width="1920" height="1282" alt="" loading="lazy"><h3 class="t-h3">Hillside Remodel Project</h3></a>
+            <a class="work-card" href="https://willamettecarpentry.com/portfolio-page/the-summit-project/"><img class="work-card__img" src="Web%20assets/Images/Portfolio/the-summit.jpg" width="2048" height="1365" alt="" loading="lazy"><h3 class="t-h3">The Summit Project</h3></a>
+            <a class="work-card" href="https://willamettecarpentry.com/portfolio-page/sunset-ridge-project/"><img class="work-card__img" src="Web%20assets/Images/Portfolio/sunset-ridge.jpg" width="2048" height="1365" alt="" loading="lazy"><h3 class="t-h3">Sunset Ridge Project</h3></a>
+            <a class="work-card" href="https://willamettecarpentry.com/portfolio-page/modern-mediterranean-project/"><img class="work-card__img" src="Web%20assets/Images/Portfolio/modern-mediterranean.jpg" width="2048" height="1366" alt="" loading="lazy"><h3 class="t-h3">Modern Mediterranean Project</h3></a>
+            <a class="work-card" href="https://willamettecarpentry.com/portfolio-page/the-loftline-project/"><img class="work-card__img" src="Web%20assets/Images/Portfolio/the-loftline.jpg" width="1920" height="1486" alt="" loading="lazy"><h3 class="t-h3">The Loftline Project</h3></a>
+            <a class="work-card" href="https://willamettecarpentry.com/portfolio-page/contemporary-craftsman-project/"><img class="work-card__img" src="Web%20assets/Images/Portfolio/contemporary-craftsman.jpg" width="1920" height="1280" alt="" loading="lazy"><h3 class="t-h3">Contemporary Craftsman Project</h3></a>
+            <a class="work-card" href="https://willamettecarpentry.com/portfolio-page/glenn-project/"><img class="work-card__img" src="Web%20assets/Images/Portfolio/glenn.jpg" width="1920" height="1280" alt="" loading="lazy"><h3 class="t-h3">Glenn Project</h3></a>
+            <a class="work-card" href="https://willamettecarpentry.com/portfolio-page/echo-project/"><img class="work-card__img" src="Web%20assets/Images/Portfolio/echo.jpg" width="2048" height="1368" alt="" loading="lazy"><h3 class="t-h3">Echo Project</h3></a>
+            <a class="work-card" href="https://willamettecarpentry.com/portfolio-page/hudson-project/"><img class="work-card__img" src="Web%20assets/Images/Portfolio/hudson.webp" width="2560" height="1703" alt="" loading="lazy"><h3 class="t-h3">Hudson Project</h3></a>
+            <a class="work-card" href="https://willamettecarpentry.com/portfolio-page/luv-wood-cabin-project/"><img class="work-card__img" src="Web%20assets/Images/Portfolio/luv-wood-cabin.jpg" width="1920" height="1438" alt="" loading="lazy"><h3 class="t-h3">Luv-Wood Cabin Project</h3></a>
+          </div>
+          <div class="work__progress" aria-hidden="true"><span class="work__progress-fill"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- As Featured In -->
+    <section class="featured" aria-labelledby="featured-title">
+      <div class="container container--narrow featured__inner">
+        <div class="featured__head">
+          <h2 class="t-h2" id="featured-title" data-anim="fade-in-left">As Featured In</h2>
+          <p class="t-body">Willamette Company’s exceptional finished carpentry has been proudly featured in renowned publications, showcasing our dedication to craftsmanship and design excellence.</p>
+        </div>
+        <ul class="featured__logos">
+          <li><a href="https://luxesource.com/article/oregon-coast-home-one-surroundings"><img class="featured__logo--luxe" src="Web%20assets/Images/Featured/luxe.png" width="1024" height="271" alt="Luxe Interiors + Design" loading="lazy"></a></li>
+          <li><a href="https://marnellahomes.com/stjude/"><img class="featured__logo--stjude" src="Web%20assets/Images/Featured/st-jude-events.png" width="702" height="232" alt="St. Jude Events" loading="lazy"></a></li>
+          <li><a href="https://www.portraitmagazine.com/56-northwest-hilltop"><img class="featured__logo--portrait" src="Web%20assets/Images/Featured/portrait.png" width="1024" height="304" alt="Portrait magazine" loading="lazy"></a></li>
+          <li><a href="https://magazine.modernhb.com/mag/0256908001734595828?checked=1"><img class="featured__logo--mhb" src="Web%20assets/Images/Featured/modern-home-builders.jpg" width="213" height="155" alt="Modern Home Builders" loading="lazy"></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Willamette Custom Carpentry -->
+    <section class="split bg" aria-labelledby="custom-title" data-anim="fade-in">
+      <img class="bg__img" src="Web%20assets/Images/Home/custom-carpentry-bg.jpg" width="2048" height="1366" alt="" loading="lazy">
+      <div class="container split__inner">
+        <div class="split__content t-light">
+          <h2 class="t-h2" id="custom-title" data-anim="fade-in-left">WILLAMETTE CUSTOM CARPENTRY</h2>
+          <p class="t-h3" data-anim="fade-in-left">Setting the Standard for High-End Finish Carpentry Vancouver, WA</p>
+          <p class="t-body">With over 20 years of experience working with top builders and developers, Willamette Carpentry delivers high-quality carpentry for custom homes and large projects. From trim and molding to other fine woodwork, we focus on getting every detail right to meet your needs. Our team is known for clear communication and reliable service, making us a trusted choice in Vancouver, WA.</p>
+          <a class="text-btn text-btn--light" href="https://willamettecarpentry.com/about/">LEARN MORE</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="features" aria-labelledby="features-title" data-anim="fade-in-up">
+      <div class="container features__inner">
+        <h2 class="t-h2" id="features-title">Why Choose Us?</h2>
+        <div class="features__grid">
+          <article class="feature">
+            <img class="feature__icon" src="Web%20assets/Icons/icon-expertise.svg" width="80" height="80" alt="" loading="lazy">
+            <h3 class="t-h4 feature__title">Expertise</h3>
+            <p class="feature__text">With decades of experience, our team of carpenters brings skill and attention to detail to every project. We create beautiful woodwork that adds style and value to your space, ensuring your satisfaction with every job.</p>
+          </article>
+          <article class="feature">
+            <img class="feature__icon" src="Web%20assets/Icons/icon-custom-homes.svg" width="80" height="80" alt="" loading="lazy">
+            <h3 class="t-h4 feature__title">Custom Homes</h3>
+            <p class="feature__text">We specialize in crafting woodwork that matches your style and needs. Whether you’re building a new home or renovating, we focus on delivering results that enhance the look and feel of your space.</p>
+          </article>
+          <article class="feature">
+            <img class="feature__icon" src="Web%20assets/Icons/icon-quality.svg" width="80" height="80" alt="" loading="lazy">
+            <h3 class="t-h4 feature__title">Quality Craftsmanship</h3>
+            <p class="feature__text">At Willamette Carpentry, we’re more than a carpentry company—we’re a team of passionate craftsmen dedicated to bringing your vision to life. Whether it’s creating custom woodwork or transforming your home with fine details, we take pride in every project we undertake. Our mission is to deliver quality results while building lasting relationships with our clients through clear communication and reliable service.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Who We Are -->
+    <section class="who bg" aria-labelledby="who-title">
+      <img class="bg__img" src="Web%20assets/Images/Home/team.jpg" width="2400" height="1603" alt="" loading="lazy">
+      <div class="container">
+        <div class="who__content t-light">
+          <h2 class="t-display" id="who-title">Who We Are</h2>
+          <p class="t-body">At Willamette Carpentry, our mission is to transform spaces through exceptional craftsmanship and innovative design. We bring unparalleled craftsmanship to life in every detail, from grand designs to intricate features. By fostering a culture of collaboration, skill development, and relentless attention to quality, we turn ordinary spaces into extraordinary spaces. Our pursuit of perfection and client satisfaction drives us to set new standards of excellence, inspiring our team and creating lasting impressions through our custom carpentry solutions.</p>
+          <a class="text-btn text-btn--light" href="https://willamettecarpentry.com/about/">About Us</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience the Difference -->
+    <section class="split split--end bg" aria-labelledby="experience-title" data-anim="fade-in">
+      <img class="bg__img" src="Web%20assets/Images/Home/experience-bedroom.jpg" width="1753" height="1276" alt="" loading="lazy">
+      <div class="container split__inner">
+        <div class="split__content t-light">
+          <h2 class="t-h2" id="experience-title" data-anim="fade-in-right">Experience the Willamette <br>Carpentry Difference</h2>
+          <p class="t-body">At Willamette Carpentry, we deliver reliable and high-quality carpentry services tailored to your needs. With years of experience, our team focuses on every detail to ensure your project is completed to perfection. Whether you’re building a new home or updating an existing space, we are dedicated to creating beautiful, lasting results. Let us bring your vision to life with craftsmanship you can trust.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Highlights -->
+    <section class="highlights" aria-labelledby="highlights-title">
+      <div class="container highlights__inner">
+        <h2 class="t-h2" id="highlights-title" data-anim="fade-in-left">Highlights</h2>
+        <div class="highlights__grid" data-anim="fade-in-up">
+          <div class="stat">
+            <p class="stat__value">20+</p>
+            <h3 class="t-h4">Years in business</h3>
+            <p class="t-body">For over 20 years, Willamette Carpentry has been a trusted name in the industry. Our long-standing presence reflects our dedication to providing reliable carpentry services. We’re proud to be a dependable choice for clients in our community.</p>
+          </div>
+          <div class="stat">
+            <p class="stat__value">100+</p>
+            <h3 class="t-h4">Years of combined experience</h3>
+            <p class="t-body">Our team brings over 100 years of combined experience to every project. This depth of knowledge allows us to handle each job with care and skill, ensuring that we consistently meet and exceed expectations.</p>
+          </div>
+          <div class="stat">
+            <p class="stat__value">12+</p>
+            <h3 class="t-h4">Cities covered</h3>
+            <p class="t-body">Willamette Carpentry proudly serves clients across Washington and Oregon. Our wide service area ensures that homes and businesses throughout the region benefit from our dependable craftsmanship and reliable service.</p>
+          </div>
+          <div class="stat">
+            <p class="stat__value">25+</p>
+            <h3 class="t-h4">Projects per year</h3>
+            <p class="t-body">At Willamette Carpentry, we take pride in completing a variety of projects each year, tailored to meet the unique needs of our clients. Our commitment to quality and attention to detail ensure lasting results that exceed expectations.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Satisfaction + testimonials -->
+    <section class="testimonials-section" aria-labelledby="testimonials-section-title">
+      <div class="container container--narrow testimonials-section__inner">
+        <div class="testimonials-section__head">
+          <h2 class="t-h2" id="testimonials-section-title" data-anim="fade-in-left">Customer Satisfaction Guaranteed</h2>
+          <p class="t-body">Your satisfaction is our top priority. We pride ourselves on providing finish carpentry services that not only meet but exceed your expectations. Our dedicated team goes above and beyond to ensure that every detail is perfected. With a commitment to excellence ingrained in our approach, you can trust us to transform your vision into stunning reality, leaving you thrilled with the results.</p>
+          <a class="text-btn testimonials-section__review" href="https://g.page/r/Cd8Uenxc465HEAI/review">Leave Us a Review</a>
+        </div>
+
+        <!-- Testimonial slider: 5 slides, autoplay 5000ms, slide 500ms, loop, pause on hover -->
+        <div class="quotes" data-quotes data-autoplay="5000" aria-roledescription="carousel" aria-label="Testimonials">
+          <div class="quotes__viewport">
+            <div class="quotes__track">
+              <figure class="quote" aria-roledescription="slide" aria-label="1 of 5">
+                <span class="quote__avatar" aria-hidden="true">T</span>
+                <blockquote class="quote__text"><p>Working with Serge, Alex, Eugene and team has been a game-changer, their craftsmanship is top-notch. They understand the flow of a project and adapt seamlessly to changing client demands. The quality of their finish work consistently exceeds expectations and makes our homes stand out. Their attention to listen to our clients, their detail, reliability, and pride in their work consistently elevates the final product. Couldn’t ask for a better team to have onsite!</p></blockquote>
+                <figcaption class="quote__author"><a class="t-h4 quote__name" href="http://conwaylaw.net">Tim Walker</a><span class="t-label quote__company">Dreambuilder Custom Homes</span></figcaption>
+              </figure>
+              <figure class="quote" aria-roledescription="slide" aria-label="2 of 5">
+                <span class="quote__avatar" aria-hidden="true">P</span>
+                <blockquote class="quote__text"><p>Willamette Carpentry has done a great job on our projects for Riddle Construction. We have used them now on multiple luxury custom homes and they are our preferred partner on our projects. Professional, on time and high quality work. We can’t recommended them enough to all of your clients for our projects.</p></blockquote>
+                <figcaption class="quote__author"><a class="t-h4 quote__name" href="http://brianschmidtbuilder.com">Paul &amp; Dani Wessinger</a><span class="t-label quote__company">Riddle Construction</span></figcaption>
+              </figure>
+              <figure class="quote" aria-roledescription="slide" aria-label="3 of 5">
+                <span class="quote__avatar" aria-hidden="true">M</span>
+                <blockquote class="quote__text"><p>Willamette Carpentry is a very professional company. The attention to detail and quality is “top notch”. They excel design ideas and are able to convey their vision in a comprehensive way. Awesome company to work with!</p></blockquote>
+                <figcaption class="quote__author"><a class="t-h4 quote__name" href="http://doriotconstruction.com">Mark Mansfield</a><span class="t-label quote__company">Medallion Industries</span></figcaption>
+              </figure>
+              <figure class="quote" aria-roledescription="slide" aria-label="4 of 5">
+                <span class="quote__avatar" aria-hidden="true">J</span>
+                <blockquote class="quote__text"><p>Working with Willamette Carpentry has been nothing short of excellent. Their team is reliable, professional, and incredibly detail-oriented. Every project is completed with precision and pride, and their craftsmanship truly stands out. They communicate clearly, stay on schedule, and make the whole process smooth. I’d recommend them to anyone looking for high-quality carpentry work.</p></blockquote>
+                <figcaption class="quote__author"><a class="t-h4 quote__name" href="http://wollamassociates.com">Janette Ashcraft</a><span class="t-label quote__company">Westlake Developement LLC</span></figcaption>
+              </figure>
+              <figure class="quote" aria-roledescription="slide" aria-label="5 of 5">
+                <span class="quote__avatar" aria-hidden="true">M</span>
+                <blockquote class="quote__text"><p>While pride, craftsmanship, and integrity in the trades has waned in the last several decades, Willamette continuers to hold the torch high in all of those areas. When I want a team that will get it done correctly the first time, regardless of complexity, this is who I choose again and again.</p></blockquote>
+                <figcaption class="quote__author"><a class="t-h4 quote__name" href="http://kashas.com">Michael Spatzek</a><span class="t-label quote__company">Green Hammer</span></figcaption>
+              </figure>
+            </div>
+          </div>
+          <button class="quotes__arrow quotes__arrow--prev" type="button" aria-label="Previous quote" data-quotes-prev><img class="icon" src="Web%20assets/Icons/icon-chevron-left.svg" width="1000" height="1000" alt=""></button>
+          <button class="quotes__arrow quotes__arrow--next" type="button" aria-label="Next quote" data-quotes-next><img class="icon" src="Web%20assets/Icons/icon-chevron-right.svg" width="1000" height="1000" alt=""></button>
+          <div class="quotes__dots">
+            <button class="quotes__dot" type="button" aria-label="Go to quote 1" aria-current="true"></button>
+            <button class="quotes__dot" type="button" aria-label="Go to quote 2"></button>
+            <button class="quotes__dot" type="button" aria-label="Go to quote 3"></button>
+            <button class="quotes__dot" type="button" aria-label="Go to quote 4"></button>
+            <button class="quotes__dot" type="button" aria-label="Go to quote 5"></button>
+          </div>
+        </div>
+
+        <a class="text-btn text-btn--center testimonials-section__more" href="/testimonials/">View More Testimonials</a>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact bg" id="contact-section" aria-labelledby="contact-title" data-anim="fade-in">
+      <img class="bg__img" src="Web%20assets/Images/Home/contact-fireplace.jpg" width="1440" height="1440" alt="" loading="lazy">
+      <div class="contact__panel">
+        <div class="contact__content">
+          <h2 class="t-h2" id="contact-title">Contact Us Today</h2>
+          <p class="t-body">Ready to transform your space with our professional finish carpentry services?  contact us today to schedule a consultation with our team. Let us bring your vision to life Experience the Willamette Carpentry difference for yourself!</p>
+          <!-- Form submission is NOT connected (live site posts to Elementor Pro + reCAPTCHA). -->
+          <form class="contact-form" action="#" method="post">
+            <div class="contact-form__field">
+              <label class="visually-hidden" for="form-firstname">First Name</label>
+              <input class="contact-form__input" type="text" id="form-firstname" name="firstname" placeholder="First Name">
+            </div>
+            <div class="contact-form__field">
+              <label class="visually-hidden" for="form-lastname">Last Name</label>
+              <input class="contact-form__input" type="text" id="form-lastname" name="lastname" placeholder="Last Name">
+            </div>
+            <div class="contact-form__field">
+              <label class="visually-hidden" for="form-email">Email</label>
+              <input class="contact-form__input" type="email" id="form-email" name="email" placeholder="Email" required>
+            </div>
+            <div class="contact-form__field">
+              <label class="visually-hidden" for="form-phone">Phone</label>
+              <input class="contact-form__input" type="tel" id="form-phone" name="phone" placeholder="Phone" pattern="[0-9()#&amp;+*\-=.]+" title="Only numbers and phone characters (#, -, *, etc) are accepted.">
+            </div>
+            <div class="contact-form__field contact-form__field--full">
+              <label class="visually-hidden" for="form-message">Message</label>
+              <textarea class="contact-form__input" id="form-message" name="message" rows="4" placeholder="Message"></textarea>
+            </div>
+            <button class="contact-form__submit t-label" type="submit">
+              <img class="icon" src="Web%20assets/Icons/icon-paper-plane.svg" width="512" height="512" alt="">
+              <span class="contact-form__submit-text">Get in touch</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container site-footer__main">
+      <div class="site-footer__cta">
+        <h2 class="t-h2 site-footer__heading">INSPIRATION, DELIVERED.</h2>
+        <p class="t-label">Discover our products, places, services and spaces.</p>
+        <a class="site-footer__button t-label" href="https://willamettecarpentry.com/contact/">Schedule a free Estimate</a>
+      </div>
+
+      <div class="site-footer__grid">
+        <nav class="footer-col" aria-labelledby="footer-resources">
+          <h2 class="t-label" id="footer-resources">RESOURCES</h2>
+          <ul class="footer-list">
+            <li><a href="/">Home</a></li>
+            <li><a href="https://willamettecarpentry.com/about/">About</a></li>
+            <li><a href="/portfolio/">Portfolio</a></li>
+            <li><a href="https://willamettecarpentry.com/testimonials/">Testimonials</a></li>
+            <li><a href="https://willamettecarpentry.com/blog/">Community</a></li>
+            <li><a href="https://willamettecarpentry.com/career/">Careers</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-labelledby="footer-legal">
+          <h2 class="t-label" id="footer-legal">Legal</h2>
+          <ul class="footer-list">
+            <li><a href="/">Terms</a></li>
+            <li><a href="/">Privacy Policy</a></li>
+            <li><a href="/contact/">Contact</a></li>
+            <li><a href="https://willamettecarpentry.com/blog/">Blog</a></li>
+            <li><a href="https://willamettecarpentry.com/career/">Careers</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-labelledby="footer-services">
+          <h2 class="t-label" id="footer-services">Services</h2>
+          <div class="footer-col__lists">
+            <ul class="footer-list">
+              <li><a href="/services/window-baseboard-trim/">Window &amp; Baseboard Trim</a></li>
+              <li><a href="/services/crown/">Crown molding</a></li>
+              <li><a href="/services/door-install/">Door Install</a></li>
+              <li><a href="/services/closet-shelving/">Closet Shelving</a></li>
+              <li><a href="/services/wall-paneling/">Wall Paneling</a></li>
+              <li><a href="/services/mantels-fireplace/">Mantels &amp; Fireplace</a></li>
+              <li><a href="/services/beams-ceilings/">Beams &amp; Ceilings</a></li>
+            </ul>
+            <ul class="footer-list">
+              <li><a href="/services/staircase-components/">Staircase</a></li>
+              <li><a href="/services/barn-doors/">Barn Doors</a></li>
+              <li><a href="/services/benches-built-ins/">Benches &amp; Built-Ins</a></li>
+              <li><a href="/services/custom-woodwork/">Custom Woodwork</a></li>
+              <li><a href="/services/pivot-doors/">Pivot Doors</a></li>
+              <li><a href="/services/secrete-doors/">Secret Doors</a></li>
+              <li><a href="/services/custom-sauna/">Custom Sauna</a></li>
+            </ul>
+          </div>
+        </nav>
+        <nav class="footer-col" aria-labelledby="footer-areas">
+          <h2 class="t-label" id="footer-areas">Service Areas</h2>
+          <div class="footer-col__lists">
+            <ul class="footer-list">
+              <li><a href="/felida-wa/">Felida, WA</a></li>
+              <li><a href="/salmon-creek-wa/">Salmon Creek, WA</a></li>
+              <li><a href="/ridgefield-wa/">Ridgefield, WA</a></li>
+              <li><a href="/la-center-wa/">La Center, WA</a></li>
+              <li><a href="/battleground-wa/">Battleground, WA</a></li>
+              <li><a href="/camas-wa/">Camas, WA</a></li>
+              <li><a href="/washougal-wa/">Washougal, WA</a></li>
+            </ul>
+            <ul class="footer-list">
+              <li><a href="/tigard-or/">Tigard, OR</a></li>
+              <li><a href="/beaverton-or/">Beaverton, OR</a></li>
+              <li><a href="/lake-oswego-or/">Lake Oswego, OR</a></li>
+              <li><a href="/west-linn-or/">West Linn, OR</a></li>
+              <li><a href="/happy-valley-or/">Happy Valley, OR</a></li>
+              <li><a href="/hillsboro-or/">Hillsboro, OR</a></li>
+              <li><a href="/clackamas-or/">Clackamas, OR</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+
+      <div class="site-footer__social">
+        <a href="https://www.instagram.com/willamette_carpentry/?hl=en" aria-label="Instagram"><img class="icon" src="Web%20assets/Icons/icon-instagram.svg" width="448" height="512" alt=""></a>
+        <a href="https://www.linkedin.com/company/willamette-carpentry-inc/" aria-label="LinkedIn"><img class="icon" src="Web%20assets/Icons/icon-linkedin.svg" width="448" height="512" alt=""></a>
+      </div>
+    </div>
+
+    <div class="container site-footer__legal">
+      <p class="site-footer__copy">© 2024 WILLAMETTE CARPENTRY INC.</p>
+      <ul class="site-footer__licenses t-label">
+        <li>OR CCB License Number: 206958</li>
+        <li>WA License No: WILLACI855CP</li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Menu overlay (tablet/mobile hamburger) -->
+  <div class="menu" id="site-menu" hidden>
+    <div class="menu__panel" role="dialog" aria-modal="true" aria-label="Menu">
+      <img class="menu__logo" src="Web%20assets/Logos/willamette-logo-white.png" width="1024" height="326" alt="Willamette Carpentry">
+      <button class="menu__close" type="button" aria-label="Close menu" data-menu-close></button>
+      <nav class="menu__nav" aria-label="Main">
+        <ul>
+          <li><a class="menu__link" href="https://willamettecarpentry.com/" aria-current="page">Home</a></li>
+          <li><a class="menu__link" href="https://willamettecarpentry.com/about/">About</a></li>
+          <li><a class="menu__link" href="/portfolio-services">Portfolio</a></li>
+          <li>
+            <button class="menu__sub-toggle" type="button" aria-expanded="false" aria-controls="menu-services" data-menu-sub>Services <img class="icon" src="Web%20assets/Icons/icon-caret-down.svg" width="320" height="512" alt=""></button>
+            <!-- Placeholder styling: the live expanded submenu could not be read -->
+            <ul class="menu__sub" id="menu-services" hidden>
+              <li><a href="https://willamettecarpentry.com/services/staircase-components/">Staircase</a></li>
+              <li><a href="https://willamettecarpentry.com/services/crown/">Crown</a></li>
+              <li><a href="https://willamettecarpentry.com/services/barn-doors/">Barn Doors</a></li>
+              <li><a href="https://willamettecarpentry.com/services/door-install/">Door Install</a></li>
+              <li><a href="https://willamettecarpentry.com/services/benches-built-ins/">Benches &amp; Built-ins</a></li>
+              <li><a href="https://willamettecarpentry.com/services/closet-shelving/">Closet Shelving</a></li>
+              <li><a href="https://willamettecarpentry.com/services/custom-woodwork/">Custom Woodwork</a></li>
+              <li><a href="https://willamettecarpentry.com/services/wall-paneling/">Wall Paneling</a></li>
+              <li><a href="https://willamettecarpentry.com/services/pivot-doors/">Pivot Doors</a></li>
+              <li><a href="https://willamettecarpentry.com/services/mantels-fireplace/">Mantels &amp; Fireplace</a></li>
+              <li><a href="https://willamettecarpentry.com/services/secrete-doors/">Secret Doors</a></li>
+              <li><a href="https://willamettecarpentry.com/services/beams-ceilings/">Beams &amp; Ceilings</a></li>
+              <li><a href="https://willamettecarpentry.com/services/custom-sauna/">Custom Sauna</a></li>
+            </ul>
+          </li>
+          <li><a class="menu__link" href="https://willamettecarpentry.com/testimonials/">Testimonials</a></li>
+          <li><a class="menu__link" href="https://willamettecarpentry.com/career/">Careers</a></li>
+          <li><a class="menu__link" href="https://willamettecarpentry.com/contact-us/">Contact</a></li>
+        </ul>
+      </nav>
+      <hr class="menu__rule">
+      <div class="menu__social">
+        <a href="https://www.instagram.com/willamette_carpentry/?hl=en" aria-label="Instagram"><img class="icon" src="Web%20assets/Icons/icon-instagram.svg" width="448" height="512" alt=""></a>
+        <a href="https://www.linkedin.com/company/willamette-carpentry-inc/" aria-label="LinkedIn"><img class="icon" src="Web%20assets/Icons/icon-linkedin.svg" width="448" height="512" alt=""></a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+      /* Preloader: lock page scroll until it fades (3000ms + 300ms, as on the live site) */
+      var preloader = document.querySelector('.preloader');
+      if (preloader) {
+        document.documentElement.classList.add('is-preloading');
+        preloader.addEventListener('animationend', function (e) {
+          if (e.animationName === 'preloader-hide') document.documentElement.classList.remove('is-preloading');
+        });
+      }
+
+      /* Hero video: pause under reduced motion (poster shows) */
+      var video = document.querySelector('.hero__video');
+      if (video && reduceMotion.matches) { video.removeAttribute('autoplay'); video.pause(); }
+
+      /* a. Menu overlay */
+      var menu = document.getElementById('site-menu');
+      var panel = menu.querySelector('.menu__panel');
+      var closeBtn = menu.querySelector('[data-menu-close]');
+      var opener = null;
+      var duration = reduceMotion.matches ? 0 : 1200;
+
+      function focusables() {
+        return Array.prototype.filter.call(panel.querySelectorAll('a[href], button'), function (el) { return el.offsetParent !== null; });
+      }
+      function openMenu(btn) {
+        opener = btn;
+        document.querySelectorAll('[data-menu-open]').forEach(function (b) { b.setAttribute('aria-expanded', 'true'); });
+        menu.hidden = false;
+        document.documentElement.classList.add('is-menu-open');
+        void panel.offsetWidth;
+        menu.classList.add('is-open');
+        closeBtn.focus();
+      }
+      function closeMenu() {
+        menu.classList.remove('is-open');
+        document.querySelectorAll('[data-menu-open]').forEach(function (b) { b.setAttribute('aria-expanded', 'false'); });
+        document.documentElement.classList.remove('is-menu-open');
+        setTimeout(function () { menu.hidden = true; }, duration);
+        var visibleOpener = document.querySelector('.site-header--a [data-menu-open]');
+        (opener && opener.tabIndex !== -1 ? opener : visibleOpener).focus();
+      }
+      document.querySelectorAll('[data-menu-open]').forEach(function (btn) {
+        btn.addEventListener('click', function () { openMenu(btn); });
+      });
+      closeBtn.addEventListener('click', closeMenu);
+      menu.addEventListener('click', function (e) {
+        if (e.target.closest('a[href]')) closeMenu();
+      });
+      menu.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') { closeMenu(); return; }
+        if (e.key !== 'Tab') return;
+        var items = focusables(); var first = items[0]; var last = items[items.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      });
+      var subToggle = menu.querySelector('[data-menu-sub]');
+      subToggle.addEventListener('click', function () {
+        var open = subToggle.getAttribute('aria-expanded') === 'true';
+        subToggle.setAttribute('aria-expanded', String(!open));
+        document.getElementById('menu-services').hidden = open;
+      });
+
+      /* b. Testimonial slider */
+      var quotes = document.querySelector('[data-quotes]');
+      if (quotes) {
+        var track = quotes.querySelector('.quotes__track');
+        var slides = track.children;
+        var count = slides.length;
+        var dots = quotes.querySelectorAll('.quotes__dot');
+        var delay = parseInt(quotes.dataset.autoplay, 10);
+        var index = 1;
+        var timer = null;
+        var busy = false;
+        track.insertBefore(slides[count - 1].cloneNode(true), slides[0]);
+        track.appendChild(slides[1].cloneNode(true));
+        Array.prototype.forEach.call(track.children, function (s, i) {
+          if (i === 0 || i === count + 1) { s.setAttribute('aria-hidden', 'true'); s.querySelectorAll('a').forEach(function (a) { a.tabIndex = -1; }); }
+        });
+        function place(animate) {
+          track.classList.toggle('is-animating', animate && !reduceMotion.matches);
+          track.style.transform = 'translateX(' + (-index * 100) + '%)';
+          var real = (index - 1 + count) % count;
+          dots.forEach(function (d, i) { if (i === real) d.setAttribute('aria-current', 'true'); else d.removeAttribute('aria-current'); });
+        }
+        function go(to) {
+          if (busy) return;
+          index = to;
+          if (reduceMotion.matches) { index = ((index - 1 + count) % count) + 1; place(false); return; }
+          busy = true;
+          place(true);
+        }
+        track.addEventListener('transitionend', function () {
+          busy = false;
+          if (index === 0) { index = count; place(false); }
+          else if (index === count + 1) { index = 1; place(false); }
+        });
+        function start() { stop(); if (!reduceMotion.matches) timer = setInterval(function () { go(index + 1); }, delay); }
+        function stop() { clearInterval(timer); timer = null; }
+        quotes.querySelector('[data-quotes-prev]').addEventListener('click', function () { go(index - 1); });
+        quotes.querySelector('[data-quotes-next]').addEventListener('click', function () { go(index + 1); });
+        dots.forEach(function (d, i) { d.addEventListener('click', function () { go(i + 1); }); });
+        quotes.addEventListener('mouseenter', stop);
+        quotes.addEventListener('mouseleave', start);
+        quotes.addEventListener('focusin', stop);
+        quotes.addEventListener('focusout', start);
+        place(false);
+        quotes.classList.add('is-ready');
+        start();
+      }
+
+      /* c. Entrance animations (once, on entering the viewport) */
+      var animated = document.querySelectorAll('[data-anim]');
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) { entry.target.classList.add('is-visible'); io.unobserve(entry.target); }
+          });
+        }, { threshold: 0 });
+        animated.forEach(function (el) { io.observe(el); });
+      } else {
+        animated.forEach(function (el) { el.classList.add('is-visible'); });
+      }
+    })();
+  </script>
+</body>
+</html>

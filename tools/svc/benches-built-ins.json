@@ -1,0 +1,1766 @@
+{
+ "title": "Benches & Built-ins Vancouver, WA | Willamette Carpentry",
+ "desc": "Discover expert craftsmanship for benches & built-ins Vancouver, WA. Willamette Carpentry delivers stunning custom designs for your home.",
+ "h": 10723,
+ "secs": [
+  {
+   "id": "dd4085f",
+   "box": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "bg": {
+    "src": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Wallamette-263.jpg",
+    "pos": "50% 50%",
+    "size": "cover"
+   },
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "71b4043",
+     "parent": "dd4085f",
+     "box": [
+      80,
+      578,
+      707,
+      402
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "706.8px"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "71b4043",
+     "box": [
+      80,
+      578,
+      707,
+      156
+     ],
+     "anim": "",
+     "tag": "h1",
+     "html": "Benches &amp; Built-ins Vancouver, WA",
+     "align": "start",
+     "fs": "77.952px"
+    },
+    {
+     "type": "text-editor",
+     "con": "71b4043",
+     "box": [
+      80,
+      754,
+      707,
+      226
+     ],
+     "anim": "",
+     "html": "<p><strong>Benches &amp; Built-ins Vancouver, WA</strong>: Transform your home with custom solutions from Willamette Carpentry. Combining style and functionality, our expertly crafted benches and built-ins provide smart storage while enhancing the beauty of your space. From cozy window seats to efficient under-stair storage, every piece is meticulously designed to suit your needs and complement your home’s aesthetic. For unparalleled craftsmanship and design in Vancouver, WA, trust Willamette Carpentry to create custom built-in furniture and storage solutions tailored just for you.</p>",
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "id": "6ff1d53",
+   "box": [
+    0,
+    1080,
+    1920,
+    800
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "2a4569a",
+     "parent": "6ff1d53",
+     "box": [
+      0,
+      1080,
+      1920,
+      800
+     ],
+     "grid": "832px 832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "100px 80px",
+     "ipad": "100px 80px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "758de26",
+     "parent": "2a4569a",
+     "box": [
+      80,
+      1227,
+      832,
+      506
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "7914e7f",
+     "parent": "2a4569a",
+     "box": [
+      1008,
+      1180,
+      832,
+      600
+     ],
+     "grid": "832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "758de26",
+     "box": [
+      80,
+      1227,
+      500,
+      231
+     ],
+     "anim": "fadeInLeft",
+     "tag": "h2",
+     "html": "<h2><span>Custom Benches: Perfect Blend of Comfort and Style</h2></span>",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "758de26",
+     "box": [
+      80,
+      1474,
+      832,
+      111
+     ],
+     "anim": "",
+     "html": "<p><a href=\"https://willamettecarpentry.com/\">Willamette Carpentry</a> designs custom benches tailored to fit any space, including window seats, dining benches, and entryway storage solutions. Each bench is crafted to enhance the functionality and style of your home while complementing its architectural design. For high-quality custom bench solutions in Vancouver, WA, trust Willamette Carpentry to deliver durable and visually appealing results.</p>",
+     "align": "start"
+    },
+    {
+     "type": "text-editor",
+     "con": "758de26",
+     "box": [
+      80,
+      1601,
+      680,
+      132
+     ],
+     "anim": "",
+     "html": "<ul><li><strong><span>Window Seats</span>:</strong> <span>Create a charming and comfortable spot to enjoy natural light.</span></li><li><b><span>Dining Benches</span>: </b><span>Add a rustic or contemporary touch to your dining area.</span></li><li><strong><b><span>Entryway Benches</span>:</b></strong>&nbsp;Combine seating with storage to keep your entryway organized and welcoming.</li></ul>",
+     "align": "start"
+    },
+    {
+     "type": "image",
+     "con": "7914e7f",
+     "box": [
+      1008,
+      1180,
+      832,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-15-scaled.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-15-scaled.jpg",
+     "alt": "",
+     "nat": [
+      1703,
+      2560
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      1008,
+      1180,
+      832,
+      600
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ce3fd1c",
+   "box": [
+    0,
+    1880,
+    1920,
+    809
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "47b23a6",
+     "parent": "ce3fd1c",
+     "box": [
+      0,
+      1880,
+      1920,
+      809
+     ],
+     "grid": "832px 832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "100px 80px",
+     "ipad": "100px 80px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "db2baca",
+     "parent": "47b23a6",
+     "box": [
+      80,
+      1984,
+      832,
+      600
+     ],
+     "grid": "832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "1cdac57",
+     "parent": "47b23a6",
+     "box": [
+      1008,
+      1980,
+      832,
+      609
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "image",
+     "con": "db2baca",
+     "box": [
+      80,
+      1984,
+      832,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry_Carpenter-House_428-scaled.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry_Carpenter-House_428-scaled.jpg",
+     "alt": "Benches & Built-ins Portland, OR",
+     "nat": [
+      1707,
+      2560
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      80,
+      1984,
+      832,
+      600
+     ]
+    },
+    {
+     "type": "heading",
+     "con": "1cdac57",
+     "box": [
+      1008,
+      1980,
+      500,
+      201
+     ],
+     "anim": "fadeInRight",
+     "tag": "h2",
+     "html": "Built-ins: Maximizing Space and Functionality",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "1cdac57",
+     "box": [
+      1008,
+      2197,
+      832,
+      194
+     ],
+     "anim": "",
+     "html": "<p>Custom built-ins are an ideal solution for optimizing space while enhancing your home’s style. Designed for extra storage, display areas, or a combination of both, our built-ins are tailored to meet your specific needs. At Willamette Carpentry, we specialize in creating functional and visually appealing built-ins, including custom bookshelves for showcasing collections, stylish media centers for organizing entertainment systems, and closet systems designed to maximize storage while complementing your space. For high-quality built-ins in Vancouver, WA, choose Willamette Carpentry for expert craftsmanship and tailored solutions.</p>",
+     "align": "start"
+    },
+    {
+     "type": "text-editor",
+     "con": "1cdac57",
+     "box": [
+      1008,
+      2407,
+      700,
+      182
+     ],
+     "anim": "",
+     "html": "<ul><li><strong><b>Bookshelves</b>:</strong> Showcase your book collection or decorative items with elegantly designed bookshelves.</li><li><strong>Media Centers: </strong>Organize your entertainment system with a stylish and functional media center.</li><li><strong>Closet Systems:</strong> Maximize your storage with custom closet solutions tailored to your wardrobe and accessories.</li></ul>",
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "id": "833ee78",
+   "box": [
+    0,
+    2689,
+    1920,
+    800
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "c6628a3",
+     "parent": "833ee78",
+     "box": [
+      80,
+      2789,
+      880,
+      600
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "cfcebec",
+     "parent": "833ee78",
+     "box": [
+      960,
+      2789,
+      880,
+      600
+     ],
+     "grid": "880px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "c6628a3",
+     "box": [
+      80,
+      2789,
+      500,
+      201
+     ],
+     "anim": "fadeInRight",
+     "tag": "h2",
+     "html": "Why Choose Willamette Carpentry?",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "c6628a3",
+     "box": [
+      80,
+      3006,
+      700,
+      266
+     ],
+     "anim": "",
+     "html": "<p>Choosing Willamette Carpentry for your custom benches and built-ins means working with a team of skilled craftsmen committed to excellence. Our process begins with a thorough consultation to understand your vision and specific needs. We then move into the design phase, creating custom solutions that perfectly reflect your style and functional requirements. Using only high-quality materials and expert techniques, our team ensures that every piece is built with precision and care. Finally, our professional installation process guarantees a seamless result, leaving you with a functional and beautifully crafted addition to your home.</p>",
+     "align": "start"
+    },
+    {
+     "type": "image",
+     "con": "cfcebec",
+     "box": [
+      960,
+      2789,
+      880,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-14.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-14.jpg",
+     "alt": "",
+     "nat": [
+      1920,
+      1278
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      960,
+      2789,
+      880,
+      600
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4d60332",
+   "box": [
+    0,
+    3489,
+    1920,
+    800
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "f7859b4",
+     "parent": "4d60332",
+     "box": [
+      80,
+      3589,
+      832,
+      600
+     ],
+     "grid": "832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "6f179ac",
+     "parent": "4d60332",
+     "box": [
+      1008,
+      3689,
+      832,
+      399
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "image",
+     "con": "f7859b4",
+     "box": [
+      80,
+      3589,
+      832,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_3610.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_3610.jpg",
+     "alt": "Benches & Built-ins Vancouver, WA",
+     "nat": [
+      1710,
+      2280
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      80,
+      3589,
+      832,
+      600
+     ]
+    },
+    {
+     "type": "heading",
+     "con": "6f179ac",
+     "box": [
+      1008,
+      3689,
+      500,
+      201
+     ],
+     "anim": "fadeInRight",
+     "tag": "h2",
+     "html": "Our Process: From Concept to Completion",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "6f179ac",
+     "box": [
+      1008,
+      3906,
+      700,
+      182
+     ],
+     "anim": "",
+     "html": "<p>At Willamette Carpentry, our process ensures your custom benches and built-ins are created with precision and care. We begin with a consultation to understand your vision and take detailed measurements, followed by a tailored design that aligns with your needs and preferences. Once the design is approved, our skilled craftsmen use high-quality materials to build your project with expert attention to detail. Finally, we provide professional installation, ensuring a flawless finish and a seamless addition to your home.</p>",
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "id": "a0c7103",
+   "box": [
+    0,
+    4289,
+    1920,
+    800
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "73400a3",
+     "parent": "a0c7103",
+     "box": [
+      80,
+      4425,
+      832,
+      527
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "b1708e7",
+     "parent": "a0c7103",
+     "box": [
+      1008,
+      4389,
+      832,
+      600
+     ],
+     "grid": "832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "73400a3",
+     "box": [
+      80,
+      4425,
+      500,
+      134
+     ],
+     "anim": "fadeInLeft",
+     "tag": "h2",
+     "html": "Our Commitment to Quality",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "73400a3",
+     "box": [
+      80,
+      4576,
+      700,
+      377
+     ],
+     "anim": "",
+     "html": "<p>At Willamette Carpentry, our team of skilled craftsmen brings decades of combined experience to every project, ensuring precision and care at every step. We specialize in creating stunning <strong>benches &amp; built-ins Vancouver, WA</strong>, designed to enhance your space and meet your unique needs. By using only the highest quality materials, we guarantee lasting, beautiful results that stand the test of time.</p><p>From the initial consultation to the final installation, our meticulous approach ensures that every detail is thoughtfully considered and executed. Whether you’re looking for custom seating, storage solutions, or elegant built-ins, we transform your vision into reality. Your satisfaction is our top priority, and we’re dedicated to providing unparalleled service and expertise.</p><p>Let us bring your carpentry dreams to life with the quality craftsmanship you deserve. Reach out to Willamette Carpentry today to discuss your project!</p>",
+     "align": "start"
+    },
+    {
+     "type": "image",
+     "con": "b1708e7",
+     "box": [
+      1008,
+      4389,
+      832,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-44-scaled.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-44-scaled.jpg",
+     "alt": "Benches & Built-ins Vancouver, WA",
+     "nat": [
+      1703,
+      2560
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      1008,
+      4389,
+      832,
+      600
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aecd9fa",
+   "box": [
+    0,
+    5089,
+    1920,
+    438
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "13e4abe",
+     "parent": "aecd9fa",
+     "box": [
+      260,
+      5316,
+      1400,
+      111
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "98e0c38",
+     "parent": "13e4abe",
+     "box": [
+      260,
+      5316,
+      1400,
+      111
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "aecd9fa",
+     "box": [
+      260,
+      5189,
+      1400,
+      67
+     ],
+     "anim": "",
+     "tag": "h2",
+     "html": "Get Inspired",
+     "align": "center",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "98e0c38",
+     "box": [
+      260,
+      5316,
+      1400,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Dive into our gallery to witness the artistry behind our custom benches and built-ins, where each piece is a testament to our dedication to excellence. Every project is tailored to meet the specific needs and style preferences of our clients, ensuring that every installation is as unique as the spaces they enhance. Our portfolio highlights a range of applications, from inviting reading nooks that offer a tranquil escape to cleverly designed storage solutions that maximize space efficiency. Let our work inspire you to transform your own space with a touch of custom craftsmanship that combines functionality with aesthetic appeal.</p>",
+     "align": "center"
+    }
+   ]
+  },
+  {
+   "id": "7dab612",
+   "box": [
+    0,
+    5527,
+    1920,
+    1492
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgb(255, 255, 255)",
+   "cons": [
+    {
+     "id": "4c9a2b5",
+     "parent": "7dab612",
+     "box": [
+      80,
+      5627,
+      1760,
+      67
+     ],
+     "grid": "872px 872px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "min(100%, 1920px)"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "4c9a2b5",
+     "box": [
+      80,
+      5627,
+      872,
+      67
+     ],
+     "anim": "fadeInLeft",
+     "tag": "h2",
+     "html": "Benches &amp; Built-ins Portfolio",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "loop-grid",
+     "con": "7dab612",
+     "box": [
+      80,
+      5744,
+      1760,
+      1175
+     ],
+     "anim": "",
+     "title": "Benches & Built-ins Portfolio",
+     "gallery": [
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_3610.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_3610.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Wallamette-207.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Wallamette-207.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Wallamette-263.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Wallamette-263.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-14.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-14.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-15-scaled.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-15-scaled.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-44-scaled.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-44-scaled.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry_Carpenter-House_428-scaled.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry_Carpenter-House_428-scaled.jpg"
+      }
+     ],
+     "cards": []
+    }
+   ]
+  },
+  {
+   "id": "eea89a5",
+   "box": [
+    0,
+    7019,
+    1920,
+    1863
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "7408e0e",
+     "parent": "eea89a5",
+     "box": [
+      80,
+      7246,
+      1760,
+      1536
+     ],
+     "grid": "565.328px 565.328px 565.328px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "737b8d3",
+     "parent": "7408e0e",
+     "box": [
+      80,
+      7246,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "526eb6a",
+     "parent": "737b8d3",
+     "box": [
+      112,
+      7415,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "410252a",
+     "parent": "7408e0e",
+     "box": [
+      677,
+      7246,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "ea03744",
+     "parent": "410252a",
+     "box": [
+      709,
+      7415,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "dc7c84a",
+     "parent": "7408e0e",
+     "box": [
+      1275,
+      7246,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "a688c56",
+     "parent": "dc7c84a",
+     "box": [
+      1307,
+      7415,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "a5a60f7",
+     "parent": "7408e0e",
+     "box": [
+      80,
+      7638,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "9e3d7da",
+     "parent": "a5a60f7",
+     "box": [
+      112,
+      7780,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "31f9dd4",
+     "parent": "7408e0e",
+     "box": [
+      677,
+      7638,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "fe7853a",
+     "parent": "31f9dd4",
+     "box": [
+      709,
+      7780,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "a4ff431",
+     "parent": "7408e0e",
+     "box": [
+      1275,
+      7638,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "bd24244",
+     "parent": "a4ff431",
+     "box": [
+      1307,
+      7780,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "abe7707",
+     "parent": "7408e0e",
+     "box": [
+      80,
+      8030,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "4c8fe24",
+     "parent": "abe7707",
+     "box": [
+      112,
+      8199,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "2fe6e39",
+     "parent": "7408e0e",
+     "box": [
+      677,
+      8030,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "36eb8f4",
+     "parent": "2fe6e39",
+     "box": [
+      709,
+      8172,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "c1b157e",
+     "parent": "7408e0e",
+     "box": [
+      1275,
+      8030,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "16e8241",
+     "parent": "c1b157e",
+     "box": [
+      1307,
+      8199,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "060d131",
+     "parent": "7408e0e",
+     "box": [
+      80,
+      8422,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "a44b653",
+     "parent": "060d131",
+     "box": [
+      112,
+      8564,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "057342d",
+     "parent": "7408e0e",
+     "box": [
+      677,
+      8422,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "7ed840b",
+     "parent": "057342d",
+     "box": [
+      709,
+      8591,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "6e468bc",
+     "parent": "7408e0e",
+     "box": [
+      1275,
+      8422,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "de0ded0",
+     "parent": "6e468bc",
+     "box": [
+      1307,
+      8591,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "eea89a5",
+     "box": [
+      80,
+      7119,
+      1760,
+      67
+     ],
+     "anim": "",
+     "tag": "h2",
+     "html": "Other Services We Offered",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "heading",
+     "con": "526eb6a",
+     "box": [
+      112,
+      7415,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Door Installation",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "526eb6a",
+     "box": [
+      112,
+      7463,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Our expert team guarantees precise door installation, tailoring each project to enhance both function and style. We focus on delivering seamless results that integrate seamlessly with your home’s design and architecture.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "ea03744",
+     "box": [
+      709,
+      7415,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Benches / Built-Ins",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "ea03744",
+     "box": [
+      709,
+      7463,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Transform your home with our custom-built benches and built-ins, designed to combine charm with functionality. These unique pieces not only optimize your space but also elevate your comfort, creating a stylish and practical living environment.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "a688c56",
+     "box": [
+      1307,
+      7415,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Barn Doors",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "a688c56",
+     "box": [
+      1307,
+      7463,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Our custom-designed barn doors combine functionality with charm, adding a rustic touch to your interiors. They are ideal for saving space while providing a stylish, timeless look that enhances any room.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "9e3d7da",
+     "box": [
+      112,
+      7780,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Secret Doors",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "9e3d7da",
+     "box": [
+      112,
+      7828,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>Transform your home into a realm of hidden wonders with our expertly crafted secret doors. Designed to integrate flawlessly with your wall paneling or bookcases, these doors add an element of mystery and elegance while maintaining a sophisticated, unobtrusive appearance.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "fe7853a",
+     "box": [
+      709,
+      7780,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Pivot Doors",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "fe7853a",
+     "box": [
+      709,
+      7828,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>Our pivot doors combine a contemporary, streamlined design with an advanced swinging mechanism, ensuring effortless operation and striking visual appeal. Their minimalist aesthetic enhances the overall look of your space and provides a distinctive focal point at any entrance.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "bd24244",
+     "box": [
+      1307,
+      7780,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Mantels / Fireplaces",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "bd24244",
+     "box": [
+      1307,
+      7828,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>We design and craft exquisite, custom mantels and fireplace surrounds that enhance the aesthetic appeal of your home and serve as a captivating centerpiece for any room. Our creations are tailored to reflect your personal style while elevating the overall ambiance of your living space.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "4c8fe24",
+     "box": [
+      112,
+      8199,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Beams",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "4c8fe24",
+     "box": [
+      112,
+      8247,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>From enhancing structural integrity to serving as stylish focal points, our custom beams offer essential support and aesthetic appeal. Tailored to complement your home’s unique design, they bring a distinctive charm to any space.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "36eb8f4",
+     "box": [
+      709,
+      8172,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Wall Paneling",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "36eb8f4",
+     "box": [
+      709,
+      8220,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>Elevate your interior design with our versatile wall paneling options, which offer a range of styles to complement any aesthetic. These panels not only add texture and dimension but also enhance the overall ambiance of your rooms, creating a sophisticated and polished look.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "16e8241",
+     "box": [
+      1307,
+      8199,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Crown Molding",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "16e8241",
+     "box": [
+      1307,
+      8247,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Our crown molding services offer a refined and elegant touch to any space, seamlessly blending traditional craftsmanship with modern design. This enhancement elevates a room’s visual appeal and adds a touch of sophistication and character.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "a44b653",
+     "box": [
+      112,
+      8564,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Staircases",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "a44b653",
+     "box": [
+      112,
+      8612,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>We specialize in designing and installing bespoke staircases, meticulously crafting each one to perfectly complement the unique space and aesthetic of your home. Our attention to detail ensures a seamless integration with your interior, enhancing both functionality and style.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "7ed840b",
+     "box": [
+      709,
+      8591,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Closet Shelving",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "7ed840b",
+     "box": [
+      709,
+      8639,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Transform your space with our tailor-made closet shelving solutions that optimize every inch to meet your unique storage needs. Designed with precision to fit your specific dimensions, our shelves ensure efficient organization and maximum usability.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "de0ded0",
+     "box": [
+      1307,
+      8591,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Custom Woodwork",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "de0ded0",
+     "box": [
+      1307,
+      8639,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Our skilled craftsmen specialize in creating one-of-a-kind, custom woodwork pieces tailored to your specific needs and design preferences. Each piece is meticulously crafted to ensure a perfect fit and enhance the overall aesthetic of your space.</p>",
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "id": "55725e5",
+   "box": [
+    0,
+    8882,
+    1920,
+    891
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "55616dc",
+     "parent": "55725e5",
+     "box": [
+      80,
+      8982,
+      1760,
+      691
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "50px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "100px 50px 150px",
+     "ipad": "100px 50px 150px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "55616dc",
+     "box": [
+      761,
+      9115,
+      397,
+      67
+     ],
+     "anim": "fadeInUp",
+     "tag": "h2",
+     "html": "<strong> Contact Us Today </strong>",
+     "align": "center",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "55616dc",
+     "box": [
+      500,
+      9242,
+      920,
+      138
+     ],
+     "anim": "",
+     "html": "<p>At Willamette Carpentry, we specialize in designing and constructing high-quality custom benches and built-ins tailored to your specific needs and style preferences. Whether you’re looking to add unique seating options or efficient storage solutions, our experienced craftsmen are ready to transform your vision into reality. By scheduling a consultation with us, you can explore a variety of design choices and materials that best suit your home’s aesthetics. Let us help you enhance the comfort and functionality of your living spaces with our bespoke carpentry services.</p>",
+     "align": "center"
+    },
+    {
+     "type": "button",
+     "con": "55616dc",
+     "box": [
+      780,
+      9440,
+      360,
+      50
+     ],
+     "anim": "",
+     "text": "CONTACT US TODAY",
+     "href": "https://willamettecarpentry.com/contact/"
+    }
+   ]
+  }
+ ]
+}

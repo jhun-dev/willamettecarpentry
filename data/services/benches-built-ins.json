@@ -1,0 +1,208 @@
+{
+  "slug": "benches-built-ins",
+  "liveSlug": "benches-built-ins",
+  "file": "services-benches-built-ins.html",
+  "astroHref": "/services/benches-built-ins/",
+  "title": "Benches & Built-ins Vancouver, WA | Willamette Carpentry",
+  "description": "Discover expert craftsmanship for benches & built-ins Vancouver, WA. Willamette Carpentry delivers stunning custom designs for your home.",
+  "sections": [
+    {
+      "type": "hero",
+      "tag": "h1",
+      "title": "Benches &amp; Built-ins Vancouver, WA",
+      "text": "<strong>Benches &amp; Built-ins Vancouver, WA</strong>: Transform your home with custom solutions from Willamette Carpentry. Combining style and functionality, our expertly crafted benches and built-ins provide smart storage while enhancing the beauty of your space. From cozy window seats to efficient under-stair storage, every piece is meticulously designed to suit your needs and complement your home’s aesthetic. For unparalleled craftsmanship and design in Vancouver, WA, trust Willamette Carpentry to create custom built-in furniture and storage solutions tailored just for you.",
+      "image": "Web assets/Images/Services/benches-built-ins/hero.jpg",
+      "pos": "50% 50%",
+      "width": "md"
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "<h2><span>Custom Benches: Perfect Blend of Comfort and Style</h2></span>",
+      "narrow": false,
+      "narrowTitle": true,
+      "anim": "fade-in-left",
+      "mediaFirst": false,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Services/benches-built-ins/benches-built-ins-01.jpg",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p><a href=\"index.html\">Willamette Carpentry</a> designs custom benches tailored to fit any space, including window seats, dining benches, and entryway storage solutions. Each bench is crafted to enhance the functionality and style of your home while complementing its architectural design. For high-quality custom bench solutions in Vancouver, WA, trust Willamette Carpentry to deliver durable and visually appealing results.</p>"
+        },
+        {
+          "type": "html",
+          "html": "<ul><li><strong><span>Window Seats</span>:</strong> <span>Create a charming and comfortable spot to enjoy natural light.</span></li><li><b><span>Dining Benches</span>: </b><span>Add a rustic or contemporary touch to your dining area.</span></li><li><strong><b><span>Entryway Benches</span>:</b></strong>&nbsp;Combine seating with storage to keep your entryway organized and welcoming.</li></ul>"
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Built-ins: Maximizing Space and Functionality",
+      "narrow": false,
+      "narrowTitle": true,
+      "anim": "fade-in-right",
+      "mediaFirst": true,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Services/benches-built-ins/benches-built-ins-02.jpg",
+          "alt": "Benches & Built-ins Portland, OR",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Custom built-ins are an ideal solution for optimizing space while enhancing your home’s style. Designed for extra storage, display areas, or a combination of both, our built-ins are tailored to meet your specific needs. At Willamette Carpentry, we specialize in creating functional and visually appealing built-ins, including custom bookshelves for showcasing collections, stylish media centers for organizing entertainment systems, and closet systems designed to maximize storage while complementing your space. For high-quality built-ins in Vancouver, WA, choose Willamette Carpentry for expert craftsmanship and tailored solutions.</p>"
+        },
+        {
+          "type": "html",
+          "html": "<ul><li><strong><b>Bookshelves</b>:</strong> Showcase your book collection or decorative items with elegantly designed bookshelves.</li><li><strong>Media Centers: </strong>Organize your entertainment system with a stylish and functional media center.</li><li><strong>Closet Systems:</strong> Maximize your storage with custom closet solutions tailored to your wardrobe and accessories.</li></ul>"
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Why Choose Willamette Carpentry?",
+      "narrow": false,
+      "narrowTitle": true,
+      "anim": "fade-in-right",
+      "mediaFirst": false,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Services/benches-built-ins/benches-built-ins-03.jpg",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Choosing Willamette Carpentry for your custom benches and built-ins means working with a team of skilled craftsmen committed to excellence. Our process begins with a thorough consultation to understand your vision and specific needs. We then move into the design phase, creating custom solutions that perfectly reflect your style and functional requirements. Using only high-quality materials and expert techniques, our team ensures that every piece is built with precision and care. Finally, our professional installation process guarantees a seamless result, leaving you with a functional and beautifully crafted addition to your home.</p>"
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Our Process: From Concept to Completion",
+      "narrow": false,
+      "narrowTitle": true,
+      "anim": "fade-in-right",
+      "mediaFirst": true,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Services/benches-built-ins/benches-built-ins-04.jpg",
+          "alt": "Benches & Built-ins Vancouver, WA",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>At Willamette Carpentry, our process ensures your custom benches and built-ins are created with precision and care. We begin with a consultation to understand your vision and take detailed measurements, followed by a tailored design that aligns with your needs and preferences. Once the design is approved, our skilled craftsmen use high-quality materials to build your project with expert attention to detail. Finally, we provide professional installation, ensuring a flawless finish and a seamless addition to your home.</p>"
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Our Commitment to Quality",
+      "narrow": false,
+      "narrowTitle": true,
+      "anim": "fade-in-left",
+      "mediaFirst": false,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Services/benches-built-ins/benches-built-ins-05.jpg",
+          "alt": "Benches & Built-ins Vancouver, WA",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>At Willamette Carpentry, our team of skilled craftsmen brings decades of combined experience to every project, ensuring precision and care at every step. We specialize in creating stunning <strong>benches &amp; built-ins Vancouver, WA</strong>, designed to enhance your space and meet your unique needs. By using only the highest quality materials, we guarantee lasting, beautiful results that stand the test of time.</p><p>From the initial consultation to the final installation, our meticulous approach ensures that every detail is thoughtfully considered and executed. Whether you’re looking for custom seating, storage solutions, or elegant built-ins, we transform your vision into reality. Your satisfaction is our top priority, and we’re dedicated to providing unparalleled service and expertise.</p><p>Let us bring your carpentry dreams to life with the quality craftsmanship you deserve. Reach out to Willamette Carpentry today to discuss your project!</p>"
+        }
+      ]
+    },
+    {
+      "type": "textBlock",
+      "title": "Get Inspired",
+      "dark": false,
+      "center": true,
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Dive into our gallery to witness the artistry behind our custom benches and built-ins, where each piece is a testament to our dedication to excellence. Every project is tailored to meet the specific needs and style preferences of our clients, ensuring that every installation is as unique as the spaces they enhance. Our portfolio highlights a range of applications, from inviting reading nooks that offer a tranquil escape to cleverly designed storage solutions that maximize space efficiency. Let our work inspire you to transform your own space with a touch of custom craftsmanship that combines functionality with aesthetic appeal.</p>"
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "title": "Benches &amp; Built-ins Portfolio",
+      "groups": [
+        7
+      ],
+      "images": [
+        {
+          "src": "Web assets/Images/Services/benches-built-ins/Gallery/benches-built-ins-01.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/benches-built-ins/Gallery/benches-built-ins-02.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/benches-built-ins/Gallery/benches-built-ins-03.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/benches-built-ins/Gallery/benches-built-ins-04.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/benches-built-ins/Gallery/benches-built-ins-05.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/benches-built-ins/Gallery/benches-built-ins-06.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/benches-built-ins/Gallery/benches-built-ins-07.jpg"
+        }
+      ]
+    },
+    {
+      "type": "otherServices"
+    },
+    {
+      "type": "cta",
+      "title": "<strong> Contact Us Today </strong>",
+      "html": "<p>At Willamette Carpentry, we specialize in designing and constructing high-quality custom benches and built-ins tailored to your specific needs and style preferences. Whether you’re looking to add unique seating options or efficient storage solutions, our experienced craftsmen are ready to transform your vision into reality. By scheduling a consultation with us, you can explore a variety of design choices and materials that best suit your home’s aesthetics. Let us help you enhance the comfort and functionality of your living spaces with our bespoke carpentry services.</p>",
+      "button": {
+        "text": "CONTACT US TODAY",
+        "href": "contact.html"
+      },
+      "image": "Web assets/Images/Services/benches-built-ins/cta.jpg",
+      "pos": "bottom center"
+    }
+  ]
+}

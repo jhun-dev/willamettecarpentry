@@ -1,0 +1,229 @@
+{
+  "slug": "custom-sauna",
+  "liveSlug": "custom-sauna",
+  "file": "services-custom-sauna.html",
+  "astroHref": "/services/custom-sauna/",
+  "title": "Custom Sauna Installers in Washington and Oregon | Willamette Carpentry",
+  "description": "Custom sauna installers in Washington and Oregon specializing in warm, clean interiors built to last in PNW weather. Contact Willamette Carpentry today to plan your custom sauna.",
+  "sections": [
+    {
+      "type": "hero",
+      "tag": "h1",
+      "title": "Custom Sauna Installers in Washington and Oregon",
+      "text": "If you’re looking for reliable custom sauna installers in Washington and Oregon, Willamette Carpentry builds sauna interiors that feel solid, heat evenly, and stand up to Pacific Northwest weather. From compact indoor retreats to full outdoor sauna rooms, our team focuses on clean carpentry, smart layouts, and clear communication from the first walkthrough to the final walkthrough.<br><br>Whether you already have a framed structure or you’re adding a sauna to an existing room, Willamette Carpentry can design and install a custom sauna interior that fits your space and the way you relax. Call today to talk through your ideas and schedule a site visit in Washington or Oregon.",
+      "image": "Web assets/Images/Services/custom-sauna/hero.jpg",
+      "pos": "50% 50%",
+      "width": "lg"
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Custom Sauna Interiors Built for the PNW",
+      "narrow": false,
+      "narrowTitle": true,
+      "anim": "fade-in-left",
+      "mediaFirst": false,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Services/custom-sauna/custom-sauna-01.jpg",
+          "alt": "",
+          "pos": "50% 100%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Saunas in Washington and Oregon have to handle damp seasons, temperature swings, and regular use without warping, cupping, or feeling flimsy over time. That’s why Willamette Carpentry plans each sauna interior around your climate, venting needs, and room layout so it feels consistent and comfortable year‑round.</p><p>From coastal moisture in western Washington to cooler inland winters in eastern Oregon, we build sauna interiors that manage humidity, allow proper airflow, and keep surfaces smooth and comfortable to the touch. You get a space that’s warm, quiet, and relaxing instead of one that feels like an afterthought.</p>"
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "What We Offer: Custom Sauna Installation Services",
+      "narrow": false,
+      "narrowTitle": true,
+      "anim": "fade-in-left",
+      "mediaFirst": true,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Services/custom-sauna/custom-sauna-02.jpg",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Willamette Carpentry focuses on carefully built sauna interiors that match the rest of your home or cabin. Services typically include:</p><ul><li>Custom indoor sauna interiors for spare rooms, basements, and remodels.</li><li>Outdoor sauna interiors inside pre‑built structures, sheds, and dedicated sauna buildings.</li><li>Bench design and installation, including tiered benches, backrests, and footrests.</li><li>Wall and ceiling paneling with quality wood species suited for sauna use.</li><li>Trim, doors, and finish details that tie into your home’s existing style.</li><li>Upgrades and remodels of existing or prefab sauna interiors to improve comfort and durability.</li></ul><p><br>Our work is detail‑driven, so every joint, corner, and transition is planned to look intentional and feel sturdy in daily use.</p>"
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Our Simple Sauna Installation Process",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in-right",
+      "mediaFirst": false,
+      "layout": "collage",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Services/custom-sauna/custom-sauna-03.jpg",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 600
+        },
+        {
+          "src": "Web assets/Images/Services/custom-sauna/custom-sauna-04.jpg",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 600
+        },
+        {
+          "src": "Web assets/Images/Services/custom-sauna/custom-sauna-05.jpg",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 267
+        },
+        {
+          "src": "Web assets/Images/Services/custom-sauna/custom-sauna-06.jpg",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 267
+        },
+        {
+          "src": "Web assets/Images/Services/custom-sauna/custom-sauna-07.jpg",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 267
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>To keep your project on track, Willamette Carpentry follows a straightforward process from first conversation to final clean‑up:</p>"
+        },
+        {
+          "type": "accordion",
+          "openFirst": true,
+          "items": [
+            {
+              "title": "Initial consultation and site walkthrough",
+              "html": "<p>We listen to how you want to use your sauna, review your space in person or through photos, and discuss heater options, seating, and access. This is where we talk through basic dimensions, budget range, and schedule.</p>"
+            },
+            {
+              "title": "Design, layout, and materials planning",
+              "html": "<p>We sketch a layout for benches, steps, and paneling, then confirm materials and details like backrests, lighting openings, and vent locations. You’ll know how the sauna will feel and function before any wood is cut.</p>"
+            },
+            {
+              "title": "Coordination with other trades",
+              "html": "<p>If you’re working with a general contractor, electrician, or plumber, we coordinate timing and clearances so wiring, heater placement, and any plumbing line up with the sauna interior plan.</p>"
+            },
+            {
+              "title": "On‑site installation and finish work",
+              "html": "<p>Our carpenters install insulation (when in scope), paneling, benches, trim, and other details with tight joints and smooth transitions. We keep the work area organized and respect your home while we build.</p>"
+            },
+            {
+              "title": "Final walkthrough and sauna care overview",
+              "html": "<p>Once the interior is complete, we walk the space with you, review how everything works, and share basic care tips so your sauna stays in good condition over time.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Local Expertise Across Washington and Oregon Communities",
+      "narrow": false,
+      "narrowTitle": true,
+      "anim": "fade-in-left",
+      "mediaFirst": true,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Services/custom-sauna/custom-sauna-08.jpg",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Willamette Carpentry serves homeowners and property owners across Washington and Oregon, from metro areas to smaller communities. Whether you’re near Vancouver and Portland, along the I‑5 corridor, or in a nearby town, our team understands how local climate and building styles affect sauna projects.</p><p>In older homes, we pay attention to existing framing, ceiling heights, and utilities so the sauna fits without creating awkward transitions. In newer builds, we often work alongside your builder to integrate the sauna into the broader finish carpentry package. Either way, you get a sauna interior that fits your specific property, not a one‑size‑fits‑all layout.</p>"
+        }
+      ]
+    },
+    {
+      "type": "textBlock",
+      "title": "Why Homeowners Choose Us <br>for Their Sauna Interiors",
+      "dark": true,
+      "center": false,
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Homeowners and property owners choose Willamette Carpentry when they want sauna interiors that look as good as the rest of their home’s finish carpentry. Our team brings years of detail‑oriented carpentry experience to every project, from high‑end trim packages to custom interiors.</p><p>You get:</p><ul><li>Clear communication before, during, and after the project.</li><li>Careful planning that respects your budget, schedule, and existing home.</li><li>Clean, consistent workmanship that holds up over years of use.</li></ul><p><br>If you’re investing in a sauna, you deserve an interior that’s built with the same attention you’d expect in a custom kitchen or built‑in.</p>"
+        }
+      ]
+    },
+    {
+      "type": "textBlock",
+      "title": "FAQs About Custom Sauna Installers in Washington and Oregon",
+      "dark": false,
+      "center": true,
+      "blocks": [
+        {
+          "type": "accordion",
+          "openFirst": true,
+          "items": [
+            {
+              "title": "How much space do I need for a custom sauna?",
+              "html": "<p>Many small custom saunas start around the size of a large closet, but the right dimensions depend on how many people you want to seat and whether you prefer single‑level or tiered benches. During planning, Willamette Carpentry helps you understand what will feel comfortable in your specific room. We’ll talk about door swing, heater placement, and headroom so the space feels open enough to relax.</p>"
+            },
+            {
+              "title": "Do you build the entire structure or just the sauna interior?",
+              "html": "<p>Most projects focus on the sauna interior—insulation (when in scope), paneling, benches, trim, and finish details inside the room. The shell of the building, including framing, roofing, and exterior finishes, is typically handled by a general contractor or builder. We’re happy to coordinate with your team so our interior work aligns with the structure you already have.</p>"
+            },
+            {
+              "title": "Can you work with a prefab or kit sauna?",
+              "html": "<p>If you’ve purchased a prefab or kit sauna and want to improve the interior, Willamette Carpentry can often upgrade benches, wall boards, and trim for a sturdier, more custom look. In some cases, we can also help with minor layout adjustments inside the kit’s footprint. We’ll review the specifications to confirm what’s possible before any work begins.</p>"
+            },
+            {
+              "title": "Do you handle electrical and plumbing for saunas?",
+              "html": "<p>Electrical and plumbing are usually handled by licensed specialists to meet local codes and safety requirements in Washington and Oregon. Willamette Carpentry plans and builds the interior around your heater, lights, and any water features, leaving the actual connections to your electrician and plumber. This approach keeps your project code‑compliant and safe while still giving you a cohesive, well‑planned interior.</p>"
+            },
+            {
+              "title": "How long does a typical sauna interior project take?",
+              "html": "<p>Once design decisions, materials, and scheduling are in place, many sauna interiors are wrapped up within a few weeks. Larger rooms, more complex layouts, or projects with heavy coordination may take longer. We discuss expected timelines early in the process so you know when work will start, how long we’ll be on site, and when you can expect to start using your new sauna.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "otherServices"
+    },
+    {
+      "type": "cta",
+      "title": "<strong> Ready to Build Your Custom Sauna?</strong>",
+      "html": "<p>If you’re ready to turn an unused corner, spare room, or backyard structure into a calm, warm retreat, Willamette Carpentry is here to help. Our team designs and installs custom sauna interiors for homeowners across Washington and Oregon with the same care we bring to high‑end finish carpentry.</p><p>Call Willamette Carpentry now to discuss your custom sauna ideas, or send a quick message to schedule a consultation. Let’s plan a sauna that fits your space, your style, and the way you actually relax at home.</p>",
+      "button": {
+        "text": "CONTACT US TODAY",
+        "href": "contact.html"
+      },
+      "image": "Web assets/Images/Services/custom-sauna/cta.jpg",
+      "pos": "center center"
+    }
+  ]
+}

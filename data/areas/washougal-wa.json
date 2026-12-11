@@ -1,0 +1,193 @@
+{
+  "slug": "washougal-wa",
+  "liveSlug": "washougal-wa",
+  "file": "area-washougal-wa.html",
+  "astroHref": "/washougal-wa/",
+  "title": "Finish Carpentry Services in Washougal, WA",
+  "description": "Professional finish carpentry services in Washougal, WA. Custom woodwork, trim installation, and quality craftsmanship tailored yo your needs.",
+  "sections": [
+    {
+      "type": "hero",
+      "tag": "h2",
+      "title": "Finish Carpentry Services<br> in Washougal, WA",
+      "text": "Transform your space with expert finish carpentry in Washougal, WA. Custom trim, shelving, staircases, and more by Willamette Carpentry. Call for a free consultation!",
+      "image": "Web assets/Images/Areas/dsc00797-scaled.webp",
+      "pos": "50% 0%",
+      "width": "lg"
+    },
+    {
+      "type": "mediaText",
+      "tag": "h1",
+      "title": "Expert Finish Carpentry in Washougal, WA",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in",
+      "mediaFirst": true,
+      "layout": "pair",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/dsc00645.webp",
+          "alt": "finish carpentry services in La Center",
+          "pos": "50% 50%",
+          "h": 600
+        },
+        {
+          "src": "Web assets/Images/Areas/dsc00682.webp",
+          "alt": "Finish Carpentry Services in Washougal",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Welcome to <a href=\"index.html\">Willamette Carpentry</a>, your trusted partner for premier finish carpentry services in Washougal, WA. We are committed to delivering exceptional craftsmanship with meticulous attention to detail, turning ordinary spaces into extraordinary ones. Our team takes pride in ensuring that every project meets the highest standards of quality, precision, and aesthetic appeal. Whether you’re looking to enhance your home or business, we bring both expertise and passion to every job.</p>"
+        }
+      ]
+    },
+    {
+      "type": "workCarousel",
+      "order": [
+        "modern-mediterranean-project",
+        "the-loftline-project",
+        "contemporary-craftsman-project",
+        "glenn-project",
+        "echo-project",
+        "hudson-project",
+        "luv-wood-cabin-project",
+        "hillside-remodel-project",
+        "the-summit-project",
+        "sunset-ridge-project"
+      ]
+    },
+    {
+      "type": "otherServices",
+      "title": "Services We Offered"
+    },
+    {
+      "type": "features",
+      "title": "Why Choose Willamette Carpentry?",
+      "cols": 5,
+      "items": [
+        {
+          "icon": "icon-carpenter.svg",
+          "title": "Expert Craftsmanship",
+          "html": "Our team of experienced carpenters takes pride in delivering exceptional workmanship on every project."
+        },
+        {
+          "icon": "icon-tools.svg",
+          "title": "Attention to Detail",
+          "html": "We focus on the finer details to ensure that each piece fits perfectly and enhances the overall aesthetic of your space."
+        },
+        {
+          "icon": "icon-hand-care.svg",
+          "title": "Customized Solutions",
+          "html": "We work closely with you to understand your vision and provide tailored solutions that meet your specific needs and preferences."
+        },
+        {
+          "icon": "icon-house-user.svg",
+          "title": "Quality Materials",
+          "html": "We use only the finest materials to ensure durability and a superior finish that stands the test of time."
+        },
+        {
+          "icon": "icon-check-double.svg",
+          "title": "Customer Satisfaction",
+          "html": "Your satisfaction is our top priority. We strive to exceed your expectations with our quality work and professional service."
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Explore Our Projects",
+      "narrow": false,
+      "narrowTitle": true,
+      "anim": "fade-in",
+      "mediaFirst": false,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/willamette-carpentry-123-scaled-e1730687590342.webp",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 500
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>At Willamette Carpentry, we take pride in letting our work speak for itself. We encourage you to explore <a href=\"portfolio.html\">our portfolio</a>, where you’ll find a range of completed projects in Washougal, WA, and the surrounding areas. Our collection includes everything from elegant trim work to intricate custom woodwork, highlighting both the diversity and quality of our craftsmanship. Each project demonstrates our commitment to excellence and attention to detail</p>"
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Our Commitment to Quality and Craftsmanship",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in-right",
+      "mediaFirst": true,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/willamette-carpentry-31-scaled.webp",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 500
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>At Willamette Carpentry, we focus on delivering superior <a href=\"https://www.collinsdictionary.com/dictionary/english/craftsmanship\">craftsmanship</a> in every project. We carefully select materials and employ efficient techniques to ensure the highest standards of quality and durability. Our team takes pride in creating beautiful, long-lasting structures that exceed expectations. With a keen attention to detail, we strive to provide exceptional results that stand the test of time.</p>"
+        }
+      ]
+    },
+    {
+      "type": "textBlock",
+      "title": "Contact Us",
+      "dark": true,
+      "center": false,
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Ready to transform your space with top-notch finish carpentry services in Washougal, WA? Contact Willamette Carpentry today to discuss your project needs and schedule a personalized consultation. Our team of skilled professionals is dedicated to turning your vision into reality with exceptional craftsmanship and meticulous attention to detail. Experience the difference in quality carpentry and enhance the beauty and functionality of your home.</p>"
+        }
+      ]
+    },
+    {
+      "type": "textBlock",
+      "title": "FAQs About Our Finish Carpentry Services",
+      "dark": false,
+      "center": true,
+      "blocks": [
+        {
+          "type": "accordion",
+          "openFirst": false,
+          "items": [
+            {
+              "title": "What is finish carpentry?",
+              "html": "<p>Finish carpentry involves installing the final, detailed elements of a building’s interior, such as trim, moldings, and carpentry. It focuses on the aesthetics and fine details that contribute to a space’s overall appearance and functionality.<br></p>"
+            },
+            {
+              "title": "How do I get a quote for my project?",
+              "html": "<p>To get a quote for your project, please contact us directly through our website or by phone. We’ll discuss your needs and provide a detailed estimate based on your specifications.</p>"
+            },
+            {
+              "title": "What materials do you use for your carpentry projects?",
+              "html": "<p>We use a variety of high-quality materials, including hardwoods, softwoods, and engineered wood products, depending on the specific needs of each project. Our selection ensures durability, aesthetic appeal, and suitability for different types of carpentry work.</p>"
+            },
+            {
+              "title": "Do you offer custom designs?",
+              "html": "<p>Yes, we offer custom designs tailored to your specific needs and preferences. Our team works closely with you to bring your vision to life with precision and craftsmanship.</p>"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

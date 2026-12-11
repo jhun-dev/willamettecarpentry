@@ -1,0 +1,75 @@
+{
+  "_comment": "Live: https://willamettecarpentry.com/portfolio-page/everett-project/ (portfolio-page post, Elementor single template 2251)",
+  "slug": "everett",
+  "liveSlug": "everett-project",
+  "file": "project-everett.html",
+  "astroHref": "/portfolio-page/everett-project/",
+  "title": "Everett Project | Willamette Carpentry",
+  "description": "Explore the Everett Project by Willamette Carpentry. See expert craftsmanship in custom woodwork, remodeling, and design. View the portfolio now!",
+  "heading": "Everett Project",
+  "date": "October 2, 2024",
+  "category": [
+    "Residential"
+  ],
+  "hero": {
+    "image": "Web assets/Images/Projects/everett/hero.webp",
+    "pos": "50% 100%"
+  },
+  "gallery": {
+    "visible": 9,
+    "images": [
+      {
+        "src": "Web assets/Images/Projects/everett/everett-01.webp",
+        "alt": ""
+      },
+      {
+        "src": "Web assets/Images/Projects/everett/everett-02.webp",
+        "alt": ""
+      },
+      {
+        "src": "Web assets/Images/Projects/everett/everett-03.webp",
+        "alt": "Finish Carpentry Services in Ridgefield"
+      },
+      {
+        "src": "Web assets/Images/Projects/everett/everett-04.webp",
+        "alt": ""
+      },
+      {
+        "src": "Web assets/Images/Projects/everett/everett-05.webp",
+        "alt": "Finish Carpentry Services in Ridgefield"
+      },
+      {
+        "src": "Web assets/Images/Projects/everett/everett-06.webp",
+        "alt": ""
+      },
+      {
+        "src": "Web assets/Images/Projects/everett/everett-07.webp",
+        "alt": ""
+      },
+      {
+        "src": "Web assets/Images/Projects/everett/everett-08.jpg",
+        "alt": ""
+      },
+      {
+        "src": "Web assets/Images/Projects/everett/everett-09.jpg",
+        "alt": ""
+      },
+      {
+        "src": "Web assets/Images/Projects/everett/everett-10.jpg",
+        "alt": ""
+      }
+    ]
+  },
+  "related": {
+    "title": "Related Portfolio",
+    "html": "<p>Curious about the work we’ve done? Take a glimpse into our portfolio to see examples of our past projects. From elegant trim work to intricate cabinetry, our portfolio showcases the craftsmanship and attention to detail that sets Willamette Carpentry apart.</p>",
+    "button": {
+      "text": "View Portfolio",
+      "href": "portfolio.html"
+    },
+    "projects": [
+      "modern-mediterranean-project",
+      "the-loftline-project"
+    ]
+  }
+}

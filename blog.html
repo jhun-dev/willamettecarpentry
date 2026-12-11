@@ -1,0 +1,1616 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blog | Willamette Carpentry</title>
+  <meta name="description" content="Explore expert insights, tips, and trends in woodworking and carpentry on the Willamette Carpentry blog. Stay informed with our latest articles and projects.">
+  <link rel="icon" type="image/png" sizes="32x32" href="Web%20assets/Favicon/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="Web%20assets/Favicon/favicon-192.png">
+  <link rel="apple-touch-icon" href="Web%20assets/Favicon/apple-touch-icon.png">
+  <!-- Lato + Roboto are the site's Google fonts. Times Now is self-hosted (css/global.css @font-face). -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400&family=Roboto:wght@400&display=swap">
+  <!-- Layout: src/layouts/BaseLayout.astro imports global.css; each component imports its own CSS -->
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/components/SiteHeader.css">
+  <link rel="stylesheet" href="css/components/PageHero.css">
+  <link rel="stylesheet" href="css/components/BlogList.css">
+  <link rel="stylesheet" href="css/components/BlogCard.css">
+  <link rel="stylesheet" href="css/components/FeaturedIn.css">
+  <link rel="stylesheet" href="css/components/SiteFooter.css">
+  <link rel="stylesheet" href="css/components/MobileMenu.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <!-- ===== Component: SiteHeader (src/components/SiteHeader.astro) ===== -->
+  <!-- Header A: transparent over the hero -->
+  <header class="site-header site-header--a">
+    <div class="container site-header__inner">
+      <div class="site-header__top">
+        <a class="site-header__phone t-label" href="tel:971-500-0996">971-500-0996</a>
+        <a class="site-header__logo" href="index.html" aria-label="Willamette Carpentry home">
+          <img src="Web%20assets/Logos/willamette-logo-white.png" width="1024" height="326" alt="">
+        </a>
+        <a class="site-header__email t-label" href="mailto:office@willamettecarpentry.com">office@willamettecarpentry.com</a>
+      </div>
+      <div class="site-header__bar">
+        <button class="site-header__toggle" type="button" aria-controls="site-menu" aria-expanded="false" aria-label="Open menu" data-menu-open>
+          <img class="icon" src="Web%20assets/Icons/icon-menu.svg" width="448" height="512" alt="">
+        </button>
+        <nav class="nav" aria-label="Primary">
+          <ul class="nav__list">
+            <li class="nav__item"><a class="nav__link" href="index.html">Home</a></li>
+            <li class="nav__item"><a class="nav__link" href="about.html">About</a></li>
+            <li class="nav__item"><a class="nav__link" href="portfolio.html">Portfolio</a></li>
+            <li class="nav__item nav__item--has-sub">
+              <a class="nav__link" href="#" aria-haspopup="true">Services <img class="icon" src="Web%20assets/Icons/icon-caret-down.svg" width="320" height="512" alt=""></a>
+              <ul class="nav__sub">
+                  <li><a href="services-staircase.html">Staircase</a></li>
+                  <li><a href="services-crown.html">Crown</a></li>
+                  <li><a href="services-barn-doors.html">Barn Doors</a></li>
+                  <li><a href="services-door-install.html">Door Install</a></li>
+                  <li><a href="services-benches-built-ins.html">Benches &amp; Built-ins</a></li>
+                  <li><a href="services-closet-shelving.html">Closet Shelving</a></li>
+                  <li><a href="services-custom-woodwork.html">Custom Woodwork</a></li>
+                  <li><a href="services-wall-paneling.html">Wall Paneling</a></li>
+                  <li><a href="services-pivot-doors.html">Pivot Doors</a></li>
+                  <li><a href="services-mantels-fireplace.html">Mantels &amp; Fireplace</a></li>
+                  <li><a href="services-secret-doors.html">Secret Doors</a></li>
+                  <li><a href="services-beams-ceilings.html">Beams &amp; Ceilings</a></li>
+                  <li><a href="services-custom-sauna.html">Custom Sauna</a></li>
+              </ul>
+            </li>
+            <li class="nav__item"><a class="nav__link" href="testimonials.html">Testimonials</a></li>
+            <li class="nav__item"><a class="nav__link" href="careers.html">Careers</a></li>
+            <li class="nav__item"><a class="nav__link" href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <a class="site-header__bar-logo" href="index.html" aria-label="Willamette Carpentry home">
+          <img src="Web%20assets/Logos/willamette-logo-white.png" width="1024" height="326" alt="">
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Header B: scrolled-state copy, fixed behind the hero (visual duplicate; follows the section theme) -->
+  <header class="site-header site-header--b" aria-hidden="true">
+    <div class="container site-header__inner">
+      <div class="site-header__bar">
+        <button class="site-header__toggle" type="button" tabindex="-1" aria-controls="site-menu" aria-expanded="false" aria-label="Open menu" data-menu-open>
+          <img class="icon" src="Web%20assets/Icons/icon-menu.svg" width="448" height="512" alt="">
+        </button>
+        <nav class="nav">
+          <ul class="nav__list">
+            <li class="nav__item"><a class="nav__link" href="index.html" tabindex="-1">Home</a></li>
+            <li class="nav__item"><a class="nav__link" href="about.html" tabindex="-1">About</a></li>
+            <li class="nav__item"><a class="nav__link" href="portfolio.html" tabindex="-1">Portfolio</a></li>
+            <li class="nav__item nav__item--has-sub">
+              <a class="nav__link" href="#" tabindex="-1">Services <img class="icon" src="Web%20assets/Icons/icon-caret-down.svg" width="320" height="512" alt=""></a>
+              <ul class="nav__sub">
+                  <li><a href="services-staircase.html" tabindex="-1">Staircase</a></li>
+                  <li><a href="services-crown.html" tabindex="-1">Crown</a></li>
+                  <li><a href="services-barn-doors.html" tabindex="-1">Barn Doors</a></li>
+                  <li><a href="services-door-install.html" tabindex="-1">Door Install</a></li>
+                  <li><a href="services-benches-built-ins.html" tabindex="-1">Benches &amp; Built-ins</a></li>
+                  <li><a href="services-closet-shelving.html" tabindex="-1">Closet Shelving</a></li>
+                  <li><a href="services-custom-woodwork.html" tabindex="-1">Custom Woodwork</a></li>
+                  <li><a href="services-wall-paneling.html" tabindex="-1">Wall Paneling</a></li>
+                  <li><a href="services-pivot-doors.html" tabindex="-1">Pivot Doors</a></li>
+                  <li><a href="services-mantels-fireplace.html" tabindex="-1">Mantels &amp; Fireplace</a></li>
+                  <li><a href="services-secret-doors.html" tabindex="-1">Secret Doors</a></li>
+                  <li><a href="services-beams-ceilings.html" tabindex="-1">Beams &amp; Ceilings</a></li>
+                  <li><a href="services-custom-sauna.html" tabindex="-1">Custom Sauna</a></li>
+              </ul>
+            </li>
+            <li class="nav__item"><a class="nav__link" href="testimonials.html" tabindex="-1">Testimonials</a></li>
+            <li class="nav__item"><a class="nav__link" href="careers.html" tabindex="-1">Careers</a></li>
+            <li class="nav__item"><a class="nav__link" href="contact.html" tabindex="-1">Contact</a></li>
+          </ul>
+        </nav>
+        <a class="site-header__bar-logo" href="index.html" tabindex="-1">
+          <img src="Web%20assets/Logos/willamette-logo-white.png" width="1024" height="326" alt="">
+        </a>
+      </div>
+    </div>
+  </header>
+  <!-- ===== /Component: SiteHeader ===== -->
+
+  <main id="content">
+    <!-- ===== Component: PageHero (src/components/PageHero.astro) ===== -->
+    <section class="page-hero page-hero--narrow" aria-labelledby="page-title" data-theme="dark">
+      <img class="page-hero__bg" src="Web%20assets/Images/Blog/blog-hero.jpg" width="1920" height="1300" alt="">
+      <div class="page-hero__inner">
+        <div class="page-hero__content page-hero__content--lg">
+          <h1 class="t-display" id="page-title">Blogs</h1>
+        </div>
+      </div>
+    </section>
+    <!-- ===== /Component: PageHero ===== -->
+
+    <!-- ===== Component: BlogList (src/components/BlogList.astro) ===== -->
+    <section class="surface-light blog-list" aria-labelledby="blog-list-title" data-theme="light">
+      <div class="container container--narrow blog-list__inner">
+        <div class="blog-list__head">
+          <h2 class="t-h2" id="blog-list-title" data-anim="fade-in-left">Explore Our Blogs</h2>
+          <div class="t-body prose">
+            <p>Dive into Willamette Carpentry’s blog for expert insights and tips on carpentry and home improvement. Our articles cover a range of topics, from DIY projects to professional techniques, aimed at helping you enhance your skills. Stay updated with our latest posts to inspire your next project!</p>
+          </div>
+        </div>
+        <!-- Live search (WordPress ?s=). Kept as a plain GET form to the live site; swap for Pagefind/Payload search in Astro. -->
+        <form class="blog-search" role="search" action="https://willamettecarpentry.com/" method="get">
+          <label class="visually-hidden" for="blog-search-input">Search</label>
+          <input class="blog-search__input t-body" id="blog-search-input" type="search" name="s" placeholder="Search Blogs...">
+          <button class="blog-search__submit" type="submit" aria-label="Search"><img class="blog-search__icon" src="Web%20assets/Icons/icon-search.svg" width="512" height="512" alt=""></button>
+        </form>
+        <!-- 100 newest posts (live loop grid). Cards for posts not built here link to the live article. -->
+        <div class="blog-list__items">
+          <a class="blog-card" href="blog-curved-stair-railing.html">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/curved-stair-railing.webp" width="1703" height="2560" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Curved Stair Railing: Wood vs. Metal vs. Glass, and How a Curved Handrail Is Built (Portland Guide)</h3>
+              <p class="t-body">Curved stair railing guide: wood vs. metal vs. glass, how bending rail is laminated on site, fittings, code rules, and when to hire a carpenter.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>December 9, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="blog-invisible-hinges-for-interior-doors.html">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/invisible-hinges-for-interior-doors.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Invisible Hinges for Interior Doors: Types, Pros &amp; Cons (and When to Skip Them)</h3>
+              <p class="t-body">Invisible hinges for interior doors: the 3 types, how they work, what your door and frame need, the pros and cons, and when to skip them.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>December 7, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="blog-whole-house-trim-replacement-cost.html">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/whole-house-trim-replacement-cost.jpg" width="1200" height="801" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Whole-House Trim Replacement Cost (2026): Baseboard &amp; Casing, with a Portland Example</h3>
+              <p class="t-body">Whole-house trim replacement cost in 2026: baseboard and door/window casing per foot and per door, a 2,000 sq ft example, hidden costs, and Portland labor.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>December 4, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/staircase-remodel-cost/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/staircase-remodel-cost.jpg" width="1200" height="801" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Staircase Remodel Cost in 2026: Treads, Balusters &amp; Railings (Portland Guide)</h3>
+              <p class="t-body">Staircase remodel cost in 2026: treads, balusters and railings, per step and per foot, real project totals, code rules, and Portland labor costs.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>December 2, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/finish-carpentry-bid-checklist/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/finish-carpentry-bid-checklist.jpg" width="800" height="1200" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Trim &amp; Finish Carpentry Bid Checklist: Hiring a Finish Carpentry Subcontractor, from Prequal to Punch List</h3>
+              <p class="t-body">A finish carpentry bid checklist for builders: what to send a sub, what to verify in Oregon and Washington, how to compare bids, and what to settle first.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>November 30, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/exterior-trim-rot-prevention/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/exterior-trim-rot-prevention.webp" width="2560" height="1710" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Exterior Trim Rot Prevention: A PNW Maintenance Checklist for Portland-Area Homes</h3>
+              <p class="t-body">Exterior trim rot prevention for rainy Portland-area homes: where trim rots first, a season-by-season checklist, and the install details that keep it dry.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>November 27, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/pivot-door-cost/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/pivot-door-cost.webp" width="1984" height="1702" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Pivot Door Cost in 2026: Door, Hardware &amp; Installation (Portland Guide)</h3>
+              <p class="t-body">Pivot door cost in 2026: what the door, the hardware, and the installation each cost, why labor quotes vary, and what custom work costs in Portland.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>November 25, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/custom-built-in-bookshelves-cost-per-linear-foot/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/custom-built-in-bookshelves-cost-per-linear-foot.jpg" width="1200" height="578" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Custom Built-In Bookshelves Cost per Linear Foot in Portland: 2026 Prices from a Local Finish Carpenter</h3>
+              <p class="t-body">What custom built-in bookshelves cost per linear foot in Portland, with real wall examples, what raises the price, custom vs. IKEA, and how to get a quote</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>November 23, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/coffered-ceiling-cost-focus-keyword-coffered-ceiling-cost/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/coffered-ceiling-cost-focus-keyword-coffered-ceiling-cost.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Coffered Ceiling Cost in 2026: What Drives the Price (Portland Guide)</h3>
+              <p class="t-body">Coffered ceiling cost in 2026: national averages, cost per square foot, what drives the price, and what custom work costs in Portland and Vancouver, WA.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>November 20, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/crown-molding-installation-cost-portland/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/crown-molding-installation-cost-portland.webp" width="2560" height="1710" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Crown Molding Installation Cost in Portland (2026): Per Linear Foot, Per Room, and Why Quotes Vary</h3>
+              <p class="t-body">Crown molding installation runs about 4–23 per linear foot. See Portland per-room prices, a 60-ft example, and why local quotes often run higher.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>November 18, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/historic-wood-rot-repair-cost/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/historic-wood-rot-repair-cost.jpg" width="900" height="1200" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">How Much Does Historic Timber Rot Repair Cost? A Finish Carpenter’s 2026 Guide for Portland &amp; Vancouver Homes</h3>
+              <p class="t-body">Most wood rot repairs run 500–2,352; structural work tops $6,500. See why historic homes cost more, repair vs. replace, and Portland rules.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>November 16, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/custom-garage-slatwall-storage-vancouver/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/custom-garage-slatwall-storage-vancouver.jpg" width="1200" height="1200" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Ultimate Guide to Custom Garage Slatwall Storage in Vancouver</h3>
+              <p class="t-body">Discover expert tips on custom slatwall garage storage in Vancouver. Learn about installation, pricing, and layout solutions to optimize space.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>November 13, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/lvl-vs-steel-i-beams-open-concepts/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/lvl-vs-steel-i-beams-open-concepts.webp" width="2560" height="1710" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">LVL Beams vs. Steel I-Beams: Structural Options for Open Concepts</h3>
+              <p class="t-body">Compare LVL and Steel I-Beams for your open concept remodeling. Discover which offers superior strength, aesthetics, and cost efficiency.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>November 11, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/custom-floating-desk-cost-space-guide/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/custom-floating-desk-cost-space-guide.webp" width="2560" height="1703" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Custom Built-In Floating Desk with Drawers: A Comprehensive Cost &amp; Space Guide</h3>
+              <p class="t-body">Discover the costs and space-saving tips for custom built-in floating desks with drawers from Willamette Carpentry. Design your perfect home office.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>November 9, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/custom-window-apron-sill-trim-cost-guide/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/custom-window-apron-sill-trim-cost-guide.jpg" width="1200" height="802" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Custom Window Apron and Sill Trim: Pricing Insights Per Linear Foot</h3>
+              <p class="t-body">Explore expert insights on costs per linear foot for custom window apron and sill trim, tailored for homeowners and builders seeking high-end finishes.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>November 6, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/wainscoting-chair-rail-installation-cost/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/wainscoting-chair-rail-installation-cost.jpg" width="800" height="1200" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">How Much Does Wainscoting Cap Rail &amp; Chair Rail Installation Cost?</h3>
+              <p class="t-body">Discover detailed insights on wainscoting and chair rail installation costs. Learn expert tips on budgeting for your premium carpentry project.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>November 4, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/custom-french-door-casing-cost-guide/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/custom-french-door-casing-cost-guide.jpg" width="798" height="1200" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Custom French Door Casing Cost: Interior Trim &amp; Framing Guide</h3>
+              <p class="t-body">Discover custom French door casing costs and expert installation tips for high-end interior trim in Vancouver, WA. Make informed renovation decisions.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>November 2, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/faux-wood-beam-installation-costs/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/faux-wood-beam-installation-costs.jpg" width="1200" height="801" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Understanding Custom Faux Wood Beam Installation Costs: Materials vs. Labor</h3>
+              <p class="t-body">Discover the true costs of faux wood beam installations, comparing materials and labor to make informed choices with Willamette Carpentry.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>October 30, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/historic-baseboard-trim-matching-guide/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/historic-baseboard-trim-matching-guide.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">How Finish Carpenters Expertly Custom Match Historic Baseboard Trim</h3>
+              <p class="t-body">Discover expert tips and techniques for custom matching historic baseboard trim in your home to achieve authentic restoration and precise craftsmanship.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>October 28, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/custom-walk-in-closet-island-cost-options/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/custom-walk-in-closet-island-cost-options.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Custom Walk-In Closet Island Cost: Understanding Options and Pricing</h3>
+              <p class="t-body">Discover the cost of custom walk-in closet islands, including drawer and countertop options. Make informed decisions for your premium closet upgrade with Willamette Carpentry.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>October 26, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/custom-fireplace-media-wall-cost/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/custom-fireplace-media-wall-cost.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Understanding the Costs of a Custom Fireplace Media Wall</h3>
+              <p class="t-body">Discover detailed cost breakdowns and expert tips for building a high-end custom fireplace media wall, including TV framing and storage solutions.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>October 23, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/custom-laundry-room-cabinets-cost-design-guide/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/custom-laundry-room-cabinets-cost-design-guide.jpg" width="900" height="1200" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Custom Laundry Room Built-In Cabinetry: Costs &amp; Design Ideas</h3>
+              <p class="t-body">Discover costs, design ideas, and expert tips for custom laundry room cabinetry tailored for PNW homeowners and builders. Transform your space today!</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>October 21, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/expert-custom-pantry-shelving-guide/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/expert-custom-pantry-shelving-guide.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Expert Guide to Custom Pantry Shelving Systems</h3>
+              <p class="t-body">Discover expert tips on custom pantry shelving systems and professional installation for luxury home remodels with Willamette Carpentry.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>October 19, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/custom-fireplace-built-in-cabinets-mantel/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/custom-fireplace-built-in-cabinets-mantel.jpg" width="1200" height="1022" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Transform Your Space with Custom Fireplace Built-In Cabinets and Mantel</h3>
+              <p class="t-body">Discover how to design luxurious custom fireplace built-in cabinets with a mantel, elevate your home’s aesthetic, and explore key design considerations.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>October 16, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/custom-millwork-ideas-small-spaces/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/custom-millwork-ideas-small-spaces.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">What Custom Millwork Ideas Work Best for Small Spaces?</h3>
+              <p class="t-body">Explore top custom millwork ideas from Willamette Carpentry to maximize small spaces with stylish and functional solutions.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>October 14, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/custom-millwork-vs-built-in-furniture-guide/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/custom-millwork-vs-built-in-furniture-guide.jpg" width="1200" height="801" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Custom Millwork vs. Built-In Furniture: Which Should You Choose?</h3>
+              <p class="t-body">Discover the differences, costs, and benefits of custom millwork vs. built-in furniture with expert insights from Willamette Carpentry.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>October 12, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/custom-wood-ceiling-beams-millwork-guide/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/custom-wood-ceiling-beams-millwork-guide.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Your Expert Guide to Custom Wood Ceiling Beams and Millwork</h3>
+              <p class="t-body">Discover expert tips on selecting and installing custom wood ceiling beams and millwork for luxurious home interiors. Elevate your design with Willamette Carpentry.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>October 9, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/custom-home-library-built-in-shelving/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/custom-home-library-built-in-shelving.jpg" width="1200" height="578" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Mastering Custom Home Library Built-in Shelving</h3>
+              <p class="t-body">Discover expert insights for creating luxurious custom home library shelving with top design tips and how-tos from Willamette Carpentry.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>October 7, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/under-stairs-custom-storage-solutions/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/under-stairs-custom-storage-solutions.jpg" width="1200" height="992" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Innovative Custom Storage Solutions for Under-Stairs Spaces</h3>
+              <p class="t-body">Explore expert tips for designing elegant custom storage under stairs with Willamette Carpentry. Maximize space with bespoke high-end solutions today.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>October 5, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/smart-home-sauna-controller-upgrade-guide/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/smart-home-sauna-controller-upgrade-guide.jpg" width="801" height="1200" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">How to Upgrade Your Sauna with a Smart Home Controller</h3>
+              <p class="t-body">Discover the benefits &amp; process of upgrading to a smart sauna controller. Elevate your home spa experience with expert insights from Willamette Carpentry.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>October 2, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/how-to-season-custom-sauna-wood/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/how-to-season-custom-sauna-wood.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">How to Season Your Custom Sauna Wood: Expert Guide</h3>
+              <p class="t-body">Learn expert tips on seasoning new custom sauna wood to extend its life and enhance your sauna experience. Step-by-step guide included.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>September 30, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/custom-sauna-temperature-troubleshooting/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/custom-sauna-temperature-troubleshooting.jpg" width="801" height="1200" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Why Won’t My Sauna Heat Up? Diagnostic Steps for Custom Sauna Temperature Issues</h3>
+              <p class="t-body">Discover why your custom sauna isn’t reaching temperature with our expert guide. Learn diagnostic steps and fixes to try before calling a pro.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>September 28, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/custom-saunas-tax-deductible-guide/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/custom-saunas-tax-deductible-guide.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Are Custom Saunas Tax Deductible? Understanding IRS Rules and Prescriptions</h3>
+              <p class="t-body">Discover how custom saunas can be tax-deductible under IRS rules. Learn about medical expense deductions and necessary documentation.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>September 23, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/custom-millwork-kitchen-transformation/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/custom-millwork-kitchen-transformation.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">How Custom Millwork Can Transform Your Kitchen Design</h3>
+              <p class="t-body">Discover how custom millwork transforms kitchen design with insights into varnish vs. paint options for a durable, unique aesthetic.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>September 21, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/barrel-sauna-installation-cost-breakdown/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/barrel-sauna-installation-cost-breakdown.jpg" width="801" height="1200" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Barrel Sauna Installation Cost: A Complete Breakdown</h3>
+              <p class="t-body">Discover the full cost breakdown of installing a barrel sauna in your home, including materials, labor, and custom options. Make informed decisions today.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>September 18, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/best-wood-types-custom-millwork/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/best-wood-types-custom-millwork.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">What Types of Wood Are Best for Custom Millwork?</h3>
+              <p class="t-body">Discover the best wood types for custom millwork, featuring expert tips from Willamette Carpentry. Learn about durability, aesthetics, and usage.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>September 16, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/do-custom-woodworkers-require-a-deposit/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/do-custom-woodworkers-require-a-deposit.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Do Custom Woodworkers Require a Deposit? What to Expect Upfront</h3>
+              <p class="t-body">Learn about deposit policies for custom woodworkers. Discover what clients should expect upfront to ensure smooth projects with Willamette Carpentry.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>September 14, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/board-batten-installation-cost-guide-2026/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/board-batten-installation-cost-guide-2026.jpg" width="1200" height="801" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">How Much Does Board and Batten Installation Cost? A 2026 Price Guide</h3>
+              <p class="t-body">Discover the 2026 costs for board and batten installation in Washington. Get expert pricing insights from Willamette Carpentry tailored for homeowners.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>September 11, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/custom-sauna-construction-timeline/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/custom-sauna-construction-timeline.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Understanding the Custom Sauna Construction Timeline: From Design to First Heat-Up</h3>
+              <p class="t-body">Discover every step of the custom sauna construction process, from framing to your first heat-up, with expert insights from Willamette Carpentry.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>September 9, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/questions-to-ask-millwork-company/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/questions-to-ask-millwork-company.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Top Questions to Ask a Millwork Company Before Hiring Them</h3>
+              <p class="t-body">Discover the key questions to ask when hiring a millwork company for luxury home projects. Ensure quality, reliability, and skilled craftsmanship.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>September 7, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/maximum-impact-custom-millwork-home/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/maximum-impact-custom-millwork-home.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Where to Use Custom Millwork for Maximum Home Impact?</h3>
+              <p class="t-body">Discover how custom millwork can enhance your luxury home’s style and value. Tips on high-impact areas from Willamette Carpentry.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>September 4, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/sauna-wood-comparison-cedar-hemlock-thermowood/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/sauna-wood-comparison-cedar-hemlock-thermowood.jpg" width="801" height="1200" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Cedar vs. Hemlock vs. Thermowood: Which is Best for Your Sauna?</h3>
+              <p class="t-body">Compare Cedar, Hemlock &amp; Thermowood for premium saunas. Find the right wood for your custom build based on durability, thermal comfort &amp; off-gassing.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>September 2, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/sauna-heater-comparison/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/sauna-heater-comparison.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Gas vs. Electric vs. Wood-Fired Sauna Heaters: Installation &amp; Utility Specs</h3>
+              <p class="t-body">Discover the pros and cons of gas, electric, and wood-fired sauna heaters. Expert guide by Willamette Carpentry for custom sauna installations.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>August 31, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/custom-millwork-vs-stock-guide/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/custom-millwork-vs-stock-guide.jpg" width="1200" height="801" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Custom Millwork vs. Stock Millwork: The Luxury Homeowner’s Guide</h3>
+              <p class="t-body">Custom vs. stock millwork: Compare quality, cost, and design for your luxury remodel. Find the perfect premium finish for your high-end home.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>August 28, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/custom-outdoor-saunas-framing-insulation/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/custom-outdoor-saunas-framing-insulation.jpg" width="801" height="1200" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Designing Custom Outdoor Saunas with Changing Rooms</h3>
+              <p class="t-body">Learn expert tips on designing custom outdoor saunas with changing rooms, focusing on framing layouts and anteroom insulation for a high-end, efficient build.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>August 26, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/frameless-glass-wall-saunas-thermal-structural-cost/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/frameless-glass-wall-saunas-thermal-structural-cost.jpg" width="801" height="1200" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">A Complete Guide to Frameless Glass Wall Saunas: Thermal Load, Structural Support &amp; Cost Specifications</h3>
+              <p class="t-body">Thinking about a frameless glass wall sauna? This expert guide covers thermal load, structural requirements, real cost breakdowns, and design options for luxury custom installations.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>August 24, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/pvc-trim-vs-wood-millwork-exterior-projects/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/pvc-trim-vs-wood-millwork-exterior-projects.jpg" width="1200" height="801" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Is PVC Trim Better Than Wood Millwork for Exterior Projects?</h3>
+              <p class="t-body">Discover whether PVC trim or wood millwork is best for luxury exterior projects. Learn about durability, aesthetics, and cost-efficiency to make the right call for your home.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>August 21, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/basement-garage-sauna-conversion-guide/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/basement-garage-sauna-conversion-guide.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Expert Guide to Basement and Garage Sauna Conversions</h3>
+              <p class="t-body">Discover expert tips for converting basements &amp; garages into luxury saunas. Focus on framing, vapor, and drainage for a high-end, code-compliant renovation.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>August 19, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/custom-sauna-warranty-coverage/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/custom-sauna-warranty-coverage.jpg" width="801" height="1200" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">What Does a Custom Sauna Warranty Actually Cover? Structural vs. Heater Terms</h3>
+              <p class="t-body">Explore what custom sauna warranties cover, focusing on structural and heater terms. Learn how to read the fine print and protect your premium sauna investment.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>August 17, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/difference-millwork-trim/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/difference-millwork-trim.jpg" width="1200" height="801" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Understanding the Key Differences Between Millwork and Trim</h3>
+              <p class="t-body">Discover the key differences between millwork and trim and how each enhances luxury remodeling projects. Learn how to choose the right materials and designs for your home.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>August 14, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/audit-custom-sauna-quote/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/audit-custom-sauna-quote.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">How to Audit a Custom Sauna Quote: Line Items, Red Flags &amp; Labor Fees</h3>
+              <p class="t-body">Learn to decode custom sauna quotes by understanding line items, spotting red flags, and evaluating labor fees. Empower your decision-making with this expert guide.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>August 12, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/specialist-vs-general-sauna-contractor/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/specialist-vs-general-sauna-contractor.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Specialist Sauna Contractor vs. General Contractor: Who Should Frame Your Sauna?</h3>
+              <p class="t-body">Discover the real difference between hiring a specialist sauna contractor and a general contractor — and why the right choice matters for your custom sauna’s quality, longevity, and finish.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>August 10, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/sauna-heater-clearance-standards-nfpa/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/sauna-heater-clearance-standards-nfpa.jpg" width="801" height="1200" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Understanding Sauna Heater Clearance Standards: NFPA Safety Codes &amp; Wall Spacing Rules</h3>
+              <p class="t-body">Learn crucial NFPA sauna heater clearance and wall spacing rules to design safely. Custom plans for builders, contractors, and homeowners in WA &amp; OR.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>August 7, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/does-custom-millwork-add-value/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/does-custom-millwork-add-value.jpg" width="1200" height="801" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Does Custom Millwork Add Value to Your Home?</h3>
+              <p class="t-body">Explore how custom millwork can boost your home’s value and style. Discover expert insights and practical tips on upgrading interiors with fine finish carpentry.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>August 5, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/is-custom-millwork-worth-the-money/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/is-custom-millwork-worth-the-money.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Is Custom Millwork Worth the Money? An Expert Evaluation</h3>
+              <p class="t-body">Explore the benefits and costs of custom millwork to see if it’s worth the investment for luxury homes. Expert insights on high-end carpentry from Willamette Carpentry.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>August 3, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/custom-sauna-electrical-requirements/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/custom-sauna-electrical-requirements.jpg" width="801" height="1200" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Custom Sauna Electrical Requirements: Comprehensive Guide</h3>
+              <p class="t-body">Discover essential electrical specs for custom saunas, including voltage, amps, and subpanel needs. Ensure safe and compliant sauna installations.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>July 31, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/diy-custom-woodwork-vs-hiring-pro/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/diy-custom-woodwork-vs-hiring-pro.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">DIY Custom Woodwork vs. Hiring a Pro: A Cost and Quality Breakdown</h3>
+              <p class="t-body">Compare the real cost and quality of DIY custom woodwork vs. hiring a pro in Vancouver, WA. Discover which option fits your timeline, budget, and standards before your next project.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>July 29, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/costly-custom-woodwork-mistakes/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/costly-custom-woodwork-mistakes.jpg" width="1200" height="801" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">7 Costly Custom Woodwork Mistakes Homeowners Make (And How to Avoid Them)</h3>
+              <p class="t-body">Discover 7 common custom woodwork mistakes homeowners make and learn expert tips from Willamette Carpentry to avoid them and save money on your next luxury remodel.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>July 27, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/custom-semi-custom-stock-cabinets-comparison/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/custom-semi-custom-stock-cabinets-comparison.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Custom Cabinets vs. Semi-Custom vs. Stock: The Ultimate Homeowner’s Comparison</h3>
+              <p class="t-body">Compare custom, semi-custom, and stock cabinets to discover the perfect fit for your luxury home build or remodel in Vancouver, WA, and the Portland metro area. Learn how to make the best choice for your budget and design goals.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>July 24, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/reputable-custom-woodworkers-vancouver-wa/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/reputable-custom-woodworkers-vancouver-wa.jpg" width="798" height="1200" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Where to Find Reputable Custom Woodworkers Online in Vancouver, WA</h3>
+              <p class="t-body">Discover the top platforms and insider tips for finding reputable custom woodworkers in Vancouver, WA. Learn how to verify credentials, read reviews, and hire the right craftsman for your luxury home project.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>July 22, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/describe-needs-custom-woodworker-consultation/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/describe-needs-custom-woodworker-consultation.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">How to Describe What You Want to a Custom Woodworker</h3>
+              <p class="t-body">Learn how to effectively articulate your needs to a custom woodworker. Ensure clarity and success for luxury remodels and custom carpentry projects.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>July 20, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/compare-custom-woodwork-quotes/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/compare-custom-woodwork-quotes.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">How to Accurately Compare Custom Woodwork Quotes for Your Project</h3>
+              <p class="t-body">Discover why multiple woodwork quotes matter and learn how to compare bids for high-end carpentry in Vancouver, WA—a guide for homeowners, builders, and developers who want quality they can trust.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>July 17, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/custom-woodwork-contract-essentials/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/custom-woodwork-contract-essentials.jpg" width="1200" height="801" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Essential Inclusions in a Custom Woodwork Contract Before Signing</h3>
+              <p class="t-body">Discover the essential elements every custom woodwork contract should include to ensure a clear project scope and legal protection in Vancouver, WA.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>July 15, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/custom-woodwork-deposit-expectations/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/custom-woodwork-deposit-expectations.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Do Custom Woodworkers Require a Deposit? Understanding Upfront Costs</h3>
+              <p class="t-body">Discover the reasons behind deposit requirements for custom woodwork projects, what these costs cover, and how to protect your investment when hiring a skilled craftsman.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>July 13, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/custom-commercial-millwork-vancouver-retail/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/custom-commercial-millwork-vancouver-retail.jpg" width="1200" height="802" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Why Custom Commercial Millwork Matters for Retail and Boutique Spaces</h3>
+              <p class="t-body">Learn how custom commercial millwork can elevate your retail and boutique spaces in Vancouver, WA, with tips from Willamette Carpentry.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>July 10, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/custom-built-in-desk-ideas-home-office/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/custom-built-in-desk-ideas-home-office.jpg" width="1200" height="801" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Innovative Custom Built-In Desk Ideas for an Elegant and Efficient Home Office</h3>
+              <p class="t-body">Discover custom-built-in desk ideas for creating a productive and stylish home office in Vancouver, WA. Elevate your workspace with expert tips from Willamette Carpentry.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>July 8, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/box-beam-ceilings-vs-solid-wood-beams-which-is-right-for-your-home/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/box-beam-ceilings-vs-solid-wood-beams-which-is-right-for-your-home.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Box Beam Ceilings vs. Solid Wood Beams: Which Is Right for Your Home?</h3>
+              <p class="t-body">Compare box beam ceilings and solid wood beams for luxury homes in Vancouver, WA. Decide the best fit for your style, budget, and climate with expert guidance from Willamette Carpentry.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>July 6, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/wood-plank-ceiling-installation-guide-pacific-nw/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/wood-plank-ceiling-installation-guide-pacific-nw.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Warm Up Your Space: A Guide to Wood Plank Ceiling Installation</h3>
+              <p class="t-body">Elevate your interior with pro tips on wood plank ceiling installation. Upgrade your Vancouver, WA home with durable, stylish ceilings built for the Pacific Northwest climate.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>July 3, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/built-in-bathroom-linen-cabinets-smart-storage-solutions-for-tight-spaces/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/built-in-bathroom-linen-cabinets-smart-storage-solutions-for-tight-spaces.jpg" width="900" height="1200" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Built-In Bathroom Linen Cabinets: Smart Storage Solutions for Tight Spaces</h3>
+              <p class="t-body">Discover custom-built-in bathroom linen cabinets that maximize space in small bathrooms. High-end storage solutions for Vancouver, WA homes by Willamette Carpentry.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>July 1, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/floating-wood-vanities-pnw-bathrooms/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/floating-wood-vanities-pnw-bathrooms.webp" width="1703" height="2560" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">The Modern Appeal of a Custom Floating Wood Vanity in Bathroom Design</h3>
+              <p class="t-body">Discover the modern appeal of custom floating wood vanities in luxury bathroom designs, tailored for PNW homeowners by Willamette Carpentry.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>June 29, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/how-custom-basement-bar-cabinetry-elevates-your-entertainment-space/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/how-custom-basement-bar-cabinetry-elevates-your-entertainment-space.jpg" width="800" height="1200" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">How Custom Basement Bar Cabinetry Elevates Your Entertainment Space</h3>
+              <p class="t-body">Discover how custom bar cabinetry can upgrade your entertainment space. Learn about luxury millwork solutions in Vancouver, WA, and why bespoke design outperforms off-the-shelf every time.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>June 26, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/expert-under-stair-wine-storage-ideas/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/expert-under-stair-wine-storage-ideas.jpg" width="800" height="1200" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Maximizing Dead Space: Expert Under-Stair Wine Storage Ideas</h3>
+              <p class="t-body">Discover expert custom under-stair wine storage ideas to optimize dead space in your Vancouver, WA home. Enhance luxury living today.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>June 24, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/choosing-the-best-wood-for-a-custom-sauna-cedar-vs-alternatives/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/choosing-the-best-wood-for-a-custom-sauna-cedar-vs-alternatives.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Choosing the Best Wood for a Custom Sauna: Cedar vs. Alternatives</h3>
+              <p class="t-body">Explore the best wood options for custom saunas, comparing cedar with alternatives like hemlock, basswood, and poplar — tailored for luxury homes in Vancouver, WA, and the broader Pacific Northwest.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>June 22, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/the-ultimate-guide-to-custom-coffered-ceiling-design-and-installation/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/the-ultimate-guide-to-custom-coffered-ceiling-design-and-installation.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">The Ultimate Guide to Custom Coffered Ceiling Design and Installation</h3>
+              <p class="t-body">Transform your home with our expert guide on custom coffered ceiling design. Learn design tips, installation steps, and benefits tailored for Vancouver, WA.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>June 19, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/designing-space-saving-luxury-custom-built-in-bunk-beds-for-kids-and-cabins/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/designing-space-saving-luxury-custom-built-in-bunk-beds-for-kids-and-cabins.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Designing Space-Saving Luxury: Custom Built-In Bunk Beds for Kids and Cabins</h3>
+              <p class="t-body">Discover how custom-built-in bunk beds can transform cramped kids’ rooms and cozy cabins into luxury spaces. Expert guidance from Willamette Carpentry in Vancouver, WA.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>June 17, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/creating-a-cozy-built-in-window-seat-with-storage/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/creating-a-cozy-built-in-window-seat-with-storage.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Creating a Cozy Built-In Window Seat with Storage: A Guide for Pacific Northwest Homes</h3>
+              <p class="t-body">Learn to design a chic, built-in window seat with storage, tailored for Pacific Northwest homes. Expert tips from Willamette Carpentry.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>June 15, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/designing-custom-built-in-bookcases-expert-tips-for-luxury-homes/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/designing-custom-built-in-bookcases-expert-tips-for-luxury-homes.jpg" width="1200" height="900" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Designing Custom Built-In Bookcases: Expert Tips for Luxury Homes</h3>
+              <p class="t-body">Discover how to design stunning custom built-in bookcases with expert tips for luxury homes in Vancouver, WA. Learn about materials, styles, and finishes from Willamette Carpentry.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>June 12, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/expert-ideas-for-modern-built-in-entertainment-centers-in-your-living-room/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/expert-ideas-for-modern-built-in-entertainment-centers-in-your-living-room.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Expert Ideas for Modern Built-In Entertainment Centers in Your Living Room</h3>
+              <p class="t-body">Explore expert modern built-in entertainment center ideas. Elevate your Vancouver, WA living room with custom designs from Willamette Carpentry.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>June 10, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/creative-kitchen-island-paneling-ideas-to-add-custom-character-to-your-home/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/creative-kitchen-island-paneling-ideas-to-add-custom-character-to-your-home.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">5 Creative Kitchen Island Paneling Ideas to Add Custom Character to Your Home</h3>
+              <p class="t-body">Discover 5 creative kitchen island paneling ideas to add luxury and custom character to your Vancouver home. Perfect for remodels and new custom builds. Explore now!</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>June 8, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/the-ultimate-guide-to-custom-kitchen-banquette-seating/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/the-ultimate-guide-to-custom-kitchen-banquette-seating.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Maximizing Space: The Ultimate Guide to Custom Kitchen Banquette Seating</h3>
+              <p class="t-body">Discover how custom kitchen banquettes maximize space and style. Learn about design, installation, and benefits with Willamette Carpentry’s guide to Vancouver, WA.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>June 3, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/the-ultimate-guide-to-custom-wood-range-hoods/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/the-ultimate-guide-to-custom-wood-range-hoods.jpg" width="1200" height="1022" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">The Ultimate Guide to Custom Wood Range Hoods</h3>
+              <p class="t-body">Discover how custom wood range hoods enhance luxury kitchens. Design tips, installation insights, and expert advice for high-end home remodels.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>June 1, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/what-is-mdf-wall-paneling/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/what-is-mdf-wall-paneling.jpg" width="800" height="1200" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">What Is MDF Wall Paneling? 7 Key Facts Vancouver, WA Homeowners Should Know</h3>
+              <p class="t-body">MDF wall paneling is an affordable, stylish way to upgrade homes in Vancouver, WA. Learn what it is, how it’s made, where to use it, costs in 2026, and local options for buying and installation.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>May 29, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/how-to-remove-shower-wall-panels-without-damaging/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/how-to-remove-shower-wall-panels-without-damaging.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">How to Remove Shower Wall Panels Without Damaging Anything (2026 DIY Guide – Portland, OR)</h3>
+              <p class="t-body">Learn how to remove shower wall panels without damaging the walls, studs, or tub in your Portland, OR home. This 2026 DIY guide covers tools, safety, local codes, and step‑by‑step methods.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>May 27, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/how-to-match-decorative-wall-panels-with-ceiling-finishes-in-vancouver-wa-2026-style-guide/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/how-to-match-decorative-wall-panels-with-ceiling-finishes-in-vancouver-wa-2026-style-guide.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">How to Match Decorative Wall Panels with Ceiling Finishes in Vancouver, WA (2026 Style Guide)</h3>
+              <p class="t-body">Learn how to match decorative wall panels with ceiling finishes in Vancouver, WA homes in 2026 using smart color, texture, and lighting choices that fit Pacific Northwest light, climate, and building rules.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>May 25, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/what-are-the-benefits-of-reusable-wall-panels/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/what-are-the-benefits-of-reusable-wall-panels.webp" width="2560" height="1710" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">7 Powerful Benefits of Reusable Wall Panels in 2026</h3>
+              <p class="t-body">Discover the key benefits of reusable wall panels in 2026 for homes and businesses in Portland, from lower costs and faster installs to greener, more flexible spaces that can easily adapt as you grow.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>May 21, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/smart-steps-to-remove-wall-paneling-without-wrecking-drywall/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/smart-steps-to-remove-wall-paneling-without-wrecking-drywall.jpg" width="1200" height="801" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Smart Steps to Remove Wall Paneling Without Wrecking Drywall</h3>
+              <p class="t-body">Learn how to remove paneling from walls the smart way in 2026 with step-by-step methods for nailed and glued panels, updated safety tips, and wall repair advice.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>May 19, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/how-to-install-shower-wall-panels/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/how-to-install-shower-wall-panels.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">How to Install Shower Wall Panels: 7‑Step 2026 Guide (Vancouver, WA)</h3>
+              <p class="t-body">Learn how to install shower wall panels step by step in 2026, from prep to sealing, so your Vancouver, Washington bathroom gets a durable, low‑maintenance, waterproof shower upgrade that looks great and lasts.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>May 14, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/how-much-does-it-cost-to-install-a-sauna-in-vancouver/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/how-much-does-it-cost-to-install-a-sauna-in-vancouver.jpg" width="801" height="1200" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">How Much Does It Cost to Install a Sauna in Vancouver, Washington, in 2026?</h3>
+              <p class="t-body">How much does it cost to install a sauna in Vancouver, WA, in 2026? See real price ranges, local cost factors, and smart ways to plan your project.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>May 11, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/7-custom-sauna-cost-secrets-for-2026-what-homeowners-really-pay/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/7-custom-sauna-cost-secrets-for-2026-what-homeowners-really-pay.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">7 Custom Sauna Cost Secrets for 2026: What Homeowners Really Pay</h3>
+              <p class="t-body">Learn the real custom sauna cost in 2026, what actually drives the price, and how to plan a custom sauna that fits your space, budget, and wellness goals.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>May 6, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/integrate-custom-millwork-into-your-renovation-plan/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/integrate-custom-millwork-into-your-renovation-plan.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Smart Ways to Integrate Custom Millwork Into Your Renovation Plan</h3>
+              <p class="t-body">Learn how to integrate custom millwork into a renovation plan the smart way—set goals, budget, and timeline so your cabinets, built‑ins, and trim look great and work hard in any home.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>May 4, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/12-crucial-insights-on-custom-millwork-cost-per-foot-in-2026/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/12-crucial-insights-on-custom-millwork-cost-per-foot-in-2026.jpg" width="800" height="1200" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">12 Crucial Insights on Custom Millwork Cost Per Foot in 2026</h3>
+              <p class="t-body">Custom millwork cost in Portland, Oregon, typically ranges from $500–$1,200 per linear foot in 2026. Learn average project totals, local price factors, and smart ways to budget for bespoke cabinetry and trim.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>May 1, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/blending-function-and-fun-custom-carpentry-for-hidden-rooms-in-the-pacific-northwest/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/blending-function-and-fun-custom-carpentry-for-hidden-rooms-in-the-pacific-northwest.jpg" width="1200" height="801" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Hidden Rooms in the Pacific Northwest: Custom Carpentry That Wows</h3>
+              <p class="t-body">Hidden rooms in the Pacific Northwest can be cozy, secure, and downright fun—if they’re built with smart carpentry, safe egress habits, and moisture-aware materials for PNW homes.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>April 29, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/powerful-custom-woodwork-projects-that-elevate-homes-in-portland-and-vancouver/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/powerful-custom-woodwork-projects-that-elevate-homes-in-portland-and-vancouver.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Powerful Custom Woodwork Projects That Elevate Homes in Portland and Vancouver</h3>
+              <p class="t-body">Discover custom woodwork projects that take homes from “nice” to truly built-in—plus planning tips, materials, timelines, and local permit and safety notes for Portland and Vancouver.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>April 27, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/worthy-creative-secret-door-ideas-vancouver-homeowners-are-loving-2026/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/worthy-creative-secret-door-ideas-vancouver-homeowners-are-loving-2026.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Worthy Creative Secret Door Ideas Vancouver Homeowners Are Loving (2026)</h3>
+              <p class="t-body">Discover Creative Secret Door Ideas Vancouver Homeowners Are Loving—smart, stylish ways to hide storage, add privacy, and create “wow” moments, plus Vancouver permit and safety tips.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>April 22, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/vancouvers-new-obsession-sleek-pivot-door-designs-for-modern-living-in-2026/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/vancouvers-new-obsession-sleek-pivot-door-designs-for-modern-living-in-2026.jpg" width="798" height="1200" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Vancouver’s New Obsession: Sleek Pivot Door Designs for Modern Living in 2026</h3>
+              <p class="t-body">Discover why sleek pivot door designs for modern living are taking over Vancouver homes in 2026. Explore styles, materials, costs, and FAQs to inspire your next home upgrade.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>April 22, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/smart-ways-vancouver-carpenters-build-functional-built-ins-for-small-spaces-in-2026/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/smart-ways-vancouver-carpenters-build-functional-built-ins-for-small-spaces-in-2026.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Smart Ways Vancouver Carpenters Build Functional Built-Ins for Small Spaces in 2026</h3>
+              <p class="t-body">Discover how Vancouver carpenters design functional built-ins for small spaces with smart storage, vertical shelving, and multi-purpose furniture that makes every square inch work harder.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>April 20, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/hidden-charm-how-to-add-secret-doors-to-your-portland-home-design/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/hidden-charm-how-to-add-secret-doors-to-your-portland-home-design.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Hidden Charm: How to Add Secret Doors to Your Portland Home Design</h3>
+              <p class="t-body">Discover how to add hidden charm and practical function with secret doors in your Portland home design, from code‑safe layouts to 2025 design trends and smart hardware choices.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>April 17, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/7-stunning-reasons-pivot-doors-are-portlands-hottest-luxury-entry-upgrade/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/7-stunning-reasons-pivot-doors-are-portlands-hottest-luxury-entry-upgrade.jpg" width="1200" height="802" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">7 Stunning Reasons Pivot Doors Are Portland’s Hottest Luxury Entry Upgrade</h3>
+              <p class="t-body">Discover why pivot doors are becoming Portland’s go-to luxury entry upgrade—styles, costs, weather tips, and how to choose the right builder for a flawless, modern front door.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>April 15, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/top-barn-door-designs-in-vancouver-wa-for-2026/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/top-barn-door-designs-in-vancouver-wa-for-2026.jpg" width="1200" height="800" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">Sliding into Style: Top Barn Door Designs in Vancouver, WA for 2026</h3>
+              <p class="t-body">Discover the top barn door designs in Vancouver, WA for 2026, from rustic reclaimed wood to sleek black modern sliders. Get ideas, local tips, and style inspiration before you install.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>April 13, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+          <a class="blog-card" href="https://willamettecarpentry.com/7-bold-ways-of-mixing-metal-and-wood/">
+            <div class="blog-card__media"><img class="blog-card__img" src="Web%20assets/Images/Blog/cards/7-bold-ways-of-mixing-metal-and-wood.jpg" width="1200" height="992" alt="" loading="lazy"></div>
+            <div class="blog-card__body">
+              <p class="t-label">Post Category</p>
+              <h3 class="t-h3 blog-card__title">7 Bold Ways of Mixing Metal and Wood: Modern Staircase Ideas for Oregon Home</h3>
+              <p class="t-body">Discover Mixing Metal and Wood: Modern Staircase Ideas for Oregon Home—styles, safety basics, 2026 trends, and Oregon-ready tips for a warm, modern look.</p>
+              <hr class="blog-card__rule">
+              <ul class="blog-card__meta t-body">
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-calendar-solid.svg" width="448" height="512" alt=""><time>April 10, 2026</time></li>
+                <li><img class="blog-card__icon" src="Web%20assets/Icons/icon-comment-dots.svg" width="512" height="512" alt="">No Comments</li>
+              </ul>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- ===== /Component: BlogList ===== -->
+
+    <!-- ===== Component: FeaturedIn (src/components/FeaturedIn.astro) ===== -->
+    <section class="featured featured--three" data-theme="light" aria-labelledby="featured-title">
+      <div class="container container--narrow featured__inner">
+        <div class="featured__head">
+          <h2 class="t-h2" id="featured-title" data-anim="fade-in-left">As Featured In</h2>
+          <p class="t-body">Willamette Company’s exceptional finished carpentry has been proudly featured in renowned publications, showcasing our dedication to craftsmanship and design excellence.</p>
+        </div>
+        <ul class="featured__logos">
+          <li><a href="https://luxesource.com/article/oregon-coast-home-one-surroundings"><img class="featured__logo--luxe" src="Web%20assets/Images/Featured/luxe.png" width="1024" height="271" alt="Luxe Interiors + Design" loading="lazy"></a></li>
+          <li><a href="https://marnellahomes.com/stjude/"><img class="featured__logo--stjude-color" src="Web%20assets/Images/Featured/st-jude-full-color.webp" width="300" height="230" alt="St. Jude Dream Home" loading="lazy"></a></li>
+          <li><a href="https://www.portraitmagazine.com/56-northwest-hilltop"><img class="featured__logo--portrait" src="Web%20assets/Images/Featured/portrait.png" width="1024" height="304" alt="Portrait magazine" loading="lazy"></a></li>
+        </ul>
+      </div>
+    </section>
+    <!-- ===== /Component: FeaturedIn ===== -->
+  </main>
+
+  <!-- ===== Component: SiteFooter (src/components/SiteFooter.astro) ===== -->
+  <footer class="site-footer" data-theme="light">
+    <div class="container site-footer__main">
+      <div class="site-footer__cta">
+        <h2 class="t-h2 site-footer__heading">INSPIRATION, DELIVERED.</h2>
+        <p class="t-label">Discover our products, places, services and spaces.</p>
+        <a class="site-footer__button t-label" href="contact.html">Schedule a free Estimate</a>
+      </div>
+
+      <div class="site-footer__grid">
+        <nav class="footer-col" aria-labelledby="footer-resources">
+          <h2 class="t-label" id="footer-resources">RESOURCES</h2>
+          <ul class="footer-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="blog.html">Community</a></li>
+            <li><a href="careers.html">Careers</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-labelledby="footer-legal">
+          <h2 class="t-label" id="footer-legal">Legal</h2>
+          <ul class="footer-list">
+            <li><a href="https://willamettecarpentry.com/">Terms</a></li>
+            <li><a href="https://willamettecarpentry.com/">Privacy Policy</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="careers.html">Careers</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-labelledby="footer-services">
+          <h2 class="t-label" id="footer-services">Services</h2>
+          <div class="footer-col__lists">
+            <ul class="footer-list">
+              <li><a href="services-window-baseboard-trim.html">Window &amp; Baseboard Trim</a></li>
+              <li><a href="services-crown.html">Crown molding</a></li>
+              <li><a href="services-door-install.html">Door Install</a></li>
+              <li><a href="services-closet-shelving.html">Closet Shelving</a></li>
+              <li><a href="services-wall-paneling.html">Wall Paneling</a></li>
+              <li><a href="services-mantels-fireplace.html">Mantels &amp; Fireplace</a></li>
+              <li><a href="services-beams-ceilings.html">Beams &amp; Ceilings</a></li>
+            </ul>
+            <ul class="footer-list">
+              <li><a href="services-staircase.html">Staircase</a></li>
+              <li><a href="services-barn-doors.html">Barn Doors</a></li>
+              <li><a href="services-benches-built-ins.html">Benches &amp; Built-Ins</a></li>
+              <li><a href="services-custom-woodwork.html">Custom Woodwork</a></li>
+              <li><a href="services-pivot-doors.html">Pivot Doors</a></li>
+              <li><a href="services-secret-doors.html">Secret Doors</a></li>
+              <li><a href="services-custom-sauna.html">Custom Sauna</a></li>
+            </ul>
+          </div>
+        </nav>
+        <nav class="footer-col" aria-labelledby="footer-areas">
+          <h2 class="t-label" id="footer-areas">Service Areas</h2>
+          <div class="footer-col__lists">
+            <ul class="footer-list">
+              <li><a href="area-felida-wa.html">Felida, WA</a></li>
+              <li><a href="area-salmon-creek-wa.html">Salmon Creek, WA</a></li>
+              <li><a href="area-ridgefield-wa.html">Ridgefield, WA</a></li>
+              <li><a href="area-la-center-wa.html">La Center, WA</a></li>
+              <li><a href="area-battleground-wa.html">Battleground, WA</a></li>
+              <li><a href="area-camas-wa.html">Camas, WA</a></li>
+              <li><a href="area-washougal-wa.html">Washougal, WA</a></li>
+            </ul>
+            <ul class="footer-list">
+              <li><a href="area-tigard-or.html">Tigard, OR</a></li>
+              <li><a href="area-beaverton-or.html">Beaverton, OR</a></li>
+              <li><a href="area-lake-oswego-or.html">Lake Oswego, OR</a></li>
+              <li><a href="area-west-linn-or.html">West Linn, OR</a></li>
+              <li><a href="area-happy-valley-or.html">Happy Valley, OR</a></li>
+              <li><a href="area-hillsboro-or.html">Hillsboro, OR</a></li>
+              <li><a href="area-clackamas-or.html">Clackamas, OR</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+
+      <div class="site-footer__social">
+        <a href="https://www.instagram.com/willamette_carpentry/?hl=en" aria-label="Instagram"><img class="icon" src="Web%20assets/Icons/icon-instagram.svg" width="448" height="512" alt=""></a>
+        <a href="https://www.linkedin.com/company/willamette-carpentry-inc/" aria-label="LinkedIn"><img class="icon" src="Web%20assets/Icons/icon-linkedin.svg" width="448" height="512" alt=""></a>
+      </div>
+    </div>
+
+    <div class="container site-footer__legal">
+      <p class="site-footer__copy">© 2024 WILLAMETTE CARPENTRY INC.</p>
+      <ul class="site-footer__licenses t-label">
+        <li>OR CCB License Number: 206958</li>
+        <li>WA License No: WILLACI855CP</li>
+      </ul>
+    </div>
+  </footer>
+  <!-- ===== /Component: SiteFooter ===== -->
+
+  <!-- ===== Component: MobileMenu (src/components/MobileMenu.astro) ===== -->
+  <!-- Menu overlay (tablet/mobile hamburger) -->
+  <div class="menu" id="site-menu" hidden>
+    <div class="menu__panel" role="dialog" aria-modal="true" aria-label="Menu">
+      <img class="menu__logo" src="Web%20assets/Logos/willamette-logo-white.png" width="1024" height="326" alt="Willamette Carpentry">
+      <button class="menu__close" type="button" aria-label="Close menu" data-menu-close></button>
+      <nav class="menu__nav" aria-label="Main">
+        <ul>
+          <li><a class="menu__link" href="index.html">Home</a></li>
+          <li><a class="menu__link" href="about.html">About</a></li>
+          <li><a class="menu__link" href="portfolio.html">Portfolio</a></li>
+          <li>
+            <button class="menu__sub-toggle" type="button" aria-expanded="false" aria-controls="menu-services" data-menu-sub>Services <img class="icon" src="Web%20assets/Icons/icon-caret-down.svg" width="320" height="512" alt=""></button>
+            <!-- Placeholder styling: the live expanded submenu could not be read -->
+            <ul class="menu__sub" id="menu-services" hidden>
+              <li><a href="services-staircase.html">Staircase</a></li>
+              <li><a href="services-crown.html">Crown</a></li>
+              <li><a href="services-barn-doors.html">Barn Doors</a></li>
+              <li><a href="services-door-install.html">Door Install</a></li>
+              <li><a href="services-benches-built-ins.html">Benches &amp; Built-ins</a></li>
+              <li><a href="services-closet-shelving.html">Closet Shelving</a></li>
+              <li><a href="services-custom-woodwork.html">Custom Woodwork</a></li>
+              <li><a href="services-wall-paneling.html">Wall Paneling</a></li>
+              <li><a href="services-pivot-doors.html">Pivot Doors</a></li>
+              <li><a href="services-mantels-fireplace.html">Mantels &amp; Fireplace</a></li>
+              <li><a href="services-secret-doors.html">Secret Doors</a></li>
+              <li><a href="services-beams-ceilings.html">Beams &amp; Ceilings</a></li>
+              <li><a href="services-custom-sauna.html">Custom Sauna</a></li>
+            </ul>
+          </li>
+          <li><a class="menu__link" href="testimonials.html">Testimonials</a></li>
+          <li><a class="menu__link" href="careers.html">Careers</a></li>
+          <li><a class="menu__link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <hr class="menu__rule">
+      <div class="menu__social">
+        <a href="https://www.instagram.com/willamette_carpentry/?hl=en" aria-label="Instagram"><img class="icon" src="Web%20assets/Icons/icon-instagram.svg" width="448" height="512" alt=""></a>
+        <a href="https://www.linkedin.com/company/willamette-carpentry-inc/" aria-label="LinkedIn"><img class="icon" src="Web%20assets/Icons/icon-linkedin.svg" width="448" height="512" alt=""></a>
+      </div>
+    </div>
+  </div>
+  <!-- ===== /Component: MobileMenu ===== -->
+
+  <!-- Scripts: component <script> blocks in Astro (menu.js → MobileMenu, theme.js + reveal.js → BaseLayout) -->
+  <script src="js/menu.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/reveal.js"></script>
+</body>
+</html>

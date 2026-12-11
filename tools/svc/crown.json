@@ -1,0 +1,1770 @@
+{
+ "title": "Crown Molding Vancouver, WA | Willamette Carpentry",
+ "desc": "Transform your space with expert Crown Molding Vancouver, WA. Willamette Carpentry offers precision, quality, and timeless craftsmanship.",
+ "h": 11338,
+ "secs": [
+  {
+   "id": "e103e49",
+   "box": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "bg": {
+    "src": "https://willamettecarpentry.com/wp-content/uploads/2026/06/crown-wainscot.jpg",
+    "pos": "50% 50%",
+    "size": "cover"
+   },
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "25245c9",
+     "parent": "e103e49",
+     "box": [
+      80,
+      473,
+      707,
+      507
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "706.8px"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "25245c9",
+     "box": [
+      80,
+      473,
+      707,
+      234
+     ],
+     "anim": "",
+     "tag": "h1",
+     "html": "Custom Crown Molding in Vancouver, WA",
+     "align": "start",
+     "fs": "77.952px"
+    },
+    {
+     "type": "text-editor",
+     "con": "25245c9",
+     "box": [
+      80,
+      727,
+      707,
+      253
+     ],
+     "anim": "",
+     "html": "<p>Crown Molding Vancouver, WA: At Willamette Carpentry, we specialize in delivering precise and custom crown molding installations that enhance the elegance and style of your interiors. Our expert team offers a wide range of styles and finishes to complement any architectural design, ensuring a seamless integration with your space. Whether you’re drawn to timeless classic profiles or sleek modern designs, we customize each project to reflect your unique style while adding value to your home. With unparalleled craftsmanship and meticulous attention to detail, Willamette Carpentry provides crown molding solutions that bring sophistication and character to every room.</p>",
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "id": "56886e8",
+   "box": [
+    0,
+    1080,
+    1920,
+    837
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "ec935ec",
+     "parent": "56886e8",
+     "box": [
+      80,
+      1180,
+      832,
+      637
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "a889452",
+     "parent": "56886e8",
+     "box": [
+      1008,
+      1198,
+      832,
+      600
+     ],
+     "grid": "832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "ec935ec",
+     "box": [
+      80,
+      1180,
+      500,
+      201
+     ],
+     "anim": "fadeInLeft",
+     "tag": "h2",
+     "html": "Crown Molding Styles and Installation in Vancouver, WA",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "ec935ec",
+     "box": [
+      80,
+      1397,
+      832,
+      83
+     ],
+     "anim": "",
+     "html": "<p>Crown molding is a timeless architectural feature that adds sophistication and value to any room. Whether you prefer a classic, ornate design or a sleek, modern look, we have the perfect crown molding solution for you. Our extensive selection includes:</p>",
+     "align": "start"
+    },
+    {
+     "type": "text-editor",
+     "con": "ec935ec",
+     "box": [
+      80,
+      1496,
+      700,
+      320
+     ],
+     "anim": "",
+     "html": "<ul><li><p><strong>Traditional Crown Molding:</strong> This option is ideal for adding a touch of sophistication to living rooms, dining areas, and bedrooms. Its elegant design enhances the overall ambiance, making these spaces feel more refined and inviting.</p></li><li><p><strong>Modern Crown Molding:</strong> Sleek and minimalist designs enhance the elegance of contemporary interiors, focusing on clean lines and understated beauty. Often featuring a neutral color palette and simple shapes, these designs create a harmonious and uncluttered space that highlights the sophistication of modern living.</p></li><li><p><strong>Custom Crown Molding:</strong> Experience one-of-a-kind creations meticulously tailored to your precise needs and preferences. Our <strong>custom crown molding Vancouver, WA</strong>, offers a personalized touch that perfectly reflects your style and complements your home.</p></li></ul>",
+     "align": "start"
+    },
+    {
+     "type": "image",
+     "con": "a889452",
+     "box": [
+      1008,
+      1198,
+      832,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_0454-1.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_0454-1.jpg",
+     "alt": "Finish Carpentry Services in Happy Valley",
+     "nat": [
+      1365,
+      2048
+     ],
+     "pos": "50% 0%",
+     "ibox": [
+      1008,
+      1198,
+      832,
+      600
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1d2aad9",
+   "box": [
+    0,
+    1917,
+    1920,
+    524
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "7a28e45",
+     "parent": "1d2aad9",
+     "box": [
+      80,
+      2144,
+      1760,
+      197
+     ],
+     "grid": "402.5px 402.5px 402.5px 402.5px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "c0e9d7e",
+     "parent": "7a28e45",
+     "box": [
+      80,
+      2144,
+      403,
+      197
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "2481413",
+     "parent": "7a28e45",
+     "box": [
+      533,
+      2144,
+      403,
+      197
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "e26c132",
+     "parent": "7a28e45",
+     "box": [
+      985,
+      2144,
+      403,
+      197
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "8a42a7b",
+     "parent": "7a28e45",
+     "box": [
+      1438,
+      2144,
+      403,
+      197
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "1d2aad9",
+     "box": [
+      80,
+      2017,
+      1760,
+      67
+     ],
+     "anim": "",
+     "tag": "h2",
+     "html": "Why Choose Our Crown Molding Services?",
+     "align": "center",
+     "fs": "55.872px"
+    },
+    {
+     "type": "heading",
+     "con": "c0e9d7e",
+     "box": [
+      80,
+      2144,
+      403,
+      28
+     ],
+     "anim": "",
+     "tag": "h4",
+     "html": "Precision Meets Durability",
+     "align": "center",
+     "fs": "27.84px"
+    },
+    {
+     "type": "text-editor",
+     "con": "c0e9d7e",
+     "box": [
+      80,
+      2187,
+      403,
+      153
+     ],
+     "anim": "",
+     "html": "<p>At Willamette Carpentry, we transform spaces with trims that add lasting beauty and value. Our craftsmen ensure seamless joints using advanced tools, preventing gaps and warping over time.</p><p>&nbsp;</p>",
+     "align": "center"
+    },
+    {
+     "type": "heading",
+     "con": "2481413",
+     "box": [
+      533,
+      2144,
+      403,
+      28
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Eco-Friendly Options",
+     "align": "center",
+     "fs": "27.84px"
+    },
+    {
+     "type": "text-editor",
+     "con": "2481413",
+     "box": [
+      533,
+      2187,
+      403,
+      111
+     ],
+     "anim": "",
+     "html": "<p>We use sustainable materials that meet high-quality standards while supporting ethical practices. Choosing our trims means prioritizing style and environmental responsibility.</p>",
+     "align": "center"
+    },
+    {
+     "type": "heading",
+     "con": "e26c132",
+     "box": [
+      985,
+      2144,
+      403,
+      28
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Maintenance and Longevity",
+     "align": "center",
+     "fs": "27.84px"
+    },
+    {
+     "type": "text-editor",
+     "con": "e26c132",
+     "box": [
+      985,
+      2187,
+      403,
+      83
+     ],
+     "anim": "",
+     "html": "<p>Designed for durability, our trims endure daily wear while maintaining their elegance. With proper care, they remain a timeless feature for years.</p>",
+     "align": "center"
+    },
+    {
+     "type": "heading",
+     "con": "8a42a7b",
+     "box": [
+      1438,
+      2144,
+      403,
+      28
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Seamless Integration",
+     "align": "center",
+     "fs": "27.84px"
+    },
+    {
+     "type": "text-editor",
+     "con": "8a42a7b",
+     "box": [
+      1438,
+      2187,
+      403,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Our trims blend flawlessly into new or updated spaces, enhancing your home’s aesthetic. We work closely with you to match colors, finishes, and styles to your vision.</p>",
+     "align": "center"
+    }
+   ]
+  },
+  {
+   "id": "a122c82",
+   "box": [
+    0,
+    2440,
+    1920,
+    800
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "c81a9c7",
+     "parent": "a122c82",
+     "box": [
+      80,
+      2540,
+      832,
+      600
+     ],
+     "grid": "832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "81705c2",
+     "parent": "a122c82",
+     "box": [
+      1008,
+      2676,
+      832,
+      328
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "image",
+     "con": "c81a9c7",
+     "box": [
+      80,
+      2540,
+      832,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_0527.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_0527.jpg",
+     "alt": "Crown Molding Vancouver, WA",
+     "nat": [
+      1920,
+      926
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      80,
+      2540,
+      832,
+      600
+     ]
+    },
+    {
+     "type": "heading",
+     "con": "81705c2",
+     "box": [
+      1008,
+      2676,
+      500,
+      201
+     ],
+     "anim": "fadeInRight",
+     "tag": "h2",
+     "html": "Crown Molding Installation with Durable Materials",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "81705c2",
+     "box": [
+      1008,
+      2893,
+      832,
+      111
+     ],
+     "anim": "",
+     "html": "<p>At <a href=\"https://willamettecarpentry.com/\">Willamette Carpentry</a>, we use only premium materials to ensure durability and a flawless finish for every crown molding project. Our skilled team brings expertise and precision to each installation, carefully crafting each detail to enhance the aesthetic of your space. This meticulous approach guarantees that your crown molding perfectly matches your home’s design while standing the test of time.</p>",
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "id": "f4443e3",
+   "box": [
+    0,
+    3240,
+    1920,
+    541
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "e7c6cda",
+     "parent": "f4443e3",
+     "box": [
+      260,
+      3467,
+      1400,
+      214
+     ],
+     "grid": "650px 650px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "40dc2cc",
+     "parent": "e7c6cda",
+     "box": [
+      260,
+      3467,
+      650,
+      214
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "5f2b163",
+     "parent": "e7c6cda",
+     "box": [
+      1010,
+      3467,
+      650,
+      214
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "f4443e3",
+     "box": [
+      260,
+      3340,
+      1400,
+      67
+     ],
+     "anim": "",
+     "tag": "h2",
+     "html": "Guarantee of Satisfaction",
+     "align": "center",
+     "fs": "55.872px"
+    },
+    {
+     "type": "heading",
+     "con": "40dc2cc",
+     "box": [
+      260,
+      3467,
+      650,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Our Promise to You",
+     "align": "center",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "40dc2cc",
+     "box": [
+      260,
+      3515,
+      650,
+      166
+     ],
+     "anim": "",
+     "html": "<p>At Willamette Carpentry, your satisfaction is paramount to our mission. We dedicate ourselves to delivering exceptional craftsmanship and meticulously detailed installations that exceed your expectations. Our commitment extends beyond completion, offering a guarantee that ensures our work meets the highest standards of quality. Trust Willamette Carpentry for a reliable partner in creating spaces that inspire and endure.</p>",
+     "align": "center"
+    },
+    {
+     "type": "heading",
+     "con": "5f2b163",
+     "box": [
+      1010,
+      3467,
+      650,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Post-Installation Support",
+     "align": "center",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "5f2b163",
+     "box": [
+      1010,
+      3515,
+      650,
+      166
+     ],
+     "anim": "",
+     "html": "<p>After the installation, our commitment extends beyond mere completion. We offer comprehensive ongoing support aimed at preserving the pristine appearance of your crown molding. Whether addressing concerns or maintaining its aesthetic appeal, our dedicated team remains accessible with prompt solutions. Rest assured, our service is designed to uphold the longevity and visual allure of your installation for years to come.</p>",
+     "align": "center"
+    }
+   ]
+  },
+  {
+   "id": "ad35fa0",
+   "box": [
+    0,
+    3781,
+    1920,
+    3849
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgb(255, 255, 255)",
+   "cons": [
+    {
+     "id": "f11a84a",
+     "parent": "ad35fa0",
+     "box": [
+      80,
+      3881,
+      1760,
+      67
+     ],
+     "grid": "872px 872px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "min(100%, 1920px)"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "f11a84a",
+     "box": [
+      80,
+      3881,
+      872,
+      67
+     ],
+     "anim": "fadeInLeft",
+     "tag": "h2",
+     "html": "Crown Portfolio",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "loop-grid",
+     "con": "ad35fa0",
+     "box": [
+      80,
+      3998,
+      1760,
+      3532
+     ],
+     "anim": "",
+     "title": "Crown Portfolio",
+     "gallery": [
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2026/06/crown-wainscot.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2026/06/crown-wainscot.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05238.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05238.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05065.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05065.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05079.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05079.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_0464.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_0464.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_0438.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_0438.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_0421.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_0421.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_0527.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_0527.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_0550.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_0550.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Wallamette-170.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Wallamette-170.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Wallamette-294.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Wallamette-294.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/YES-13.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/YES-13.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/YES-7.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/YES-7.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-crown-or-wall-paneling-services.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-crown-or-wall-paneling-services.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-crown-services5.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-crown-services5.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-crown-services1.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-crown-services1.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-crown-services3.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-crown-services3.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-crown-services4.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-crown-services4.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-crown-services2.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-crown-services2.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-wall-paneling-or-crown-services3.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-wall-paneling-or-crown-services3.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-wall-paneling-or-crown-services2.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-wall-paneling-or-crown-services2.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-wall-paneling-or-crown-services1.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-wall-paneling-or-crown-services1.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-wall-paneling-or-crown-services.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-wall-paneling-or-crown-services.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-window-framing-or-crown-services2.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-window-framing-or-crown-services2.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-window-framing-or-crown-services.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-window-framing-or-crown-services.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-window-framing-or-crown-services1.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/11/Add-to-window-framing-or-crown-services1.jpg"
+      }
+     ],
+     "cards": []
+    }
+   ]
+  },
+  {
+   "id": "27a9c41",
+   "box": [
+    0,
+    7630,
+    1920,
+    1863
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "6bf688b",
+     "parent": "27a9c41",
+     "box": [
+      80,
+      7857,
+      1760,
+      1536
+     ],
+     "grid": "565.328px 565.328px 565.328px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "58bd86e",
+     "parent": "6bf688b",
+     "box": [
+      80,
+      7857,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "a946c73",
+     "parent": "58bd86e",
+     "box": [
+      112,
+      8027,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "f5d8d08",
+     "parent": "6bf688b",
+     "box": [
+      677,
+      7857,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "9d1fb32",
+     "parent": "f5d8d08",
+     "box": [
+      709,
+      8027,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "5345c1a",
+     "parent": "6bf688b",
+     "box": [
+      1275,
+      7857,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "17a84dd",
+     "parent": "5345c1a",
+     "box": [
+      1307,
+      8027,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "72538d1",
+     "parent": "6bf688b",
+     "box": [
+      80,
+      8249,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "dad8464",
+     "parent": "72538d1",
+     "box": [
+      112,
+      8391,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "d3ef7f7",
+     "parent": "6bf688b",
+     "box": [
+      677,
+      8249,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "b575b02",
+     "parent": "d3ef7f7",
+     "box": [
+      709,
+      8391,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "18143f2",
+     "parent": "6bf688b",
+     "box": [
+      1275,
+      8249,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "02bbaff",
+     "parent": "18143f2",
+     "box": [
+      1307,
+      8391,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "73feaa6",
+     "parent": "6bf688b",
+     "box": [
+      80,
+      8641,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "6c5eb5a",
+     "parent": "73feaa6",
+     "box": [
+      112,
+      8811,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "726f1e5",
+     "parent": "6bf688b",
+     "box": [
+      677,
+      8641,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "696eefb",
+     "parent": "726f1e5",
+     "box": [
+      709,
+      8783,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "ff92178",
+     "parent": "6bf688b",
+     "box": [
+      1275,
+      8641,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "cb28901",
+     "parent": "ff92178",
+     "box": [
+      1307,
+      8811,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "21b370c",
+     "parent": "6bf688b",
+     "box": [
+      80,
+      9033,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "4b64146",
+     "parent": "21b370c",
+     "box": [
+      112,
+      9175,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "32a5636",
+     "parent": "6bf688b",
+     "box": [
+      677,
+      9033,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "161b1bd",
+     "parent": "32a5636",
+     "box": [
+      709,
+      9203,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "b7fe22b",
+     "parent": "6bf688b",
+     "box": [
+      1275,
+      9033,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "83f1c53",
+     "parent": "b7fe22b",
+     "box": [
+      1307,
+      9203,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "27a9c41",
+     "box": [
+      80,
+      7730,
+      1760,
+      67
+     ],
+     "anim": "",
+     "tag": "h2",
+     "html": "Other Services We Offered",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "heading",
+     "con": "a946c73",
+     "box": [
+      112,
+      8027,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Door Installation",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "a946c73",
+     "box": [
+      112,
+      8075,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Our expert team guarantees precise door installation, tailoring each project to enhance both function and style. We focus on delivering seamless results that integrate seamlessly with your home’s design and architecture.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "9d1fb32",
+     "box": [
+      709,
+      8027,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Benches / Built-Ins",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "9d1fb32",
+     "box": [
+      709,
+      8075,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Transform your home with our custom-built benches and built-ins, designed to combine charm with functionality. These unique pieces not only optimize your space but also elevate your comfort, creating a stylish and practical living environment.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "17a84dd",
+     "box": [
+      1307,
+      8027,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Barn Doors",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "17a84dd",
+     "box": [
+      1307,
+      8075,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Our custom-designed barn doors combine functionality with charm, adding a rustic touch to your interiors. They are ideal for saving space while providing a stylish, timeless look that enhances any room.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "dad8464",
+     "box": [
+      112,
+      8391,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Secret Doors",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "dad8464",
+     "box": [
+      112,
+      8439,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>Transform your home into a realm of hidden wonders with our expertly crafted secret doors. Designed to integrate flawlessly with your wall paneling or bookcases, these doors add an element of mystery and elegance while maintaining a sophisticated, unobtrusive appearance.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "b575b02",
+     "box": [
+      709,
+      8391,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Pivot Doors",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "b575b02",
+     "box": [
+      709,
+      8439,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>Our pivot doors combine a contemporary, streamlined design with an advanced swinging mechanism, ensuring effortless operation and striking visual appeal. Their minimalist aesthetic enhances the overall look of your space and provides a distinctive focal point at any entrance.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "02bbaff",
+     "box": [
+      1307,
+      8391,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Mantels / Fireplaces",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "02bbaff",
+     "box": [
+      1307,
+      8439,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>We design and craft exquisite, custom mantels and fireplace surrounds that enhance the aesthetic appeal of your home and serve as a captivating centerpiece for any room. Our creations are tailored to reflect your personal style while elevating the overall ambiance of your living space.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "6c5eb5a",
+     "box": [
+      112,
+      8811,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Beams",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "6c5eb5a",
+     "box": [
+      112,
+      8859,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>From enhancing structural integrity to serving as stylish focal points, our custom beams offer essential support and aesthetic appeal. Tailored to complement your home’s unique design, they bring a distinctive charm to any space.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "696eefb",
+     "box": [
+      709,
+      8783,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Wall Paneling",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "696eefb",
+     "box": [
+      709,
+      8831,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>Elevate your interior design with our versatile wall paneling options, which offer a range of styles to complement any aesthetic. These panels not only add texture and dimension but also enhance the overall ambiance of your rooms, creating a sophisticated and polished look.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "cb28901",
+     "box": [
+      1307,
+      8811,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Crown Molding",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "cb28901",
+     "box": [
+      1307,
+      8859,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Our crown molding services offer a refined and elegant touch to any space, seamlessly blending traditional craftsmanship with modern design. This enhancement elevates a room’s visual appeal and adds a touch of sophistication and character.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "4b64146",
+     "box": [
+      112,
+      9175,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Staircases",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "4b64146",
+     "box": [
+      112,
+      9223,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>We specialize in designing and installing bespoke staircases, meticulously crafting each one to perfectly complement the unique space and aesthetic of your home. Our attention to detail ensures a seamless integration with your interior, enhancing both functionality and style.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "161b1bd",
+     "box": [
+      709,
+      9203,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Closet Shelving",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "161b1bd",
+     "box": [
+      709,
+      9251,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Transform your space with our tailor-made closet shelving solutions that optimize every inch to meet your unique storage needs. Designed with precision to fit your specific dimensions, our shelves ensure efficient organization and maximum usability.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "83f1c53",
+     "box": [
+      1307,
+      9203,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Custom Woodwork",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "83f1c53",
+     "box": [
+      1307,
+      9251,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Our skilled craftsmen specialize in creating one-of-a-kind, custom woodwork pieces tailored to your specific needs and design preferences. Each piece is meticulously crafted to ensure a perfect fit and enhance the overall aesthetic of your space.</p>",
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "id": "5a12151",
+   "box": [
+    0,
+    9493,
+    1920,
+    895
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "ef2edcf",
+     "parent": "5a12151",
+     "box": [
+      80,
+      9593,
+      1760,
+      695
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "50px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "100px 50px 150px",
+     "ipad": "100px 50px 150px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "ef2edcf",
+     "box": [
+      757,
+      9693,
+      406,
+      67
+     ],
+     "anim": "fadeInUp",
+     "tag": "h2",
+     "html": "<strong> Get Started Today </strong>",
+     "align": "center",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "ef2edcf",
+     "box": [
+      500,
+      9820,
+      920,
+      208
+     ],
+     "anim": "",
+     "html": "<p>Elevate your living space with the timeless beauty of crown molding. Contact Willamette Carpentry today to explore our full range of options and to start transforming your home. Whether you’re looking for a subtle enhancement or a dramatic transformation, our team is equipped to bring your design dreams to fruition.</p><p>Visit our website at <a href=\"https://willamettecarpentry.com/\">Willamette Carpentry</a> or call us to schedule your personalized consultation. Let us help you make a lasting impression with high-quality, beautifully installed crown molding that reflects your unique style and enhances every room in your home. Your journey to a more elegant home begins with Willamette Carpentry – where craftsmanship meets sophistication.</p>",
+     "align": "center"
+    },
+    {
+     "type": "button",
+     "con": "ef2edcf",
+     "box": [
+      780,
+      10088,
+      360,
+      50
+     ],
+     "anim": "",
+     "text": "CONTACT US TODAY",
+     "href": "https://willamettecarpentry.com/contact/"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,226 @@
+{
+  "slug": "camas-wa",
+  "liveSlug": "camas-wa",
+  "file": "area-camas-wa.html",
+  "astroHref": "/camas-wa/",
+  "title": "Finish Carpentry Services in Camas, WA",
+  "description": "Professional finish carpentry services in Camas, WA. Custom woodwork, trim installation, and quality craftsmanship tailored yo your needs.",
+  "sections": [
+    {
+      "type": "hero",
+      "tag": "h2",
+      "title": "Finish Carpentry Services <br> in Camas, WA",
+      "text": "Finish Carpentry Services in Camas, WA, by Willamette Carpentry will transform your space with expert craftsmanship. We specialize in custom trim, built-ins, staircases, and more.",
+      "image": "Web assets/Images/Areas/dsc00578-scaled.webp",
+      "pos": "50% 0%",
+      "width": "lg"
+    },
+    {
+      "type": "mediaText",
+      "tag": "h1",
+      "title": "Expert Finish Carpentry in Camas, WA | Quality Workmanship",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in",
+      "mediaFirst": true,
+      "layout": "pair",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/dsc00568.webp",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 600
+        },
+        {
+          "src": "Web assets/Images/Areas/dsc00563.webp",
+          "alt": "Finish Carpentry Services in Hillsboro",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>At Willamette Carpentry, we are committed to delivering outstanding finish carpentry services in Camas, WA. Our team of skilled craftsmen combines years of experience with a deep passion for woodworking to handle each project with precision. We take pride in enhancing both the functionality and visual appeal of your home or business. With our meticulous attention to detail, we ensure that every job meets the highest standards of quality and craftsmanship.</p>"
+        }
+      ]
+    },
+    {
+      "type": "workCarousel",
+      "order": [
+        "modern-mediterranean-project",
+        "the-loftline-project",
+        "contemporary-craftsman-project",
+        "glenn-project",
+        "echo-project",
+        "hudson-project",
+        "luv-wood-cabin-project",
+        "hillside-remodel-project",
+        "the-summit-project",
+        "sunset-ridge-project"
+      ]
+    },
+    {
+      "type": "otherServices",
+      "title": "Services We Offered"
+    },
+    {
+      "type": "features",
+      "title": "Why Choose Willamette Carpentry?",
+      "cols": 4,
+      "items": [
+        {
+          "icon": "icon-carpenter.svg",
+          "title": "Expert Craftsmanship",
+          "html": "Our skilled carpenters deliver precision and excellence in every detail, ensuring each project reflects the highest standards of quality."
+        },
+        {
+          "icon": "icon-tools.svg",
+          "title": "Personalized Service",
+          "html": "We collaborate closely with clients to bring their unique vision to life, creating custom solutions that exceed expectations."
+        },
+        {
+          "icon": "icon-hand-care.svg",
+          "title": "Quality Materials",
+          "html": "We use premium materials to craft durable, beautiful finishes that stand the test of time."
+        },
+        {
+          "icon": "icon-house-user.svg",
+          "title": "Local Expertise",
+          "html": "As a trusted local business, we specialize in designs that complement the architectural charm of the Camas, WA area."
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Our Process",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in-right",
+      "mediaFirst": false,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/6a511f-90728073989f489ab088f846c73a48bbmv2-1.jpg",
+          "alt": "Finish Carpentry Services in Camas",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>At Willamette Carpentry, we follow a meticulous process to ensure that every project is executed with precision and excellence. Here’s a glimpse into how we bring your vision to life:</p>"
+        },
+        {
+          "type": "accordion",
+          "openFirst": true,
+          "items": [
+            {
+              "title": "Consultation",
+              "html": "<p>We start with an in-depth consultation to thoroughly assess your needs, preferences, and the unique <a href=\"https://www.merriam-webster.com/dictionary/characteristic\">characteristics</a> of your space. During this meeting, we engage in a detailed discussion to ensure we capture every relevant detail. This helps us craft a tailored plan that addresses all aspects of your project effectively.</p>"
+            },
+            {
+              "title": "Design and Planning",
+              "html": "<p>Our design team works closely with you to develop a plan that aligns with your vision. We provide detailed drawings and 3D renderings to give you a clear idea of what the final result will look like. During this phase, we discuss materials, finishes, and any other specific details to ensure everything meets your expectations.</p>"
+            },
+            {
+              "title": "Material Selection",
+              "html": "<p>We help you choose the best materials that align with your budget and design preferences, ensuring top-notch quality. Our focus on sustainability includes providing eco-friendly options that do not compromise on beauty or longevity. By selecting our materials, you invest in both elegance and environmental responsibility.</p>"
+            },
+            {
+              "title": "Craftsmanship",
+              "html": "<p>Our skilled craftsmen take immense pride in their work, meticulously focusing on every detail to achieve perfection. By adhering to precise measurements and employing expert installation techniques, we guarantee that every component of your project is executed with the highest level of accuracy. This dedication ensures that your final result not only meets but exceeds your expectations.</p>"
+            },
+            {
+              "title": "Installation",
+              "html": "<p>Our team meticulously manages every step of the installation process, emphasizing care and professionalism. We prioritize efficiency to limit any disruptions to your home or business and ensure the project progresses smoothly. Throughout, we maintain a clean and organized workspace, respecting your environment and property.</p>"
+            },
+            {
+              "title": "Final Touches",
+              "html": "<p>The finishing touches are crucial for making a project stand out. Our team conducts a thorough review of every detail, carefully making adjustments to achieve a flawless outcome. This meticulous process ensures that the final result is not only perfect but also reflects the highest quality of work.</p>"
+            },
+            {
+              "title": "Satisfaction Guaranteed",
+              "html": "<p>Your satisfaction is our top priority, which is why we conduct a thorough final walkthrough with you to ensure that every detail meets your expectations. We are dedicated to standing behind our work, making sure that the results not only meet but exceed your standards. Our commitment is to deliver results that you will cherish and enjoy for years to come.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Our Dedication to Craftsmanship",
+      "narrow": true,
+      "narrowTitle": false,
+      "anim": "fade-in",
+      "mediaFirst": true,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/dsc00538.jpg",
+          "alt": "Finish Carpentry Services in Camas",
+          "pos": "50% 50%",
+          "h": 500
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>At Willamette Carpentry, we take pride in delivering exceptional craftsmanship and timeless designs. By focusing on precision and attention to detail, we ensure each project reflects our commitment to quality. With every piece we create, you can trust that you’re receiving work that is both stunning and built to last.</p>"
+        }
+      ]
+    },
+    {
+      "type": "textBlock",
+      "title": "Contact Us",
+      "dark": true,
+      "center": false,
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Ready to enhance your space with our expert finish carpentry services? Contact Willamette Carpentry today to schedule a personalized consultation and discuss your vision. Our skilled team is dedicated to answering all your questions and guiding you through the process. Let us help you bring your next project to life with precision and craftsmanship.</p><p>Visit our website at<a href=\"index.html\"> Willamette Carpentry</a> to learn more about our services and view our portfolio of completed projects.</p>"
+        }
+      ]
+    },
+    {
+      "type": "textBlock",
+      "title": "Frequently Asked Questions",
+      "dark": false,
+      "center": true,
+      "blocks": [
+        {
+          "type": "accordion",
+          "openFirst": false,
+          "items": [
+            {
+              "title": "What is finish carpentry?",
+              "html": "<p>Finish carpentry involves the final touches that make a space look polished and complete. This includes installing trim, molding, doors, windows, built-in furniture, and other detailed woodwork.</p>"
+            },
+            {
+              "title": "How long does a typical finish carpentry project take?",
+              "html": "<p>The timeline for a finish carpentry project varies depending on the scope and complexity of the work. During our consultation, we will provide you with an estimated timeline tailored to your specific project.</p>"
+            },
+            {
+              "title": "Do you offer custom design services?",
+              "html": "<p>Yes, we specialize in custom designs to ensure that every project meets your exact specifications and complements your unique style.</p>"
+            },
+            {
+              "title": "Are your materials sourced sustainably?",
+              "html": "<p>Absolutely. We prioritize using sustainably sourced materials and environmentally friendly practices in all our projects.</p>"
+            },
+            {
+              "title": "How do I get started with a finished carpentry project?",
+              "html": "<p>Contact us to schedule a consultation. We will discuss your vision, provide expert recommendations, and create a detailed plan to bring your project to life.</p>"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

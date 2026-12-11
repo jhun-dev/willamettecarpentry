@@ -1,0 +1,83 @@
+/* TeamGrid — becomes the <style> of src/components/TeamGrid.astro
+   Live f41b8d3: 1440px content, 4-up then 3-up cards, 32px gap.
+   Card: 450px black-and-white photo; the colour photo fades in on hover (0.3s). */
+
+.team {
+  padding-block: var(--space-section);
+}
+
+.team__inner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-m);
+  width: min(90rem, calc(100% - var(--container-gutter)));
+  margin-inline: auto;
+}
+
+.team__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-m);
+}
+
+.team__grid--three {
+  grid-template-columns: repeat(3, 22.5rem);   /* 360px cards, centred */
+  justify-content: center;
+}
+
+.member__photo {
+  position: relative;
+  min-height: 28.125rem;  /* 450px */
+  overflow: hidden;
+}
+
+.member__img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: var(--pos, 50% 50%);
+}
+
+.member__img--color {
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.member:hover .member__img--color {
+  opacity: 1;
+}
+
+.member__caption {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: var(--space-xs);
+  text-align: center;
+}
+
+.member__role {
+  max-width: none;
+}
+
+@media (max-width: 1440px) {
+  .member__img {
+    --pos: 50% 0% !important;
+  }
+}
+
+@media (max-width: 1024px) {
+  .team__grid,
+  .team__grid--three {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  .team__grid,
+  .team__grid--three {
+    grid-template-columns: 1fr;
+    gap: var(--space-s);
+  }
+}

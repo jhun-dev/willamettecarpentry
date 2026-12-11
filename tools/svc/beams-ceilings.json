@@ -1,0 +1,2228 @@
+{
+ "title": "Beams Vancouver, WA | Willamette Carpentry",
+ "desc": "Discover top-quality custom beams Vancouver with Willamette Carpentry. Expert craftsmanship for durable, stylish beams to enhance your space.",
+ "h": 14644,
+ "secs": [
+  {
+   "id": "2e92c68",
+   "box": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "bg": {
+    "src": "https://willamettecarpentry.com/wp-content/uploads/2026/06/beams-truss.jpg",
+    "pos": "50% 50%",
+    "size": "cover"
+   },
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "cb9d654",
+     "parent": "2e92c68",
+     "box": [
+      80,
+      634,
+      1201,
+      346
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "1200.8px"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "cb9d654",
+     "box": [
+      80,
+      634,
+      1201,
+      156
+     ],
+     "anim": "",
+     "tag": "h1",
+     "html": "Beams Installation &amp; Restoration in Vancouver, WA",
+     "align": "start",
+     "fs": "77.952px"
+    },
+    {
+     "type": "text-editor",
+     "con": "cb9d654",
+     "box": [
+      80,
+      810,
+      1201,
+      170
+     ],
+     "anim": "",
+     "html": "<p>Beams Vancouver, WA – At Willamette Carpentry, we specialize in top-quality beam installation and restoration services, serving Vancouver, WA, and throughout Oregon and Washington. Our expertly crafted beams are designed to enhance both structural integrity and aesthetic appeal, making them a vital feature in any space. Whether you’re constructing a modern building or preserving historical architecture, our team delivers meticulous craftsmanship and uses premium materials to ensure durable, visually striking results. We work closely with clients to tailor solutions to their unique architectural needs, seamlessly blending functionality with beauty to exceed expectations.</p>",
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "id": "aa27b09",
+   "box": [
+    0,
+    1080,
+    1920,
+    800
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "3ec8862",
+     "parent": "aa27b09",
+     "box": [
+      0,
+      1080,
+      1920,
+      800
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "32c93d4",
+     "parent": "3ec8862",
+     "box": [
+      0,
+      1080,
+      1920,
+      800
+     ],
+     "grid": "832px 832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "100px 80px",
+     "ipad": "100px 80px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "bc275f6",
+     "parent": "32c93d4",
+     "box": [
+      80,
+      1272,
+      832,
+      415
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "6aaf60b",
+     "parent": "32c93d4",
+     "box": [
+      1008,
+      1180,
+      832,
+      600
+     ],
+     "grid": "832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "bc275f6",
+     "box": [
+      80,
+      1272,
+      500,
+      134
+     ],
+     "anim": "fadeInLeft",
+     "tag": "h2",
+     "html": "Excellence in Beam Craftsmanship",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "bc275f6",
+     "box": [
+      80,
+      1423,
+      680,
+      265
+     ],
+     "anim": "",
+     "html": "<p>At <a href=\"https://willamettecarpentry.com/\">Willamette Carpentry</a>, we focus on delivering premium beam installation and restoration services that combine structural integrity with timeless design. Our team of experts ensures each project is completed with precision, using the highest-quality materials to meet the demands of both modern and traditional architecture. With over 20 years of experience serving the Vancouver area, we have built a reputation for reliability, attention to detail, and craftsmanship that stands the test of time. Whether you need beams for structural support or decorative enhancement, we tailor our services to align with your project goals. Let us elevate your space with expertly crafted beam solutions designed to last.</p>",
+     "align": "start"
+    },
+    {
+     "type": "image",
+     "con": "6aaf60b",
+     "box": [
+      1008,
+      1180,
+      832,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02295.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2025/02/DSC02295.jpg",
+     "alt": "",
+     "nat": [
+      1920,
+      1282
+     ],
+     "pos": "50% 100%",
+     "ibox": [
+      1008,
+      1180,
+      832,
+      600
+     ]
+    }
+   ]
+  },
+  {
+   "id": "60684bd",
+   "box": [
+    0,
+    1880,
+    1920,
+    800
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "6be3950",
+     "parent": "60684bd",
+     "box": [
+      80,
+      1980,
+      832,
+      600
+     ],
+     "grid": "832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "697e926",
+     "parent": "60684bd",
+     "box": [
+      1008,
+      2147,
+      832,
+      265
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "image",
+     "con": "6be3950",
+     "box": [
+      80,
+      1980,
+      832,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_5804.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_5804.jpg",
+     "alt": "",
+     "nat": [
+      1920,
+      1440
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      80,
+      1980,
+      832,
+      600
+     ]
+    },
+    {
+     "type": "heading",
+     "con": "697e926",
+     "box": [
+      1008,
+      2147,
+      500,
+      67
+     ],
+     "anim": "fadeInLeft",
+     "tag": "h2",
+     "html": "Ceilings",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "697e926",
+     "box": [
+      1008,
+      2231,
+      700,
+      182
+     ],
+     "anim": "",
+     "html": "<p>At Willamette Carpentry, we also specialize in custom ceilings that transform any room into a striking architectural feature. From timeless wood ceilings that add warmth and character to sleek modern ceiling beams and elegant decorative ceilings, we offer a range of styles to match your design vision. Each ceiling is crafted with precision and tailored to complement your space, ensuring both beauty and durability. Our team works closely with you to create ceiling solutions that seamlessly blend style, function, and craftsmanship.</p>",
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "id": "f9b2094",
+   "box": [
+    0,
+    2680,
+    1920,
+    817
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgb(255, 255, 255)",
+   "cons": [
+    {
+     "id": "3b90f1f",
+     "parent": "f9b2094",
+     "box": [
+      80,
+      2897,
+      1760,
+      500
+     ],
+     "grid": "565.328px 565.328px 565.328px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "035dc80",
+     "parent": "3b90f1f",
+     "box": [
+      80,
+      2897,
+      565,
+      500
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": {
+      "src": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC01809-1.jpg",
+      "pos": "50% 50%",
+      "size": "cover"
+     },
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "b5747f3",
+     "parent": "035dc80",
+     "box": [
+      -485,
+      2897,
+      565,
+      500
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgb(255, 255, 255)",
+     "pad": "0px 32px",
+     "ipad": "32px 0px",
+     "shadow": "none",
+     "maxw": "min(100%, 1920px)"
+    },
+    {
+     "id": "d1ec72b",
+     "parent": "3b90f1f",
+     "box": [
+      677,
+      2897,
+      565,
+      500
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": {
+      "src": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry_Carpenter-House_120-HDR.jpg",
+      "pos": "50% 50%",
+      "size": "cover"
+     },
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "54cdc59",
+     "parent": "d1ec72b",
+     "box": [
+      112,
+      2897,
+      565,
+      500
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgb(255, 255, 255)",
+     "pad": "0px 32px",
+     "ipad": "32px 0px",
+     "shadow": "none",
+     "maxw": "min(100%, 1920px)"
+    },
+    {
+     "id": "71baeed",
+     "parent": "3b90f1f",
+     "box": [
+      1275,
+      2897,
+      565,
+      500
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": {
+      "src": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_5804.jpg",
+      "pos": "50% 50%",
+      "size": "cover"
+     },
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "e1f774e",
+     "parent": "71baeed",
+     "box": [
+      709,
+      2897,
+      565,
+      500
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgb(255, 255, 255)",
+     "pad": "0px 32px",
+     "ipad": "32px 0px",
+     "shadow": "none",
+     "maxw": "min(100%, 1920px)"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "f9b2094",
+     "box": [
+      781,
+      2780,
+      358,
+      67
+     ],
+     "anim": "",
+     "tag": "h2",
+     "html": "Types of Beams",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "heading",
+     "con": "035dc80",
+     "box": [
+      112,
+      3313,
+      243,
+      52
+     ],
+     "anim": "",
+     "tag": "div",
+     "html": "Structural Beams",
+     "align": "start",
+     "fs": "27.84px"
+    },
+    {
+     "type": "heading",
+     "con": "b5747f3",
+     "box": [
+      -453,
+      3020,
+      501,
+      28
+     ],
+     "anim": "",
+     "tag": "h4",
+     "html": "Structural Beams",
+     "align": "start",
+     "fs": "27.84px"
+    },
+    {
+     "type": "text-editor",
+     "con": "b5747f3",
+     "box": [
+      -453,
+      3080,
+      501,
+      194
+     ],
+     "anim": "",
+     "html": "<p>Our structural beams are designed to combine strength and visual appeal. Whether you’re building a new home or renovating an existing space, these beams are crafted to support open layouts or complex architectural designs. Each beam is precision-engineered to ensure durability and a seamless fit within your project, making them both functional and visually striking.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "d1ec72b",
+     "box": [
+      709,
+      3313,
+      253,
+      52
+     ],
+     "anim": "",
+     "tag": "div",
+     "html": "Decorative Beams",
+     "align": "start",
+     "fs": "27.84px"
+    },
+    {
+     "type": "heading",
+     "con": "54cdc59",
+     "box": [
+      144,
+      3034,
+      501,
+      28
+     ],
+     "anim": "",
+     "tag": "h4",
+     "html": "Decorative Beams",
+     "align": "start",
+     "fs": "27.84px"
+    },
+    {
+     "type": "text-editor",
+     "con": "54cdc59",
+     "box": [
+      144,
+      3094,
+      501,
+      166
+     ],
+     "anim": "",
+     "html": "<p>Decorative beams enhance the look and feel of any space. Perfect for adding charm and style, these beams can match a variety of interior designs, from sleek and modern to rustic and traditional. Our team will work with you to select the right materials and finishes, creating a focal point that adds personality to your home or office.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "71baeed",
+     "box": [
+      1307,
+      3313,
+      249,
+      52
+     ],
+     "anim": "",
+     "tag": "div",
+     "html": "Reclaimed Beams",
+     "align": "start",
+     "fs": "27.84px"
+    },
+    {
+     "type": "heading",
+     "con": "e1f774e",
+     "box": [
+      741,
+      3034,
+      501,
+      28
+     ],
+     "anim": "",
+     "tag": "h4",
+     "html": "Reclaimed Beams",
+     "align": "start",
+     "fs": "27.84px"
+    },
+    {
+     "type": "text-editor",
+     "con": "e1f774e",
+     "box": [
+      741,
+      3094,
+      501,
+      166
+     ],
+     "anim": "",
+     "html": "<p>Reclaimed beams bring a unique story and timeless character to your project. Sourced from historical structures, these beams are carefully restored to maintain their original charm while meeting modern structural standards. They’re an eco-friendly option that adds warmth, texture, and a sense of history to your space.</p>",
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "id": "1fe4f1b",
+   "box": [
+    0,
+    3497,
+    1920,
+    800
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "5f1cf73",
+     "parent": "1fe4f1b",
+     "box": [
+      80,
+      3597,
+      832,
+      600
+     ],
+     "grid": "400px 400px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "d09d9f3",
+     "parent": "1fe4f1b",
+     "box": [
+      1008,
+      3688,
+      832,
+      418
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px 0px 0px 50px",
+     "ipad": "0px 0px 0px 50px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "76b9fbe",
+     "parent": "d09d9f3",
+     "box": [
+      1058,
+      3889,
+      782,
+      115
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "16px 0px",
+     "ipad": "16px 0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "e0290dc",
+     "parent": "1fe4f1b",
+     "box": [
+      0,
+      3597,
+      0,
+      0
+     ],
+     "grid": "none",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "image",
+     "con": "5f1cf73",
+     "box": [
+      80,
+      3597,
+      400,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00117-1024x683.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00117-1024x683.jpg",
+     "alt": "Beams Vancouver",
+     "nat": [
+      800,
+      533
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      80,
+      3597,
+      400,
+      600
+     ]
+    },
+    {
+     "type": "image",
+     "con": "5f1cf73",
+     "box": [
+      512,
+      3597,
+      400,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC01646-1024x683.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC01646-1024x683.jpg",
+     "alt": "Beams Vancouver",
+     "nat": [
+      800,
+      533
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      512,
+      3597,
+      400,
+      600
+     ]
+    },
+    {
+     "type": "heading",
+     "con": "d09d9f3",
+     "box": [
+      1058,
+      3688,
+      782,
+      134
+     ],
+     "anim": "fadeInRight",
+     "tag": "h2",
+     "html": "Factors to Consider When Crafting Beams",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "nested-accordion",
+     "con": "d09d9f3",
+     "box": [
+      1058,
+      3838,
+      782,
+      268
+     ],
+     "anim": "",
+     "items": [
+      {
+       "title": "Material Quality",
+       "html": "<p>The quality of materials used in crafting beams in Vancouver, WA significantly impacts their performance and durability. High-grade materials ensure that these beams can bear loads effectively and resist various environmental stresses, providing long-lasting support for structures.</p>",
+       "open": true
+      },
+      {
+       "title": "Design Specifications",
+       "html": "<p>Design specifications must be carefully considered to ensure that beams fit perfectly within the overall structural framework. This includes dimensions, load-bearing capacity, and aesthetic considerations.</p>",
+       "open": false
+      },
+      {
+       "title": "Load-Bearing Capacity",
+       "html": "<p>Understanding the load-bearing capacity of beams is essential for ensuring they can support the intended loads. This involves calculating the forces that will act on the beams and selecting materials and designs that can handle these forces.</p>",
+       "open": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "1a242a1",
+   "box": [
+    0,
+    4397,
+    1920,
+    554
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgb(0, 0, 0)",
+   "cons": [
+    {
+     "id": "332b266",
+     "parent": "1a242a1",
+     "box": [
+      80,
+      4497,
+      832,
+      354
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "332b266",
+     "box": [
+      80,
+      4497,
+      832,
+      134
+     ],
+     "anim": "fadeInLeft",
+     "tag": "h2",
+     "html": "Enhance Your Space with <br>Our Beam Expertise",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "nested-accordion",
+     "con": "332b266",
+     "box": [
+      80,
+      4647,
+      832,
+      203
+     ],
+     "anim": "",
+     "items": [
+      {
+       "title": "Customization at Its Best",
+       "html": "<p>At Willamette Carpentry, we specialize in tailoring beam installations and restorations to align with your distinctive style preferences while ensuring structural integrity. Our expertise spans from incorporating reclaimed wood for a timeless rustic ambiance to utilizing engineered beams for a sleek, contemporary appeal, ensuring that every project meets both aesthetic and functional requirements seamlessly. Let us transform your space with craftsmanship that reflects your vision and enhances the character of your property.</p>",
+       "open": false
+      },
+      {
+       "title": "Seamless Integration with Existing Structures",
+       "html": "<p>Our expertise extends beyond mere beam installation; it focuses on seamlessly integrating new elements with your building’s existing architecture. By carefully blending new installations with your structure’s aesthetics, we ensure a cohesive and visually pleasing outcome while enhancing structural stability. This approach guarantees that our work not only improves the appearance but also contributes to the long-term durability of your property.</p>",
+       "open": false
+      },
+      {
+       "title": "Eco-Friendly Options",
+       "html": "<p>We prioritize sustainability in every aspect of our operations. Our eco-friendly beam options feature wood sourced from sustainable forests, ensuring minimal environmental impact. We employ treatments that further enhance durability while adhering to strict environmental standards, enabling you to construct responsibly and in line with your green initiatives.</p>",
+       "open": false
+      },
+      {
+       "title": "Consultation and Support",
+       "html": "<p>At Willamette Carpentry, each project commences with a thorough consultation aimed at grasping your unique needs and aspirations. We are committed to providing ongoing support post-project, ensuring your complete satisfaction and the enduring quality of your beams. Our dedication extends to ensuring that your vision is realized with craftsmanship that withstands the test of time.</p>",
+       "open": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "462990c",
+   "box": [
+    0,
+    4951,
+    1920,
+    962
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "28ae038",
+     "parent": "462990c",
+     "box": [
+      240,
+      5051,
+      825,
+      762
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px 50px 0px 0px",
+     "ipad": "0px 50px 0px 0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "3f52214",
+     "parent": "28ae038",
+     "box": [
+      240,
+      5051,
+      775,
+      234
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "2px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "24px",
+     "ipad": "24px",
+     "shadow": "rgba(0, 0, 0, 0.5) 0px 0px 2px 0px",
+     "maxw": "none"
+    },
+    {
+     "id": "86f8cb5",
+     "parent": "28ae038",
+     "box": [
+      240,
+      5301,
+      775,
+      262
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "2px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "24px",
+     "ipad": "24px",
+     "shadow": "rgba(0, 0, 0, 0.5) 0px 0px 2px 0px",
+     "maxw": "none"
+    },
+    {
+     "id": "81de753",
+     "parent": "28ae038",
+     "box": [
+      240,
+      5579,
+      775,
+      234
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "2px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "24px",
+     "ipad": "24px",
+     "shadow": "rgba(0, 0, 0, 0.5) 0px 0px 2px 0px",
+     "maxw": "none"
+    },
+    {
+     "id": "5dc37f5",
+     "parent": "462990c",
+     "box": [
+      1129,
+      5051,
+      551,
+      762
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px 0px 0px 50px",
+     "ipad": "0px 0px 0px 50px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "3f52214",
+     "box": [
+      264,
+      5075,
+      727,
+      32
+     ],
+     "anim": "",
+     "tag": "h2",
+     "html": "Tailored Support for Architects and Designers",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "3f52214",
+     "box": [
+      264,
+      5122,
+      727,
+      138
+     ],
+     "anim": "",
+     "html": "<p>Willamette Carpentry works in close partnership with architects and designers, offering specialized knowledge in selecting and applying beams. This ensures that every structural component not only meets but enhances the design vision and technical requirements of each project. Their collaborative approach aims to integrate craftsmanship seamlessly into architectural plans, ensuring both aesthetic appeal and structural integrity.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "86f8cb5",
+     "box": [
+      264,
+      5325,
+      727,
+      32
+     ],
+     "anim": "",
+     "tag": "h2",
+     "html": "Educational Workshops and Seminars",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "86f8cb5",
+     "box": [
+      264,
+      5373,
+      727,
+      166
+     ],
+     "anim": "",
+     "html": "<p>We are dedicated to fostering knowledge and self-reliance through tailored educational experiences. Our workshops and seminars cater specifically to homeowners, contractors, and design professionals, equipping them with comprehensive insights into beam installation techniques, essential maintenance practices, and cutting-edge trends in carpentry. By empowering participants with this expertise, we aim to enhance their confidence and capabilities in handling beam-related projects effectively.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "81de753",
+     "box": [
+      264,
+      5603,
+      727,
+      32
+     ],
+     "anim": "",
+     "tag": "h2",
+     "html": "Commitment to Community and Sustainability",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "81de753",
+     "box": [
+      264,
+      5651,
+      727,
+      138
+     ],
+     "anim": "",
+     "html": "<p>Our commitment extends beyond our core services to encompass active participation in community-building projects. By promoting sustainable practices within our industry, we strive to foster a healthier environment and contribute to the strength of our community. This dedication underscores our holistic approach to making a positive impact both locally and environmentally.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "5dc37f5",
+     "box": [
+      1179,
+      5051,
+      501,
+      134
+     ],
+     "anim": "",
+     "tag": "h2",
+     "html": "Exceptional Service, Unmatched Results",
+     "align": "start",
+     "fs": "55.872px"
+    }
+   ]
+  },
+  {
+   "id": "c9f3116",
+   "box": [
+    0,
+    5913,
+    1920,
+    5027
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgb(255, 255, 255)",
+   "cons": [
+    {
+     "id": "86bcf70",
+     "parent": "c9f3116",
+     "box": [
+      80,
+      6013,
+      1760,
+      67
+     ],
+     "grid": "872px 872px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "min(100%, 1920px)"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "86bcf70",
+     "box": [
+      80,
+      6013,
+      872,
+      67
+     ],
+     "anim": "fadeInLeft",
+     "tag": "h2",
+     "html": "Beams &amp; Ceilings Portfolio",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "loop-grid",
+     "con": "c9f3116",
+     "box": [
+      80,
+      6130,
+      1760,
+      4710
+     ],
+     "anim": "",
+     "title": "Beams & Ceilings Portfolio",
+     "gallery": [
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2026/06/beams-truss.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2026/06/beams-truss.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05089.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05089.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05055.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05055.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05080.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05080.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05101.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2025/07/DSC05101.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/2B5A9949-HDR.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/2B5A9949-HDR.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00117.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00117.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00538.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00538.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00767.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00767.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC01646.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC01646.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC01809-1.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC01809-1.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC01821.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC01821.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC01852-1.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC01852-1.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC01870.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC01870.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_0608.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_0608.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_1853.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_1853.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_4438.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_4438.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_4443.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_4443.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_4468.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_4468.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_5804.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_5804.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_8055.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_8055.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_9794.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_9794.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-130.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-130.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-28.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-28.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-29-scaled.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-29-scaled.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-6.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-6.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-7-scaled.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-7-scaled.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry_Carpenter-House_120-HDR.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry_Carpenter-House_120-HDR.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry_Carpenter-House_19.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry_Carpenter-House_19.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry_Carpenter-House_36-HDR-scaled.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry_Carpenter-House_36-HDR-scaled.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2026/06/ceiling-bubble.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2026/06/ceiling-bubble.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2026/06/ceiling-coffered.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2026/06/ceiling-coffered.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2026/06/ceiling-domed.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2026/06/ceiling-domed.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2026/06/ceiling-rustic.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2026/06/ceiling-rustic.jpg"
+      }
+     ],
+     "cards": []
+    }
+   ]
+  },
+  {
+   "id": "4502f5a9",
+   "box": [
+    0,
+    10940,
+    1920,
+    1863
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "5bf94643",
+     "parent": "4502f5a9",
+     "box": [
+      80,
+      11167,
+      1760,
+      1536
+     ],
+     "grid": "565.328px 565.328px 565.328px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "524a6c0e",
+     "parent": "5bf94643",
+     "box": [
+      80,
+      11167,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "775930e0",
+     "parent": "524a6c0e",
+     "box": [
+      112,
+      11337,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "bfc8d7c",
+     "parent": "5bf94643",
+     "box": [
+      677,
+      11167,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "79e689cd",
+     "parent": "bfc8d7c",
+     "box": [
+      709,
+      11337,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "47cefc18",
+     "parent": "5bf94643",
+     "box": [
+      1275,
+      11167,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "58bf91dc",
+     "parent": "47cefc18",
+     "box": [
+      1307,
+      11337,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "365066e7",
+     "parent": "5bf94643",
+     "box": [
+      80,
+      11559,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "622ca3",
+     "parent": "365066e7",
+     "box": [
+      112,
+      11701,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "e8041ee",
+     "parent": "5bf94643",
+     "box": [
+      677,
+      11559,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "63ea7075",
+     "parent": "e8041ee",
+     "box": [
+      709,
+      11701,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "3cfed486",
+     "parent": "5bf94643",
+     "box": [
+      1275,
+      11559,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "5f36e442",
+     "parent": "3cfed486",
+     "box": [
+      1307,
+      11701,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "6a913440",
+     "parent": "5bf94643",
+     "box": [
+      80,
+      11951,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "782d2095",
+     "parent": "6a913440",
+     "box": [
+      112,
+      12121,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "50d2c6b",
+     "parent": "5bf94643",
+     "box": [
+      677,
+      11951,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "1cc10435",
+     "parent": "50d2c6b",
+     "box": [
+      709,
+      12093,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "674b4b76",
+     "parent": "5bf94643",
+     "box": [
+      1275,
+      11951,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "16f7413",
+     "parent": "674b4b76",
+     "box": [
+      1307,
+      12121,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "75d8fc1",
+     "parent": "5bf94643",
+     "box": [
+      80,
+      12343,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "7ef698bd",
+     "parent": "75d8fc1",
+     "box": [
+      112,
+      12485,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "6e29d47e",
+     "parent": "5bf94643",
+     "box": [
+      677,
+      12343,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "66870622",
+     "parent": "6e29d47e",
+     "box": [
+      709,
+      12513,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "688fbfe",
+     "parent": "5bf94643",
+     "box": [
+      1275,
+      12343,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "2efb2f3a",
+     "parent": "688fbfe",
+     "box": [
+      1307,
+      12513,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "4502f5a9",
+     "box": [
+      80,
+      11040,
+      1760,
+      67
+     ],
+     "anim": "",
+     "tag": "h2",
+     "html": "Other Services We Offered",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "heading",
+     "con": "775930e0",
+     "box": [
+      112,
+      11337,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Door Installation",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "775930e0",
+     "box": [
+      112,
+      11385,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Our expert team guarantees precise door installation, tailoring each project to enhance both function and style. We focus on delivering seamless results that integrate seamlessly with your home’s design and architecture.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "79e689cd",
+     "box": [
+      709,
+      11337,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Benches / Built-Ins",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "79e689cd",
+     "box": [
+      709,
+      11385,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Transform your home with our custom-built benches and built-ins, designed to combine charm with functionality. These unique pieces not only optimize your space but also elevate your comfort, creating a stylish and practical living environment.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "58bf91dc",
+     "box": [
+      1307,
+      11337,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Barn Doors",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "58bf91dc",
+     "box": [
+      1307,
+      11385,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Our custom-designed barn doors combine functionality with charm, adding a rustic touch to your interiors. They are ideal for saving space while providing a stylish, timeless look that enhances any room.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "622ca3",
+     "box": [
+      112,
+      11701,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Secret Doors",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "622ca3",
+     "box": [
+      112,
+      11749,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>Transform your home into a realm of hidden wonders with our expertly crafted secret doors. Designed to integrate flawlessly with your wall paneling or bookcases, these doors add an element of mystery and elegance while maintaining a sophisticated, unobtrusive appearance.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "63ea7075",
+     "box": [
+      709,
+      11701,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Pivot Doors",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "63ea7075",
+     "box": [
+      709,
+      11749,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>Our pivot doors combine a contemporary, streamlined design with an advanced swinging mechanism, ensuring effortless operation and striking visual appeal. Their minimalist aesthetic enhances the overall look of your space and provides a distinctive focal point at any entrance.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "5f36e442",
+     "box": [
+      1307,
+      11701,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Mantels / Fireplaces",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "5f36e442",
+     "box": [
+      1307,
+      11749,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>We design and craft exquisite, custom mantels and fireplace surrounds that enhance the aesthetic appeal of your home and serve as a captivating centerpiece for any room. Our creations are tailored to reflect your personal style while elevating the overall ambiance of your living space.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "782d2095",
+     "box": [
+      112,
+      12121,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Beams",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "782d2095",
+     "box": [
+      112,
+      12169,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>From enhancing structural integrity to serving as stylish focal points, our custom beams offer essential support and aesthetic appeal. Tailored to complement your home’s unique design, they bring a distinctive charm to any space.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "1cc10435",
+     "box": [
+      709,
+      12093,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Wall Paneling",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "1cc10435",
+     "box": [
+      709,
+      12141,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>Elevate your interior design with our versatile wall paneling options, which offer a range of styles to complement any aesthetic. These panels not only add texture and dimension but also enhance the overall ambiance of your rooms, creating a sophisticated and polished look.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "16f7413",
+     "box": [
+      1307,
+      12121,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Crown Molding",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "16f7413",
+     "box": [
+      1307,
+      12169,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Our crown molding services offer a refined and elegant touch to any space, seamlessly blending traditional craftsmanship with modern design. This enhancement elevates a room’s visual appeal and adds a touch of sophistication and character.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "7ef698bd",
+     "box": [
+      112,
+      12485,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Staircases",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "7ef698bd",
+     "box": [
+      112,
+      12533,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>We specialize in designing and installing bespoke staircases, meticulously crafting each one to perfectly complement the unique space and aesthetic of your home. Our attention to detail ensures a seamless integration with your interior, enhancing both functionality and style.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "66870622",
+     "box": [
+      709,
+      12513,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Closet Shelving",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "66870622",
+     "box": [
+      709,
+      12561,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Transform your space with our tailor-made closet shelving solutions that optimize every inch to meet your unique storage needs. Designed with precision to fit your specific dimensions, our shelves ensure efficient organization and maximum usability.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "2efb2f3a",
+     "box": [
+      1307,
+      12513,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Custom Woodwork",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "2efb2f3a",
+     "box": [
+      1307,
+      12561,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Our skilled craftsmen specialize in creating one-of-a-kind, custom woodwork pieces tailored to your specific needs and design preferences. Each piece is meticulously crafted to ensure a perfect fit and enhance the overall aesthetic of your space.</p>",
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "id": "58c101b",
+   "box": [
+    0,
+    12803,
+    1920,
+    891
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "99ffa35",
+     "parent": "58c101b",
+     "box": [
+      80,
+      12903,
+      1760,
+      691
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "50px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "100px 50px 150px",
+     "ipad": "100px 50px 150px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "99ffa35",
+     "box": [
+      567,
+      13023,
+      785,
+      67
+     ],
+     "anim": "fadeInUp",
+     "tag": "h2",
+     "html": "<strong> Start Your Project with Confidence </strong>",
+     "align": "center",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "99ffa35",
+     "box": [
+      500,
+      13150,
+      920,
+      166
+     ],
+     "anim": "",
+     "html": "<p>Willamette Carpentry specializes in providing expert beam solutions tailored for both historic renovations and new commercial constructions. With a commitment to quality craftsmanship and extensive industry experience, our team ensures that each project receives personalized attention and precision. Whether you’re preserving the authenticity of a historic property or seeking durable, aesthetic beams for a modern space, Willamette Carpentry delivers reliable expertise and a collaborative approach. Contact us today to schedule your consultation and start transforming your project with our trusted craftsmanship and dedicated service.</p>",
+     "align": "center"
+    },
+    {
+     "type": "button",
+     "con": "99ffa35",
+     "box": [
+      780,
+      13376,
+      360,
+      50
+     ],
+     "anim": "",
+     "text": "CONTACT US TODAY",
+     "href": "https://willamettecarpentry.com/contact/"
+    }
+   ]
+  }
+ ]
+}

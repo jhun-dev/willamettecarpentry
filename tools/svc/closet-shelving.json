@@ -1,0 +1,2229 @@
+{
+ "title": "Closet Shelving Vancouver, WA | Willamette Carpentry",
+ "desc": "Discover premium closet shelving Vancouver, WA, with Willamette Carpentry. Expert craftsmanship for stylish, functional custom storage solutions.",
+ "h": 14621,
+ "secs": [
+  {
+   "id": "4c274ba",
+   "box": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "bg": {
+    "src": "https://willamettecarpentry.com/wp-content/uploads/2026/06/closet-dressing.jpg",
+    "pos": "50% 50%",
+    "size": "cover"
+   },
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "9bc3d75",
+     "parent": "4c274ba",
+     "box": [
+      80,
+      500,
+      707,
+      480
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "706.8px"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "9bc3d75",
+     "box": [
+      80,
+      500,
+      707,
+      234
+     ],
+     "anim": "",
+     "tag": "h1",
+     "html": "Custom Closet Shelving Solutions in Vancouver, WA",
+     "align": "start",
+     "fs": "77.952px"
+    },
+    {
+     "type": "text-editor",
+     "con": "9bc3d75",
+     "box": [
+      80,
+      754,
+      707,
+      226
+     ],
+     "anim": "",
+     "html": "<p><strong>Closet Shelving Vancouver, WA</strong>: At Willamette Carpentry, we specialize in custom closet shelving solutions that enhance organization, maximize storage, and complement your home’s unique style. Serving Vancouver, WA, our expertly crafted systems are designed for everything from spacious walk-in closets to compact storage areas. We seamlessly blend functionality with aesthetics, creating durable and stylish shelving tailored to your needs. Whether your taste leans toward modern minimalism or classic elegance, our team will transform your space into an organized, clutter-free, and inviting home.</p>",
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "id": "d40abcf",
+   "box": [
+    0,
+    1080,
+    1920,
+    831
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "72a1b18",
+     "parent": "d40abcf",
+     "box": [
+      0,
+      1080,
+      1920,
+      831
+     ],
+     "grid": "832px 832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "100px 80px",
+     "ipad": "100px 80px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "65bda95",
+     "parent": "72a1b18",
+     "box": [
+      80,
+      1180,
+      832,
+      631
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "b9b04af",
+     "parent": "72a1b18",
+     "box": [
+      1008,
+      1195,
+      832,
+      600
+     ],
+     "grid": "832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "65bda95",
+     "box": [
+      80,
+      1180,
+      500,
+      201
+     ],
+     "anim": "fadeInLeft",
+     "tag": "h2",
+     "html": "Custom Closet Shelving Vancouver, WA",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "65bda95",
+     "box": [
+      80,
+      1397,
+      832,
+      166
+     ],
+     "anim": "",
+     "html": "<p>Closet Shelving Vancouver, WA – by Willamette Carpentry provide personalized storage solutions that blend style and practicality for homes in the area. Each closet is thoughtfully custom-designed to perfectly fit your space, showcasing your unique preferences while maximizing storage. With high-quality materials and expert craftsmanship, we create durable, polished closets that enhance the organization and aesthetics of your home. Partner with us to achieve a tailored storage solution that combines exceptional functionality with timeless elegance.</p>",
+     "align": "start"
+    },
+    {
+     "type": "text-editor",
+     "con": "65bda95",
+     "box": [
+      80,
+      1579,
+      832,
+      25
+     ],
+     "anim": "",
+     "html": "<p><b>Our Floating Shelf Services Include:</b></p>",
+     "align": "start"
+    },
+    {
+     "type": "text-editor",
+     "con": "65bda95",
+     "box": [
+      80,
+      1620,
+      680,
+      191
+     ],
+     "anim": "",
+     "html": "<ul><li><strong><span>Custom Design</span>:</strong> <span>Collaborate with our design team to create a closet that fits your space and meets your needs.</span></li><li><b><span>High-Quality Materials</span>:&nbsp;</b> <span>Choose from a range of premium materials and finishes to match your home’s aesthetic.</span></li><li><strong><b><span>Expert Craftsmanship</span>:</b> </strong>Our skilled carpenters ensure precise installation and attention to detail.</li></ul>",
+     "align": "start"
+    },
+    {
+     "type": "image",
+     "con": "b9b04af",
+     "box": [
+      1008,
+      1195,
+      832,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-41-2048x1363.webp",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-41-scaled.webp",
+     "alt": "",
+     "nat": [
+      1919,
+      1277
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      1008,
+      1195,
+      832,
+      600
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c0073b9",
+   "box": [
+    0,
+    1911,
+    1920,
+    800
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "ca36da2",
+     "parent": "c0073b9",
+     "box": [
+      0,
+      1911,
+      1920,
+      800
+     ],
+     "grid": "832px 832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "100px 80px",
+     "ipad": "100px 80px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "e778ae9",
+     "parent": "ca36da2",
+     "box": [
+      80,
+      2011,
+      832,
+      600
+     ],
+     "grid": "832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "6c4ac7c",
+     "parent": "ca36da2",
+     "box": [
+      1008,
+      2011,
+      832,
+      600
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "image",
+     "con": "e778ae9",
+     "box": [
+      80,
+      2011,
+      832,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-81-scaled.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-81-scaled.jpg",
+     "alt": "Closet Shelving Vancouver, WA",
+     "nat": [
+      1703,
+      2560
+     ],
+     "pos": "50% 0%",
+     "ibox": [
+      80,
+      2011,
+      832,
+      600
+     ]
+    },
+    {
+     "type": "heading",
+     "con": "6c4ac7c",
+     "box": [
+      1008,
+      2011,
+      500,
+      201
+     ],
+     "anim": "fadeInRight",
+     "tag": "h2",
+     "html": "Custom Floating Shelves in Vancouver, WA",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "6c4ac7c",
+     "box": [
+      1008,
+      2228,
+      832,
+      166
+     ],
+     "anim": "",
+     "html": "<p>Floating shelves are a sleek and functional way to elevate any space. Perfect for adding extra storage without compromising on style, these shelves fit seamlessly into both small and large rooms. At Willamette Carpentry, we specialize in crafting floating shelves tailored to your needs, ensuring a polished look that complements your home’s overall design. Whether you’re looking for modern simplicity or rustic charm, our custom solutions provide both aesthetic appeal and practical functionality for any room in your Vancouver home.</p>",
+     "align": "start"
+    },
+    {
+     "type": "text-editor",
+     "con": "6c4ac7c",
+     "box": [
+      1008,
+      2410,
+      832,
+      28
+     ],
+     "anim": "",
+     "html": "<p><b>Our Floating Shelf Services Include:</b></p>",
+     "align": "start"
+    },
+    {
+     "type": "text-editor",
+     "con": "6c4ac7c",
+     "box": [
+      1008,
+      2454,
+      700,
+      157
+     ],
+     "anim": "",
+     "html": "<ul><li><span>Custom Fabrication: Each shelf is custom-made to your desired size, shape, and finish.</span></li><li><strong><span>Professional Installation</span>:</strong>&nbsp;Our team ensures secure and level installation for a flawless look.</li><li><strong><span>Versatile Design</span>:</strong> From sleek, modern shelves to rustic, reclaimed wood options, we offer a variety of styles to suit your taste.</li></ul>",
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "id": "875ae58",
+   "box": [
+    0,
+    2711,
+    1920,
+    884
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "8b68aa0",
+     "parent": "875ae58",
+     "box": [
+      0,
+      2711,
+      1920,
+      884
+     ],
+     "grid": "832px 832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "100px 80px",
+     "ipad": "100px 80px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "3700ce7",
+     "parent": "8b68aa0",
+     "box": [
+      80,
+      2853,
+      832,
+      600
+     ],
+     "grid": "832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "f4835f3",
+     "parent": "8b68aa0",
+     "box": [
+      1008,
+      2811,
+      832,
+      684
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "image",
+     "con": "3700ce7",
+     "box": [
+      80,
+      2853,
+      832,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Interior-Home-2-20.webp",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Interior-Home-2-20.webp",
+     "alt": "Closet Shelving Vancouver, WA",
+     "nat": [
+      1683,
+      2530
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      80,
+      2853,
+      832,
+      600
+     ]
+    },
+    {
+     "type": "heading",
+     "con": "f4835f3",
+     "box": [
+      1008,
+      2811,
+      500,
+      134
+     ],
+     "anim": "fadeInLeft",
+     "tag": "h2",
+     "html": "Custom Shelving Solutions",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "f4835f3",
+     "box": [
+      1008,
+      2961,
+      680,
+      534
+     ],
+     "anim": "",
+     "html": "<p><span>Maximize Your Space</span></p><p>Our custom shelving options are expertly crafted to make the most of your available space, ensuring every nook and cranny is utilized effectively. With a focus on efficiency, these solutions help you maintain an organized environment, transforming your home into a clutter-free oasis. Choose from a variety of styles and finishes to create a functional yet aesthetically pleasing storage solution that fits your unique needs.</p><p><span>Tailored to Your Style</span></p><p>Choose from a wide range of materials, finishes, and designs that complement your existing décor. Whether you prefer a modern look or something more traditional, we can tailor our designs to match your style.</p><p><span>Durable and Sustainable Materials</span></p><p>We prioritize using high-quality, sustainable materials that are designed for durability while being kind to the planet. By choosing our custom shelves, you not only invest in a long-lasting product but also support environmentally responsible practices. Our commitment to sustainability means that each shelf is a practical and eco-conscious choice that enhances your home while reducing your ecological footprint.</p>",
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "id": "cae474c",
+   "box": [
+    0,
+    3595,
+    1920,
+    964
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "81d7b3b",
+     "parent": "cae474c",
+     "box": [
+      0,
+      3595,
+      1920,
+      964
+     ],
+     "grid": "832px 832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "100px 80px",
+     "ipad": "100px 80px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "1aa15ca",
+     "parent": "81d7b3b",
+     "box": [
+      80,
+      3695,
+      832,
+      764
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "fefcb4a",
+     "parent": "81d7b3b",
+     "box": [
+      1008,
+      3777,
+      832,
+      600
+     ],
+     "grid": "832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "1aa15ca",
+     "box": [
+      80,
+      3695,
+      500,
+      134
+     ],
+     "anim": "fadeInLeft",
+     "tag": "h2",
+     "html": "Custom Closet Systems",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "1aa15ca",
+     "box": [
+      80,
+      3845,
+      680,
+      614
+     ],
+     "anim": "",
+     "html": "<p><b>Elegant and Functional</b></p><p>Our custom closets are meticulously designed to optimize every inch of your storage space while ensuring your belongings are organized for easy access. Featuring a wide range of configurations and accessories, we tailor each system to reflect your unique lifestyle and preferences. Whether you need additional shelving, hanging options, or specialized storage solutions, our expert team is here to help you create the perfect closet.</p><p><b>Designed for You</b></p><p>We create custom closet systems that cater to a variety of styles, from spacious walk-in closets to efficient reach-in configurations. Our skilled designers collaborate with you throughout the process, ensuring that every detail reflects your unique preferences and requirements. This personalized approach guarantees that your closet not only looks great but also enhances your daily organization and functionality.</p><p><b>Quality Craftsmanship</b></p><p>Our skilled carpenters prioritize quality and meticulous attention to detail, ensuring that every inch of your custom closet is crafted with precision. Each element is thoughtfully designed to maximize functionality while enhancing the overall aesthetic of your space. We take pride in our exceptional craftsmanship, providing you with a result that not only meets but exceeds your expectations.</p>",
+     "align": "start"
+    },
+    {
+     "type": "image",
+     "con": "fefcb4a",
+     "box": [
+      1008,
+      3777,
+      832,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00875-2048x1368.webp",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00875-scaled.webp",
+     "alt": "",
+     "nat": [
+      1919,
+      1282
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      1008,
+      3777,
+      832,
+      600
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5f74b97",
+   "box": [
+    0,
+    4559,
+    1920,
+    592
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "f97e3d2",
+     "parent": "5f74b97",
+     "box": [
+      80,
+      4786,
+      1760,
+      265
+     ],
+     "grid": "312px 312px 312px 312px 312px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "b93c38e",
+     "parent": "f97e3d2",
+     "box": [
+      80,
+      4786,
+      312,
+      265
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "877860d",
+     "parent": "f97e3d2",
+     "box": [
+      442,
+      4786,
+      312,
+      265
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "adaf2f9",
+     "parent": "f97e3d2",
+     "box": [
+      804,
+      4786,
+      312,
+      265
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "89ed310",
+     "parent": "f97e3d2",
+     "box": [
+      1166,
+      4786,
+      312,
+      265
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "5ca894c",
+     "parent": "f97e3d2",
+     "box": [
+      1528,
+      4786,
+      312,
+      265
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "5f74b97",
+     "box": [
+      80,
+      4659,
+      1760,
+      67
+     ],
+     "anim": "",
+     "tag": "h2",
+     "html": "Choose Willamette Carpentry for Closet Shelving in Vancouver, WA?",
+     "align": "center",
+     "fs": "55.872px"
+    },
+    {
+     "type": "heading",
+     "con": "b93c38e",
+     "box": [
+      80,
+      4786,
+      312,
+      28
+     ],
+     "anim": "",
+     "tag": "h4",
+     "html": "Tailored to Your Needs",
+     "align": "center",
+     "fs": "27.84px"
+    },
+    {
+     "type": "text-editor",
+     "con": "b93c38e",
+     "box": [
+      80,
+      4830,
+      312,
+      221
+     ],
+     "anim": "",
+     "html": "<p>Every home is unique, and so are your storage needs. At Willamette Carpentry, we collaborate with you to design custom shelving solutions that match your specific style, functional requirements, and budget. Our approach ensures a personalized result that perfectly complements your space.</p>",
+     "align": "center"
+    },
+    {
+     "type": "heading",
+     "con": "877860d",
+     "box": [
+      442,
+      4786,
+      312,
+      28
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Quality Craftsmanship",
+     "align": "center",
+     "fs": "27.84px"
+    },
+    {
+     "type": "text-editor",
+     "con": "877860d",
+     "box": [
+      442,
+      4830,
+      312,
+      194
+     ],
+     "anim": "",
+     "html": "<p>With years of experience in custom carpentry, our expert team uses only premium materials to craft closet shelving that is both durable and visually appealing. Every detail is carefully executed to deliver a flawless finish that stands the test of time.</p>",
+     "align": "center"
+    },
+    {
+     "type": "heading",
+     "con": "adaf2f9",
+     "box": [
+      804,
+      4786,
+      312,
+      28
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Space Optimization",
+     "align": "center",
+     "fs": "27.84px"
+    },
+    {
+     "type": "text-editor",
+     "con": "adaf2f9",
+     "box": [
+      804,
+      4830,
+      312,
+      194
+     ],
+     "anim": "",
+     "html": "<p>Our closet shelving solutions are designed to make the most of your available space. From walk-in closets to compact wardrobes, we help you achieve an organized, clutter-free environment while maximizing storage efficiency in every corner.</p>",
+     "align": "center"
+    },
+    {
+     "type": "heading",
+     "con": "89ed310",
+     "box": [
+      1166,
+      4786,
+      312,
+      28
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Aesthetic Integration",
+     "align": "center",
+     "fs": "27.84px"
+    },
+    {
+     "type": "text-editor",
+     "con": "89ed310",
+     "box": [
+      1166,
+      4830,
+      312,
+      166
+     ],
+     "anim": "",
+     "html": "<p>Closet shelving doesn’t have to sacrifice style. Our custom designs seamlessly blend with your home’s existing decor, creating a cohesive and elegant look that complements your aesthetic while meeting your practical storage needs.</p>",
+     "align": "center"
+    },
+    {
+     "type": "heading",
+     "con": "5ca894c",
+     "box": [
+      1528,
+      4786,
+      312,
+      28
+     ],
+     "anim": "",
+     "tag": "h4",
+     "html": "Efficient Installation",
+     "align": "center",
+     "fs": "27.84px"
+    },
+    {
+     "type": "text-editor",
+     "con": "5ca894c",
+     "box": [
+      1528,
+      4830,
+      312,
+      194
+     ],
+     "anim": "",
+     "html": "<p>We prioritize your convenience with a smooth and efficient installation process. Our skilled professionals ensure your custom closet shelving is securely installed with minimal disruption, leaving you with a perfectly organized and stylish space.</p>",
+     "align": "center"
+    }
+   ]
+  },
+  {
+   "id": "2459d7d",
+   "box": [
+    0,
+    5151,
+    1920,
+    1118
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "854272a",
+     "parent": "2459d7d",
+     "box": [
+      80,
+      5410,
+      832,
+      600
+     ],
+     "grid": "832px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "285a6a8",
+     "parent": "2459d7d",
+     "box": [
+      1008,
+      5251,
+      832,
+      918
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "image",
+     "con": "854272a",
+     "box": [
+      80,
+      5410,
+      832,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_3039.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_3039.jpg",
+     "alt": "How to Become a Carpenter With No Experience",
+     "nat": [
+      1710,
+      2280
+     ],
+     "pos": "50% 50%",
+     "ibox": [
+      80,
+      5410,
+      832,
+      600
+     ]
+    },
+    {
+     "type": "heading",
+     "con": "285a6a8",
+     "box": [
+      1008,
+      5251,
+      500,
+      134
+     ],
+     "anim": "fadeInRight",
+     "tag": "h2",
+     "html": "Our Process: From Vision to Reality",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "285a6a8",
+     "box": [
+      1008,
+      5401,
+      700,
+      71
+     ],
+     "anim": "",
+     "html": "<p>At Willamette Carpentry, we strive to make the journey to your ideal closet shelving seamless and rewarding. Here’s how we transform your vision into a stunning reality:</p>",
+     "align": "start"
+    },
+    {
+     "type": "text-editor",
+     "con": "285a6a8",
+     "box": [
+      1008,
+      5488,
+      700,
+      680
+     ],
+     "anim": "",
+     "html": "<ol><li><p><strong>Initial Consultation</strong><br>We begin by understanding your needs, preferences, and storage goals during an in-depth consultation. Whether you have a clear idea or need design inspiration, our experts are here to guide you every step of the way.</p></li><li><p><strong>Custom Design</strong><br>Our design team creates detailed plans and 3D renderings tailored to your space. This allows you to visualize the final product and make necessary adjustments before the fabrication process begins.</p></li><li><p><strong>Material Selection</strong><br>Choose from an extensive range of premium materials, finishes, and hardware. Our experts will help you select options that meet your aesthetic preferences and practical requirements.</p></li><li><p><strong>Skilled Fabrication</strong><br>Each component of your shelving system is meticulously crafted in our workshop. Our skilled carpenters ensure that every piece is built to the highest standards of quality and precision.</p></li><li><p><strong>Professional Installation</strong><br>Our experienced team ensures your shelving is securely installed with care and efficiency. We work with minimal disruption to your routine, delivering a polished, functional result.</p></li><li><p><strong>Final Walkthrough</strong><br>After installation, we walk you through the completed project to ensure it meets your expectations. Your satisfaction is our priority, and we’re committed to delivering a shelving solution that you’ll love for years to come.</p></li></ol>",
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "id": "d7f890e",
+   "box": [
+    0,
+    6268,
+    1920,
+    800
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "c4c241c",
+     "parent": "d7f890e",
+     "box": [
+      80,
+      6368,
+      880,
+      600
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "266917b",
+     "parent": "d7f890e",
+     "box": [
+      960,
+      6368,
+      880,
+      600
+     ],
+     "grid": "880px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "c4c241c",
+     "box": [
+      80,
+      6368,
+      500,
+      134
+     ],
+     "anim": "fadeInLeft",
+     "tag": "h2",
+     "html": "Customization at Every Step",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "c4c241c",
+     "box": [
+      80,
+      6519,
+      700,
+      391
+     ],
+     "anim": "",
+     "html": "<p><b>A Wide Range of Options</b></p><p>At Willamette Carpentry, we understand that every home is unique. That’s why we offer an extensive selection of materials, including various woods, metals, and synthetic options, each with numerous finishes to choose from. Our design team works with you to pick materials that not only suit your needs but also blend seamlessly with your home’s existing décor.</p><p><b>Flexible Designs for Every Home</b></p><p>Whether you live in a compact city apartment or a spacious suburban home, our designs are tailored to fit your unique needs. We offer innovative solutions that maximize your available space, ensuring every area serves a purpose while remaining visually appealing. Our approach not only enhances functionality but also elevates the overall aesthetic of your living environment.</p>",
+     "align": "start"
+    },
+    {
+     "type": "image",
+     "con": "266917b",
+     "box": [
+      960,
+      6368,
+      880,
+      600
+     ],
+     "anim": "",
+     "src": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_2185.jpg",
+     "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_2185.jpg",
+     "alt": "",
+     "nat": [
+      1710,
+      2280
+     ],
+     "pos": "100% 50%",
+     "ibox": [
+      960,
+      6368,
+      880,
+      600
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d7492f5",
+   "box": [
+    0,
+    7068,
+    1920,
+    3849
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgb(255, 255, 255)",
+   "cons": [
+    {
+     "id": "22af2f3",
+     "parent": "d7492f5",
+     "box": [
+      80,
+      7168,
+      1760,
+      67
+     ],
+     "grid": "872px 872px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "min(100%, 1920px)"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "22af2f3",
+     "box": [
+      80,
+      7168,
+      872,
+      67
+     ],
+     "anim": "fadeInLeft",
+     "tag": "h2",
+     "html": "Closet Shelving Portfolio",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "loop-grid",
+     "con": "d7492f5",
+     "box": [
+      80,
+      7286,
+      1760,
+      3532
+     ],
+     "anim": "",
+     "title": "Closet Shelving Portfolio",
+     "gallery": [
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Interior-Home-2-20.webp",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Interior-Home-2-20.webp"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00880.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00880.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00890.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/DSC00890.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_0472-scaled.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_0472-scaled.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_0736.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_0736.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_0781.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_0781.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_0895.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_0895.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_2185.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_2185.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_3022.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_3022.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_3025-to-be-deleted.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_3025-to-be-deleted.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_3039.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/IMG_3039.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Interior-Home-2-21.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Interior-Home-2-21.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/wallamet-carpentry_1387-1.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/wallamet-carpentry_1387-1.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-101-scaled.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-101-scaled.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-104.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-104.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-30-scaled.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-30-scaled.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-43-scaled.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-43-scaled.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-81-scaled.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2024/10/Willamette-Carpentry-81-scaled.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2026/06/2F4A5872.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2026/06/2F4A5872.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2026/06/2F4A5874.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2026/06/2F4A5874.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2026/06/2F4A5878.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2026/06/2F4A5878.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2026/06/2F4A5886.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2026/06/2F4A5886.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2026/06/2F4A5953.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2026/06/2F4A5953.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2026/06/2F4A5954.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2026/06/2F4A5954.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2026/06/straight.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2026/06/straight.jpg"
+      },
+      {
+       "full": "https://willamettecarpentry.com/wp-content/uploads/2026/06/straight_1_.jpg",
+       "thumb": "https://willamettecarpentry.com/wp-content/uploads/2026/06/straight_1_.jpg"
+      }
+     ],
+     "cards": []
+    }
+   ]
+  },
+  {
+   "id": "5a98f6f",
+   "box": [
+    0,
+    10918,
+    1920,
+    1863
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "b113267",
+     "parent": "5a98f6f",
+     "box": [
+      80,
+      11145,
+      1760,
+      1536
+     ],
+     "grid": "565.328px 565.328px 565.328px",
+     "dir": "row",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "3fa48ae",
+     "parent": "b113267",
+     "box": [
+      80,
+      11145,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "ffbdcce",
+     "parent": "3fa48ae",
+     "box": [
+      112,
+      11314,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "53ebb1d",
+     "parent": "b113267",
+     "box": [
+      677,
+      11145,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "d092d50",
+     "parent": "53ebb1d",
+     "box": [
+      709,
+      11314,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "9e19387",
+     "parent": "b113267",
+     "box": [
+      1275,
+      11145,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "0177dcf",
+     "parent": "9e19387",
+     "box": [
+      1307,
+      11314,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "f8c5693",
+     "parent": "b113267",
+     "box": [
+      80,
+      11537,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "adc8b8e",
+     "parent": "f8c5693",
+     "box": [
+      112,
+      11678,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "b87f821",
+     "parent": "b113267",
+     "box": [
+      677,
+      11537,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "a076fd1",
+     "parent": "b87f821",
+     "box": [
+      709,
+      11678,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "a586862",
+     "parent": "b113267",
+     "box": [
+      1275,
+      11537,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "27dca40",
+     "parent": "a586862",
+     "box": [
+      1307,
+      11678,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "7879a7d",
+     "parent": "b113267",
+     "box": [
+      80,
+      11929,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "794bfbe",
+     "parent": "7879a7d",
+     "box": [
+      112,
+      12098,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "02af5bb",
+     "parent": "b113267",
+     "box": [
+      677,
+      11929,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "d582f29",
+     "parent": "02af5bb",
+     "box": [
+      709,
+      12070,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "cb28413",
+     "parent": "b113267",
+     "box": [
+      1275,
+      11929,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "f6f782e",
+     "parent": "cb28413",
+     "box": [
+      1307,
+      12098,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "67c9a73",
+     "parent": "b113267",
+     "box": [
+      80,
+      12321,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "567d6d9",
+     "parent": "67c9a73",
+     "box": [
+      112,
+      12462,
+      501,
+      186
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "7e6b8f9",
+     "parent": "b113267",
+     "box": [
+      677,
+      12321,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "a6e3c38",
+     "parent": "7e6b8f9",
+     "box": [
+      709,
+      12490,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "8362c6a",
+     "parent": "b113267",
+     "box": [
+      1275,
+      12321,
+      565,
+      360
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "32px",
+     "ipad": "32px",
+     "shadow": "none",
+     "maxw": "none"
+    },
+    {
+     "id": "5881ac2",
+     "parent": "8362c6a",
+     "box": [
+      1307,
+      12490,
+      501,
+      159
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "0px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "0px",
+     "ipad": "0px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "5a98f6f",
+     "box": [
+      80,
+      11018,
+      1760,
+      67
+     ],
+     "anim": "",
+     "tag": "h2",
+     "html": "Other Services We Offered",
+     "align": "start",
+     "fs": "55.872px"
+    },
+    {
+     "type": "heading",
+     "con": "ffbdcce",
+     "box": [
+      112,
+      11314,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Door Installation",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "ffbdcce",
+     "box": [
+      112,
+      11362,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Our expert team guarantees precise door installation, tailoring each project to enhance both function and style. We focus on delivering seamless results that integrate seamlessly with your home’s design and architecture.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "d092d50",
+     "box": [
+      709,
+      11314,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Benches / Built-Ins",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "d092d50",
+     "box": [
+      709,
+      11362,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Transform your home with our custom-built benches and built-ins, designed to combine charm with functionality. These unique pieces not only optimize your space but also elevate your comfort, creating a stylish and practical living environment.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "0177dcf",
+     "box": [
+      1307,
+      11314,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Barn Doors",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "0177dcf",
+     "box": [
+      1307,
+      11362,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Our custom-designed barn doors combine functionality with charm, adding a rustic touch to your interiors. They are ideal for saving space while providing a stylish, timeless look that enhances any room.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "adc8b8e",
+     "box": [
+      112,
+      11678,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Secret Doors",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "adc8b8e",
+     "box": [
+      112,
+      11726,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>Transform your home into a realm of hidden wonders with our expertly crafted secret doors. Designed to integrate flawlessly with your wall paneling or bookcases, these doors add an element of mystery and elegance while maintaining a sophisticated, unobtrusive appearance.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "a076fd1",
+     "box": [
+      709,
+      11678,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Pivot Doors",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "a076fd1",
+     "box": [
+      709,
+      11726,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>Our pivot doors combine a contemporary, streamlined design with an advanced swinging mechanism, ensuring effortless operation and striking visual appeal. Their minimalist aesthetic enhances the overall look of your space and provides a distinctive focal point at any entrance.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "27dca40",
+     "box": [
+      1307,
+      11678,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Mantels / Fireplaces",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "27dca40",
+     "box": [
+      1307,
+      11726,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>We design and craft exquisite, custom mantels and fireplace surrounds that enhance the aesthetic appeal of your home and serve as a captivating centerpiece for any room. Our creations are tailored to reflect your personal style while elevating the overall ambiance of your living space.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "794bfbe",
+     "box": [
+      112,
+      12098,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Beams",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "794bfbe",
+     "box": [
+      112,
+      12146,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>From enhancing structural integrity to serving as stylish focal points, our custom beams offer essential support and aesthetic appeal. Tailored to complement your home’s unique design, they bring a distinctive charm to any space.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "d582f29",
+     "box": [
+      709,
+      12070,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Wall Paneling",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "d582f29",
+     "box": [
+      709,
+      12118,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>Elevate your interior design with our versatile wall paneling options, which offer a range of styles to complement any aesthetic. These panels not only add texture and dimension but also enhance the overall ambiance of your rooms, creating a sophisticated and polished look.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "f6f782e",
+     "box": [
+      1307,
+      12098,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Crown Molding",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "f6f782e",
+     "box": [
+      1307,
+      12146,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Our crown molding services offer a refined and elegant touch to any space, seamlessly blending traditional craftsmanship with modern design. This enhancement elevates a room’s visual appeal and adds a touch of sophistication and character.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "567d6d9",
+     "box": [
+      112,
+      12462,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Staircases",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "567d6d9",
+     "box": [
+      112,
+      12510,
+      501,
+      138
+     ],
+     "anim": "",
+     "html": "<p>We specialize in designing and installing bespoke staircases, meticulously crafting each one to perfectly complement the unique space and aesthetic of your home. Our attention to detail ensures a seamless integration with your interior, enhancing both functionality and style.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "a6e3c38",
+     "box": [
+      709,
+      12490,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Closet Shelving",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "a6e3c38",
+     "box": [
+      709,
+      12538,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Transform your space with our tailor-made closet shelving solutions that optimize every inch to meet your unique storage needs. Designed with precision to fit your specific dimensions, our shelves ensure efficient organization and maximum usability.</p>",
+     "align": "start"
+    },
+    {
+     "type": "heading",
+     "con": "5881ac2",
+     "box": [
+      1307,
+      12490,
+      501,
+      32
+     ],
+     "anim": "",
+     "tag": "h3",
+     "html": "Custom Woodwork",
+     "align": "start",
+     "fs": "31.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "5881ac2",
+     "box": [
+      1307,
+      12538,
+      501,
+      111
+     ],
+     "anim": "",
+     "html": "<p>Our skilled craftsmen specialize in creating one-of-a-kind, custom woodwork pieces tailored to your specific needs and design preferences. Each piece is meticulously crafted to ensure a perfect fit and enhance the overall aesthetic of your space.</p>",
+     "align": "start"
+    }
+   ]
+  },
+  {
+   "id": "961661b",
+   "box": [
+    0,
+    12781,
+    1920,
+    891
+   ],
+   "bg": null,
+   "color": "rgb(51, 51, 51)",
+   "bgcolor": "rgba(0, 0, 0, 0)",
+   "cons": [
+    {
+     "id": "8ad3f47",
+     "parent": "961661b",
+     "box": [
+      80,
+      12881,
+      1760,
+      691
+     ],
+     "grid": "none",
+     "dir": "column",
+     "radius": "50px",
+     "bg": null,
+     "bgcolor": "rgba(0, 0, 0, 0)",
+     "pad": "100px 50px 150px",
+     "ipad": "100px 50px 150px",
+     "shadow": "none",
+     "maxw": "none"
+    }
+   ],
+   "w": [
+    {
+     "type": "heading",
+     "con": "8ad3f47",
+     "box": [
+      595,
+      13014,
+      730,
+      67
+     ],
+     "anim": "fadeInUp",
+     "tag": "h2",
+     "html": "<strong> Ready to Transform Your Space? </strong>",
+     "align": "center",
+     "fs": "55.872px"
+    },
+    {
+     "type": "text-editor",
+     "con": "8ad3f47",
+     "box": [
+      500,
+      13141,
+      920,
+      138
+     ],
+     "anim": "",
+     "html": "<p>If you’re ready to enhance your home with custom closet shelving that perfectly suits your needs and style, contact us at Willamette Carpentry. Our expert team is dedicated to creating tailored solutions that maximize your space while reflecting your aesthetic. Visit our website or call us to book your consultation today and discover how we can transform your home. Let us help you make the most of your space with elegance and efficiency, turning your vision into reality.</p>",
+     "align": "center"
+    },
+    {
+     "type": "button",
+     "con": "8ad3f47",
+     "box": [
+      780,
+      13339,
+      360,
+      50
+     ],
+     "anim": "",
+     "text": "CONTACT US TODAY",
+     "href": "https://willamettecarpentry.com/contact/"
+    }
+   ]
+  }
+ ]
+}

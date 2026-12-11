@@ -1,0 +1,65 @@
+{
+  "_comment": "About › Meet The Team. Black-and-white photo; colour photo fades in on hover. 'pos' = live background-position at 1920.",
+  "rows": [
+    [
+      {
+        "name": "Serge Durshpek",
+        "role": "President & Founder",
+        "bw": "serge-bw.jpg",
+        "color": "serge-color.jpg",
+        "pos": "50% 0%",
+        "colorPos": "50% -52px"
+      },
+      {
+        "name": "Ali Durshpek",
+        "role": "Vice President & Finance Director",
+        "bw": "ali-bw.jpg",
+        "color": "ali-color.jpg",
+        "pos": "50% -55px",
+        "colorPos": "50% -38px"
+      },
+      {
+        "name": "Alex Maksimov",
+        "role": "Business Development",
+        "bw": "alex-bw.jpg",
+        "color": "alex-color.jpg",
+        "pos": "50% 50%",
+        "colorPos": "50% 50%"
+      },
+      {
+        "name": "Eugene Chuklanov",
+        "role": "Operations Manager",
+        "bw": "eugene-bw.jpg",
+        "color": "eugene-color.jpg",
+        "pos": "50% 50%",
+        "colorPos": "50% 50%"
+      }
+    ],
+    [
+      {
+        "name": "Sarah Zilinskiy",
+        "role": "Office Manager",
+        "bw": "sarah-bw.jpg",
+        "color": "sarah-color.jpg",
+        "pos": "50% -60px",
+        "colorPos": "50% 50%"
+      },
+      {
+        "name": "Mel Durshpek",
+        "role": "Admin Support",
+        "bw": "mel-bw.jpg",
+        "color": "mel-color.jpg",
+        "pos": "50% 50%",
+        "colorPos": "50% 50%"
+      },
+      {
+        "name": "Mark Slobadenuk",
+        "role": "HR & Warranty Services",
+        "bw": "mark-bw.jpg",
+        "color": "mark-color.jpg",
+        "pos": "50% -50px",
+        "colorPos": "50% -50px"
+      }
+    ]
+  ]
+}

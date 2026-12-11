@@ -1,0 +1,276 @@
+{
+  "slug": "clackamas-or",
+  "liveSlug": "clackamas-or",
+  "file": "area-clackamas-or.html",
+  "astroHref": "/clackamas-or/",
+  "title": "Finish Carpentry Services in Clackamas, OR",
+  "description": "Professional finish carpentry services in Clackamas, OR. Custom woodwork, trim installation, and quality craftsmanship tailored yo your needs.",
+  "sections": [
+    {
+      "type": "hero",
+      "tag": "h2",
+      "title": "Finish Carpentry Services<br> in Clackamas, OR",
+      "text": "Finish Carpentry Services in Clackamas are expertly provided by Willamette Carpentry. Specializing in custom woodwork, molding, built-ins, and more, we bring craftsmanship to every project.",
+      "image": "Web assets/Images/Areas/dsc00786-scaled.webp",
+      "pos": "50% 0%",
+      "width": "lg"
+    },
+    {
+      "type": "mediaText",
+      "tag": "h1",
+      "title": "Expert Finish Carpentry Services in Clackamas, OR",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in",
+      "mediaFirst": true,
+      "layout": "pair",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/dsc01852.jpg",
+          "alt": "Finish carpentry services in Battle Ground, WA",
+          "pos": "50% 50%",
+          "h": 600
+        },
+        {
+          "src": "Web assets/Images/Areas/dsc00616.webp",
+          "alt": "Finish Carpentry Services in Clackamas",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>At Willamette Carpentry, we pride ourselves on delivering precision finish carpentry services to the Clackamas community. Our skilled craftsmen have honed their expertise to transform ordinary spaces into stunning showcases of woodworking artistry. Whether you’re looking to elevate your home’s interior or enhance your business environment, our attention to detail ensures a flawless finish. Discover how our <a href=\"https://dictionary.cambridge.org/us/dictionary/english/commitment\">commitment</a> to quality and craftsmanship can make a remarkable difference in your space.</p>"
+        }
+      ]
+    },
+    {
+      "type": "workCarousel",
+      "order": [
+        "modern-mediterranean-project",
+        "the-loftline-project",
+        "contemporary-craftsman-project",
+        "glenn-project",
+        "echo-project",
+        "hudson-project",
+        "luv-wood-cabin-project",
+        "hillside-remodel-project",
+        "the-summit-project",
+        "sunset-ridge-project"
+      ]
+    },
+    {
+      "type": "otherServices",
+      "title": "Services We Offered"
+    },
+    {
+      "type": "features",
+      "title": "Why Choose Us?",
+      "cols": 4,
+      "items": [
+        {
+          "icon": "icon-carpenter.svg",
+          "title": "Local Expertise",
+          "html": "With deep roots in Clackamas, we understand the local architectural styles and community preferences. Our experience allows us to create designs that reflect the unique character of the area."
+        },
+        {
+          "icon": "icon-tools.svg",
+          "title": "Quality Craftsmanship",
+          "html": "With years of experience, our carpenters ensure the highest craftsmanship in every project. They carefully select top-quality materials and use advanced techniques to deliver exceptional results."
+        },
+        {
+          "icon": "icon-hand-care.svg",
+          "title": "Customer-Centric Approach",
+          "html": "We work closely with you throughout the process, maintaining open communication and incorporating your feedback to ensure the final product meets your unique needs and exceeds your expectations."
+        },
+        {
+          "icon": "icon-house-user.svg",
+          "title": "Timely Completion",
+          "html": "We value your time and are dedicated to finishing all projects within the agreed timeline. You can count on us to deliver results exactly when promised."
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Our Process",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in-right",
+      "mediaFirst": false,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/img-0449.jpg",
+          "alt": "Finish Carpentry Services in Lake Oswego",
+          "pos": "50% 50%",
+          "h": 500
+        }
+      ],
+      "blocks": [
+        {
+          "type": "accordion",
+          "openFirst": true,
+          "items": [
+            {
+              "title": "Consultation and Planning",
+              "html": "<p>Every successful carpentry project begins with a thorough consultation. We listen to your ideas, discuss your needs, and provide professional advice to make your vision a reality.</p>"
+            },
+            {
+              "title": "Design and Customization",
+              "html": "<p>Utilizing the latest design technology, we create detailed blueprints that reflect your preferences and requirements. This stage ensures that every element of the project is tailored to your satisfaction.</p>"
+            },
+            {
+              "title": "Craftsmanship and Construction",
+              "html": "<p>With precision and skill, our carpenters execute the design, paying meticulous attention to detail. We use only the highest quality materials to ensure durability and a superior finish.</p>"
+            },
+            {
+              "title": "Final Inspection and Completion",
+              "html": "<p>Our commitment to excellence is evident in our meticulous final inspections. We ensure every aspect of the project meets your expectations and our high standards before considering the job complete.</p>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Your Carpentry Needs, Met with Excellence",
+      "narrow": false,
+      "narrowTitle": true,
+      "anim": "fade-in-right",
+      "mediaFirst": true,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/dsc00686.webp",
+          "alt": "barn doors Vancouver",
+          "pos": "50% 50%",
+          "h": 500
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>At <a href=\"index.html\">Willamette Carpentry</a>, every carpentry project is an opportunity to showcase our commitment to craftsmanship and customer satisfaction. Our team in Clackamas is ready to assist you with any project, no matter how complex. We strive to ensure that every project is completed to the highest standards, with attention to detail and precision.</p>"
+        }
+      ]
+    },
+    {
+      "type": "textBlock",
+      "title": "Project Portfolio",
+      "dark": false,
+      "center": false,
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>We encourage you to explore our online <a href=\"portfolio.html\">portfolio</a>, where you can find detailed examples of our past projects in Clackamas and nearby regions. Our collection includes a diverse range of work, from residential homes to commercial spaces, highlighting the versatility and craftsmanship of our carpentry. Each project demonstrates our commitment to quality and attention to detail, giving you a comprehensive view of what we can achieve.</p>"
+        }
+      ],
+      "wordStrip": {
+        "word": "PROJECT",
+        "count": 5,
+        "top": 140
+      }
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Explore Our Wide Range of Finish Carpentry Services",
+      "narrow": false,
+      "narrowTitle": false,
+      "anim": "fade-in-right",
+      "mediaFirst": true,
+      "layout": "pair",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/dsc00564.webp",
+          "alt": "Custom Woodwork Vancouver, WA",
+          "pos": "50% 50%",
+          "h": 600
+        },
+        {
+          "src": "Web assets/Images/Areas/willamette-carpentry-6.webp",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Our services extend beyond the basics to include specialized carpentry that can truly transform your space. Here are some additional offerings that make Willamette Carpentry the premier choice in Clackamas:</p>"
+        },
+        {
+          "type": "accordion",
+          "openFirst": true,
+          "items": [
+            {
+              "title": "Custom Ceiling Treatments",
+              "html": "<p>We design and install custom ceiling treatments, such as coffered, tray, and beamed ceilings, which enhance the architectural interest of your space. Each treatment is crafted to add depth and character, transforming ordinary rooms into visually stunning environments. Our expert team ensures that these features are tailored to fit your style and enhance the overall aesthetic of your home.</p>"
+            },
+            {
+              "title": "Architectural Millwork",
+              "html": "<p>Our architectural millwork services provide customized enhancements that elevate the interior and exterior of your building. From custom door casings to elaborate crown moldings, our work reflects fine craftsmanship.</p>"
+            },
+            {
+              "title": "Outdoor Carpentry Projects",
+              "html": "<p>Transform your outdoor living spaces with our expert carpentry services. We specialize in crafting stunning decks, pergolas, and patio covers that blend beauty with durability. Each project is designed to enhance your home’s exterior while providing lasting functionality for all your outdoor activities.</p>"
+            },
+            {
+              "title": "Commercial Carpentry Solutions",
+              "html": "<p>We also cater to commercial clients, offering bespoke carpentry solutions designed to elevate business environments. Whether it’s a stylish boutique store or a large office complex, our custom designs can significantly enhance the aesthetic and functionality of any space. Our team works closely with clients to ensure that every detail meets their specific needs and vision.</p>"
+            }
+          ]
+        }
+      ],
+      "wordStrip": {
+        "word": "SERVICES",
+        "count": 5,
+        "top": 100
+      }
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Commitment to Clackamas, OR",
+      "narrow": false,
+      "narrowTitle": true,
+      "anim": "fade-in-right",
+      "mediaFirst": false,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Areas/willamette-carpentry-54-scaled.webp",
+          "alt": "",
+          "pos": "50% 50%",
+          "h": 500
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Willamette Carpentry is not just a business; we are an integral part of the Clackamas community. We are committed to contributing to the growth and enhancement of our local area through high-quality carpentry services. By choosing us, you are supporting local craftsmen and ensuring that the beauty and integrity of Clackamas’s homes and businesses are elevated with professional, reliable carpentry.</p>"
+        }
+      ]
+    },
+    {
+      "type": "textBlock",
+      "title": "Let's Build Something Beautiful Together",
+      "dark": true,
+      "center": false,
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Join the many satisfied customers in Clackamas who have chosen Willamette Carpentry for their carpentry projects. From the initial consultation to the final touches, we are committed to providing an exceptional service experience and outstanding results.</p><p>Visit us online at Willamette Carpentry to learn more, or connect with us directly to start planning your project today. We are excited to work with you and bring your carpentry projects to life!</p>"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "slug": "mantels-fireplace",
+  "liveSlug": "mantels-fireplace",
+  "file": "services-mantels-fireplace.html",
+  "astroHref": "/services/mantels-fireplace/",
+  "title": "Mantels & Fireplaces Vancouver, WA | Willamette Carpentry",
+  "description": "Find expertly crafted mantels & fireplaces Vancouver, WA. Willamette Carpentry offers custom designs to enhance your home. Contact us today!",
+  "sections": [
+    {
+      "type": "hero",
+      "tag": "h1",
+      "title": "Custom Mantels &amp; Fireplaces in Vancouver, WA",
+      "text": "<strong>Mantels &amp; Fireplaces Vancouver, WA</strong> – At Willamette Carpentry, we know that a fireplace is more than just a feature; it’s the heart of your home. Our custom mantels and fireplace built-ins are expertly crafted to merge style and functionality, creating a striking focal point for your living space. Whether you envision a timeless classic design or a sleek, modern aesthetic, our skilled team delivers personalized solutions that reflect your unique taste while adding warmth and charm to your home. Let us transform your fireplace into a captivating statement piece with our unmatched craftsmanship.",
+      "image": "Web assets/Images/Services/mantels-fireplace/hero.jpg",
+      "pos": "100% 100%",
+      "width": "md"
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Custom Mantel Design in Vancouver, WA",
+      "narrow": false,
+      "narrowTitle": true,
+      "anim": "fade-in-left",
+      "mediaFirst": false,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Services/mantels-fireplace/mantels-fireplace-01.jpg",
+          "alt": "Mantels & Fireplaces Vancouver, WA",
+          "pos": "50% 100%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Our custom mantels are designed to be the centerpiece of any room, adding style and warmth to your Vancouver, WA home. We work with you to choose the right materials, finishes, and details that match your home’s look. Whether you prefer a modern mantel or a classic design, we make sure it fits your style and brings out the best in your space. Let us help you create a mantel that feels like home.</p>"
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Custom Fireplace Built-Ins for Your Vancouver Home",
+      "narrow": false,
+      "narrowTitle": true,
+      "anim": "fade-in-right",
+      "mediaFirst": true,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Services/mantels-fireplace/mantels-fireplace-02.jpg",
+          "alt": "Mantels & Fireplaces Vancouver, WA",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Transform your living room with custom fireplace built-ins from <a href=\"index.html\">Willamette Carpentry</a>. Our designs combine style and function, offering shelves, hidden storage, or decorative trim tailored to your needs. Showcase books, photos, or keepsakes while adding warmth and charm to your fireplace area. Let us help you create a cozy and inviting centerpiece for your home in Vancouver, WA.</p>"
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Tailored to Your Preferences",
+      "narrow": false,
+      "narrowTitle": true,
+      "anim": "fade-in-left",
+      "mediaFirst": false,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Services/mantels-fireplace/mantels-fireplace-03.jpg",
+          "alt": "Mantels & Fireplaces Portland, OR",
+          "pos": "50% 50%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Every project at Willamette Carpentry begins with a comprehensive consultation to ensure that every aspect of the design aligns with your unique vision and requirements. Our team carefully considers the size of your space, your lifestyle preferences, and your budget constraints to deliver solutions that are not only aesthetically pleasing but also practical for everyday use. We believe in collaborating closely with you throughout the process, ensuring that your ideas and feedback are integral to the design. Ultimately, our goal is to create a space that perfectly reflects your style while meeting all functional needs.</p>"
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Personalized Designs for Every Home",
+      "narrow": false,
+      "narrowTitle": true,
+      "anim": "fade-in-left",
+      "mediaFirst": true,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Services/mantels-fireplace/mantels-fireplace-04.jpg",
+          "alt": "",
+          "pos": "50% 100%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>At Willamette Carpentry, we take the time to understand your unique needs and preferences. Our team works closely with you to design solutions that fit your space, lifestyle, and budget. Whether you’re looking for custom carpentry that’s stylish or practical, our goal is to create a space that matches your vision and works perfectly for your everyday life.</p>"
+        }
+      ]
+    },
+    {
+      "type": "mediaText",
+      "tag": "h2",
+      "title": "Why Choose Willamette Carpentry?",
+      "narrow": false,
+      "narrowTitle": true,
+      "anim": "fade-in-right",
+      "mediaFirst": false,
+      "layout": "single",
+      "tall": false,
+      "images": [
+        {
+          "src": "Web assets/Images/Services/mantels-fireplace/mantels-fireplace-05.jpg",
+          "alt": "",
+          "pos": "50% 100%",
+          "h": 600
+        }
+      ],
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<ul><li><strong>Craftsmanship: </strong>Our artisans bring years of experience to their craft, honing their skills to create exceptional pieces. Their passion for woodworking is evident in every detail, ensuring each project reflects their dedication and artistry.</li><li><strong>Customization:</strong>&nbsp;We offer fully customizable designs tailored to address the unique preferences and requirements of each client. Our approach ensures that every project reflects the client’s vision while maintaining high quality and functionality.</li><li><strong>Quality:</strong> We prioritize using only the highest quality materials, which not only enhances the durability of our products but also contributes to their overall aesthetic appeal. This commitment ensures that our offerings stand the test of time while maintaining an elegant look.</li><li><strong>Customer Satisfaction:</strong> At Willamette Carpentry, your satisfaction is our top priority, and it drives everything we do. We collaborate closely with you at every stage of the project to ensure your vision is not only met but perfectly realized.</li></ul>"
+        }
+      ]
+    },
+    {
+      "type": "textBlock",
+      "title": "Your Vision, Our Expertise",
+      "dark": false,
+      "center": true,
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>At Willamette Carpentry, we understand the importance of a well-designed fireplace as both a functional and visual centerpiece in your home. Our team is dedicated to delivering high-quality mantels and fireplaces that combine precision craftsmanship with timeless design, tailored to meet your unique requirements. Let us create a solution that enhances your living space with sophistication and practicality.</p>"
+        }
+      ]
+    },
+    {
+      "type": "gallery",
+      "title": "Mantels &amp; Fireplace Portfolio",
+      "groups": [
+        18
+      ],
+      "images": [
+        {
+          "src": "Web assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-01.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-02.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-03.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-04.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-05.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-06.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-07.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-08.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-09.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-10.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-11.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-12.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-13.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-14.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-15.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-16.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-17.jpg"
+        },
+        {
+          "src": "Web assets/Images/Services/mantels-fireplace/Gallery/mantels-fireplace-18.jpg"
+        }
+      ]
+    },
+    {
+      "type": "otherServices"
+    },
+    {
+      "type": "cta",
+      "title": "<strong> Get Started on Your Dream Fireplace Today! </strong>",
+      "html": "<p>Are you ready to transform your home with a custom-designed mantel or fireplace built-in? Contact Willamette Carpentry today to discuss your project. Visit us online or call us to arrange a consultation. Let us help you create a warm, inviting focal point in your home that you and your family will enjoy for years to come.</p><p>To begin your journey with Willamette Carpentry, explore our website<a href=\"index.html\"> here</a> for more information and to view our gallery of past projects. We look forward to crafting something extraordinary for you!</p>",
+      "button": {
+        "text": "CONTACT US TODAY",
+        "href": "contact.html"
+      },
+      "image": "Web assets/Images/Services/mantels-fireplace/cta.jpg",
+      "pos": "bottom center"
+    }
+  ]
+}
