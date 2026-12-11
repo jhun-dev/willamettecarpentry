@@ -16,7 +16,7 @@ export async function POST(req: Request) {
   } | null
   if (!body?.id) return NextResponse.json({ error: 'Missing page id.' }, { status: 400 })
 
-  await payload.update({
+  const updated = await payload.update({
     collection: 'pages',
     id: body.id,
     data: {
@@ -28,6 +28,23 @@ export async function POST(req: Request) {
     user,
     overrideAccess: false,
   })
+
+  const site = (process.env.NEXT_PUBLIC_SITE_URL || '').replace(/\/$/, '')
+  const secret = process.env.REVALIDATE_SECRET
+  if (site && secret && updated && typeof updated.path === 'string') {
+    await fetch(`${site}/__design`, {
+      method: 'POST',
+      headers: {
+        Authorization: `Bearer ${secret}`,
+        'content-type': 'application/json',
+      },
+      body: JSON.stringify({
+        path: updated.path,
+        html: typeof updated.editorHtml === 'string' ? updated.editorHtml : '',
+        css: typeof updated.editorCss === 'string' ? updated.editorCss : '',
+      }),
+    }).catch(() => {})
+  }
 
   return NextResponse.json({ ok: true })
 }

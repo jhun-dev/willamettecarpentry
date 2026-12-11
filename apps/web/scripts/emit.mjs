@@ -27,7 +27,7 @@ function rewriteUrl(url, paths) {
 }
 
 export function rewriteHtml(html, paths) {
-  const attr = html.replace(/\b(href|src)=("|\')([^"\']+)\2/gi, (m, name, q, url) => {
+  const attr = html.replace(/\b(href|src|poster)=("|\')([^"\']+)\2/gi, (m, name, q, url) => {
     const next = rewriteUrl(url, paths)
     return next === url ? m : `${name}=${q}${next}${q}`
   })
@@ -45,6 +45,30 @@ export function rewriteHtml(html, paths) {
   })
 }
 
+const SPECULATION = `<script type="speculationrules">${JSON.stringify({
+  prefetch: [{ where: { href_matches: '/*' }, eagerness: 'moderate' }],
+  prerender: [{ where: { href_matches: '/*' }, eagerness: 'moderate' }],
+})}</script>`
+
+function optimizeHtml(html) {
+  let next = html.replace(/<!-- ===== Component: Preloader[\s\S]*?<!-- ===== \/Component: Preloader ===== -->\s*/g, '')
+  next = next.replace(/<script[^>]+src=["'][^"']*preloader\.js["'][^>]*>\s*<\/script>\s*/gi, '')
+  next = next.replace(/<link[^>]+(?:fonts\.googleapis\.com|fonts\.gstatic\.com)[^>]*>\s*/gi, '')
+  next = next.replace(/<link[^>]+rel=["']stylesheet["'][^>]*href=["']\/css\/[^"']+["'][^>]*>\s*/gi, '')
+  next = next.replace(/<video class="hero__video"([^>]*)>/i, (tag, attrs) => {
+    const cleaned = attrs.replace(/\sautoplay/gi, '').replace(/\spreload=["'][^"']*["']/i, '')
+    return `<video class="hero__video"${cleaned} preload="none">`
+  })
+  const poster = next.match(/<video[^>]*poster=["']([^"']+)["']/i)?.[1]
+  const preload = poster ? `<link rel="preload" as="image" href="${poster}" fetchpriority="high">` : ''
+  const headExtra = `<link rel="stylesheet" href="/css/site.css">${preload}${SPECULATION}<link rel="preload" href="/js/instant.js" as="script">`
+  next = next.replace('</head>', `${headExtra}</head>`)
+  if (!next.includes('/js/instant.js')) {
+    next = next.replace('</body>', '<script src="/js/instant.js" defer></script></body>')
+  }
+  return next
+}
+
 function pages() {
   const files = fs.readdirSync(ROOT).filter((f) => f.endsWith('.html'))
   const paths = fileToPath(files)
@@ -53,17 +77,43 @@ function pages() {
       const route = routeFor(file)
       if (!route) return null
       const raw = fs.readFileSync(path.join(ROOT, file), 'utf8')
-      const html = rewriteHtml(raw, paths)
+      const rewritten = rewriteHtml(raw, paths)
+      const html = optimizeHtml(rewritten)
       const title = (html.match(/<title>([^<]*)<\/title>/i)?.[1] || route.slug).replace(/\s+/g, ' ').trim()
       const description = html.match(/<meta[^>]+name=["']description["'][^>]*>/i)?.[0]
       const desc = description?.match(/content=["']([^"']*)["']/i)?.[1] || ''
-      const styles = [...html.matchAll(/<link[^>]+rel=["']stylesheet["'][^>]*>/gi)]
-        .map((tag) => tag[0].match(/href=["']([^"']+)["']/i)?.[1])
-        .filter((href) => href && (href.startsWith('/') || href.startsWith('http')))
-      const main = html.match(/<main\b[^>]*\bid=["']content["'][^>]*>[\s\S]*?<\/main>/i)?.[0] || ''
+      const main = rewritten.match(/<main\b[^>]*\bid=["']content["'][^>]*>[\s\S]*?<\/main>/i)?.[0] || ''
+      const styles = ['/css/site.css']
       return { file, ...route, title, description: desc, html, styles, main }
     })
     .filter(Boolean)
+}
+
+function buildSiteCss() {
+  const files = []
+  const walk = (dir) => {
+    for (const name of fs.readdirSync(dir)) {
+      const full = path.join(dir, name)
+      if (fs.statSync(full).isDirectory()) walk(full)
+      else if (name.endsWith('.css')) files.push(full)
+    }
+  }
+  walk(path.join(ROOT, 'css'))
+  files.sort((a, b) => {
+    if (a.endsWith(`${path.sep}global.css`)) return -1
+    if (b.endsWith(`${path.sep}global.css`)) return 1
+    return a.localeCompare(b)
+  })
+  let css = fs.readFileSync(path.join(WEB, 'fonts.latin.css'), 'utf8') + '\n'
+  for (const file of files) {
+    let text = fs.readFileSync(file, 'utf8')
+    if (file.includes(`${path.sep}components${path.sep}`)) {
+      text = text.replace(/url\((['"]?)\.\.\/\.\.\//g, 'url($1../')
+    }
+    css += `${text}\n`
+  }
+  fs.mkdirSync(path.join(DIST, 'css'), { recursive: true })
+  fs.writeFileSync(path.join(DIST, 'css', 'site.css'), css)
 }
 
 function copyDir(from, to) {
@@ -76,6 +126,20 @@ export function emit() {
   copyDir(path.join(ROOT, 'css'), path.join(DIST, 'css'))
   copyDir(path.join(ROOT, 'js'), path.join(DIST, 'js'))
   copyDir(path.join(ROOT, 'Web assets'), path.join(DIST, 'Web assets'))
+  buildSiteCss()
+  fs.writeFileSync(path.join(DIST, '_headers'), [
+    '/css/*',
+    '  Cache-Control: public, max-age=31536000, immutable',
+    '/js/*',
+    '  Cache-Control: public, max-age=31536000, immutable',
+    '/Web assets/*',
+    '  Cache-Control: public, max-age=31536000, immutable',
+    '/Web%20assets/*',
+    '  Cache-Control: public, max-age=31536000, immutable',
+    '/',
+    '  Cache-Control: public, max-age=0, must-revalidate',
+    '',
+  ].join('\n'))
   for (const svg of fs.readdirSync(ROOT).filter((f) => f.endsWith('.svg'))) {
     fs.copyFileSync(path.join(ROOT, svg), path.join(DIST, svg))
   }

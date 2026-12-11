@@ -7,10 +7,13 @@
     "directory": "./dist",
     "binding": "ASSETS",
     "html_handling": "auto-trailing-slash",
-    "not_found_handling": "404-page",
-    "run_worker_first": true
-  },
-  "vars": {
-    "PAYLOAD_URL": "https://willamette-cms.vercel.app"
-  }
+		"not_found_handling": "404-page",
+		"run_worker_first": ["/*", "!/css/*", "!/js/*", "!/Web assets/*", "!/Web%20assets/*"]
+	},
+	"kv_namespaces": [
+		{ "binding": "EDITS", "id": "ec654349fc66496e90c15b385fe4f834" }
+	],
+	"vars": {
+		"PAYLOAD_URL": "https://willamette-cms.vercel.app"
+	}
 }
